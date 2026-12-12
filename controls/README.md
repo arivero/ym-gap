@@ -72,6 +72,10 @@ Write $K$ for ring precision and $b$ for the evolved coefficients. The lower col
 
 At 128 sites per cell the overlapping trial gives 0.277272, 0.257599 and 0.206419 at times 0, 1 and 4. In this example a successful initial test would overstate the guarantee at later times. The numbers are finite checks for a linear Gaussian reading. The Wilson comparison is proved separately for every $L^2$ input.
 
+### Moving both boundaries
+
+[directional.py](directional.py) checks the [one-step loss estimate](../notes/directional.md) against conditional Gaussian bridges and periodic Fourier sums. At mass one, period 128 and 64 sites per physical step, the actual loss of squared norm is 0.864662 and the resolvent certifies 0.536989. For a continuum of masses starting at zero, the certificate falls from 0.852864 at depth zero to 0.000621 at depth 4096. For the same density shifted to start at mass $1/2$ it still gives 0.303785 at that depth.
+
 ### Propagation between overlapping blocks
 
 [block_rate.py](block_rate.py) enumerates 108 full and 198 half time offsets for the local interactions. It checks the inverse cost and integrates the [strip formula](../notes/block-rate.md) in two coordinate systems. At threshold one a sampled choice $b=1.8340$ gives exponent 0.371331 per two-cell separation, above the adjustable-shift value 0.223509. This is a sampled lower bound on the supremum. The proof of strict gain at every threshold uses a single analytic choice.
