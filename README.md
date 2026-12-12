@@ -40,6 +40,7 @@ where $M_{00}$ is the exponential rate of the connected energy-density correlati
 * [Two successive blocking cells](notes/blocking.md) tracks the full interface cost and bounds derivatives of the actual coarse conditional means. The direct bisection estimate loses its positive power even at the first whole cell.
 * [A direct comparison for exact heat baths](notes/divergence.md) gives a lower bound at every auxiliary time. Overlap retains a nonzero multiplier at the physical diffusion scale. [The evolving Gaussian seam](controls/README.md#evolving-the-seam-reading) tests both update geometries.
 * [A normalized time-band trial](notes/band-trial.md) detects slow overlap using two consecutive moments. Its first-resolvent lower bound approaches 0.031613 in the specified massless control and vanishes in the massive one.
+* [A spatial test for the energy edge](notes/infrared.md) uses the relative difference between neighbouring conditional means at large depth. The same calculation raises the sufficient dyadic power from below six to below eight for the matched increment.
 
 ## Next calculations
 
