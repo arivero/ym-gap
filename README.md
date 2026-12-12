@@ -33,6 +33,7 @@ where $M_{00}$ is the exponential rate of the connected energy-density correlati
 
 * [Independent charge review](notes/charge.md) extends the causal support calculation to a full energy interval at every spatial momentum. This recovers the factor of two without a physical boost assumption.
 * [Wilson propagation and vacuum selection](notes/propagation.md) checks the finite covariance bound and derives the stronger conditional rates using midpoint link times and a complex shift of the limiting resolvent.
+* [A cosine identity with a slow remainder](notes/wave-window.md) keeps the full link rate with nonzero error. It bounds the required slow weight from below using a separated covariance.
 * [The matched two-cell reading and its conditional means](notes/matching.md) fixes the history, the two metrics and the common block kernel.
 * [Local variance under refinement](notes/local-variance.md) bounds the slow projection lost by averaging singles and adjacent pairs. The [sharp staple barrier](notes/staple-barrier.md) gives squared errors vanishing with powers approaching 1.58205 and 0.39786 respectively (rounded). Controlling the remaining conditional mean is open.
 * [Two successive blocking cells](notes/blocking.md) tracks the full interface cost and bounds derivatives of the actual coarse conditional means. The direct bisection estimate loses its positive power even at the first whole cell.
