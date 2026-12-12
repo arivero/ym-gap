@@ -1,0 +1,50 @@
+# Can one Wilson measurement certify a Yang–Mills gap?
+
+**Open research problem · four spacetime dimensions · pure $SU(3)$ first**
+
+Research handoff from [PionGap, 12 December 2026](https://github.com/arivero/piongap/tree/786ea7edeb4cc284fcaedb425eba928bd148f025/releases/2026-12-12) · Astra 6.3
+
+The physical question is whether every excitation of the chosen infinite-volume vacuum costs at least some fixed energy $\Delta>0$. A local probe can miss the lightest states. The proposed exception is the **total local energy density**. Its spatial charge translates every local field. The first job is to check the argument that this property limits how much low energy the probe can miss.
+
+[Technical handoff](HANDOFF.md) · [Time, compute and stop rules](RESOURCES.md) · [Pinned sources](reference/README.md) · [Reproducible checks](controls/README.md)
+
+## The inequality to prove
+
+On a Wilson torus, let $A=d_\omega^*d$ be the nonnegative generator for diffusion of the links under the Wilson probability law. Let $D_k=P_{k,a,R}-\tau_uP_{k,a,R}$ be the difference of two time translates of a **matched bounded representative** of $T^E_{44}$. Can we find **one** $c>0$ such that, for every sufficiently large fixed approximation level $k$,
+
+$$
+\limsup_{R\to\infty}\limsup_{a\downarrow0}
+\left\|\mathbf 1_{(0,c\beta a^2)}(A)D_k\right\|_{L^2(\omega)}^2=0\,?
+$$
+
+In words, the time difference must lose all its overlap with sufficiently slow modes of the auxiliary link diffusion. The physical spectrum belongs to a different operator, the vacuum Hamiltonian $H$. [The handoff](HANDOFF.md#how-the-bound-would-reach-physical-energy) explains how locality and positivity connect the two.
+
+For the specified fundamental $SU(N)$ convention the two PionGap arguments would give
+
+$$
+\Delta\ \ge\ \frac{M_{00}}{2}\ \ge\ \frac14\sqrt{\frac{cN}{6}},
+$$
+
+where $M_{00}$ is the exponential rate of the connected energy-density correlation at one spatial point. **The displayed Wilson estimate remains unproved.** Both reductions need independent review. A failed bound for diffusion can coexist with a physical mass gap. Even success for $SU(3)$ would leave other compact simple gauge groups to address in the [Clay problem](https://www.claymath.org/millennium/yang-mills-the-maths-gap/).
+
+## Start here
+
+1. **Check the reduction.** Read [the two signed drafts](reference/README.md#the-two-piongap-drafts). Independently reconstruct the causal support argument, the translation identity and the order of the cutoff, volume, approximation and large-time limits. Record the first unsupported implication, if any.
+2. **Attack a smaller family of functions.** Try the [resolvent inequality](HANDOFF.md#first-calculation) on successive solutions of a single forced elliptic equation. One uniform constant matters more than a good fit at one resolution.
+3. **Try to break the proposed estimate.** Build a gauge-invariant slow trial function with a nonvanishing overlap with the matched increment. A small Rayleigh quotient alone leaves the question open.
+4. **Decide after a bounded pilot.** The [planning estimate](RESOURCES.md) budgets 144 agent-hours and 30–50 hours of expert review over about three working weeks. The deliverable is a reviewed mathematical advance or a specific reason to redirect the search. There is no reliable completion date for a proof.
+
+Run the offline controls and the editable budget model with Python 3.
+
+```sh
+make check
+python3 budget.py
+```
+
+An [optional CUDA check](controls/README.md#local-wilson-calculation) compares the mixed plaquette Hessian with CPU derivatives. It tests a local constant. No production simulation, hosted model job or paid service starts from these commands.
+
+## What came from the pion project?
+
+The transferable idea is to prove that a restricted set of measurements detects low energies, then prove decay for those measurements. The original [pion comparison](https://github.com/arivero/piongap/blob/786ea7edeb4cc284fcaedb425eba928bd148f025/README.md#one-example-to-keep-in-mind) shows why the first step matters. The present system contains only gauge links. No equivalence to pions or quarks is assumed.
+
+[How to verify the project signature](reference/README.md#signature)
