@@ -14,6 +14,7 @@ check:
 	$(PYTHON) budget.py --check
 
 wilson:
+	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/cells.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/wilson.py
 
 gpu:

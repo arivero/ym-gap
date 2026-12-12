@@ -92,6 +92,9 @@ At 128 sites per cell the overlapping trial gives 0.277272, 0.257599 and 0.20641
 
 ## Local Wilson calculation
 
+The CPU target also runs [cells.py](cells.py) for the [whole-cell estimate](../notes/good-cells.md). The check uses noncommuting near-identity links, an independent reference completion and large interior gauge rotations. It verifies the spread exit transport, action invariance, the isometric chart and the exact bottom of the linear curl square for sides 2 through 5. At side 5 the matrix has 1,024 scalar columns. The rescaled bottom is 9.54915028, and the directional Wilson Hessian divided by its flat value agrees to within one part in a million. These finite checks address the chart, leaving the exceptional-set probability and the limits to the written proof.
+
+
 [The Wilson check](wilson.py) uses the fundamental representation of $SU(3)$ and sets $\beta=1$ since the mixed Hessian scales linearly with it. For each temporal plaquette ordered as $U_4(x)U_i(x+\hat4)U_4(x+\hat i)^*U_i(x)^*$, only the second factor begins on the upper time slice. Differentiate it against each of the other three factors on all eight orthonormal Lie algebra directions. The derivative of an inverse link with left variation is $-U^*X$.
 
 The operator norm of each real $8\times8$ mixed block should be at most $1/3$. Summing norms across time, a temporal link has six contributions, a spatial link four. At the identity the row maxima attain $2$ and $4/3$ respectively. This tests the counting in $J=6\beta/N$. The random noncommuting case uses reproducible unitary QR factors with determinant corrected to one. The configurations are test inputs, with no Boltzmann weighting.

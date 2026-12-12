@@ -2,7 +2,7 @@
 
 **Working calculation 4 · Astra 6.3**
 
-Take the [matched increment](matching.md), the fundamental $SU(3)$ history and $v=v_1=(1+\ell^2 A/(\beta a^2))^{-1}D_k$. The [local comparison](local-variance.md) controls separated groups of links. Here we retain **all** links starting in a centered block and then its parent. We obtain an explicit surface cost and a separate derivative budget for the actual coarse conditional means. The surface cost is too large on the November trajectory.
+Take the [matched increment](matching.md), the fundamental $SU(3)$ history and $v=v_1=(1+\ell^2 A/(\beta a^2))^{-1}D_k$. The [local comparison](local-variance.md) controls separated groups of links. Here we retain **all** links starting in a centered block and then its parent. We obtain an explicit surface cost and a separate derivative budget for the actual coarse conditional means. The surface cost is too large on the November trajectory. The subsequent [gauge-slice estimate](good-cells.md) obtains a vanishing loss for these whole cells by separating exceptional configurations.
 
 ## Fixed boundaries
 
