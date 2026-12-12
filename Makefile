@@ -4,6 +4,7 @@ PYTHON ?= python3
 check:
 	$(PYTHON) controls/spectrum.py
 	$(PYTHON) controls/heat_bath.py
+	$(PYTHON) controls/seam_flow.py
 	$(PYTHON) budget.py --check
 
 wilson:

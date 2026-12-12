@@ -47,6 +47,23 @@ For a Gaussian interior with mean $\mu$ and precision $K$, write $v=b^\mathsf T 
 
 The gap columns use the exact formula in [Wilson (40)](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/papers/ym-gap/paper.md#an-exact-test-of-the-interfaces). The [separate matrix check](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/papers/ym-gap/checks.py) diagonalizes the conditional form against the covariance through 64 sites per cell. All rows describe the same physical mass. The last two columns concern the algorithm used to update the field.
 
+### Evolving the seam reading
+
+[seam_flow.py](seam_flow.py) applies the [weighted divergence test](../notes/divergence.md) to a massive Gaussian ring of eight unit cells at mass one. With $M$ sites per cell, $a=1/M$, use the linear increment $\phi_{-1}+\phi_0-\phi_{M-1}-\phi_M$. At bath time $s$ evolve its coefficient vector by $e^{-s(I-P^\mathsf T)}$, with $P$ the average of the conditional bridge means over the windows covering each site. This is the linear sector of the exact bath, by [Wilson (40) and its proof](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/papers/ym-gap/paper.md#an-exact-test-of-the-interfaces). The Poisson series uses 80 terms. The rows of $P$ have sums at most one, so the omitted coefficient error in the 1-norm is bounded by the initial norm times the Poisson tail.
+
+Write $K$ for ring precision and $b$ for the evolved coefficients. The lower column uses $b^\mathsf T(K+\tau)^{-1}b/C$, computed by the periodic Green function and checked against a Fourier sum. For the trial column localize this same potential $(K+\tau)^{-1}b/C$ to each window using the indicator or twice the linear tent, then evaluate the divergence square directly. In one dimension the two incident springs give $\tau=D/(aC)$, with $(C,D)=(1,2)$ for disjoint and $(4,8/M^2)$ for overlap by the same dummy-component calculation. The last column solves each conditional Dirichlet system independently. All columns are divided by the surviving variance $b^\mathsf T K^{-1} b$.
+
+| Sites per cell | Update | Time | Lower | Trial | Conditional form |
+|---:|---|---:|---:|---:|---:|
+| 8 | Disjoint | 4 | 0.067678 | 0.096076 | 0.152855 |
+| 32 | Disjoint | 4 | 0.017832 | 0.025365 | 0.046222 |
+| 128 | Disjoint | 4 | 0.004510 | 0.006416 | 0.012157 |
+| 8 | Overlap | 4 | 0.138227 | 0.207662 | 0.422249 |
+| 32 | Overlap | 4 | 0.141368 | 0.206689 | 0.364918 |
+| 128 | Overlap | 4 | 0.142233 | 0.206419 | 0.349733 |
+
+At 128 sites per cell the overlapping trial gives 0.277272, 0.257599 and 0.206419 at times 0, 1 and 4. In this example a successful initial test would overstate the guarantee at later times. The numbers are finite checks for a linear Gaussian reading. The Wilson comparison is proved separately for every $L^2$ input.
+
 ## Local Wilson calculation
 
 [The Wilson check](wilson.py) uses the fundamental representation of $SU(3)$ and sets $\beta=1$ since the mixed Hessian scales linearly with it. For each temporal plaquette ordered as $U_4(x)U_i(x+\hat4)U_4(x+\hat i)^*U_i(x)^*$, only the second factor begins on the upper time slice. Differentiate it against each of the other three factors on all eight orthonormal Lie algebra directions. The derivative of an inverse link with left variation is $-U^*X$.

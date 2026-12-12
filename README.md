@@ -35,6 +35,7 @@ where $M_{00}$ is the exponential rate of the connected energy-density correlati
 * [Wilson propagation and vacuum selection](notes/propagation.md) checks the finite covariance bound and derives the stronger conditional rates using midpoint link times and a complex shift of the limiting resolvent.
 * [The matched two-cell reading and its conditional means](notes/matching.md) fixes the history, the two metrics and the common block kernel.
 * [Local variance under refinement](notes/local-variance.md) bounds the slow projection lost by averaging singles and adjacent pairs. The [sharp staple barrier](notes/staple-barrier.md) gives squared errors vanishing with powers approaching 1.58205 and 0.39786 respectively (rounded). Controlling the remaining conditional mean is open.
+* [A direct comparison for exact heat baths](notes/divergence.md) gives a lower bound at every auxiliary time. Overlap retains a nonzero multiplier at the physical diffusion scale. [The evolving Gaussian seam](controls/README.md#evolving-the-seam-reading) tests both update geometries.
 
 ## Start here
 
