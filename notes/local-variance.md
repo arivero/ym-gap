@@ -8,7 +8,7 @@ $$
  \sum_{I\in\mathcal I}\|(1-E_I)f\|^2
  \le M C_\epsilon e^{(B+\epsilon)\beta}\mathcal E(f),
  \qquad
- B=\begin{cases}1&\text{singles only},\\7/3&\text{pairs allowed}.\end{cases}
+ B=\begin{cases}1/2&\text{singles only},\\23/12&\text{pairs allowed}.\end{cases}
  \tag{1}
 $$
 
@@ -22,7 +22,7 @@ $$
  \tag{2}
 $$
 
-Indeed (1) controls $(1-E_I)S$, then take the adjoint. Here $I$ denotes the union for a simultaneous draw. In particular $S D_k$ and $S E_I D_k$ differ by $o(1)$ at every fixed $k$. The same conclusion holds for every fixed product of such conditional projections, even when consecutive rounds overlap. Use $1-P_1\cdots P_r=\sum_i(1-P_i)P_{i+1}\cdots P_r$ and contraction on the right. A counterexample to (W) must be visible after all these local averages.
+Indeed (1) controls $(1-E_I)S$, then take the adjoint. Here $I$ denotes the union for a simultaneous draw. In particular $S D_k$ and $S E_I D_k$ differ by $o(1)$ at every fixed $k$. The same conclusion holds for every fixed product of such conditional projections, even when consecutive rounds overlap. Use $1-P_1\cdots P_r=\sum_i(1-P_i)P_{i+1}\cdots P_r$ and contraction on the right. In fact for $G_i=P_{i+1}\cdots P_r G$, orthogonality gives $\sum_i\|(1-P_i)G_i\|^2\le\|G\|^2$. Pair the telescoping sum against $Sf$, $\|f\|=1$, and use Cauchy–Schwarz on these differences and $(1-P_i)Sf$. The total error is bounded by the right side of (2) times $\sqrt r$, uniformly over the order of the rounds. A counterexample to (W) must be visible after all these local averages.
 
 ## A uniform path bound on one link
 
@@ -55,22 +55,24 @@ For an arbitrary starting point $p$ take its component of $\{F>F(p)-\eta/2\}$. T
 
 ## From paths to a variance bound
 
+For the actual staples the [sharper path argument](staple-barrier.md) replaces $q/6$ by $q/12$. The improvement uses the determinant phase, which an arbitrary complex matrix in the same norm ball need not satisfy. Use that result in the following comparison.
+
 Here are details ensuring uniformity as the staples vary. On the fixed compact group the functions $F$ above have a common Lipschitz bound for $q\le6$. Take a finite cover by small open geodesic balls on which the oscillation is at most $\delta$. Each ball has a Haar Poincaré constant bounded in terms of this cover, by smooth comparison in normal coordinates with a Euclidean ball. All nonempty pairwise overlaps have Haar measure bounded below by a positive cover constant.
 
 Let $m_i$ denote the unweighted average on ball $i$ and use a root ball containing a global maximum. From the center of each ball follow a path as above to that maximum. The balls meeting the path give a simple overlapping chain to the root, of length bounded by the size of the cover. For every ball $j$ in this chain,
 
 $$
- \sup_i F-\inf_j F\le q/6+\eta+2\delta
+ \sup_i F-\inf_j F\le q/12+\eta+2\delta
 $$
 
-where the supremum is over the starting ball. For neighbors $j,l$, average $|(m_j-f)+(f-m_l)|^2$ on the intersection. This bounds $|m_j-m_l|^2$ by a cover constant times the sum of the unweighted gradient integrals on those two balls. Telescope and add the starting ball's local Poincaré bound. Multiplication by $e^{\beta\sup_i F}$ now bounds the integral on ball $i$ of $|f-m_{\rm root}|^2 e^{\beta F}$ by a cover constant times $e^{\beta(q/6+\eta+2\delta)}$ times the global weighted gradient integral. Sum, divide by the partition function and choose $\eta+2\delta<\epsilon$. Density gives the form-domain statement. In particular the single-link exponent is $6/6=1$.
+where the supremum is over the starting ball. For neighbors $j,l$, average $|(m_j-f)+(f-m_l)|^2$ on the intersection. This bounds $|m_j-m_l|^2$ by a cover constant times the sum of the unweighted gradient integrals on those two balls. Telescope and add the starting ball's local Poincaré bound. Multiplication by $e^{\beta\sup_i F}$ now bounds the integral on ball $i$ of $|f-m_{\rm root}|^2 e^{\beta F}$ by a cover constant times $e^{\beta(q/12+\eta+2\delta)}$ times the global weighted gradient integral. Sum, divide by the partition function and choose $\eta+2\delta<\epsilon$. Density gives the form-domain statement. In particular the single-link exponent is $6/12=1/2$.
 
 ## The second step
 
-For a pair, delete its unique common plaquette temporarily. Each link now has five fixed staples. The two remaining laws factor, so variance decomposition and Jensen's inequality give the **maximum** of their two constants, with exponent $5/6+\epsilon$. Restore the deleted factor by comparing the unnormalized variance infimum over constants and the energy integral. The ratio of the maximum to minimum of that factor is $e^{3\beta/2}$. Indeed the real trace on $SU(3)$ has minimum $-3/2$, by minimizing $2\cos t\cos s+\cos(2t)$ over eigenangles $t+s,t-s,-2t$. The pair exponent is consequently
+For a pair, delete its unique common plaquette temporarily. Each link now has five fixed staples. The two remaining laws factor, so variance decomposition and Jensen's inequality give the **maximum** of their two constants, with exponent $5/12+\epsilon$. Restore the deleted factor by comparing the unnormalized variance infimum over constants and the energy integral. The ratio of the maximum to minimum of that factor is $e^{3\beta/2}$. Indeed the real trace on $SU(3)$ has minimum $-3/2$, by minimizing $2\cos t\cos s+\cos(2t)$ over eigenangles $t+s,t-s,-2t$. The pair exponent is consequently
 
 $$
- 5/6+3/2=7/3 .
+ 5/12+3/2=23/12 .
 $$
 
 All boundaries are fixed throughout this calculation. Integration over the exterior and summation with multiplicity give (1).
@@ -88,10 +90,10 @@ $$
  \mathcal E(v_1)\le \frac{\beta a^2}{4\ell^2}\|D_k\|^2 .
 $$
 
-For all $j\ge1$ replace $1/4$ by $(2j-1)^{2j-1}/(2j)^{2j}$. With $b_0=33/(4\pi^2)$ from [the trajectory](matching.md), the squared error for each fixed $j,k$ is $O_{k,j,\rho}(a^{2-b_0 B-\rho})$ for arbitrarily small $\rho>0$. The exponents before slack are **1.16410** and **0.04957**. Both survive the ordered limits with zero error. In (2) the norm exponent is half as large. Even $O(a^{-p})$ successive rounds in (2) cost $o(1)$ for $p<(2-b_0 B)/2$.
+For all $j\ge1$ replace $1/4$ by $(2j-1)^{2j-1}/(2j)^{2j}$. With $b_0=33/(4\pi^2)$ from [the trajectory](matching.md), the squared error for each fixed $j,k$ is $O_{k,j,\rho}(a^{2-b_0 B-\rho})$ for arbitrarily small $\rho>0$. The exponents before slack are approximately **1.58205** and **0.39786**. Both survive the ordered limits with zero error. In (2) the norm exponent is half as large. Even $O(a^{-p})$ successive rounds in (2) cost $o(1)$ for $p<2-b_0 B$.
 
 ## What is left in the mean?
 
 For any fixed family of rounds, the projections also change a unit vector in the slow band by $o(1)$ in norm, by (1) and telescoping in the opposite order. If $\|SD_k\|$ stays positive, the normalized gauge-invariant trial $f=SD_k/\|SD_k\|$ has overlap $\|SD_k\|$, energy at most $c\beta a^2$, and the same stability. This necessary property leaves the construction of an obstruction open.
 
-Keeping the exterior and either of the first two actual coarse fields can only reduce the conditional variance by [the projection identity](matching.md). Dropping the exterior is still open. Even for a three-link chain with two different shared plaquettes, deleting both and comparing to a product gives $5/6+3=23/6$ when the endpoints each retain five staples. That estimate loses its positive power. The increments of the real hierarchy do not consist of independent pairs. In particular (1) gives no mixing estimate for their means, and the $1/j$ form bound does not imply the exponential root test in [the handoff](../HANDOFF.md#first-calculation).
+Keeping the exterior and either of the first two actual coarse fields can only reduce the conditional variance by [the projection identity](matching.md). Dropping the exterior is still open. Even for a three-link chain with two different shared plaquettes, deleting both and comparing to a product gives $5/12+3=41/12$ when the endpoints each retain five staples. That estimate loses its positive power. The increments of the real hierarchy do not consist of independent pairs. In particular (1) gives no mixing estimate for their means, and the $1/j$ form bound does not imply the exponential root test in [the handoff](../HANDOFF.md#first-calculation).
