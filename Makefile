@@ -15,7 +15,9 @@ check:
 
 wilson:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/cells.py
+	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/magnetic.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/wilson.py
 
 gpu:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/wilson.py --gpu --side 8
+	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/magnetic.py --gpu --largest 96

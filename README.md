@@ -38,6 +38,7 @@ where $M_{00}$ is the exponential rate of the connected energy-density correlati
 * [The matched two-cell reading and its conditional means](notes/matching.md) fixes the history, the two metrics and the common block kernel.
 * [Local variance under refinement](notes/local-variance.md) bounds the slow projection lost by averaging singles and adjacent pairs. The [sharp staple barrier](notes/staple-barrier.md) gives squared errors vanishing with powers approaching 1.58205 and 0.39786 respectively (rounded). Controlling the remaining conditional mean is open.
 * [Two successive blocking cells](notes/blocking.md) tracks the full interface cost and bounds derivatives of the actual coarse conditional means. The [small-field estimate](notes/good-cells.md) overcomes the surface cost for a growing number of steps. On the tiling it retains faces and exceptional interiors whose expected fraction tends to zero.
+* [A fixed-boundary magnetic counterexample](notes/magnetic.md) shows why uniform convexity cannot be extended to arbitrarily large cells using a size-independent plaquette tolerance.
 * [All-bond estimates for the conditional means](notes/mean-gradients.md) sum response across scales with coefficient one on the remaining norm. The ordinary gradient is controlled in the predictor variable and the posterior gradient in a weaker norm.
 * [Moving both conditioning boundaries](notes/directional.md) recovers the physical rate from the norm of the remaining mean. A positive average loss certified by one resolvent at each depth would suffice.
 * [A direct comparison for exact heat baths](notes/divergence.md) gives a lower bound at every auxiliary time. Overlap retains a nonzero multiplier at the physical diffusion scale. [The evolving Gaussian seam](controls/README.md#evolving-the-seam-reading) tests both update geometries.
@@ -62,7 +63,7 @@ make check
 python3 budget.py
 ```
 
-An [optional CUDA check](controls/README.md#local-wilson-calculation) compares the mixed plaquette Hessian with CPU derivatives. It tests a local constant. No production simulation, hosted model job or paid service starts from these commands.
+An [optional CUDA check](controls/README.md#local-wilson-calculation) compares the mixed plaquette Hessian with CPU derivatives and sums a magnetic instability test through side 96. No production simulation, hosted model job or paid service starts from these commands.
 
 ## What came from the pion project?
 
