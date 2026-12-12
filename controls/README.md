@@ -32,6 +32,8 @@ With $u=1$ and $b=1/4$ this is zero for $m=1$. For $m=0$ the first nonzero pair 
 
 This linear example tests the spectral logic. The Yang–Mills observable is a matched composite operator in a different probability space.
 
+The [normalized band trial](../notes/band-trial.md) uses just $1/8\le |p|\le1/4$. For $R=2048$ and $a=1/32$ its two-moment lower bound on the full slow weight is 0.031838. Independent quadrature of the massless continuum expression gives 0.03161304. At mass one the bound is zero. The script checks normalization, the trial energy and the signed combination of moments directly against the modes.
+
 ## Conditional update controls
 
 `make check` includes [a Gaussian interface test](heat_bath.py). With cell length and mass one, put two neighbouring sites across a cell boundary and consider their sum. Compare updating the left cell with updating both cells together. The exterior is fixed in each conditional draw.

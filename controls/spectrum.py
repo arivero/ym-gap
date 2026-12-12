@@ -77,6 +77,45 @@ def free_band(period, spacing, mass, u=1, threshold=0.25):
     return fsum(weights), weights[0] if weights else 0.0
 
 
+
+def band_trial(period, spacing, mass):
+    """Unit trial from the first resolvent of a symmetric frequency band."""
+    atoms = []
+    for n in range(1, round(period / spacing) // 2):
+        p = 2*pi*n/period
+        if p > .25:
+            break
+        if p >= .125:
+            x = mass**2 + (2*sin(p*spacing/2)/spacing)**2
+            atoms.append((x, 8*sin(p/2)**2/(period*x)))
+    g1, g2 = moment(atoms, 1), moment(atoms, 2)
+    trial = [(x, w/(1+x)**2/g2) for x, w in atoms]
+    check(isclose(moment(trial, 0), 1.), "band normalization")
+    energy = fsum(x*w for x, w in trial)
+    check(isclose(energy, g1/g2-1, abs_tol=1e-14), "band energy")
+    signed = 5*g2-4*g1
+    direct = fsum(w*(1-4*x)/(1+x)**2 for x, w in atoms)
+    check(isclose(signed, direct, abs_tol=1e-14), "signed moments")
+    check(max(0., signed) <= free_band(period, spacing, mass)[0], "projection bound")
+    return max(0., signed)
+
+
+def band_controls():
+    print("First resolvent witness, 1/8 <= |p| <= 1/4, threshold 1/4")
+    for period in (128, 512, 2048):
+        values = [band_trial(period, a, 0.) for a in (.5, .125, .03125)]
+        check(all(value > 0 for value in values), "massless witness")
+        check(band_trial(period, .03125, 1.) == 0., "massive witness")
+        print(f"{period:5}", *(f"{value:9.6f}" for value in values))
+    # Midpoint quadrature is independent of the discrete spectral moments.
+    step = .125 / 4096
+    points = (.125+(i+.5)*step for i in range(4096))
+    limit = step/pi * fsum((2*sin(p/2)/p)**2 * (1-4*p*p)/(1+p*p)**2
+                           for p in points)
+    check(abs(values[-1]-limit) < .001, "band integral")
+    print(f"Massless continuum witness: {limit:.8f}")
+
+
 def gaussian():
     print("Massless free increment, spectral weight below 0.25")
     print("    R     a=1/2     a=1/8    a=1/32     first pair at a=1/32")
@@ -99,3 +138,4 @@ if __name__ == "__main__":
     thresholds()
     resolvents()
     gaussian()
+    band_controls()

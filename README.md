@@ -37,12 +37,13 @@ where $M_{00}$ is the exponential rate of the connected energy-density correlati
 * [Local variance under refinement](notes/local-variance.md) bounds the slow projection lost by averaging singles and adjacent pairs. The [sharp staple barrier](notes/staple-barrier.md) gives squared errors vanishing with powers approaching 1.58205 and 0.39786 respectively (rounded). Controlling the remaining conditional mean is open.
 * [Two successive blocking cells](notes/blocking.md) tracks the full interface cost and bounds derivatives of the actual coarse conditional means. The direct bisection estimate loses its positive power even at the first whole cell.
 * [A direct comparison for exact heat baths](notes/divergence.md) gives a lower bound at every auxiliary time. Overlap retains a nonzero multiplier at the physical diffusion scale. [The evolving Gaussian seam](controls/README.md#evolving-the-seam-reading) tests both update geometries.
+* [A normalized time-band trial](notes/band-trial.md) detects slow overlap using two consecutive moments. Its first-resolvent lower bound approaches 0.031613 in the specified massless control and vanishes in the massive one.
 
-## Start here
+## Next calculations
 
-1. **Check the reduction.** Read [the two signed drafts](reference/README.md#the-two-piongap-drafts). Independently reconstruct the causal support argument, the translation identity and the order of the cutoff, volume, approximation and large-time limits. Record the first unsupported implication, if any.
-2. **Attack a smaller family of functions.** Try the [resolvent inequality](HANDOFF.md#first-calculation) on successive solutions of a single forced elliptic equation. One uniform constant matters more than a good fit at one resolution.
-3. **Try to break the proposed estimate.** Build a gauge-invariant slow trial function with a nonvanishing overlap with the matched increment. A small Rayleigh quotient alone leaves the question open.
+1. **Control the surviving mean.** Start from (3) in [the blocking calculation](notes/blocking.md). Estimate the derivatives needed by the two matched stencils over their ancestors, retaining the scale sum. A bound on the average over all links loses the volume factor when converted to a sum.
+2. **Test a specific obstruction.** For a nonzero time band and fixed $b$, seek a positive ordered upper limit of $(1+b)G_{2j}-G_{2j-1}$ for one fixed depth. Include the full solve residual. Even one such result would rule out that threshold at that level.
+3. **Review the reductions externally.** Check [the two signed drafts](reference/README.md#the-two-piongap-drafts) alongside the working calculations, especially the slab extension and half-plane argument.
 4. **Decide after a bounded pilot.** The [planning estimate](RESOURCES.md) budgets 144 agent-hours and 30–50 hours of expert review over about three working weeks. The deliverable is a reviewed mathematical advance or a specific reason to redirect the search. There is no reliable completion date for a proof.
 
 Run the offline controls and the editable budget model with Python 3.
