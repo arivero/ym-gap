@@ -4,7 +4,7 @@
 
 Research handoff from [PionGap, 12 December 2026](https://github.com/arivero/piongap/tree/786ea7edeb4cc284fcaedb425eba928bd148f025/releases/2026-12-12) · Astra 6.3
 
-The physical question is whether every excitation of the chosen infinite-volume vacuum costs at least some fixed energy $\Delta>0$. A local probe can miss the lightest states. The proposed exception is the **total local energy density**. Its spatial charge translates every local field. The first job is to check the argument that this property limits how much low energy the probe can miss.
+The physical question is whether every excitation of the chosen infinite-volume vacuum costs at least some fixed energy $\Delta>0$. A local probe can miss the lightest states. The proposed exception is the **total local energy density**. Its spatial charge translates every local field. The [charge review](notes/charge.md) explains why this limits how much low energy the probe can miss.
 
 [Technical handoff](HANDOFF.md) · [Time, compute and stop rules](RESOURCES.md) · [Pinned sources](reference/README.md) · [Reproducible checks](controls/README.md)
 
@@ -19,19 +19,20 @@ $$
 
 In words, the time difference must lose all its overlap with sufficiently slow modes of the auxiliary link diffusion. The physical spectrum belongs to a different operator, the vacuum Hamiltonian $H$. [The handoff](HANDOFF.md#how-the-bound-would-reach-physical-energy) explains how locality and positivity connect the two.
 
-For the specified fundamental $SU(N)$ convention the two PionGap arguments would give
+With the specified fundamental $SU(N)$ convention, the [propagation calculation](notes/propagation.md) strengthens the handoff’s conditional rate by a factor of four. If the estimate above holds, then
 
 $$
-\Delta\ \ge\ \frac{M_{00}}{2}\ \ge\ \frac14\sqrt{\frac{cN}{6}},
+\Delta\ \ge\ \frac{M_{00}}{2}\ \ge\ \sqrt{\frac{cN}{6}},
 $$
 
-where $M_{00}$ is the exponential rate of the connected energy-density correlation at one spatial point. **The displayed Wilson estimate remains unproved.** Both reductions need independent review. A failed bound for diffusion can coexist with a physical mass gap. Even success for $SU(3)$ would leave other compact simple gauge groups to address in the [Clay problem](https://www.claymath.org/millennium/yang-mills-the-maths-gap/).
+where $M_{00}$ is the exponential rate of the connected energy-density correlation at one spatial point. **The displayed Wilson estimate remains unproved.** The two working derivations have been cross-checked within this project. External review remains pending. A failed bound for diffusion can coexist with a physical mass gap. Even success for $SU(3)$ would leave other compact simple gauge groups to address in the [Clay problem](https://www.claymath.org/millennium/yang-mills-the-maths-gap/).
 
 [Exact conditional heat baths](HANDOFF.md#exact-heat-baths-as-an-alternative-to-diffusion) give a second way to test this same observable. The revised Wilson proof covers both single-link draws and overlapping blocks at fixed physical size. For disjoint blocks even a massive Gaussian field can retain a slow mode at the boundary. The [Gaussian tests](controls/README.md#conditional-update-controls) quantify the failure and the gain from overlap.
 
 ## Investigation log
 
 * [Independent charge review](notes/charge.md) extends the causal support calculation to a full energy interval at every spatial momentum. This recovers the factor of two without a physical boost assumption.
+* [Wilson propagation and vacuum selection](notes/propagation.md) checks the finite covariance bound and derives the stronger conditional rates using midpoint link times and a complex shift of the limiting resolvent.
 * [The matched two-cell reading and its conditional means](notes/matching.md) fixes the history, the two metrics and the common block kernel.
 * [Local variance under refinement](notes/local-variance.md) bounds the slow projection lost by averaging singles and adjacent pairs. The squared error vanishes with powers up to 1.16410 and 0.04957 respectively, with arbitrarily small exponent slack. Controlling the remaining conditional mean is open.
 
