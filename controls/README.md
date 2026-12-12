@@ -66,6 +66,10 @@ Write $K$ for ring precision and $b$ for the evolved coefficients. The lower col
 
 At 128 sites per cell the overlapping trial gives 0.277272, 0.257599 and 0.206419 at times 0, 1 and 4. In this example a successful initial test would overstate the guarantee at later times. The numbers are finite checks for a linear Gaussian reading. The Wilson comparison is proved separately for every $L^2$ input.
 
+### Propagation between overlapping blocks
+
+[block_rate.py](block_rate.py) enumerates 108 full and 198 half time offsets for the local interactions. It checks the inverse cost and integrates the [strip formula](../notes/block-rate.md) in two coordinate systems. At threshold one a sampled choice $b=1.8340$ gives exponent 0.371331 per two-cell separation, above the adjustable-shift value 0.223509. This is a sampled lower bound on the supremum. The proof of strict gain at every threshold uses a single analytic choice.
+
 ## Spatial and dyadic tests
 
 [infrared.py](infrared.py) integrates the two [free-stress examples and the spatial shell law](../notes/infrared.md). The measured power of the dyadic loss at time 8192 is 6.000000 for the improved massless stress and 7.000231 for the massive pair. For a fixed spatial step $h=1/2$ and increment $u=1$, the relative loss times the depth, at depth 32768, is 0.0000915 on a null shell and 0.2917072 on a unit mass shell. The predicted limits are zero and $7/24$. A finite observation of this ratio cannot prove a positive lower bound at unbounded depths.

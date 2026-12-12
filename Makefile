@@ -5,6 +5,7 @@ check:
 	$(PYTHON) controls/spectrum.py
 	$(PYTHON) controls/heat_bath.py
 	$(PYTHON) controls/seam_flow.py
+	$(PYTHON) controls/block_rate.py
 	$(PYTHON) controls/infrared.py
 	$(PYTHON) budget.py --check
 

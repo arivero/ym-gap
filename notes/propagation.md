@@ -5,6 +5,7 @@
 the proposed slow-weight hypotheses would imply the following bounds. The
 first two rows improve the constants by a factor of four. The proof uses
 midpoint link times and analytic continuation after the ordered limits.
+The [strip calculation](block-rate.md) further improves the block row.
 The last column also requires the separate implementing-charge result
 $M_{00}\le 2\Delta$.
 
