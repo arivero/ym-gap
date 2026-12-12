@@ -38,7 +38,7 @@ $$
 
 The upper limit of the squared norm is taken at each **fixed** $k$. No finite-torus exclusion of the slow eigenvalues themselves is required. The same constant must survive all the indicated limits.
 
-A stronger target is the Poincaré inequality from [Wilson equation (14)](https://github.com/arivero/piongap/blob/786ea7edeb4cc284fcaedb425eba928bd148f025/papers/ym-gap/paper.md#4-specialization-to-the-pure-wilson-law),
+A stronger target is the Poincaré inequality from [Wilson equation (14)](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/papers/ym-gap/paper.md#4-specialization-to-the-pure-wilson-law),
 
 $$
 \mathcal E(f)\ge c\beta a^2\|f\|_2^2
@@ -166,6 +166,52 @@ $$
 
 Use independent estimates of the **full** residual, including directions outside any chosen basis. A projected solve or an autocorrelation measured in a different Markov chain has no automatic interpretation as $F_j$. A residual floor fixed in $j$ can mask the tail.
 
+## Exact heat baths as an alternative to diffusion
+
+The supplied 12 December note *Wilson observable relaxation at a fixed physical scale* proposes overlapping conditional resampling and gives a Gaussian obstruction to disjoint updates. [Wilson §9, equations (32)–(40)](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/papers/ym-gap/paper.md#9-exact-conditional-updates-on-links-and-overlapping-blocks) develops this into a separate sufficient condition. The note's linear propagation bound loses the physical rate for a single-link threshold of order $a^2$. The shifted inverse recovers that rate even for exact single-link heat baths.
+
+Keep the Wilson measure, the matched $T^E_{44}$ increment $D_k$ and the ordered limits fixed. For an update region $R_i$ let $E_i$ be conditional expectation given all links outside it, $Q_i=I-E_i$ and $A_{\rm h}=\sum_i r_i Q_i$. Here $r_i$ are auxiliary update rates. For either schedule below, prove
+
+$$
+ \mathcal U\|\mathbf1_{[0,\lambda_a)}(A_{\rm h})D_k\|_2^2=0
+ \qquad(k\ge k_0)
+$$
+
+at one common scale. This is a separate alternative to (W). There is no assumed comparison between the spectra of $A$ and $A_{\rm h}$.
+
+| Exact update | Threshold | Conditional bound on $\Delta$ using just the total energy density |
+|---|---|---|
+| One independent link at rate one | $c_{\rm h}a^2$ | $\sqrt{c_{\rm h}/6}/4$ |
+| Every translated $2^4$ group of cells at rate $1/16$, cell side tending to $\ell>0$ | Fixed $\lambda>0$ | $\operatorname{arcosh}(1+2\lambda/125)/(8\ell)$ |
+
+For the second row, use compatible periodic tilings and assign links by their initial sites. Each cell belongs to sixteen updates. A full conditional draw keeps **all** links outside that region fixed. A few internal sweeps, the stochastic kernel used to match a renormalized label, and the exact conditional law are different operations.
+
+**Why the implication works.** Put $(df)_i=\sqrt{r_i}Q_i f$. For disjoint regions with no plaquette in common the projections commute. Adding the squared differences $\|\sqrt{r_j}Q_j v_i-\sqrt{r_i}Q_i v_j\|^2$ for these pairs to the quadratic form of $dd^*$ cancels its distant matrix entries and leaves its action on gradients unchanged. The resulting operator is nonnegative, so the weighted inverse estimate gives the square-root dependence with an $L^2$ prefactor. One placement of $D_k$ suffices. Translate the entire pairing by the negative delay under the Wilson law. The other factor's low spectral norm is bounded by $2C_k$ regardless of the tiling. Use the fixed-$k$ Hankel argument before removing the approximation as above.
+
+### What to measure or bound first
+
+Use $v_s=\exp(-sA_{\rm h}/\lambda_a)D_k$. The desired sum of conditional variances is
+
+$$
+ \mathcal V(v_s)=\sum_i r_i\|Q_i v_s\|^2
+ =\tfrac12\sum_i r_i\,\mathbb E|v_s(U)-v_s(U^{(i)})|^2 ,
+$$
+
+where $U$ is stationary and $U^{(i)}$ is an independent interior redraw given the same exterior. Try to prove $\mathcal V(v_s)\ge\lambda_a(\|v_s\|^2-\epsilon_{k,a,R})$ for all $s\ge0$, with $\mathcal U\epsilon_{k,a,R}=0$ at every large fixed $k$. Integrating the norm derivative gives the spectral target at any smaller fixed fraction of $\lambda_a$. Use that reduced threshold when quoting a physical rate. A strong result at $s=0$ alone can coexist with a slow component.
+
+**Beware of the direction of approximation.** For any predictor $p_i$ based only on exterior links,
+$\|v-p_i\|^2=\|Q_i v\|^2+\|E_i v-p_i\|^2$.
+A poor predictor overstates the residual variance. For a lower bound use tests $g_i$ with $E_i g_i=0$. Completing the square gives
+
+$$
+ \mathcal V(v)\ \ge\ \sum_i r_i
+       (2\operatorname{Re}\langle v,g_i\rangle-\|g_i\|^2).
+$$
+
+On a compact Wilson torus try $g_i=d_{R_i,\omega}^*h_i$ for a smooth field of link tangents supported on the updated link indices. The adjoint uses the actual Wilson weight. Integrating a weighted divergence in the interior at each fixed exterior gives $E_i g_i=0$, including plaquettes crossing the boundary. This test needs only pairings with $v$ and hence applies to bounded nonsmooth representatives. For a first quantitative result construct $h_i$ at two successive resolutions and track the loss in this lower bound as a function of $s$. A vanishing lower bound from a restricted test family is inconclusive.
+
+**Control before simulation.** In a massive Gaussian chain disjoint cells trap the bounded seam reading $\tanh(\phi_0+\phi_1)$, even after subtracting its translated copy. The expected conditional variance of the increment is at most $8a$ while its variance survives. With adjacent pairs of cells resampled at rate $1/2$ the exact full gap tends to $(1-\operatorname{sech}(m\ell))/2$. [Run the comparison](controls/README.md#conditional-update-controls). This justifies overlapping regions for a physical block test. The uniform Wilson input is still open.
+
 ## If an approach stalls
 
 | What failed | What to keep and try next |
@@ -173,11 +219,11 @@ Use independent estimates of the **full** residual, including directions outside
 | A premise of the single-field argument cannot be supplied | Retain the Wilson locality estimate. Use all separated matched field words in Wilson (17) with one common constant, then the density argument gives $\Delta\ge\gamma$ without the charge lemma. |
 | A slow mode defeats the uniform Poincaré inequality | Calculate its actual overlap with $D_k$. It can be invisible in (W). |
 | Slow weight persists at fixed $k$ but falls as $k$ grows | Test Wilson (20). Bound $C_k^2$ against the *combined* matching and slow-projection error. If the combined error tends to zero uniformly in separated clusters and $C_k^2\le C\,{\rm error}_k^{-p}$ for a fixed $p\ge 0$, the argument would retain a one-label physical rate $\gamma/(p+1)$ before the factor two. |
-| A slow auxiliary diffusion defeats the link estimate | At physical spacing $h=u/2$ test Wilson (24), the projection above $q^2<1$ of $PQP$ on the projected increments. $P,Q$ condition on the even and odd spatial slices. The one-label conclusion would be $\Delta\ge\operatorname{arcosh}(1/q)/(2h)$. Nonlinear many-slice functions can saturate a stronger prediction bound. |
+| A slow auxiliary diffusion defeats the link estimate | First try the exact conditional generator above. At physical spacing $h=u/2$ test Wilson (24), the projection above $q^2<1$ of $PQP$ on the projected increments. $P,Q$ condition on the even and odd spatial slices. The one-label conclusion would be $\Delta\ge\operatorname{arcosh}(1/q)/(2h)$. Nonlinear many-slice functions can saturate a stronger prediction bound. |
 | The diffusion and slice approaches both stall | In one selected phase target $C(2t)\le A_0t^p C(t)^2$ at all sufficiently late dyadic times for $0\le p<6$. Together with the draft’s $C(t)=O(t^{-6})$, this gives $\Delta\ge(2T)^{-1}\log[1/(2^p A_0T^p C(T))]$ at a sufficiently large seed $T$. Ordinary log convexity points the other way. This sufficient condition can fail even in a gapped spectrum. |
 
 ## Starting assignment for the next researcher
 
-> Reconstruct the matched $T^E_{44}$ time difference at one allowed physical separation. Cite the construction for every normalization. Derive a conditional variance estimate for the first resolvent at one blocking step and compute explicitly how its constant changes at the next step. Track the conditional mean. Compare with the free massive and massless controls. Report which part survives the ordered limits and give a normalized trial function for any proposed obstruction. Do not assume a mass gap, a uniform mixing time or a continuum identification for a raw plaquette.
+> Reconstruct the matched $T^E_{44}$ time difference at one allowed physical separation. Cite the construction for every normalization. Derive a conditional variance estimate for the first resolvent at one blocking step and compute explicitly how its constant changes at the next step. Track the conditional mean. For the conditional heat bath, test a lower bound with weighted divergences and compare disjoint with overlapping regions. Compare with the free massive and massless controls. Report which part survives the ordered limits and give a normalized trial function for any proposed obstruction. Do not assume a mass gap, a uniform mixing time or a continuum identification for a raw plaquette.
 
 Record the history, observable, claimed inequality, all parameter dependences, proof or countercalculation and smallest unresolved step in each research note. Distinguish an exact finite identity, a continuum theorem conditional on inputs and evidence from a finite run. Reserve an independent review for the step that would change the physical conclusion.

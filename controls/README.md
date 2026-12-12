@@ -32,6 +32,21 @@ With $u=1$ and $b=1/4$ this is zero for $m=1$. For $m=0$ the first nonzero pair 
 
 This linear example tests the spectral logic. The Yang–Mills observable is a matched composite operator in a different probability space.
 
+## Conditional update controls
+
+`make check` includes [a Gaussian interface test](heat_bath.py). With cell length and mass one, put two neighbouring sites across a cell boundary and consider their sum. Compare updating the left cell with updating both cells together. The exterior is fixed in each conditional draw.
+
+For a Gaussian interior with mean $\mu$ and precision $K$, write $v=b^\mathsf T x$. A constant tangent $h$ gives the centred weighted divergence $g=h^\mathsf T K(x-\mu)$. The [conditional variance lower bound](../HANDOFF.md#what-to-measure-or-bound-first) is $2b^\mathsf T h-h^\mathsf T K h$. The script solves $K h=b$ by elimination and compares the resulting bound with the independent Dirichlet Green function. Half the optimal tangent recovers exactly three quarters of the variance.
+
+| Sites per cell | Single cell, variance of one interior endpoint | Two cells, variance of both endpoints summed | Disjoint auxiliary gap | Overlapping auxiliary gap |
+|---:|---:|---:|---:|---:|
+| 4 | 0.183481 | 1.379171 | 0.108197 | 0.289518 |
+| 64 | 0.015309 | 1.514125 | 0.007194 | 0.183801 |
+| 1,024 | 0.000975 | 1.522622 | 0.000451 | 0.176465 |
+| Limit | 0 | 1.523188 | 0 | 0.175973 |
+
+The gap columns use the exact formula in [Wilson (40)](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/papers/ym-gap/paper.md#an-exact-test-of-the-interfaces). The [separate matrix check](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/papers/ym-gap/checks.py) diagonalizes the conditional form against the covariance through 64 sites per cell. All rows describe the same physical mass. The last two columns concern the algorithm used to update the field.
+
 ## Local Wilson calculation
 
 [The Wilson check](wilson.py) uses the fundamental representation of $SU(3)$ and sets $\beta=1$ since the mixed Hessian scales linearly with it. For each temporal plaquette ordered as $U_4(x)U_i(x+\hat4)U_4(x+\hat i)^*U_i(x)^*$, only the second factor begins on the upper time slice. Differentiate it against each of the other three factors on all eight orthonormal Lie algebra directions. The derivative of an inverse link with left variation is $-U^*X$.

@@ -27,6 +27,8 @@ $$
 
 where $M_{00}$ is the exponential rate of the connected energy-density correlation at one spatial point. **The displayed Wilson estimate remains unproved.** Both reductions need independent review. A failed bound for diffusion can coexist with a physical mass gap. Even success for $SU(3)$ would leave other compact simple gauge groups to address in the [Clay problem](https://www.claymath.org/millennium/yang-mills-the-maths-gap/).
 
+[Exact conditional heat baths](HANDOFF.md#exact-heat-baths-as-an-alternative-to-diffusion) give a second way to test this same observable. The revised Wilson proof covers both single-link draws and overlapping blocks at fixed physical size. For disjoint blocks even a massive Gaussian field can retain a slow mode at the boundary. The [Gaussian tests](controls/README.md#conditional-update-controls) quantify the failure and the gain from overlap.
+
 ## Start here
 
 1. **Check the reduction.** Read [the two signed drafts](reference/README.md#the-two-piongap-drafts). Independently reconstruct the causal support argument, the translation identity and the order of the cutoff, volume, approximation and large-time limits. Record the first unsupported implication, if any.
