@@ -29,6 +29,8 @@ where $M_{00}$ is the exponential rate of the connected energy-density correlati
 
 [Exact conditional heat baths](HANDOFF.md#exact-heat-baths-as-an-alternative-to-diffusion) give a second way to test this same observable. The revised Wilson proof covers both single-link draws and overlapping blocks at fixed physical size. For disjoint blocks even a massive Gaussian field can retain a slow mode at the boundary. The [Gaussian tests](controls/README.md#conditional-update-controls) quantify the failure and the gain from overlap.
 
+[Working calculation 1 · The matched two-cell reading and its conditional means](notes/matching.md)
+
 ## Start here
 
 1. **Check the reduction.** Read [the two signed drafts](reference/README.md#the-two-piongap-drafts). Independently reconstruct the causal support argument, the translation identity and the order of the cutoff, volume, approximation and large-time limits. Record the first unsupported implication, if any.
