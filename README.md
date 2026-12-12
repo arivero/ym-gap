@@ -41,6 +41,7 @@ where $M_{00}$ is the exponential rate of the connected energy-density correlati
 * [A direct comparison for exact heat baths](notes/divergence.md) gives a lower bound at every auxiliary time. Overlap retains a nonzero multiplier at the physical diffusion scale. [The evolving Gaussian seam](controls/README.md#evolving-the-seam-reading) tests both update geometries.
 * [A normalized time-band trial](notes/band-trial.md) detects slow overlap using two consecutive moments. Its first-resolvent lower bound approaches 0.031613 in the specified massless control and vanishes in the massive one.
 * [A stronger rate for exact overlapping blocks](notes/block-rate.md) uses every positive shift, including when part of the spectrum is slow.
+* [Alternating slices](notes/slices.md) checks both the original prediction hypothesis and a test using only additive projections with one distant cut. The [exact transfer criterion](notes/transfer.md) measures the energy edge with a bounded operator on two slices.
 * [A spatial test for the energy edge](notes/infrared.md) uses the relative difference between neighbouring conditional means at large depth. The same calculation raises the sufficient dyadic power from below six to below eight for the matched increment.
 
 ## Next calculations

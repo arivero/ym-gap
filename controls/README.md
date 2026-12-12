@@ -74,6 +74,10 @@ At 128 sites per cell the overlapping trial gives 0.277272, 0.257599 and 0.20641
 
 [infrared.py](infrared.py) integrates the two [free-stress examples and the spatial shell law](../notes/infrared.md). The measured power of the dyadic loss at time 8192 is 6.000000 for the improved massless stress and 7.000231 for the massive pair. For a fixed spatial step $h=1/2$ and increment $u=1$, the relative loss times the depth, at depth 32768, is 0.0000915 on a null shell and 0.2917072 on a unit mass shell. The predicted limits are zero and $7/24$. A finite observation of this ratio cannot prove a positive lower bound at unbounded depths.
 
+## Alternating slices and transfer ratios
+
+[slices.py](slices.py) solves the additive projection problem on a 40-slice finite bridge and checks that every intermediate pairing agrees with direct transfer. A second example tests null transfer directions, reversed thermal ratios, a polynomial commutator quotient and the filtered-shell normalization in [the two-slice calculation](../notes/transfer.md). In the [finite projective chain](../notes/slices.md#why-nonlinear-decoding-need-not-help) at prime 31 the squared nonlinear prediction ratio on an increment is 0.624735 while the squared additive upper bound is 0.431894. This separates two different prediction objectives.
+
 ## Local Wilson calculation
 
 [The Wilson check](wilson.py) uses the fundamental representation of $SU(3)$ and sets $\beta=1$ since the mixed Hessian scales linearly with it. For each temporal plaquette ordered as $U_4(x)U_i(x+\hat4)U_4(x+\hat i)^*U_i(x)^*$, only the second factor begins on the upper time slice. Differentiate it against each of the other three factors on all eight orthonormal Lie algebra directions. The derivative of an inverse link with left variation is $-U^*X$.

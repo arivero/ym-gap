@@ -7,6 +7,7 @@ check:
 	$(PYTHON) controls/seam_flow.py
 	$(PYTHON) controls/block_rate.py
 	$(PYTHON) controls/infrared.py
+	$(PYTHON) controls/slices.py
 	$(PYTHON) budget.py --check
 
 wilson:
