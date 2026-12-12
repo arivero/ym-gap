@@ -34,6 +34,12 @@ This linear example tests the spectral logic. The Yang–Mills observable is a m
 
 The [normalized band trial](../notes/band-trial.md) uses just $1/8\le |p|\le1/4$. For $R=2048$ and $a=1/32$ its two-moment lower bound on the full slow weight is 0.031838. Independent quadrature of the massless continuum expression gives 0.03161304. At mass one the bound is zero. The script checks normalization, the trial energy and the signed combination of moments directly against the modes.
 
+### A bounded four-dimensional curvature reading
+
+[maxwell.py](maxwell.py) checks the [free stress calculation](../notes/maxwell.md) using the projector on curvature planes, then compares grouped Fourier shell sums with a direct sum over pairs of four-momenta. For $N=3,u=1,\rho=0.1$, the ratio of the massless quadratic slow weight to $8(3c)^5/(40960\pi^4)$ is 0.963817 at $(c,R)=(1/4,203)$ and 0.996925 at $(1/256,1625)$. These sums use the fine-mesh limit at each period. They test a small-window coefficient, with no inference about simultaneous limits on the interacting history.
+
+For rate-one Gaussian redraws the scaled correction to a sum of independent slot generators has norm 0.008008, 0.002093, 0.000529 and 0.000133 on a massless transverse cosine pair at 8, 16, 32 and 64 sites per side on a torus of period four. This tests the refinement power in the proof for exact redraws.
+
 ## Conditional update controls
 
 `make check` includes [a Gaussian interface test](heat_bath.py). With cell length and mass one, put two neighbouring sites across a cell boundary and consider their sum. Compare updating the left cell with updating both cells together. The exterior is fixed in each conditional draw.
