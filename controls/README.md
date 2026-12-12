@@ -78,6 +78,8 @@ At 128 sites per cell the overlapping trial gives 0.277272, 0.257599 and 0.20641
 
 [slices.py](slices.py) solves the additive projection problem on a 40-slice finite bridge and checks that every intermediate pairing agrees with direct transfer. A second example tests null transfer directions, reversed thermal ratios, a polynomial commutator quotient and the filtered-shell normalization in [the two-slice calculation](../notes/transfer.md). In the [finite projective chain](../notes/slices.md#why-nonlinear-decoding-need-not-help) at prime 31 the squared nonlinear prediction ratio on an increment is 0.624735 while the squared additive upper bound is 0.431894. This separates two different prediction objectives.
 
+[interior.py](interior.py) tests the [energy and momentum square](../notes/interior.md) on a mix of shells, including a mass exactly on the boundary. It compares a rational sum of translated null-shell readings to direct positive quadrature. At $n=256$ the successive ratios for $hm=0,0.5,1$ are 0.112418, 0.081983 and 0.042648. All three are below the massless endpoint 0.11308942. Only a strictly positive deficit surviving unbounded $n$ would establish a common gap.
+
 ## Local Wilson calculation
 
 [The Wilson check](wilson.py) uses the fundamental representation of $SU(3)$ and sets $\beta=1$ since the mixed Hessian scales linearly with it. For each temporal plaquette ordered as $U_4(x)U_i(x+\hat4)U_4(x+\hat i)^*U_i(x)^*$, only the second factor begins on the upper time slice. Differentiate it against each of the other three factors on all eight orthonormal Lie algebra directions. The derivative of an inverse link with left variation is $-U^*X$.

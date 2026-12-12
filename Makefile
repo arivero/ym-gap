@@ -8,6 +8,7 @@ check:
 	$(PYTHON) controls/block_rate.py
 	$(PYTHON) controls/infrared.py
 	$(PYTHON) controls/slices.py
+	$(PYTHON) controls/interior.py
 	$(PYTHON) budget.py --check
 
 wilson:
