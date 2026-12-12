@@ -25,7 +25,7 @@ $$
  \ \ge\ [((1+b)G_{2j}-G_{2j-1})/b]_+ .\quad} \tag{1}
 $$
 
-The first step uses the commuting contractions producing $w$, a property not available for a general trial. The second uses $x/b\ge1$ above the cutoff and absence of a constant component. A numerical lower certificate needs a lower bound for $G_{2j}$ and an upper bound for $G_{2j-1}$. The [full residual estimate](../HANDOFF.md#first-calculation) applies to solves forced by $BD_k$.
+The first step uses the commuting contractions producing $w$, a property not available for a general trial. The second uses $x/b\ge1$ above the cutoff and absence of a constant component. A numerical lower certificate needs a lower bound for $G_{2j}$ and an upper bound for $G_{2j-1}$. The [full residual estimate](resolvent.md#trials-and-full-residuals) applies to solves forced by $BD_k$.
 
 ## How much can this test miss?
 

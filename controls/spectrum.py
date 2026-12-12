@@ -1,4 +1,4 @@
-"""Spectral controls for HANDOFF.md. Standard library only, no gauge ensemble."""
+"""Spectral controls for notes/resolvent.md. Standard library only, no gauge ensemble."""
 from math import asinh, fsum, isclose, pi, sin, sqrt
 
 
@@ -61,6 +61,46 @@ def resolvents():
         previous, approx = v, w
 
 
+
+def dual_residual():
+    """A restricted weak solve with zero projected residual and a missed mode.
+
+    T has three rows and two columns. Its second column overlaps the first.
+    Keeping only the first scalar coordinate misses that coupling.
+    """
+    def dot(u, v):
+        return fsum(x*y for x, y in zip(u, v, strict=True))
+
+    def norm2(u):
+        return dot(u, u)
+
+    def gradient(u):
+        return u[0]+u[1], u[0], 2*u[1]
+
+    def adjoint(z):
+        return z[0]+z[1], z[0]+2*z[2]
+
+    def difference(u, v):
+        return tuple(x-y for x, y in zip(u, v, strict=True))
+
+    # 1+T*T has rows (3,1), (1,6). The full solution has two components.
+    y, exact, w = (1., 0.), (6/17, -1/17), (1/3, 0.)
+    lower = 2*dot(y, w)-norm2(w)-norm2(gradient(w))
+    for z in (gradient(w), (.15, -.4, .21), gradient(exact)):
+        upper = norm2(difference(y, adjoint(z))) + norm2(z)
+        scalar = difference(difference(y, w), adjoint(z))
+        residual2 = norm2(scalar) + norm2(difference(gradient(w), z))
+        dw, dz = difference(w, exact), difference(z, gradient(exact))
+        error2 = norm2(dw)+norm2(gradient(dw))+norm2(dz)+norm2(adjoint(dz))
+        check(isclose(residual2, error2) and isclose(upper-lower, residual2),
+              "weak residual identity")
+        check(lower <= dot(y, exact) <= upper+1e-14, "dual enclosure")
+        if z == gradient(w):
+            check(abs(scalar[0]) < 1e-14 and abs(scalar[1]) > .3, "missed direction")
+    print(f"Restricted solve: lower {lower:.6f}, exact {dot(y, exact):.6f}, "
+          "unseen residual norm 1/3")
+
+
 def free_band(period, spacing, mass, u=1, threshold=0.25):
     """First-chaos spectral weight for a scalar time increment, reference length 1."""
     sites = round(period / spacing)
@@ -75,7 +115,6 @@ def free_band(period, spacing, mass, u=1, threshold=0.25):
             multiplicity = 1 if n == sites // 2 else 2
             weights.append(multiplicity * 4 * sin(p * u / 2)**2 / (period * x))
     return fsum(weights), weights[0] if weights else 0.0
-
 
 
 def band_trial(period, spacing, mass):
@@ -137,5 +176,6 @@ def gaussian():
 if __name__ == "__main__":
     thresholds()
     resolvents()
+    dual_residual()
     gaussian()
     band_controls()
