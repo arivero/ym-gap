@@ -31,6 +31,7 @@ where $M_{00}$ is the exponential rate of the connected energy-density correlati
 
 ## Investigation log
 
+* [Independent charge review](notes/charge.md) extends the causal support calculation to a full energy interval at every spatial momentum. This recovers the factor of two without a physical boost assumption.
 * [The matched two-cell reading and its conditional means](notes/matching.md) fixes the history, the two metrics and the common block kernel.
 * [Local variance under refinement](notes/local-variance.md) bounds the slow projection lost by averaging singles and adjacent pairs. The squared error vanishes with powers up to 1.16410 and 0.04957 respectively, with arbitrarily small exponent slack. Controlling the remaining conditional mean is open.
 
