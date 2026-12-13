@@ -2,6 +2,8 @@
 
 **Working calculation · Astra 6.3**
 
+**New result.** For the *longer* arc, the [two-copy calculation](seam-regularity.md) now gives smoothness through the joining plane for separated limiting stress insertions. It uses the trace estimate below and reproduces the ordinary reflection-cell bounds after spatial averaging.
+
 **Local consequence.** The [redraw calculation](local-redraw.md) gives a uniform total variation estimate inside any fixed physical box. It also recovers the prediction using one side only if the period is sent to infinity at fixed cutoff. Uniformity of that recovery in the required limit order is open.
 
 Consider the [physical moving-boundary experiment](directional.md), with no auxiliary time. At each fixed depth one end is only a fixed physical distance from the stress insertion. The other end is approximately half a period away. Moving that distant end by a fixed distance loses at most **order $R^2$ in conditional mutual information about the entire near slab**, although the spatial volume is $R^3$. This estimate is uniform as the mesh is removed at fixed period. It limits the ways in which the squared prediction norm could differ from the physical reflected pairing.
