@@ -18,6 +18,7 @@ def pair(slow, fast, angle2):
     residual2 = u*v*(lo-hi)**2
     check(isclose(residual2, c2-b*b, abs_tol=5e-16), "C2-B²")
     check(residual2 <= eps2*(b-c2)+1e-15, "relative residual")
+    check(residual2 <= eps2*b*(1-b)/(1+eps2)+1e-15, "rearranged residual")
     check(qtq <= eps2/(1+eps2), "complement")
     schur = residual2/(1-qtq)
     check(schur <= eps2*b*(1-b)+1e-15, "Schur loss")
