@@ -42,6 +42,10 @@ Then [directional (6)](notes/directional.md#a-sufficient-input-with-no-slow-band
 
 **Equivalent time restriction.** The [strip comparison](notes/strip-loss.md) retains at least $\tanh^2(\pi L/(2h))$ of the optimal value in the mesh limit when only links within physical time distance $L$ of the seams can move. Every fixed $L>0$ works. It suffices to obtain a positive average on either individual strip, with the other seam fixed. For diffusion the [conditional response of the two sides](notes/seam-response.md) gives a lower test on the middle slice and a full upper residual. Estimate the two centered boundary forces in (1) there with the conditional resolvent at the prescribed shift.
 
+**Width matters.** With the [common lifted rules and spare support margin](notes/finite-period.md#2-scope-of-the-blocking-argument) the finite-period normalization can be compared on two cubes at unchanged bare coupling. Then every strip shrinking in physical units gives zero, even for arbitrarily many lattice layers. The [high-frequency estimate](notes/finite-period.md#6-consequences-for-the-actual-resolvent-test) also excludes a signal at thresholds diverging relative to the test clock as the cutoff is removed at fixed period.
+
+**Temporal links matter.** On this same strengthened schedule [all gradients of spatial-link functions](notes/temporal-links.md) fail at every fixed depth, even with arbitrary nonlinear dependence on all the spatial slices and the endpoint rotations in (1) there. The conditional extension should vary with the interior temporal links as well.
+
 **First construction to try.** For diffusion choose a link tangent $z_j$ and lower bound each summand by
 
 $$

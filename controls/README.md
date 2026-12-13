@@ -44,6 +44,8 @@ For rate-one Gaussian redraws the scaled correction to a sum of independent slot
 
 ## Conditional update controls
 
+[temporal_links.py](temporal_links.py), run by `make wilson`, checks the [two-link obstruction](../notes/temporal-links.md). For coincident frames the contribution linear in both noises has rank eight on sixteen real variations. With the quadratic terms included, the projected mixed-map matrix has squared singular values $5/3$ and $3$, each eightfold. The script also checks nine noncommuting examples and a plaquette pair with no common invariant adjoint vector.
+
 [seam_response.py](seam_response.py) checks the [pinned strip comparison](../notes/strip-loss.md) on Gaussian rings and the [boundary-force correction](../notes/seam-response.md) on two conditional circles. The nonlinear quotient rises from 0.454204 to 0.507453 by extending the tangent. The separate full solve gives 0.521828 inside the predicted interval. Both Fourier residual coefficient sums are below $10^{-13}$ in floating point.
 
 [tangent_range.py](tangent_range.py) checks the [flat block norm](../notes/sharp-pullback.md) and optimizes a [translated family of tangents](../notes/tangent-range.md) in a Gaussian model. At depth 512 and mass 0.6 a single spatial site gives 0.005105. The translated family gives 0.357080, within $10^{-7}$ of the full optimum. At zero mass even that optimum falls to 0.001238.
