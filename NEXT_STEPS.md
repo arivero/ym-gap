@@ -2,7 +2,7 @@
 
 **13 December 2026 · Astra 6.3**
 
-**The positive late loss remains open.** The current calculation is on one physical stress reading. A positive first loss has been obtained for an entire span of initial readings. What matters now is the loss after repeated conditioning. Start with the [joint sweep](notes/joint-sweep.md) or test the same physical edge directly on the [single stopped observable](notes/fixed-stress.md).
+**The positive late loss in growing volume remains open.** With fixed spatial side $S$ and unlimited time, [the physical transfer bound](notes/spatial-torus.md) gives a positive loss at every step, uniform in the fine spacing. It uses the [long-time box](notes/long-time-box.md) at unchanged coupling. The rate deteriorates with $S$. On the original growing cubes a positive first loss is available for an entire span of initial readings. Start with the [joint sweep](notes/joint-sweep.md) or test the physical edge directly on the [single stopped observable](notes/fixed-stress.md).
 
 ## The estimate to attack now
 

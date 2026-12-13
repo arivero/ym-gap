@@ -10,13 +10,14 @@ $$
              M_{00}/2\ \le\ \Delta\ \le\ M_{00}.
 $$
 
-This project takes up [PionGap's open Wilson estimate](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/NEXT.md#can-an-energy-density-estimate-give-the-pure-yangmills-gap). The law contains only gauge links. **A positive rate on the interacting history remains unproved.** The calculations below have been checked within this project. External review of the new deductions is still needed.
+This project takes up [PionGap's open Wilson estimate](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/NEXT.md#can-an-energy-density-estimate-give-the-pure-yangmills-gap). The law contains only gauge links. **A positive rate uniform in growing spatial volume remains unproved.** The calculations below are working derivations. External review of the new deductions is still needed.
 
 ## Where the proof stands
 
 * **One fixed observable suffices.** The [conditional stress on one fixed lattice](notes/fixed-stress.md) recovers the physical correlation with an exponentially small relative error. The main new steps are [normalizing the signed terms](notes/conditional-screening.md) and [matching more source coefficients](notes/stopped-literal.md). The resulting lattice law still contains its full interactions.
 * **A large first loss is proved.** For [all spatial superpositions of the prepared measurements](notes/spatial-stress-bound.md), moving a boundary out by $h$ removes at least $3/4-o_h(1)$ of their squared prediction. The error goes to zero as the fixed grid is chosen finer. [A local redraw](notes/stress-response.md#4-a-direct-loss-in-conditional-prediction) also removes a fixed positive fraction for every spacetime sum of translated stress differences on the stopped field.
-* **Persistence is open.** [Two alternating families of time slabs](notes/joint-sweep.md) give an update with exact propagation bounds. The known positive loss concerns the initial readings. A lower bound surviving the repeated updates of one reading would give a common physical gap. [Next steps](NEXT_STEPS.md) specifies that inequality.
+* **At fixed spatial volume the physical loss persists.** On [a spatial torus with unlimited time](notes/spatial-torus.md), the argument gives a positive fraction at every depth, independent of the mesh. It uses [the extended box calculation](notes/long-time-box.md) at the original bare coupling. Its lower bound shrinks as the spatial side grows.
+* **Persistence in the required limit is open.** [Two alternating families of time slabs](notes/joint-sweep.md) give an update with exact propagation bounds. A lower bound surviving the repeated updates of one reading in the original sequence of growing cubes would give a common physical gap. [Next steps](NEXT_STEPS.md) specifies that inequality.
 
 The earlier sufficient test used individual links at a prescribed update time. A [working argument for strengthened schedules](notes/clock-obstruction.md) gives zero for that test and [positive slow weight in (W)](notes/clock-obstruction.md#6-consequence-for-piongaps-original-test). This conclusion depends on the new [component estimates](notes/component-weights.md) and [iteration](notes/two-jet-transfer.md). The positive physical bounds above are independent of that argument.
 
