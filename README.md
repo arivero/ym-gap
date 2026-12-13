@@ -49,6 +49,7 @@ where $M_{00}$ is the exponential rate of the connected energy-density correlati
 * [Moving both conditioning boundaries](notes/directional.md) recovers the physical rate from the norm of the remaining mean. A positive average loss certified by one resolvent at each depth would suffice.
 * [A direct comparison for exact heat baths](notes/divergence.md) gives a lower bound at every auxiliary time. Overlap retains a nonzero multiplier at the physical diffusion scale. [The evolving Gaussian seam](controls/README.md#evolving-the-seam-reading) tests both update geometries.
 * [A four-dimensional gauge control](notes/maxwell.md) exhibits fifth-power slow weight for the bounded massless free stress difference in both link dynamics.
+* [PionGap’s three-time test](notes/pion-three-times.md) certifies a positive band for the padded two-boundary reading and excludes single-slice straight-edge candidates.
 * [Straight coarse holonomies](notes/straight-graphs.md) fail as obstruction trials even after normalizing additive sums across all grid offsets.
 * [A normalized time-band trial](notes/band-trial.md) detects slow overlap using two consecutive moments. Its first-resolvent lower bound approaches 0.031613 in the specified massless control and vanishes in the massive one.
 * [Exact resampling along the flow](notes/bath-flow.md) transfers the sparse variance estimate to rate-one link draws and gives a sufficient late-time test.
