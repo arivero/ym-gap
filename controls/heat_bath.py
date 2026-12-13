@@ -1,5 +1,5 @@
 """Conditional variance and interface tests for a massive Gaussian ring."""
-from math import asinh, cosh, exp, isclose, sinh, tanh
+from math import asinh, cosh, exp, expm1, isclose, pi, sqrt, sinh, tanh
 
 
 def gap(sites, width, mass=1., cell=1.):
@@ -57,6 +57,35 @@ def check_lower_bound(size, width):
     return variance
 
 
+
+def bounded_seam(size, cells=16):
+    """Lower variance and upper Rayleigh bound for the tanh increment, m=1."""
+    a = 1/size
+    k = 2*asinh(a/2)
+    n = cells*size
+
+    def covariance(lag):
+        j = lag % n
+        return a*(exp(-j*k)+exp(-(n-j)*k))/(2*sinh(k)*(-expm1(-n*k)))
+
+    variance = 2*(covariance(0)+covariance(1))
+    cross = 2*covariance(size)+covariance(size-1)+covariance(size+1)
+    # Exact first-chaos coefficient E sech²(F) by Simpson integration
+    # of the N(0,variance) density. Also use an elementary lower bound.
+    dx = .005
+    coeff = 0.
+    for i in range(2401):
+        x = i*dx
+        factor = 1 if i in (0, 2400) else (4 if i % 2 else 2)
+        coeff += factor*exp(-x*x/(2*variance))/cosh(x)**2
+    coeff *= 2*dx/(3*sqrt(2*pi*variance))
+    analytic = 2*tanh(1.)*exp(-1/(2*variance))/sqrt(2*pi*variance)
+    if not 0 < analytic <= coeff <= 1:
+        raise ArithmeticError("first-chaos coefficient")
+    lower = 2*(variance-cross)*analytic**2
+    return lower, 8*a/lower
+
+
 def main():
     print("M   disjoint gap   overlap gap   seam variance (one side / both sites)")
     for size in (4, 16, 64, 256, 1024):
@@ -66,6 +95,12 @@ def main():
             raise ArithmeticError("interface bound")
         print(f"{size:4}  {gap(size, 1):.7f}     {gap(size, 2):.7f}"
               f"         {left:.7f} / {both:.7f}")
+    print("Bounded seam, M, variance lower bound, disjoint Rayleigh upper bound")
+    for size in (16, 64, 256, 1024, 4096):
+        lower, upper = bounded_seam(size)
+        print(f"{size:5} {lower:14.8f} {upper:14.8f}")
+    if not (lower > .25 and upper < .01):
+        raise ArithmeticError("bounded seam obstruction")
     # At the centre of a length-two bridge the variance tends to tanh(1)/2.
     if not isclose(both, 2 * tanh(1.), abs_tol=.002):
         raise ArithmeticError("overlapping seam variance")
