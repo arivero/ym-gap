@@ -13,7 +13,7 @@ $$
 \beta_{n,R}=(33/(4\pi^2)+o(1))\log(1/a).
 $$
 
-The diffusion in [the handoff](../HANDOFF.md) uses $-\operatorname{tr}(XY)$. Using the construction metric for that diffusion would multiply its form and generator by three. We keep the handoff metric throughout.
+The diffusion in [PionGap, Wilson (12)](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/papers/ym-gap/paper.md#4-specialization-to-the-pure-wilson-law) uses $-\operatorname{tr}(XY)$. Using the construction metric for that diffusion would multiply its form and generator by three. We keep the PionGap diffusion metric throughout.
 
 Use the real conserved line of Corollary 31.1 modulo $\delta_{\mu\nu}1$. Fix its scale by the first flux in (3.9), with right side $D_b B$. Equivalently take the covariant tensor at the end of §41 (p. 376), where the nonzero translation coefficient is divided out. Set $O=T^E_{44}$ of weight bound four. Both time indices reverse, so the real label is reflection even. The time charge has continuation factor $-(-i)^2=1$ (§46.7 and the [time-last interface](../reference/README.md#inputs-from-the-november-yangmills-release)). No spatial sum is taken.
 

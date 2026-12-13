@@ -1,7 +1,7 @@
 # How far can one link resolvent propagate?
 
 **Working calculation and independent check of the Wilson reduction.** On the
-[history in the handoff](../HANDOFF.md#1-fix-the-physical-problem-before-estimating-anything),
+[fixed history](matching.md),
 the proposed slow-weight hypotheses would imply the following bounds. The
 first two rows improve the constants by a factor of four. The proof uses
 midpoint link times and analytic continuation after the ordered limits.
@@ -13,7 +13,7 @@ $M_{00}\le 2\Delta$.
 |---|---|---|---|
 | Link diffusion | $c\beta a^2$ | $\sqrt{2cN/3}$ | $\sqrt{cN/6}$ |
 | Exact single-link heat baths at rate one | $c_{\rm h}a^2$ | $\sqrt{2c_{\rm h}/3}$ | $\sqrt{c_{\rm h}/6}$ |
-| Exact overlapping blocks as in the handoff | $\lambda>0$ | $\operatorname{arcosh}(1+32\lambda/315)/(4\ell)$ | $\operatorname{arcosh}(1+32\lambda/315)/(8\ell)$ |
+| Exact overlapping blocks at rate $1/16$ | $\lambda>0$ | $\operatorname{arcosh}(1+32\lambda/315)/(4\ell)$ | $\operatorname{arcosh}(1+32\lambda/315)/(8\ell)$ |
 
 In particular the conditional $SU(3)$ diffusion bound on $\Delta$ is
 $\sqrt{c/2}$. The finite inverse bounds below are unconditional. **No row

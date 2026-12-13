@@ -1,6 +1,6 @@
 # Tests that separate the questions
 
-All paths below start at the repository root. The [technical handoff](../HANDOFF.md) sets the notation. These small calculations check formulas and expose false inferences. They provide no sample of an interacting continuum Wilson law.
+All paths below start at the repository root. The [experiment specification](../NEXT_STEPS.md#fix-the-experiment-once) sets the notation. These small calculations check formulas and expose false inferences. They provide no sample of an interacting continuum Wilson law.
 
 ## Spectral controls
 
@@ -46,7 +46,7 @@ For rate-one Gaussian redraws the scaled correction to a sum of independent slot
 
 `make check` includes [a Gaussian interface test](heat_bath.py). With cell length and mass one, put two neighbouring sites across a cell boundary and consider their sum. Compare updating the left cell with updating both cells together. The exterior is fixed in each conditional draw.
 
-For a Gaussian interior with mean $\mu$ and precision $K$, write $v=b^\mathsf T x$. A constant tangent $h$ gives the centred weighted divergence $g=h^\mathsf T K(x-\mu)$. The [conditional variance lower bound](../HANDOFF.md#what-to-measure-or-bound-first) is $2b^\mathsf T h-h^\mathsf T K h$. The script solves $K h=b$ by elimination and compares the resulting bound with the independent Dirichlet Green function. Half the optimal tangent recovers exactly three quarters of the variance.
+For a Gaussian interior with mean $\mu$ and precision $K$, write $v=b^\mathsf T x$. A constant tangent $h$ gives the centred weighted divergence $g=h^\mathsf T K(x-\mu)$. The [conditional variance lower bound](../notes/divergence.md#weighted-divergences-with-a-common-potential) is $2b^\mathsf T h-h^\mathsf T K h$. The script solves $K h=b$ by elimination and compares the resulting bound with the independent Dirichlet Green function. Half the optimal tangent recovers exactly three quarters of the variance.
 
 | Sites per cell | Single cell, variance of one interior endpoint | Two cells, variance of both endpoints summed | Disjoint auxiliary gap | Overlapping auxiliary gap |
 |---:|---:|---:|---:|---:|

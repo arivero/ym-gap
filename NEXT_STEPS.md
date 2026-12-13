@@ -1,0 +1,104 @@
+# Next steps for the Yang–Mills gap
+
+**13 December 2026 · Astra 6.3**
+
+The next calculation should determine how much of a **normalized conditional mean** is lost when the two time boundaries move out one physical step. We have an exact relation between these losses and the measured energy edge. A lower test uses one scalar resolvent at each depth. **The positive average required for the interacting Wilson theory is open.**
+
+[PionGap sources and their use here](reference/README.md#what-came-from-piongap) · [First investigation](#what-the-first-investigation-established) · [Reproduction](controls/README.md)
+
+## Fix the experiment once
+
+Use [the history and normalization](notes/matching.md) from the November construction, including the strengthened schedule when using the OPE or the [coarse flag estimate](notes/coarse-flags.md). Start with fundamental $SU(3)$ and one selected period subsequence. With one independent positive link per direction, inverse transport on reversal and one copy of each plaquette,
+
+$$
+ d\omega=Z^{-1}\exp\left[-\beta\sum_p(1-\operatorname{Re}\operatorname{tr}U_p/N)\right]\prod_e dU_e,
+ \qquad A=d_\omega^*d,\quad
+ \mathcal E(f)=\int\sum_e|\nabla_e f|^2\,d\omega .
+$$
+
+Use Haar probability and the metric $-\operatorname{tr}(XY)$ for diffusion. At $N=3$, $\beta=(33/(4\pi^2)+o(1))\log(1/a)$ in reference units. The physical transfer, the link diffusion and the exact heat baths have distinct spectra.
+
+Fix a sufficiently fine allowed grid $h=a_{m_0}$, padding $d=h$ and displacement $u=2h$. Let $P_k$ be the matched pullback of the total local $T^E_{44}$ at $(\mathbf0,h)$, $D_k=P_k-\tau_uP_k$, and $D_\star$ the same difference of literal cutoff labels. Use $\mathcal U=\limsup_{R\to\infty}\limsup_{a\downarrow0}$, first refining at fixed physical period, then taking the specified period subsequence. Every fixed finite list of placements must fit away from unwanted seams. Keep $k$ fixed in both limits. Remove it only where matching permits, at fixed physical delays. Keep the same histories and normalization on the two sides of every estimate.
+
+## 1. Measure the loss as the boundaries move
+
+Write $X(t)$ for all spatial links at Euclidean time $t$. At depth $j$ set
+
+$$
+ G_j=\mathbb E[D_\star\mid X(-jh),X(R/2+jh)],\qquad
+ A_j=\|G_j\|^2 .
+$$
+
+The interval containing the source grows at both ends. By [the nested calculation, (1)–(4)](notes/directional.md), $A_j-A_{j+1}=\|G_j-G_{j+1}\|^2$ and both ordered asymptotic values of $-\log A_j/(2jh)$ equal $M_*=\inf_\alpha M_{00,\alpha}$. The normalized vector exists on the tails at each fixed depth. The means of $D_k$ approximate these means in norm. The ordinary variance of the literal cutoff reading is never used as a uniform bound.
+
+**First target.** Set $\tau=3\beta\pi^2a^2/(8Nh^2)$ for diffusion and $\widehat G_j=G_j/\|G_j\|$. Prove
+
+$$
+ \rho=\limsup_{J\to\infty}\mathcal U\frac1J\sum_{j=0}^{J-1}
+  \left(1-\langle\widehat G_j,\tau(A+\tau)^{-1}\widehat G_j\rangle\right)>0 .
+$$
+
+Then [directional (6)](notes/directional.md#a-sufficient-input-with-no-slow-band-exclusion) gives $\Delta_\alpha\ge-\log(1-\rho)/(4h)$ in every phase. This would establish a common gap for the specified history. The same test applies to rate-one link draws with $\tau=3\pi^2a^2/(8h^2)$ and their own generator.
+
+**First construction to try.** For diffusion choose a link tangent $z_j$ and lower bound each summand by
+
+$$
+ \frac{|\langle G_j,d_\omega^*z_j\rangle|^2}
+      {\|G_j\|^2(\|d_\omega^*z_j\|^2+\tau\|z_j\|^2)} .
+$$
+
+Start with gradients of smooth functions of the retained variables in [the conditional calculation](notes/smooth-mean.md), pulled back to fine-link tests only when the adjoint and full residual are controlled. Compare with tangents on the fine links near the two slices. For a finite family use its Gram matrix for the denominator and keep every direction outside the trial space in the residual check. [The two-copy formula](notes/resolvent.md#direct-use-on-the-moving-boundaries) evaluates the numerator and normalization with independent interiors at a common exterior. An exterior predictor by itself overestimates the available conditional variance.
+
+**Decision.** A positive average on an unbounded subsequence is enough. A failure of a particular trial family should be compared with the optimum resolvent loss and the actual logarithmic loss. Only the latter is an exact measure of the physical edge. In the [gapless control](controls/README.md#moving-both-boundaries) the first certificate is above 0.85 and the late average still vanishes.
+
+## 2. Bound the spectrum on the retained variables
+
+[PionGap's frame and residual test](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/spectral-matching.md#2-a-certificate-in-the-physical-hilbert-space) now has a Wilson implementation. With $L=\ell^2 A/(\beta a^2)$ put $T=\iota(1+L)^{-1}\iota^*$ on the joint law, where $\iota$ includes functions of fine links. Compress $T$ to the actual bottom field of a growing initial segment and its exceptional information. Call the compression $B$. For $d_m=\mathbb E[d_k\mid U_m]$ in the [common measurement chain](notes/matching.md),
+
+$$
+ \sup_{j\ge1}\left|\langle D_k,(1+L)^{-j}D_k\rangle-
+                         \langle d_m,B^j d_m\rangle\right|
+ \le C C_k^2\,a^2\beta^{o(1)}/\ell^2 .
+$$
+
+**What to bound now.** Seek a common upper edge below one for the limiting measure of $B$ on $d_m$. Equivalently try [the signed resolvent test (R)](notes/resolvent.md#the-restricted-inequality) at all depths, with the physical limits first. One sufficiently accurate depth per level can already give a positive physical rate by the weaker power criterion there.
+
+**Two checks before going to a larger scale.** Control the contribution of the exceptional record to the measured mean, and estimate the change of its gradient when the next noisy block is taken. The [smooth record](notes/smooth-mean.md) controls changes of the tests in a joint metric. The [all-bond estimate](notes/mean-gradients.md) pays for a different gradient at each step from one telescoping budget. Neither makes the remaining marginal a bare Wilson action. The current prefix ends at spacing $a\,\beta^{o(1)}$, which still tends to zero. A fixed physical region can contain many exceptional sites even when their density vanishes.
+
+## 3. Try to reject a threshold on the same measurement
+
+The original question [W](notes/resolvent.md) is whether one positive $c$ annihilates the ordered slow weight of every sufficiently large fixed $D_k$ below $c\beta a^2$. The [two-reading obstruction](notes/matching-cost.md#results) already rules out $c>3B_0^2/(2N)$ with $B_0=-u^{-1}\log(e_1/e_0)$ from the physical increment moments. No numerical value of $B_0$ has been assumed.
+
+For a proposed smaller constant choose a symmetric band of nonstationary time phases, compute the two adjacent moments in [the normalized trial](notes/band-trial.md), and check the sign with the [full residual](notes/resolvent.md#trials-and-full-residuals). A positive lower bound surviving the limits rejects that constant at that level. Failure of (W) requires arbitrarily small thresholds with witnesses at arbitrarily large fixed levels. A slow mode orthogonal to the increment is irrelevant.
+
+For a positive result one can instead work on **one spatial momentum band**. [PionGap's momentum-window argument](https://github.com/arivero/piongap/blob/1f33aa8057d54252f1672ebddbc41d43b553d0cf/papers/sharp-support/paper.md) and [the Wilson shell calculation](notes/momentum-window.md) permit a slowly shrinking annulus. With $s_k=\log(1/a_k)$, a squared slow weight at most $e^{-\delta s_k+o(s_k)}$ there on an unbounded subsequence gives $\Delta_\alpha\ge\sqrt{cN/6}\,\delta/(4+\delta)$. The spatially integrated Hamiltonian at exactly zero momentum cannot serve as this band.
+
+## 4. Use a physical test if auxiliary relaxation is too slow
+
+The best test depends on which quantity can be controlled on the actual measure.
+
+| Accessible data | Decisive result |
+|---|---|
+| Two neighboring spatial positions at depth $t/2$ | [Infrared (5a), (9)](notes/infrared.md#the-wilson-test) gives an exact limiting relative loss after multiplication by $t$. A positive lower bound on an unbounded sequence suffices. |
+| Two antipodal slice kernels | Bound [the transfer commutator quotient (10)](notes/transfer.md#a-test-without-taking-a-transfer-inverse) below uniformly in the degree, or exclude a single [interior energy and momentum square](notes/interior.md). |
+| Scalar trace data only | Test a common late-time rate on [the whole-pair four-point readings](notes/trace-pair.md#an-exception-free-test-on-the-wilson-grids). This uses the strengthened November OPE. A two-point trace fit does not suffice. |
+| Exact block draws | Bound the evolved variance at a late time by [the loss test](notes/bath-flow.md). Use [the overlapping divergence estimate](notes/divergence.md) and the [strip rate](notes/block-rate.md) at the **reduced** threshold. |
+| Alternating slice predictions | Bound the near-one projection on the prepared mean using [the cut-bridge test](notes/slices.md). Nonlinear reconstruction of every missing slice is unnecessary. |
+| Only dyadic separations | Establish $F_1(2t)\le A t^p F_1(t)^2$ for the physical increment with $p<8$ on a late dyadic tail. [The seed and counterexamples](notes/infrared.md#the-dyadic-comparison-and-its-limits) explain when this can fail even in a gapped spectrum. |
+
+## What the first investigation established
+
+| Assignment | Evidence and scope |
+|---|---|
+| Check the reductions independently | [Causal support, product charges, boosts, continuation](notes/charge.md) and [Wilson covariance, nonsmooth input, grid and phase limits](notes/propagation.md). The [cosine identity](notes/wave-window.md) retains the full link rate with a nonzero slow remainder. If the local charge is unavailable, the [all-words version](notes/propagation.md#5-what-reaches-each-phase) needs one common threshold. |
+| Reconstruct the reading and force the first resolvent | [Matched normalization and shared kernel](notes/matching.md), [root test and error certificates](notes/resolvent.md). The [strong-coupling bound](notes/resolvent.md#a-regime-that-can-be-proved-directly) does not survive the running trajectory. |
+| Compare one and two steps | [Single links and pairs](notes/local-variance.md), [sharp staple barrier](notes/staple-barrier.md), [cost of direct bisection](notes/blocking.md), [whole cells](notes/good-cells.md) and [the actual joint chain](notes/joint-blocks.md). The conditional error now vanishes on a growing prefix, including the first two steps. The [magnetic example](notes/magnetic.md) limits an extension by pointwise convexity alone. |
+| Control the surviving mean | [All-bond response](notes/mean-gradients.md), [smooth approximation](notes/smooth-mean.md), [coarse flags](notes/coarse-flags.md) and [PionGap compression](notes/pion-frame.md). The near-one spectral weight remains open. |
+| Compare exact updates and free controls | [Weighted divergences at two resolutions](notes/divergence.md), [bounded seam and heat flow](notes/bath-flow.md), [massive and massless time bands](notes/band-trial.md) and [four-dimensional free curvature](notes/maxwell.md). The massless bounded free stress has fifth-power slow weight. This does not imply failure on the interacting law. |
+| Check obstructions and fallbacks | [Power-sized errors](notes/matching-cost.md), [physical smearing](notes/pion-smearing.md), [the local fluctuation mechanism](notes/pion-fluctuation.md), [straight coarse transports](notes/straight-graphs.md) and [the three-time band test](notes/pion-three-times.md). Straight-edge trials fail even with a growing microscopic diameter. |
+
+### Review and reproducibility
+
+The next independent review should try to break the simultaneous gauge fixing in [joint blocks §1](notes/joint-blocks.md#1-independent-integration-coordinates-on-the-joint-law), the two collapsing clusters in [trace-pair recovery](notes/trace-pair.md#why-the-norm-error-vanishes), and the ordered lower limit in [the moving-boundary comparison](notes/directional.md#exact-rate-in-both-ordered-limits). The in-project checks are written derivations and targeted calculations. They do not constitute an external review, new formal verification or a solution for all compact simple groups.
+
+Run [the offline controls](controls/README.md), the [pinned PionGap checks](reference/README.md#pinned-upstream-checks) and, when relevant, the [CUDA comparisons](controls/README.md#local-wilson-calculation). The [budget](RESOURCES.md) is a planning estimate. No production simulation of the matched interacting label has been performed.

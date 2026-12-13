@@ -1,7 +1,7 @@
 # How much positive energy can a local charge miss?
 
 **Independent reduction check.** Fix the pure fundamental $SU(3)$ history of the
-[handoff](../HANDOFF.md#1-fix-the-physical-problem-before-estimating-anything)
+[measurement prescription](matching.md)
 and one character of its reconstructed hierarchy, after mesh refinement and
 volume selection. All statements below concern this one vacuum representation.
 There is no assumption on a diffusion or sampling algorithm.
@@ -329,7 +329,7 @@ positive energy in $\mu$. Even the [internal low-energy and heat
 estimates][low] for the specified smeared words permit, at the level
 of those inequalities, the measure $\mathbf1_{(0,1)} E\,dE$. Its mass
 below $u\le1$ is $u^2/2$ and its Laplace transform is at most $t^{-2}$.
-The [Wilson target](../HANDOFF.md#2-open-estimate-and-stronger-sufficient-condition)
+The [Wilson target](resolvent.md)
 still needs to eliminate an open band for the matched time difference
 on the ordered tails. If that argument gives $M_{00}\ge\gamma$, §2
 transfers exactly $\gamma/2$ as a guaranteed lower bound.

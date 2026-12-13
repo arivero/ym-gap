@@ -2,7 +2,7 @@
 
 **Working calculation 3 · Astra 6.3**
 
-For the [matched increment and Wilson history](matching.md), there is a direct lower bound on the proposed conditional-variance test. It holds for every $L^2$ input, including $v_s=\exp(-sA_{\rm h}/\lambda)D_k$ at every $s\ge0$. Use $SU(N)$ with the handoff metric and compatible periodic cells of $M$ sites per direction, $\ell_a=Ma$. Let $A$ be the diffusion generator and $\mathcal V(v)=\langle v,A_{\rm h}v\rangle$. For all translated groups of $2^4$ cells at rate $1/16$,
+For the [matched increment and Wilson history](matching.md), there is a direct lower bound on the proposed conditional-variance test. It holds for every $L^2$ input, including $v_s=\exp(-sA_{\rm h}/\lambda)D_k$ at every $s\ge0$. Use $SU(N)$ with metric $-\operatorname{tr}(XY)$ and compatible periodic cells of $M$ sites per direction, $\ell_a=Ma$. Let $A$ be the diffusion generator and $\mathcal V(v)=\langle v,A_{\rm h}v\rangle$. For all translated groups of $2^4$ cells at rate $1/16$,
 
 $$
  \boxed{\quad \mathcal V(v)\ \ge\
