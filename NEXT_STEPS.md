@@ -18,6 +18,8 @@ The present explicit lower bound is $1-b_{j+1}/b_j$ for $b_j=(j+1)^{-6}-2(j+2)^{
 
 **The fine variables.** [The information bound](notes/area-information.md) charges a finite price per surface patch across a fixed physical gap, including an exponentially small one-step estimate with input coordinates held fixed. This controls the information carried by the growing number of fine links. The small response required in (4) still has to be proved.
 
+**A fixed number of links.** [The paired expansion](notes/paired-localization.md) now puts the long terms of the exact stopped density into rare regions. It suffices to bound the change of a central distribution by a number strictly below $1/624$ in [the finite integral test](notes/finite-stop-test.md). This uses a fixed resolution, with the stated simultaneous choices for the probability of the exceptional regions. No covariance of unspecified exterior means remains in that test.
+
 **A direct test using positive quantities.** With $t=2(j+1)h$, bound [the volume of squared spatial overlaps](notes/spatial-volume.md) by $C t^{3/2}$ at an unbounded sequence of depths. The present uniform power is three. Alternatively [reveal the two slices in spatial cells](notes/spatial-volume.md#5-a-test-by-revealing-spatial-patches) and show that a fixed positive fraction of the explained variance comes from cells in a ball of radius $O(\sqrt t)$. Both statements are about the actual prediction at depth $j$.
 
 **An alternative using whole time intervals.** The following update asks for persistence on a single initial reading.
