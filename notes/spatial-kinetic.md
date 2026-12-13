@@ -54,7 +54,7 @@ $$
 $$
 The vector $F$ is $s$ times the gradient in $A,B$ of the negative log unintegrated temporal weight. Indeed under $A_e\mapsto e^{t v_e}A_e$, $B_e\mapsto e^{t w_e}B_e$ the plaquette becomes $e^{t v_e}W_e e^{-t R_y w_e}$. The second field is the electric field of the reversed step, since its plaquette is $V_y^{-1} W_e^{-1}V_y$.
 
-Let $F'$ be formed with an independent temporal sample given $\mathcal X$. We will use the following array identity, where $D=D_A\oplus D_B$:
+Form $F'$ with an independent temporal sample given $\mathcal X$. For $D=D_A\oplus D_B$ we obtain
 $$
         F'-F=D q+\mathcal R,\qquad
                  \sup_e\|\mathcal R_e\|_p\le C_p s
@@ -110,7 +110,7 @@ $$
          \begin{pmatrix} I&-B_0\\-B_0^*&I\end{pmatrix}\right\|_1
                                                \le C s^2 V_s .    \tag{6}
 $$
-Indeed the direct errors have bounded block dimension and the covariance is positive semidefinite. We prove that the off-diagonal contraction loses very little squared norm:
+Indeed the direct errors have bounded block dimension and the covariance is positive semidefinite. The loss of squared norm under the off-diagonal contraction satisfies
 $$
            \mathbb E\operatorname{Tr}_{Q_B}(I-B_0^* B_0)
                                                    \le C s^2 V_s. \tag{7}
@@ -149,7 +149,7 @@ $$
                   m\le\beta^{1/4-\delta},\qquad
                   b m^2\le\beta^{1-\delta}.
 $$
-For the full negative log spatial marginal $\mathcal V_{\rm sp}$ the following holds simultaneously for those directions, with negligible exceptions:
+Outside a negligible event, the Hessian of the full negative log spatial marginal $\mathcal V_{\rm sp}$ satisfies, simultaneously for those directions,
 $$
      s^2\nabla^2\mathcal V_{\rm sp}(v,v)
           \ge (1-o(1))\,4\sin^2\frac{\pi}{2(m+1)}

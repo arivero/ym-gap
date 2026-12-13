@@ -114,5 +114,5 @@ The [finite checks](../controls/twisted_purity.py) use permuted transfer kernels
 [r194]: https://github.com/ernestyalumni/mathphysics/blob/76aec828cbe46f45acd05829c79aa6d6d733a4a2/docs/plans/yang-mills-mass-gap/notes/YM-R194-charged-trace.md
 [r121]: https://github.com/ernestyalumni/mathphysics/blob/76aec828cbe46f45acd05829c79aa6d6d733a4a2/docs/plans/yang-mills-mass-gap/notes/YM-R121-center-zn-all-widths.md
 [shift]: https://github.com/TORNADOG69/yang-mills-wilson-audit/blob/5104a26deeb9fc43897e41e4d3a8277eaa84b32a/Shifted-Ratio-Thermodynamics-2026-12-12.md
-[shiftbase]: https://github.com/TORNADOG69/yang-mills-wilson-audit/pull/18
+[shiftbase]: https://github.com/TORNADOG69/yang-mills-wilson-audit/blob/3866d044b8d30eed09451f2e3cb7aaf754190a91/Wilson-Shifted-Partition-Gap-2026-12-12.md#statement
 [kernel]: https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=36

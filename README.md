@@ -14,6 +14,8 @@ This project takes up [PionGap's open Wilson estimate](https://github.com/ariver
 
 ## Where the proof stands
 
+The [13 December checkpoint](NEXT_STEPS.md#what-this-pass-established) gives the main results, the remaining estimate and the order of limits. The recommended next calculation is the [axial second moment of a compact stress prediction](NEXT_STEPS.md#first-priority-from-piongap). The [source map](reference/README.md) traces the starting arguments and the later contributions from other projects.
+
 * **One finite table would suffice.** [The two-band experiment](notes/stopped-purity.md) approximates every thermal probability in a fixed comparison box, including [the spatial momentum classes and 27 electric-flux sectors](notes/twisted-purity.md). A bound on the change under exchanging two observations would give a [positive loss at every depth](notes/box-purity.md). The required smallness on the interacting law remains open.
 * **A compact spatial test isolates timelike spin two.** [One planar combination of stress components](notes/transverse-displacement.md) gives a positive axial displacement law. Its variance divided by the time separation tends to the reciprocal spin-two threshold. That threshold still controls the entire physical gap within a factor of two.
 * **A positive displacement distribution is available.** [The PionGap construction on Wilson predictors](notes/pion-displacement.md) averages the signed spatial correlation over shorter displacements at one depth. Its mean squared displacement divided by $6t$ tends to $1/M_*$. Bounding that ratio on any unbounded sequence would give the common gap.

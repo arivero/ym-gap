@@ -11,7 +11,7 @@ $$
 $$
 The mean is a function of the two adjacent spatial slices $A,B$. The gradient differentiates that function, **including** the conditional normalization. Use the scaled spatial Hessian $H$ and transverse projection $Q$ of [the all-layer calculation](spatial-spectrum.md). Gauge invariance gives $Qv_e=v_e$.
 
-The [two-slice calculation (19)](temporal-spin.md#8-which-electric-information-do-the-two-slices-retain) gives a retained variance fraction $1/9$ for this microscopic energy. The **mean squared gradient** has the same fraction relative to the full magnetic plaquette force:
+The [two-slice calculation (19)](temporal-spin.md#8-which-electric-information-do-the-two-slices-retain) gives a retained variance fraction $1/9$ for this microscopic energy. The **mean squared gradient** is also one ninth of the limiting magnetic value $16$, giving
 $$
                \boxed{\quad\mathbb E\|v_e\|^2\longrightarrow16/9.\quad} \tag{1}
 $$

@@ -2,7 +2,22 @@
 
 **13 December 2026 · Astra 6.3**
 
-**The positive late loss in growing volume remains open.** With fixed spatial side $S$ and unlimited time, [the physical transfer bound](notes/spatial-torus.md) gives a positive loss at every step, uniform in the fine spacing. It uses the [long-time box](notes/long-time-box.md) at unchanged coupling. [Counting one time interface](notes/spatial-torus.md#6-counting-a-time-interface-once) gives a rate of at least $e^{-C_m(1+S^3)}$. On the original growing cubes a positive first loss is available for an entire span of initial readings. Start with the [joint sweep](notes/joint-sweep.md) or test the physical edge directly on the [single stopped observable](notes/fixed-stress.md).
+**The positive average loss in growing volume remains open.** This checkpoint concerns pure four-dimensional $SU(3)$ on the [specified November history](notes/matching.md). The arguments are working derivations. The checks cover finite identities and examples. No independent review of the full chain or certification of the interacting mass gap has been completed.
+
+## What this pass established
+
+| Question | Result and limit |
+|---|---|
+| What does moving the boundaries measure? | For the original stress difference, the [limiting loss per step and its long-run average](notes/charge-through-seam.md#5-the-exact-moving-loss) both approach $1-e^{-2hM_*}$, with $M_*$ the lowest energy seen across the selected phases. The explicit cumulative lower bound grows as $8\log J-O(1)$. A positive average needs growth proportional to $J$. |
+| Where is a positive rate known? | At fixed spatial side $S$ the [transfer estimate](notes/spatial-torus.md#6-counting-a-time-interface-once) gives a rate at least $e^{-C_m(1+S^3)}$ in physical units. Its dependence on $S$ prevents passage to growing cubes. |
+| What is the main new measurement? | The [compact planar stress](notes/transverse-displacement.md) removes longitudinal and null contributions. Its axial correlation is positive. Its displacement variance per unit time tends to the reciprocal of the spin-two threshold. That threshold still controls the full gap within a factor of two. |
+| What do the short-distance estimates buy? | [Separated color lines](notes/temporal-lines.md) have a computable prediction rate. The [magnetic](notes/magnetic-weight.md) and [conditioned electric](notes/electric-weight.md) plaquette gradients give the same normalized limiting weights. These local estimates do not yet bound the surviving, color-neutral stress prediction at long times. |
+
+**Recommended restart.** Start with the planar version of the PionGap test below. For a fixed preparation and axial displacement $x$, use the prediction correlation $W(t,x)$ and $\chi(t)=\int W(t,x)\,dx$. The next calculation should bound the large-$|x|$ contribution to $\int x^2 W(t,x)\,dx$ relative to $t\chi(t)$. A local estimate must retain this denominator after conditioning. The [finite-radius prescription](notes/transverse-displacement.md#4-a-moment-and-a-directly-measurable-loss) allows $|x|\le L_t$ with $L_t/\sqrt t\to\infty$. A bound on an unbounded sequence of separations suffices.
+
+**Independent route.** If the available estimates concern probabilities on a single box, use the [two-band exchange test](notes/stopped-purity.md#4-spectral-convergence-and-the-test-to-perform). Its $1/20$ is a sufficient analytic bound on the deficit including approximation errors. No value for that quantity on the returning Wilson family has been obtained.
+
+**Provenance.** The [PionGap source map](reference/README.md#what-came-from-piongap) and the [two GitHub searches](reference/github-2026-12-13.md) give the sources and exact revisions. For the planar measurement compare [Shen, §25](reference/Shen-Wilson-transfer-24692288.md) and [Magicalliuning, §§1–3](https://gist.github.com/Magicalliuning/ca0892771c57d149035c48c5167474ea/58ff2bd54cecaa453f4b1b3284426c4f7b4f6264). For the finite box compare [the endpoint exchange in Ernest Yeung's mathphysics](https://github.com/ernestyalumni/mathphysics/blob/76aec828cbe46f45acd05829c79aa6d6d733a4a2/docs/plans/yang-mills-mass-gap/notes/YM-R13-replica-swap.md#endpoint-exchange) and [the enlargement argument](https://github.com/ernestyalumni/mathphysics/blob/76aec828cbe46f45acd05829c79aa6d6d733a4a2/docs/plans/yang-mills-mass-gap/notes/YM-R134-one-unit-growth.md). The supporting notes credit the other ingredients at their point of use.
 
 ## The estimate to attack now
 
@@ -12,21 +27,34 @@ $$
 $$
 The present explicit lower bound is $1-b_{j+1}/b_j$ for $b_j=(j+1)^{-6}-2(j+2)^{-6}+(j+3)^{-6}$. It gives $8\log J-O(1)$ cumulative loss, while a positive average requires linear growth. No hypothesis about the sharpness of the spectral onset is needed.
 
-**First priority from PionGap.** Form the [positive displacement probability (1)](notes/pion-displacement.md) from the moving predictor itself. At $t=2(j+1)h$ bound its second moment by $6Bt$ on any unbounded sequence. By (2) this gives $\Delta_\alpha\ge1/(2B)$. Equivalently obtain a positive lower bound at one [nonzero spatial frequency](notes/pion-displacement.md#3-growth-of-the-second-moment) of magnitude $c/\sqrt t$. The construction uses the matched pion displacement idea with the unmodified pure Wilson law.
+### First priority from PionGap
 
-**A simpler spatial measurement.** Prepare [the planar stress (1)](notes/transverse-displacement.md#1-what-to-measure) with one fixed compact test. The limiting correlation along axis three is positive and contains only timelike spin two. For its axial integral $\chi(t)$, bound $\int_t^\infty v\chi(v)\,dv$ by $Bt\chi(t)$ on an unbounded sequence. Equivalently bound the axial second moment by $Bt$. Either gives $\Delta_\alpha\ge1/(2B)$ and loss at least $1-e^{-h/B}$ for the original increment at every depth. The [summability estimate (7)](notes/transverse-displacement.md#5-summability-and-a-test-at-successive-doublings) also permits the comparison (8) with a logarithmic loss.
+Prepare [the planar stress (1)](notes/transverse-displacement.md#1-what-to-measure) with one fixed compact test. At $t=2(j+1)h$ seek a finite $B$ such that
+$$
+       \int_{\mathbb R} x^2 W(t,x)\,dx
+            =\int_t^\infty v\chi(v)\,dv \ \le\ B t\chi(t)
+$$
+along an unbounded sequence. The equality is derived in [the moment calculation](notes/transverse-displacement.md#4-a-moment-and-a-directly-measurable-loss). The inequality would give $\Delta_\alpha\ge1/(2B)$ and loss at least $1-e^{-h/B}$ for the original increment at every depth. The [summability estimate (7)](notes/transverse-displacement.md#5-summability-and-a-test-at-successive-doublings) also permits the comparison (8) with a logarithmic loss.
+
+For the original energy-density predictor use its [positive three-dimensional displacement probability (1)](notes/pion-displacement.md). The corresponding second moment bound is $6Bt$ and yields the same gap estimate. Equivalently obtain a positive lower bound at one [nonzero spatial frequency](notes/pion-displacement.md#3-growth-of-the-second-moment) of magnitude $c/\sqrt t$. Both displacement constructions use the unmodified pure Wilson law.
+
+### A separate fixed-box criterion
 
 **A test at one physical size.** At the bare coupling of each returning cube, use $(T,2T,2T,2T)$ for a single fixed $T$. Measure the [finite table of two opposite bands](notes/stopped-purity.md#1-observation-and-result) on the actual stopped field. Bound the [sum of squared minors (3)](notes/box-purity.md#1-what-the-swap-measures) of its entrywise square root, with the factor two and the [upper error (10)](notes/stopped-purity.md#4-spectral-convergence-and-the-test-to-perform), by $1/20$ in ordered lower limit. This would give $\Delta_\alpha\ge1/(5T)$ and [positive loss at every depth](notes/box-purity.md). The approximation to the entire thermal spectrum is uniform at fixed $T$. Its constants can grow with $T$. The table is finite but its physical entries are unknown.
 
 **An $SU(3)$ version of the table test.** [The 27 electric-flux sectors and the resolved spatial momenta](notes/twisted-purity.md) can be read from that same table. At one common physical size, bound the loss of affinity under one spatial center cut by $0.003$ and the exchange deficit of the orbit table by $0.01$. The resulting deficit is below $0.0492$ before the fixed-stop error. Keep both tests on the same returning family. The orbit test still contains interacting neutral degrees of freedom.
 
-**What the slices retain.** [The conditional spin calculation](notes/temporal-spin.md) gives a sharp $144c_3/\beta$ leading mean squared error for predicting the adjoint temporal link. [The common center](notes/common-center.md) reaches macroscopically separated positions. For a fundamental and an antifundamental time line at diverging lattice separation the [fraction of squared norm predicted by all spatial links](notes/temporal-lines.md) is $\exp[-(16c_3+o(1))L/\beta]$ through every length $L$ up to the period. The adjoint rate is $18c_3$. Determine the response of the neutral spatial observable left by integrating out the intervening links. The per-plaquette variance fraction $1/9$ is a microscopic result.
+### What conditioning on all spatial links gives
+
+[The conditional spin calculation](notes/temporal-spin.md) gives a sharp $144c_3/\beta$ leading mean squared error for predicting the adjoint temporal link. [The common center](notes/common-center.md) reaches macroscopically separated positions. For a fundamental and an antifundamental time line at diverging lattice separation the [fraction of squared norm predicted by all spatial links](notes/temporal-lines.md) is $\exp[-(16c_3+o(1))L/\beta]$ through every length $L$ up to the period. The adjoint rate is $18c_3$. The per-plaquette variance fraction $1/9$ is a microscopic result.
 
 **The local fluctuation.** [A positive curvature bound](notes/spin-curvature.md) for Wilson temporal spins uses $12c_4$ from the four-dimensional return integral. [The growing-patch proof](notes/spin-patches.md) and [the convex region](notes/spin-chamber.md) handle arbitrarily slow rates for bounded center-invariant inputs on polynomial patches. [The conditional spatial estimate](notes/spin-screening.md) now covers macroscopic supports. Mixed derivatives of the log interaction generated by one layer decay in mean on a length $O(a\beta^{3/5})$. Bound the response to the remaining nearby terms in the **spatial marginal**. The all-layer [conditional diffusion estimate (7)](notes/spin-loss.md#4-simultaneous-temporal-layers-and-what-survives) alone vanishes on functions of those observed links.
 
 **The spatial variables.** On transverse directions the [two-slice Hessian](notes/spatial-kinetic.md) of the scaled temporal interaction has half its spectrum near zero and half near two, in the averaged sense of (3). Varying one slice instead gives a lower bound $2-o(1)$ on the prescribed supports. [The interval estimate (10)](notes/spatial-kinetic.md#5-growing-together-for-a-finite-time-interval) handles longer joint motions at the sampled fields. Bound the low directions coherent across many layers, with the spatial magnetic terms retained. This requires a probability estimate beyond typical curvature at a point.
 
 **Counting versus weighting.** With all time layers and the spatial plaquettes, the [mean fraction of low Hessian eigenvalues](notes/spatial-spectrum.md) through scaled curvature $x\ge0$ is at most $C(x+\beta^{-1/3})^2$. Both the [magnetic plaquette gradient](notes/magnetic-weight.md) and the [gradient of the predicted electric energy](notes/electric-weight.md) give one extra power up to a logarithm. Their normalized regularized inverse moments tend to $1/8$ and $c_4/8$. Extend control to the normalized prediction of the matched stress at growing physical delays. Keep the derivative of the conditional normalizing integral.
+
+### Additional routes if different estimates are available
 
 **A local target.** In [the box calculation (1)–(3)](notes/box-transmission.md#1-what-to-compute) bound the average failure probability below $1/5658$ at one physical cell length, uniformly as the mesh is removed. All free neighbors must be integrated and the conditional density normalized before comparing exterior fields. The open quantity only reads cell boundaries, and the proof uses the original Wilson probability. The [coupling](notes/box-transmission.md#2-coupling-with-a-single-stationary-sample) allows the worst central values to be rare.
 
@@ -183,6 +211,8 @@ The best test depends on which quantity can be controlled on the actual measure.
 | Check obstructions and fallbacks | [Power-sized errors](notes/matching-cost.md), [physical smearing](notes/pion-smearing.md), [the local fluctuation mechanism](notes/pion-fluctuation.md), [straight coarse transports](notes/straight-graphs.md) and [the three-time band test](notes/pion-three-times.md). Straight-edge trials fail even with a growing microscopic diameter. |
 
 ### Review and reproducibility
+
+The first review priorities for this checkpoint are the [spin-two projection and passage through the conditioning plane](notes/transverse-displacement.md#3-the-planar-polarization-and-the-sign-on-the-remaining-axis), [the conditional entropy calculation on the exchanged circle](notes/stopped-purity.md#2-thickening-both-slices-costs-little-on-the-exchanged-circle), and [the full-layer sum of covariance corrections](notes/electric-weight.md#3-summing-the-change-of-density). The latter uses [simultaneous failures on many spatial boxes](notes/spin-defects.md) and [conditional exchange on the frozen groups](notes/spin-screening.md#2-conditional-exchange-on-the-frozen-groups).
 
 For the single-step conclusion check [the replicated bound (4)](notes/seam-regularity.md#3-recovering-a-cell-bound-with-its-original-constant), the use of cell derivatives on a stencil crossing zero, and [the shrinking time interval in the charge limit](notes/charge-through-seam.md#3-from-a-real-time-commutator-to-a-charge-near-the-euclidean-plane).
 

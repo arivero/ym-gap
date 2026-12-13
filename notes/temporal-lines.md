@@ -46,7 +46,7 @@ $$
 $$
 To prove it use an independent copy $V'$ given $\mathcal X$. Let $\Omega_x$ be the small Lie logarithm of $z_x^{-1}V'_x V_x^{-1}$ relative to the nearest center, set to zero outside a fixed small neighborhood. By [spin precision (1)](spin-precision.md) each $\Omega_x$ is $O(s)$ in every fixed moment. This uses the smooth inverse of the adjoint near the identity modulo the center. The discarded event is negligible at every power. By [common center (1)](common-center.md) the centers at all the indicated sites agree with the same accuracy in probability.
 
-We require the following conditional covariance, in separate bottom frames at the different sites:
+In separate bottom frames at the different sites we obtain
 $$
       s^{-2}\mathbb E[\Omega_{x_i}^a\Omega_{x_j}^b\mid\mathcal X]
                  \ \longrightarrow\ 2c_3\delta_{ij}\delta_{ab}

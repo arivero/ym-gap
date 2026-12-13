@@ -22,7 +22,7 @@ $$
       \mu_s\ \Longrightarrow\ \Lambda_*\!\left(\frac{\Lambda(k)}8\,dk_0\right).
                    \quad}                                        \tag{1}
 $$
-In a shrinking window we obtain the leading coefficient without the logarithm:
+The sharper asymptotic in a shrinking window is
 $$
          \mu_s((-\infty,x])\sim\frac{x^3}{384\pi^2}
        \qquad\left(x\downarrow0,\quad\frac{s|\log s|}{x^4}\to0\right).
