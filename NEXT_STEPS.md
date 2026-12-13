@@ -4,6 +4,8 @@
 
 Determine how much of a **normalized conditional mean** is lost when the two time boundaries move out one physical step. The [actual logarithmic loss](notes/directional.md) and a [bounded arithmetic average](notes/loss-averages.md) measure the physical energy edge. **Positivity of that edge remains open.**
 
+**Current priority.** The [spatial stress bound](notes/spatial-stress-bound.md) gives a positive loss on all spatial superpositions of arbitrarily many finer preparations. Prove a nonvanishing projection of the late measurement onto a family with this bound. This is the direct route to [the physical test](#4-use-a-physical-test-if-auxiliary-relaxation-is-too-slow).
+
 **Decision after the first attack.** The [clock calculation](notes/clock-obstruction.md) gives a candidate negative answer to the proposed *resolvent* test on strengthened schedules. Its conclusion is zero at every fixed depth for both full generators. The same calculation gives a [positive slow weight for the original increment at every threshold](notes/clock-obstruction.md#6-consequence-for-piongaps-original-test), including the shrinking windows used below. Audit the new [component bounds](notes/component-weights.md) and [two successive field orders](notes/two-jet-transfer.md). In parallel prioritize [the physical loss](#4-use-a-physical-test-if-auxiliary-relaxation-is-too-slow). The earlier tests below specify what the calculation would rule out and where its hypotheses enter.
 
 [PionGap sources and their use here](reference/README.md#what-came-from-piongap) · [First investigation](#what-the-first-investigation-established) · [Reproduction](controls/README.md)
@@ -96,6 +98,8 @@ For a proposed smaller constant choose a symmetric band of nonstationary time ph
 For a positive result one can instead work on **one spatial momentum band**. [PionGap's momentum-window argument](https://github.com/arivero/piongap/blob/1f33aa8057d54252f1672ebddbc41d43b553d0cf/papers/sharp-support/paper.md) and [the Wilson shell calculation](notes/momentum-window.md) permit a slowly shrinking annulus. With $s_k=\log(1/a_k)$, a squared slow weight at most $e^{-\delta s_k+o(s_k)}$ there on an unbounded subsequence gives $\Delta_\alpha\ge\sqrt{cN/6}\,\delta/(4+\delta)$. The spatially integrated Hamiltonian at exactly zero momentum cannot serve as this band.
 
 ## 4. Use a physical test if auxiliary relaxation is too slow
+
+**Positive estimate on the actual theory.** At a sufficiently fine fixed grid, [spatial stress (1)](notes/spatial-stress-bound.md) bounds the loss below by $3/4-o_h(1)$ on the whole indicated span. For any late reflected measurement the loss is at least $2/3-o_h(1)$ times its squared projected fraction. The constants hold uniformly down to arbitrarily small spatial momentum. Estimate that fraction in [the spatial Gram formula](notes/spatial-stress-bound.md#4-use-on-the-actual-wilson-histories) on an unbounded sequence, allowing larger families with a controlled inverse form.
 
 **A direct target with equal weights.** On $J\le j\le 2J-l$ take $l=\lfloor J/(\log J)^2\rfloor$ and average $1-(A_{j+l}/A_j)^{1/l}$. Its [ordered upper limit](notes/window-loss.md) is exactly $1-e^{-2hM_*}$ without a weight hypothesis. A positive lower bound on any unbounded sequence would suffice. The same proof shows that a positive edge would require the cumulative single-step losses to grow faster than $(\log J)^3$.
 
