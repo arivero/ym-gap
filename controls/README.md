@@ -13,6 +13,8 @@ make check
 * Add weight $10^{-16}$ at $x=10^{-4}$ to a unit atom at $x=1$. The eighth root of $F_8$ still reads 0.500000. The 256th root is about 0.865878. An arbitrarily small amount of surviving weight can change the limiting threshold.
 * For $\nu_R=\delta_1+R^{-2}\delta_{R^{-2}}$, take $R\to\infty$ at fixed depth first. The subsequent root limit is $1/2$. Reversing the limits gives $1$. A condition on the smallest eigenvalue of each torus can discard a valid limiting estimate.
 
+[pion_frame.py](pion_frame.py) checks the [lower frame and relative Schur bounds](../notes/pion-frame.md) on an exact two-rate model. The least tested slow eigenvalue is $10^{-8}$ and the largest sampled power is $2^{40}$. A separate invisible direction tests why a small residual alone is insufficient.
+
 ### A whole band can survive the time difference
 
 Take a one-dimensional periodic Gaussian chain as a control with physical period $R$. Write $p=2\pi n/R$ and $x_p=m^2+4a^{-2}\sin^2(pa/2)$. In independent unit-variance Fourier coordinates take diffusion rate $x_p$ on each linear mode. Normalize the field so its covariance has weight $1/(R x_p)$ per frequency. Fix the constant mode to zero for the massless case. This is the linear Gaussian control in reference units. For the increment across $u$ the weight below $b$ is

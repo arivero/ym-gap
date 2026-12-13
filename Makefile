@@ -3,6 +3,7 @@ PYTHON ?= python3
 .PHONY: check wilson gpu
 check:
 	$(PYTHON) controls/spectrum.py
+	$(PYTHON) controls/pion_frame.py
 	$(PYTHON) controls/maxwell.py
 	$(PYTHON) controls/heat_bath.py
 	$(PYTHON) controls/seam_flow.py
