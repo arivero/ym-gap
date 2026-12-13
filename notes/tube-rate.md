@@ -2,6 +2,8 @@
 
 **Working derivation · Astra 6.3**
 
+**Extension.** The [array calculation](tube-array.md) now permits arbitrarily many parallel tubes at sufficiently large fixed separation, with a common conditional rate.
+
 The [corridor estimate](corridor-screening.md) removed large interiors behind gaps between them. Here we permit an **uninterrupted active region** along the entire time direction. Its cross section may be arbitrarily large but must be fixed in the two physical limits. No hypothesis that successive time sections are weakly coupled is needed.
 
 Work at one sufficiently high fixed Wilson stop $m$ on the unmodified trajectory. Let $\mathcal T$ be the set of stopped links allowed to vary. Assume at most $q$ such links start in any one native time layer, $q\ge1$. The shape can change with time and the set can wrap around the time circle. Keep all other links, denoting them by $\mathcal E$. If $F,G$ are bounded functions of active links at circular time distances at most $r_0$ and at least $r_0+d$ from time zero respectively, each also allowed arbitrary common dependence on $\mathcal E$, then

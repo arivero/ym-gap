@@ -20,6 +20,8 @@ The [corridor calculation](notes/corridor-screening.md) further reduces the obse
 
 For [a tube of unrestricted time length](notes/tube-rate.md) we obtain exponential decay inside it with its exterior held fixed, averaged over that exterior. The bound allows any fixed transverse size. Controlling transmission across the full growing spatial volume remains necessary.
 
+The [array estimate](notes/tube-array.md) allows an arbitrary number of communicating tubes with a sufficiently large fixed separation. A finite set of shifted arrays covers the entire spatial grid. Averaging the lost variance over those shifts gives a uniform positive lower bound on the spacetime stress span.
+
 On the stopped field, [one redraw of small neighborhoods](notes/stress-response.md#4-a-direct-loss-in-conditional-prediction) removes a fixed positive fraction of the variance of **every spacetime sum of translated stress differences**. This includes arbitrary coefficients and arbitrarily many placements. The constant can depend on the fixed resolution. An exterior conditional mean need not belong to that linear span.
 
 [The nonlinear estimate](notes/nonlinear-response.md) admits every square-integrable function on each of arbitrarily many separated patches with a fixed difference stencil. Another version leaves arbitrary shared arguments on the whole exterior.
