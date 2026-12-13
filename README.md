@@ -2,7 +2,7 @@
 
 **Four Euclidean dimensions · pure $SU(3)$ first · open research problem**
 
-[Next steps](NEXT_STEPS.md) · [Results inherited from PionGap](reference/README.md#what-came-from-piongap) · [Checks and CUDA runs](controls/README.md) · [Sources](reference/README.md) · [Resources](RESOURCES.md)
+[Next steps](NEXT_STEPS.md) · [Results inherited from PionGap](reference/README.md#what-came-from-piongap) · [Recent GitHub results](reference/github-2026-12-13.md) · [Checks and CUDA runs](controls/README.md) · [Sources](reference/README.md) · [Resources](RESOURCES.md)
 
 [PionGap](https://github.com/arivero/piongap/tree/1f33aa8057d54252f1672ebddbc41d43b553d0cf) asked when a restricted family of measurements can see every low-energy excitation that matters for a gap. Its [Schwinger example](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/papers/schwinger-pions/paper.md#6-a-positive-pion-threshold-hiding-a-gapless-theory) shows how a single massive reading can coexist with a gapless pair. Its [energy-density theorem](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/papers/energy-density-gap/paper.md) identifies an exception. The charge obtained by integrating the **total local energy density** generates time translations of every local field. If its connected correlation at one spatial point has exponential rate $M_{00}$, the physical gap obeys
 
@@ -14,7 +14,7 @@ This project takes up [PionGap's open Wilson estimate](https://github.com/ariver
 
 ## Where the proof stands
 
-* **One finite table would suffice.** [The two-band experiment](notes/stopped-purity.md) approximates every thermal probability in a fixed comparison box. A bound on the change under exchanging two observations would give a [positive loss at every depth](notes/box-purity.md). The required smallness on the interacting law remains open.
+* **One finite table would suffice.** [The two-band experiment](notes/stopped-purity.md) approximates every thermal probability in a fixed comparison box, including [the spatial momentum classes and 27 electric-flux sectors](notes/twisted-purity.md). A bound on the change under exchanging two observations would give a [positive loss at every depth](notes/box-purity.md). The required smallness on the interacting law remains open.
 * **A compact spatial test isolates timelike spin two.** [One planar combination of stress components](notes/transverse-displacement.md) gives a positive axial displacement law. Its variance divided by the time separation tends to the reciprocal spin-two threshold. That threshold still controls the entire physical gap within a factor of two.
 * **A positive displacement distribution is available.** [The PionGap construction on Wilson predictors](notes/pion-displacement.md) averages the signed spatial correlation over shorter displacements at one depth. Its mean squared displacement divided by $6t$ tends to $1/M_*$. Bounding that ratio on any unbounded sequence would give the common gap.
 * **One fixed observable suffices.** The [conditional stress on one fixed lattice](notes/fixed-stress.md) recovers the physical correlation with an exponentially small relative error. The main new steps are [normalizing the signed terms](notes/conditional-screening.md) and [matching more source coefficients](notes/stopped-literal.md). The resulting lattice law still contains its full interactions.

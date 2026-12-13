@@ -1,5 +1,7 @@
 # Source map
 
+[GitHub search, 10–13 December 2026](github-2026-12-13.md) records the Astra and Claude/Fable searches, the attribution for each reused ingredient, and the links to the resulting derivations. [David Shen's November paper](Shen-Wilson-transfer-24692288.md) is an earlier source for the spin-two displacement and the random reveal of two faces.
+
 ## What came from PionGap
 
 The [PionGap research questions][next] separate the problem of **detecting** a low state from that of bounding its energy. In this repository the probability law is pure Wilson $SU(3)$ in four dimensions. Results that require a pion spin measure, a quark Hilbert space or a different vacuum cannot establish its gap. The following table records where an argument or a result from those calculations actually enters.

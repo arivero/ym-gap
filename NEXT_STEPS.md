@@ -18,6 +18,8 @@ The present explicit lower bound is $1-b_{j+1}/b_j$ for $b_j=(j+1)^{-6}-2(j+2)^{
 
 **A test at one physical size.** At the bare coupling of each returning cube, use $(T,2T,2T,2T)$ for a single fixed $T$. Measure the [finite table of two opposite bands](notes/stopped-purity.md#1-observation-and-result) on the actual stopped field. Bound the [sum of squared minors (3)](notes/box-purity.md#1-what-the-swap-measures) of its entrywise square root, with the factor two and the [upper error (10)](notes/stopped-purity.md#4-spectral-convergence-and-the-test-to-perform), by $1/20$ in ordered lower limit. This would give $\Delta_\alpha\ge1/(5T)$ and [positive loss at every depth](notes/box-purity.md). The approximation to the entire thermal spectrum is uniform at fixed $T$. Its constants can grow with $T$. The table is finite but its physical entries are unknown.
 
+**An $SU(3)$ version of the table test.** [The 27 electric-flux sectors and the resolved spatial momenta](notes/twisted-purity.md) can be read from that same table. At one common physical size, bound the loss of affinity under one spatial center cut by $0.003$ and the exchange deficit of the orbit table by $0.01$. The resulting deficit is below $0.0492$ before the fixed-stop error. Keep both tests on the same returning family. The orbit test still contains interacting neutral degrees of freedom.
+
 **What the slices retain.** [The conditional spin calculation](notes/temporal-spin.md) now gives a sharp $144c_3/\beta$ mean squared error for predicting the adjoint temporal link from the two adjacent spatial slices. In the native weak limit the remaining electric noise is a gradient, so divergence-free tests recover their signal. Extend this estimate to growing stencils and physical separations. The per-plaquette variance fraction $1/9$ is a microscopic result.
 
 **The local fluctuation.** [A positive curvature bound](notes/spin-curvature.md) for Wilson temporal spins uses $12c_4$ from the four-dimensional return integral. [The growing-patch proof](notes/spin-patches.md) and [the convex region](notes/spin-chamber.md) now handle arbitrarily slow rates for bounded center-invariant inputs on polynomial patches. [The conditional estimate (7)](notes/spin-loss.md#4-simultaneous-temporal-layers-and-what-survives) leaves the change of the spatial links to be controlled. Extend the conditional estimate to macroscopic supports without accumulating one error per fine link.
@@ -53,7 +55,7 @@ Each finite list is taken through the physical limits before increasing its leng
 
 The original fine-link test is recorded in §1. A [conditional obstruction](notes/clock-obstruction.md) motivated the switch to whole physical intervals. The present positive estimates do not require the obstruction to hold.
 
-[PionGap sources and their use here](reference/README.md#what-came-from-piongap) · [First investigation](#what-the-first-investigation-established) · [Reproduction](controls/README.md)
+[PionGap sources and their use here](reference/README.md#what-came-from-piongap) · [Recent GitHub results and attribution](reference/github-2026-12-13.md) · [First investigation](#what-the-first-investigation-established) · [Reproduction](controls/README.md)
 
 ## Fix the experiment once
 
