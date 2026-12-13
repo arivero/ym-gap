@@ -31,6 +31,7 @@ wilson:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/temporal_links.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/log_clock.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/response_aliases.py
+	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/projected_loss.py
 
 gpu:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/wilson.py --gpu --side 8
