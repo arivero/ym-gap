@@ -51,6 +51,13 @@ def partition(groups, variant):
         (6, 6, {0: Q(-1, 41), FIRST | SECOND: Q(1, 503)}),
         (12, 12, {0: Q(2+extra, 127), SECOND: Q(1, 149)}),
     ]
+    if variant >= 2:
+        # Two assignments on each side of an interface. The first and
+        # third groups can each see both sides, the second just one.
+        i, j = divmod(variant-2, 2)
+        labels[0][2][0] += Q(i*j, 13)
+        labels[1][2][0] += Q(i, 41)
+        labels[3][2][0] -= Q(i*j, 23)
     ways = {(0, 0): Q(1)}
     for support, required, alternatives in labels:
         if support & active != required:
@@ -177,5 +184,47 @@ def test():
     print(f"Signed conditional numerators: {count} exact two-copy checks pass")
 
 
+def test_interface():
+    """Recombine with the untouched groups always on the denominator side."""
+    data = {v: expansions(v) for v in range(2, 6)}
+
+    def connected(active, atoms_list):
+        reached = active & -active
+        while True:
+            previous = reached
+            for required, _ in atoms_list:
+                if required & reached:
+                    reached |= required
+            if reached == previous:
+                return reached == active
+
+    def pair(a, b):
+        z, pieces = {}, {}
+        for active in range(16):
+            z[active] = direct(active, a, 0) * direct(active, b, 0)
+            assert z[active] > 0
+            if active:
+                pieces[active] = sum(
+                    x*y for first, x in data[a](active, 0)
+                    for second, y in data[b](active, 0)
+                    if connected(active, first+second))
+        return z, pieces
+
+    same = pair(2, 5)
+    crossed = pair(3, 4)
+    for (top, a), (bottom, b) in ((same, crossed), (crossed, same)):
+        delta = {s: a[s]-b[s] for s in a}
+        assert delta[1] and delta[4] and not delta[2] and not delta[8]
+        # Root the first selected component at the least bit. This sums
+        # unordered partitions, including the empty and isolated groups.
+        via = {0: Q(1)}
+        for s in range(1, 16):
+            via[s] = sum(delta[t]*via[s ^ t] for t in subsets(s) if t & (s & -s))
+            assert sum(via[t]*bottom[s ^ t] for t in subsets(s)) == top[s]
+        assert via[5] == delta[5]+delta[1]*delta[4] != delta[5]
+    print("Both interface ratios recombine exactly for all group choices")
+
+
 if __name__ == "__main__":
     test()
+    test_interface()

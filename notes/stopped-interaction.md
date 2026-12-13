@@ -91,3 +91,37 @@ To bound the other products, use inclusion-exclusion on the set of connected com
 Each selected component reaches from a site of $U$ to $V$ by the supports of its atoms and their required groups, allowing at most two additional groups witnessing the tags. A lone vertex meeting both sets has already been excluded. The [connected-set count](conditional-screening.md#5-sparsity-along-a-connection) applies unchanged with $2k$ in place of $k$. Starting the count at each possible contact in $U$, the whole absolute sum for one selected component with its price is at most $C_m |U| e^{-c d/b}$. In particular no sum over the positions of all the other changes in $V$ is needed. The count used a connected support joining the two input sets, not their filled volumes. For several selected components drop the constraints between them after taking this bound. The exponential-product factorials give a bound of $\exp(C_m |U|e^{-c d/b})-1$ on the relative cost of a nonempty selection. This is done for each sign separately and the unselected terms have already canceled. The log comparison of §1, increasing the prefactor and decreasing the rate once, proves (4).
 
 The point of the tag rule is that the entire interior of $U$ may contain a very large number of short, disconnected terms. None of their total absolute mass is charged against the distance. Only a **connected** component touching both input sets enters the estimate. The [corridor argument](corridor-screening.md) uses this property for whole blocks at one time.
+
+## 4. A ratio with all untouched groups in the denominator field
+
+For adjacent regions we want to bound the logarithm by a constant times the size of their interface. In this application $\eta$ need not be small. The two positive products in §3 can be compared with the following exact identity, which charges each touched group only once for a whole collection of crossings.
+
+Take the same four assignments, now allowing $U,V$ to be adjacent. Take any common marking containing the marks of every assignment and its groups $\mathcal C$. A group meeting both regions may now occur. Choose its repair separately for the four fields if needed, retaining the locality and shared choices of §3 for all groups meeting at most one region. Include a group's boundary collar when testing which regions it meets. In the notation of [screening (3)](conditional-screening.md#2-repairing-a-prescribed-subset), let $Z_{ij}(S)$ be the forced sum at that assignment with exactly $S\subseteq\mathcal C$ restored. Use the same repairs for all these restorations. Set
+$$
+          Z_A(S)=Z_{11}(S)Z_{00}(S),\qquad
+          Z_B(S)=Z_{10}(S)Z_{01}(S).
+$$
+They equal one at the empty set. Define multiplication of functions of subsets by
+$$
+           (f*g)(S)=\sum_{E\subseteq S} f(E)g(S\setminus E).
+$$
+For $w(\emptyset)=0$, $\exp_* w$ is the sum over partitions of $S$ into nonempty blocks of the products of their $w$'s, with value one at the empty set.
+
+For $D=A,B$ let $w_D(E)$ be the two-copy sum on the groups of $E$ in **one connected component** of the activation expansion of §3. Every group is a vertex even when unused. A singleton with no atoms contributes one exactly if the group has no required flags on either copy. Every atom has at least one required group, and a flag from an activated group can occur only in an atom requiring that group. Thus both exact flag coverage and the occurrence factorials split on the components. Each coefficient of an atom with a given requirement is independent of additional activations by [screening (4)](conditional-screening.md#3-expanding-with-the-group-choices-retained). It follows that
+$$
+             Z_D=\exp_* w_D,\qquad
+             Z_A=\exp_*(w_A-w_B)*Z_B .                            \tag{5}
+$$
+This is a finite polynomial identity with the original signed weights. In $w_A-w_B$ components that do not carry both tags cancel, since the two lines may be exchanged on that component when it carries just the $V$ tag. This includes the flags of all its activated groups. An unused singleton may survive only with both tags.
+
+In (5) at $S=\mathcal C$ divide **every term** by $Z_B(\mathcal C)$. For a selected collection with union of required groups $E$, the remaining ratio is
+$$
+             \frac{Z_B(\mathcal C\setminus E)}{Z_B(\mathcal C)}
+                         \le e^{2B_m^4 u},\qquad
+           B_m=\widehat\beta_m,\quad u=\sum_{C\in E} n_C .         \tag{6}
+$$
+This is (3) of the screening calculation on each line. The proof works in the other direction as well. Unlike the difference of products, the resulting estimate on the ratio is useful also when the sum of absolute contributions from crossing components exceeds one. A component never needs a separate lower bound on its own signed weight. The [finite check](../controls/conditional_screening.py) compares both directions with direct disjoint gas sums including two simultaneous crossings.
+
+This also gives the bound in (4) without the smallness requirement on $\eta$. For a separated pair under the same sparsity condition, the absolute one-component estimate at the end of §3, including (6) on its required groups, is $C_m |U|e^{-c d/b}$. In (5) drop disjointness between components after bounding the absolute values, keeping the unordered-collection factorial. This bounds **both ratios** by $\exp(C_m |U|e^{-c d/b})$. Adding the bulk logarithm gives (4) with adjusted constants.
+
+The [adjacent-section estimate](spatial-torus.md#6-counting-a-time-interface-once) instead sums an entire crossing collection together. Many deterministic marks on the interface are then affordable, including groups carrying both tags with no atoms.
