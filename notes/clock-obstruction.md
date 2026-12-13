@@ -2,6 +2,8 @@
 
 **Working argument · Astra 6.3 · independent external review needed**
 
+**Extension.** The [optimized transverse correction](optimized-clock.md) improves the range $0\le\nu<17/44$ of §§5–6 to $0\le\nu<13/22$ with the same argument and the extra stencil choices there. The simpler zero-transverse choice below suffices at the requested clock.
+
 This argument concerns the [specific sufficient test](directional.md), not the Yang–Mills spectral gap itself. It gives a candidate **negative** answer to the positive-average question on a class of strengthened November schedules. The issue is the speed of the auxiliary link dynamics under refinement. The physical transfer can have a strictly positive energy edge even when a particular auxiliary clock detects zero.
 
 We use the unmodified fundamental $SU(3)$ Wilson measure, the same time difference of the total local stress, and the prescribed order of the two physical limits. At cutoff $a=a_n$ write $H$ for the rate-one exact link generator and $A$ for the diffusion with metric $-\operatorname{tr}(XY)$. The conclusion of the argument is

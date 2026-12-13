@@ -26,6 +26,8 @@ Any cost above $24\pi^2/33=7.17789\ldots$ makes this error vanish. Below it the 
 
 There is a second comparison of powers for the speed of the link updates. A local change starts with a factor $1/\beta$ in its mean square. The responses of successive measurements amplify it. In the [one-step lattice calculation](notes/lattice-shell.md) the leading correction accumulates like $\beta^{27/44}$ for a particular choice of measuring map. The product still goes to zero. The [iteration](notes/clock-obstruction.md) checks whether all omitted terms fit in the remaining $17/44$ of the exponent. These fractions come from analytic identities. If the estimate holds, the dynamics barely change the prediction on the proposed time scale. Moving the conditioning slices can still change it substantially.
 
+An [optimized measuring map](notes/optimized-clock.md) reduces the leading fraction to $9/22$. Under the same estimates with the enlarged stencils the response still vanishes if one runs the updates longer by $\beta^\nu$ for any fixed $0\le\nu<13/22$. This bound leaves the time needed to see actual motion undetermined.
+
 ## The original Wilson question
 
 On a periodic Wilson lattice let $A=d_\omega^*d$ be the nonnegative generator for diffusion of the links. Let $D_k=P_k-\tau_uP_k$ be the difference of two time translates of [the matched bounded representative](notes/matching.md) of $T^E_{44}$. Does one $c>0$ work for every sufficiently large fixed $k$ in

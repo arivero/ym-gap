@@ -34,10 +34,26 @@ def cost(direction, radius, row, scale):
     return value.real * radius**4
 
 
+def incoming_square(n, u, ad):
+    """Transpose the map in the output colors before taking the variance."""
+    p = np.eye(4) - np.outer(n, n)
+    colors = np.eye(32).reshape(32, 4, 8)
+    fields = np.einsum("ij,ajc->aic", p, colors)
+    # K for each output basis vector, acting on an input field color.
+    h = -1j*np.einsum("oia,abc->oibc", colors, ad)
+    mixed = np.einsum("jb,j,oibc,wic->ow", u, n, h, fields)
+    transverse = -np.einsum("jb,i,oibc,wjc->ow", u, n, h, fields)
+    np.testing.assert_allclose(np.vdot(mixed, transverse), 0, atol=1e-12)
+    np.testing.assert_allclose(np.linalg.norm(mixed)**2, 54*np.linalg.norm(n @ u)**2)
+    np.testing.assert_allclose(np.linalg.norm(transverse)**2, 18*np.linalg.norm(p @ u)**2)
+    return np.linalg.norm(mixed + transverse)**2
+
+
 def test():
     rng = np.random.default_rng(20261213)
     h = rng.normal(size=(4, 8))
-    row = -1j*np.einsum("ia,abc->ibc", h/np.linalg.norm(h), casimir())
+    ad = casimir()
+    row = -1j*np.einsum("ia,abc->ibc", h/np.linalg.norm(h), ad)
     # Four columns of an orthogonal matrix integrate quadratic angular functions exactly.
     dirs = np.linalg.qr(rng.normal(size=(4, 4)))[0].T
     for coefficient in (1., 0., -1.):
@@ -45,6 +61,13 @@ def test():
         ratio = (avg/(8*pi**2))/(33/(4*pi**2))
         np.testing.assert_allclose(ratio, 9/22 + 9/44*(1-coefficient)**2, atol=1e-13)
         print(f"transverse coefficient {coefficient:4.1f}   relative cost {ratio:.12f}")
+    u = rng.normal(size=(4, 8))
+    u /= np.linalg.norm(u)
+    square = np.mean([incoming_square(n, u, ad) for n in dirs])
+    total = np.mean([cost(n, 1., row, 1.) for n in dirs])
+    np.testing.assert_allclose(square, 27, atol=1e-12)
+    np.testing.assert_allclose(total - square, 0, atol=1e-12)
+    print(f"optimized incoming square {square:.8f}   mean cubic cost {total-square:.2e}")
 
 
 if __name__ == "__main__":
