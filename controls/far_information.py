@@ -1,7 +1,8 @@
 """Conditional information and the unequal-arc inequality on a finite ring."""
 from collections import defaultdict
+from fractions import Fraction
 from itertools import product
-from math import fsum, log
+from math import comb, fsum, log
 
 from slices import check, close, powers
 
@@ -89,5 +90,73 @@ def ring():
               f"replica entropy {div:.8g}")
 
 
+def longer_arc():
+    """Exact endpoint weights and fourth-moment bound for a positive transfer."""
+    states = range(2)
+    transfer = [[7, 2], [2, 5]]
+    r = 16
+    half = r//2
+    p = [[[1, 0], [0, 1]]]
+    for _ in range(3*r):
+        p.append([[sum(row[k]*transfer[k][j] for k in states)
+                   for j in states] for row in p[-1]])
+
+    def trace(t):
+        return sum(p[t][i][i] for i in states)
+
+    def test(left, center, right):
+        return 2+left-3*center+right-4*left*right
+
+    # Square the test and reflect the entire central half of the original ring.
+    replica = 0
+    for x, y in product(states, repeat=2):
+        inserted = sum(p[half//2-1][x][l]*transfer[l][a]*transfer[a][z]*
+                       p[half//2-1][z][y]*test(l, a, z)**2
+                       for l, a, z in product(states, repeat=3))
+        replica += inserted**2
+
+    for d in range(half):
+        wide, short = half+d, half-d
+        mass = lift = cost = direct = Fraction()
+        for l, a, z, y in product(states, repeat=4):
+            left = transfer[a][l]*p[wide-1][l][y]
+            right = transfer[a][z]*p[wide-1][z][y]
+            ratio = Fraction(p[short][a][y], p[wide][a][y])
+            w = left*right
+            mass += w*ratio
+            lift += w*ratio*test(l, a, z)
+            cost += w*ratio**2
+            # Original endpoint weight times two conditional probabilities.
+            direct += (p[wide][a][y]*p[short][a][y]*test(l, a, z)*
+                       Fraction(left, p[wide][a][y])*Fraction(right, p[wide][a][y]))
+        assert mass == trace(r) and direct == lift
+        assert cost == trace(r-2*d)
+        assert lift**4 <= cost**2 * replica * trace(r+4*d)
+    print("All eight longer-arc displacements pass the exact fourth-moment check")
+
+
+def charge_and_loss():
+    for order in range(1, 25):
+        for degree in range(order):
+            for sign in (-1, 1):
+                value = sum((-1)**(l-1)*comb(order, l)*(sign*l)**degree
+                            for l in range(1, order+1))
+                assert value == int(degree == 0)
+
+    def b(j):
+        return sum(Fraction(c, (j+k)**6) for k, c in enumerate((1, -2, 1), 1))
+
+    prev = Fraction(1)
+    for j in (*range(101), 1000, 10**6):
+        loss = 1-b(j+1)/b(j)
+        assert 1-Fraction(j+3, j+4)**8 <= loss <= 1-Fraction(j+1, j+2)**8
+        assert 0 < loss < prev
+        prev = loss
+    assert 8-Fraction(1, 10000) < j*loss < 8
+    print("Two-sided extrapolation and null-shell loss factors pass in exact arithmetic")
+
+
 if __name__ == "__main__":
     ring()
+    longer_arc()
+    charge_and_loss()

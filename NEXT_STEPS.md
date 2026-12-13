@@ -6,6 +6,12 @@
 
 ## The estimate to attack now
 
+The [calculation across the conditioning plane](notes/charge-through-seam.md#5-the-exact-moving-loss) now identifies the original squared prediction $A_j$ with the reflected stress reading $e_j$ at each fixed depth after refinement and period growth. Thus the loss in the actual experiment decreases to its long-run average. For the **physical** fractions it suffices to prove, at any unbounded sequence of individual depths,
+$$
+       \mathcal L\left(1-A_{j+1}/A_j\right)\ge\epsilon>0 .
+$$
+The present explicit lower bound is $1-b_{j+1}/b_j$ for $b_j=(j+1)^{-6}-2(j+2)^{-6}+(j+3)^{-6}$. It gives $8\log J-O(1)$ cumulative loss, while a positive average requires linear growth. No hypothesis about the sharpness of the spectral onset is needed. The update below is a sufficient way to attack this remaining estimate.
+
 Use the original Wilson links and all the sampled variables down to one sufficiently fine **fixed** physical level $m$. Let $d$ be the conditional mean of the literal difference at that level. Choose a fixed spacing $l$, with $l=h$ in the basic experiment. Let $P$ redraw the complete joint variables in time intervals of radius $l/3$ centered at multiples of $l$, conditioning on their complement. Let $Q$ do the same with centers displaced by $l/2$. Define
 $$
        S=(P+Q)/2,\qquad v_0=d,\qquad v_{i+1}=S v_i .
@@ -120,13 +126,11 @@ The earlier sufficient condition can also use **one spatial momentum band**. [Pi
 
 **Late overlap.** The [two momentum regions in (2)–(4)](notes/stress-capture.md#2-a-preparation-allowing-continuous-mass-weight) give a fixed coefficient above $0.46$ times the squared overlap at any depth. The limiting sensitivity works also for a continuous threshold with no assumed thickness. Use the same mass weight in the two parts. Independently, the [sum of all returns](notes/spatial-stress-bound.md#5-summing-every-later-return-to-the-prepared-space) on the original prepared space is bounded above by $1/3+o_h(1)$.
 
-**A direct target with equal weights.** On $J\le j\le 2J-l$ take $l=\lfloor J/(\log J)^2\rfloor$ and average $1-(A_{j+l}/A_j)^{1/l}$. Its [ordered upper limit](notes/window-loss.md) is exactly $1-e^{-2hM_*}$ without a weight hypothesis. A positive lower bound on any unbounded sequence would suffice. The same proof shows that a positive edge would require the cumulative single-step losses to grow faster than $(\log J)^3$.
+**Ordinary single steps.** [The charge proof (9)–(11)](notes/charge-through-seam.md#5-the-exact-moving-loss) gives the common limit of individual and average physical loss. [Equal-weight windows](notes/window-loss.md), [translated projections](notes/ordinary-loss.md) and [the half-derivative estimate](notes/half-derivative.md) give earlier tests using fewer physical inputs.
 
-**Ordinary single steps.** [The translated projections](notes/ordinary-loss.md) give an unweighted arithmetic decision at a pole or a power onset of continuous mass. On every block $J,\ldots,2J-1$ the total absolute error in the actual logarithmic losses relative to $2hM_*$ is then at most $C(1+\log J)^3$. The [half-derivative estimate](notes/half-derivative.md) extends the sign decision to weights as small as $\exp(-C/r)$ in the interval of width $r$ above a positive edge. [A model with the same projection inequalities](notes/thin-edge.md) shows the limit of such an argument for thinner spectra. At zero edge the unweighted arithmetic average vanishes unconditionally.
+**The distant boundary.** Shifting only the far end of a slab by a fixed distance loses at most [order $R^2$ of conditional mutual information](notes/far-information.md#2-a-difference-of-conditional-informations) about an entire near slab with spatial volume $R^3$. The [two-copy estimate](notes/seam-regularity.md) instead controls the longer arc by the original reflection cells. The [energy charge](notes/charge-through-seam.md) identifies the squared prediction without needing either of the older sufficient tests in far information.
 
-**Isolate the distant boundary.** Shifting only the far end of a slab by a fixed distance loses at most [order $R^2$ of conditional mutual information](notes/far-information.md#2-a-difference-of-conditional-informations) about an entire near slab with spatial volume $R^3$. To identify the original squared norms with $e_j$ at every fixed depth, it suffices to control the gain from [revealing a vanishing density of other readings](notes/far-information.md#4-a-one-sided-test-at-the-antipodes) at antipodal conditioning, or the [small-tilt pressure of a time difference](notes/far-information.md#5-a-pressure-test-in-the-original-law). Even if identified, the energy edge of the physical readings would remain to be bounded.
-
-**Try a local recovery.** The [comparison by redrawing a box](notes/local-redraw.md) controls every bounded local test of the change in law by $O(R^{-1/2})$, uniformly in the mesh. The finite-cutoff construction removes the earlier layers one at a time. In the actual order of limits seek a version of (4) there with uniform cost, using a fixed physical time slab.
+**Earlier local test.** The [comparison by redrawing a box](notes/local-redraw.md) controls every bounded local test of the change in law by $O(R^{-1/2})$, uniformly in the mesh. The new argument avoids the inversion of individual time layers in (4) there.
 
 The best test depends on which quantity can be controlled on the actual measure.
 
@@ -151,6 +155,8 @@ The best test depends on which quantity can be controlled on the actual measure.
 | Check obstructions and fallbacks | [Power-sized errors](notes/matching-cost.md), [physical smearing](notes/pion-smearing.md), [the local fluctuation mechanism](notes/pion-fluctuation.md), [straight coarse transports](notes/straight-graphs.md) and [the three-time band test](notes/pion-three-times.md). Straight-edge trials fail even with a growing microscopic diameter. |
 
 ### Review and reproducibility
+
+For the single-step conclusion check [the replicated bound (4)](notes/seam-regularity.md#3-recovering-a-cell-bound-with-its-original-constant), the use of cell derivatives on a stencil crossing zero, and [the shrinking time interval in the charge limit](notes/charge-through-seam.md#3-from-a-real-time-commutator-to-a-charge-near-the-euclidean-plane).
 
 The priority checks for independent review are the [change of matching order](notes/stopped-literal.md#3-increasing-the-order-only-on-the-high-tail), [cancellation of untouched signed components](notes/conditional-screening.md#4-cancellation-between-the-two-copies) and [local variation of the stress](notes/stress-response.md#1-two-local-fields-with-different-readings). For the separate clock conclusion check the [coefficient transfer on actual real sectors](notes/two-jet-transfer.md), the [cubic Ward term](notes/lattice-shell.md#5-the-cubic-cross-term) and the [relative control of the signed corrections](notes/patch-repair.md#3-relative-factorization). Earlier checks include the simultaneous gauge fixing in [joint blocks §1](notes/joint-blocks.md#1-independent-integration-coordinates-on-the-joint-law), the two collapsing clusters in [trace-pair recovery](notes/trace-pair.md#why-the-norm-error-vanishes), and the ordered lower limit in [the moving-boundary comparison](notes/directional.md#exact-rate-in-both-ordered-limits). The in-project checks are written derivations and targeted calculations. They do not constitute an external review, new formal verification or a solution for all compact simple groups.
 

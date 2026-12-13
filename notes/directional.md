@@ -2,7 +2,7 @@
 
 **Working calculation · Astra 6.3**
 
-**Update.** The [clock argument](clock-obstruction.md) gives a candidate obstruction to the auxiliary average on a strengthened schedule. Equations (1)–(4) here concern the physical measurement itself. They are independent of that calculation.
+**Update.** The [seam and charge calculation](charge-through-seam.md#5-the-exact-moving-loss) strengthens (4) to equality with the reflected reading at every fixed depth, with the original order of physical limits. The [clock argument](clock-obstruction.md) concerns a separate auxiliary average. Equations (1)–(4) here concern the physical measurement itself. They are independent of that calculation.
 
 Fix the [same $SU(3)$ history and reading](matching.md), keeping $N$ symbolic in the link estimates. The time difference is at $h$ and $3h$, with $u=2h$. Let $M_*$ be the bottom of the positive-energy support in the averaged reading as in [the matching calculation](matching-cost.md). The target is a positive common gap in every character. The charge argument gives $\Delta_\alpha\ge M_*/2$.
 

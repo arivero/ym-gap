@@ -2,6 +2,8 @@
 
 **Working derivation · Astra 6.3**
 
+**Consequence.** [The charge calculation](charge-through-seam.md) now uses this regularity to identify the squared prediction with the original reflected reading at every fixed depth.
+
 We want the actual squared prediction when the far slice is moved beyond the antipode. Its limiting value is at most the ordinary reflected pairing. To analyze the possible loss, we represent the smaller pairing by **two copies of the longer arc**. They have the same endpoints, distributed as on the original cube. This probability is different from the original law near the joining plane. We prove that its separated stress data still obey the original bounds on **every fixed number of time derivatives across that plane**.
 
 The argument uses the unnormalized trace comparison of [finite period](finite-period.md), the actual bounded representatives and the ordinary Wilson reflection cells. There is no insertion estimate on a retuned rectangle. We work with the cube data of the [chosen history](matching.md), including the derivative and grid estimates of the [combined November construction][derivatives].

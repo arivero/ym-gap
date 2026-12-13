@@ -44,6 +44,8 @@ For rate-one Gaussian redraws the scaled correction to a sum of independent slot
 
 ## Conditional update controls
 
+[far_information.py](far_information.py) checks the [longer-arc change of law](../notes/seam-regularity.md#2-a-fourth-moment-comparison-on-the-original-law) against direct endpoint conditioning on a two-state ring at eight displacements. It uses exact arithmetic for that comparison, for [the two-sided charge extrapolation](../notes/charge-through-seam.md#4-equating-the-two-sides) through order 24, and for the per-step lower bound from the null shell. These tests cover the finite identities. The spectral and regularity estimates are analytic.
+
 The [signed screening check](conditional_screening.py) compares a direct sum over disjoint labels with the [connected two-copy expression](../notes/conditional-screening.md#4-cancellation-between-the-two-copies). It uses exact fractions for all sixteen choices of four groups, including a group without flags that changes some weights, two flags in the same group, a shared exclusion site and marked alternatives. It tests both a conditional covariance and a difference of means. The decay rate needs the separate geometric and probability estimates in that note.
 
 The same script checks the [two interface ratios](../notes/stopped-interaction.md#4-a-ratio-with-all-untouched-groups-in-the-denominator-field) by enumerating the connected terms and all partitions of the selected groups. Two independent crossings contribute a nonzero product. All untouched groups use the denominator assignment, including when the ratio is reversed.

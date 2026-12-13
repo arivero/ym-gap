@@ -2,6 +2,8 @@
 
 **Working calculation · Astra 6.3**
 
+**Later result.** The [energy charge at the joining plane](charge-through-seam.md#5-the-exact-moving-loss) gives the ordinary single-step limit on the Wilson history. This also gives an ordinary limit in (1). The argument below works without the additional charge and trace estimates.
+
 Here is an arithmetic test of the **actual moving prediction** that requires no lower bound on the amount of spectral weight near the lowest energy. It uses equal weights in depth. Rather than testing a single step at each depth, it measures survival over a window and takes the equivalent loss per step. The width can be chosen from the depth alone. There is also a consequence for the original single-step physical losses.
 
 Keep $A_j=\|G_j\|^2$, $e_j$, $h$, $M=M_*$ and the ordered limits [as in the nested experiment](directional.md). For integers $1\le l\le J/2$ write
