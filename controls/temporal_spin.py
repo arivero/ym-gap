@@ -35,6 +35,57 @@ def curvature(n):
     return c4, magnetic
 
 
+def chart_check():
+    """Test the electric subtraction against exact exponential-chart derivatives."""
+    rng = np.random.default_rng(4113)
+    gen = basis()
+
+    def lie():
+        return np.einsum("a,aij->ij", rng.normal(size=8), gen)
+
+    def chord(a):
+        x = (a-adj(a))/2
+        return x-np.trace(x)*np.eye(3)/3
+
+    def jet(x, u):
+        # Coefficients of exp(x+t*u) through t^2, noncommutative products.
+        identity = np.eye(3, dtype=complex)
+        p = identity
+        q = r = np.zeros_like(p)
+        value = p
+        first = second = np.zeros_like(p)
+        for n in range(1, 25):
+            p, q, r = p@x/n, (p@u+q@x)/n, (q@u+r@x)/n
+            value, first, second = value+p, first+q, second+2*r
+        return value, first, second
+
+    def dot(u, v):
+        return np.vdot(u, v).real
+
+    for _ in range(12):
+        x, y, a, b, q, d = (lie() for _ in range(6))
+        def error(s):
+            u, v = q, q+s*d
+            A, B = jet(s*a, u)[0], jet(s*b, u)[0]
+            left, left1, left2 = jet(s*x, u)
+            right, right1, right2 = jet(s*y, v)
+            W = A @ right @ adj(B) @ adj(left)
+            second = -np.trace(A @ (right2 @ adj(B) @ adj(left)
+                                     +2*right1 @ adj(B) @ adj(left1)
+                                     +right @ adj(B) @ adj(left2))).real/s**2
+            E, E0 = chord(W)/s, chord(A @ adj(B))/s
+            mid = jet(-chord(W)/2, u)[0] @ A
+            diff = (mid @ right1 @ adj(right) @ adj(mid) - left1 @ adj(left))/s
+            current, ref = E@u-u@E, E0@u-u@E0
+            predicted = dot(diff, diff)-dot(current, current)/12-dot(current, ref)/6
+            return second-predicted
+        # Remove the term linear in s to check the leading finite constant.
+        h = .0003
+        e1, e2 = error(h)+error(-h), error(h/2)+error(-h/2)
+        assert abs(4*e2-e1) < 2e-6
+    print("Temporal spin chart and mixed electric subtraction pass")
+
+
 def magnetic_integral(n):
     # Integrate out the time frequency analytically.
     points, weights = np.polynomial.legendre.leggauss(n)
@@ -172,3 +223,4 @@ def check_force():
 if __name__ == "__main__":
     check_constants()
     check_force()
+    chart_check()

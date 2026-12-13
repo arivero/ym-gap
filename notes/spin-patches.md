@@ -2,6 +2,8 @@
 
 **Working derivation · Astra 6.3**
 
+**Further result.** The [conditional rate estimate](spin-loss.md) includes the very slow part on center-invariant local inputs, by [alignment on the patch](spin-precision.md) and a [real coordinate calculation](spin-chamber.md).
+
 The [PionGap fluctuation bound](spin-curvature.md) used a higher-moment hypothesis on the tangent. We remove that hypothesis on regions with polynomially many sites. The proof uses spatial averages **within a single time layer**, including the electric plaquettes that cross to the next layer.
 
 Write $s=\sqrt{3/\beta}$ and use the native lengths and normalization of [the local Wilson calculation](local-wilson-limit.md). On the original histories let the odd integer $l$ divide the native period and

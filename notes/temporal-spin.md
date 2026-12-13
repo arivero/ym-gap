@@ -4,6 +4,8 @@
 
 **Further estimate.** The [conditional curvature calculation](spin-curvature.md) uses the electric and magnetic covariance in a common frame to get a positive lower bound for directions satisfying a moment hypothesis.
 
+The [higher-moment calculation](spin-precision.md) gives simultaneous alignment on growing boxes. [Conditional spin loss](spin-loss.md) uses this property to include arbitrarily slow spectral bands of bounded center-invariant observations.
+
 [PionGap's longer-bond calculation, (M1) and (M4)–(M8)][pion] identifies a mass correction by a local fluctuation and the return integral of a walk. Here we find the return integral **inside the original Wilson probability**. Conditional on the spatial links at two adjacent times, the links joining them form a compact spin system in three dimensions. Measuring spatial curvatures on the two slices lets us estimate those spins in the adjoint representation. We calculate the optimal leading mean squared error.
 
 Use the fundamental $SU(3)$ law, $s=\sqrt{3/\beta}$, and the normalization of [the local Wilson limit](local-wilson-limit.md). Take the native side $N$ divisible by four with $Ns\to\infty$ as on the original histories. Let $A_{xy},B_{xy}$ be the spatial links on the bottom and top of **one fine time step**, and $V_x$ the upward temporal links. Write
