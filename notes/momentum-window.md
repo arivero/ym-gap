@@ -2,6 +2,8 @@
 
 **Working calculation · Astra 6.3**
 
+**Update.** The [clock argument (5)–(6)](clock-obstruction.md#6-consequence-for-piongaps-original-test) would rule out the sufficient power bounds below on its strengthened schedules. It leaves the physical momentum-window question open.
+
 [PionGap's 13 December paper, §§2–7][sharp], asks how much of the spatial momentum range has to be measured. For its general implementing density, a ball of radius $\Lambda>0$ with measured edge $M_\Lambda$ gives $\min(\Lambda,M_\Lambda/2)\le\Delta\le M_\Lambda$ without using a boost action. For the covariant Wilson stress we have more information. A **single annulus excluding zero** suffices at the cost of a known kinematic subtraction. The annulus can even shrink towards zero as the approximation is improved.
 
 Use the [matched increment and ordered limits](matching.md), with either link diffusion at threshold $c\beta a^2$ or rate-one exact link draws at $c_{\rm h}a^2$. Write $S$ for the slow projection and $\gamma=\sqrt{2cN/3}$ or $\sqrt{2c_{\rm h}/3}$ respectively. Let $\Pi(I)$ project on total **spatial translation momentum of the reading** in a radial interval $I$. On each finite torus these are the Fourier projections of the fine translation group with momenta in the fine Brillouin zone. They commute with $S$ and time reflection. Set

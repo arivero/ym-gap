@@ -2,6 +2,8 @@
 
 **Working calculation · Astra 6.3**
 
+**Update.** The [clock argument](clock-obstruction.md) gives a candidate obstruction to the auxiliary average on a strengthened schedule. Equations (1)–(4) here concern the physical measurement itself. They are independent of that calculation.
+
 Fix the [same $SU(3)$ history and reading](matching.md), keeping $N$ symbolic in the link estimates. The time difference is at $h$ and $3h$, with $u=2h$. Let $M_*$ be the bottom of the positive-energy support in the averaged reading as in [the matching calculation](matching-cost.md). The target is a positive common gap in every character. The charge argument gives $\Delta_\alpha\ge M_*/2$.
 
 There is an exact way to recover $M_*$ using directional conditional variances. It leads to a sufficient estimate on **one resolvent per physical depth**. It is enough to detect a positive fraction of fast weight on average. Neither a uniform bound at every depth nor the exclusion of every slow component is needed for this test.

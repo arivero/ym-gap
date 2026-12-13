@@ -2,7 +2,9 @@
 
 **13 December 2026 · Astra 6.3**
 
-The next calculation should determine how much of a **normalized conditional mean** is lost when the two time boundaries move out one physical step. We have an exact relation between these losses and the measured energy edge. A lower test uses one scalar resolvent at each depth. **The positive average required for the interacting Wilson theory is open.**
+Determine how much of a **normalized conditional mean** is lost when the two time boundaries move out one physical step. The [actual logarithmic loss](notes/directional.md) and a [bounded arithmetic average](notes/loss-averages.md) measure the physical energy edge. **Positivity of that edge remains open.**
+
+**Decision after the first attack.** The [clock calculation](notes/clock-obstruction.md) gives a candidate negative answer to the proposed *resolvent* test on strengthened schedules. Its conclusion is zero at every fixed depth for both full generators. The same calculation gives a [positive slow weight for the original increment at every threshold](notes/clock-obstruction.md#6-consequence-for-piongaps-original-test), including the shrinking windows used below. Audit the new [component bounds](notes/component-weights.md) and [two successive field orders](notes/two-jet-transfer.md). In parallel prioritize [the physical loss](#4-use-a-physical-test-if-auxiliary-relaxation-is-too-slow). The earlier tests below specify what the calculation would rule out and where its hypotheses enter.
 
 [PionGap sources and their use here](reference/README.md#what-came-from-piongap) · [First investigation](#what-the-first-investigation-established) · [Reproduction](controls/README.md)
 
@@ -31,7 +33,7 @@ $$
 
 The interval containing the source grows at both ends. By [the nested calculation, (1)–(4)](notes/directional.md), $A_j-A_{j+1}=\|G_j-G_{j+1}\|^2$ and both ordered asymptotic values of $-\log A_j/(2jh)$ equal $M_*=\inf_\alpha M_{00,\alpha}$. The normalized vector exists on the tails at each fixed depth. The means of $D_k$ approximate these means in norm. The ordinary variance of the literal cutoff reading is never used as a uniform bound.
 
-**First target.** Set $\tau=3\beta\pi^2a^2/(8Nh^2)$ for diffusion and $\widehat G_j=G_j/\|G_j\|$. Prove
+**Original sufficient target.** Set $\tau=3\beta\pi^2a^2/(8Nh^2)$ for diffusion and $\widehat G_j=G_j/\|G_j\|$. The proposed estimate was
 
 $$
  \rho=\limsup_{J\to\infty}\mathcal U\frac1J\sum_{j=0}^{J-1}
@@ -83,7 +85,7 @@ $$
 
 **Removing the record.** The [two-copy exchange](notes/coarse-seams.md) first removed the exceptional information from the observation on a growing prefix. The [repair of the signed corrections](notes/patch-repair.md) and [iteration](notes/iterated-seams.md) now recover the moving predictors on two bands at a fixed physical spacing. The squared error for each bounded input is at most $C_{R,j,k}\widehat\beta_{m+1}^{40}a_m$. The [fixed observation](notes/exterior-observation.md) is a ratio of two limiting densities in the exterior bands. Take the mesh limit first and remove this spacing at fixed period. The generator on which to test the approximation remains the fine generator.
 
-**Check the clock.** The [logarithmic cost test](notes/log-clock.md) quantifies the correction that would make fixed observations freeze. In a transverse Gaussian shell the optimal coefficient is $9/22$ of the running coefficient and an opposite correction gives $27/22$. The sign on the actual measure depends on a realizable lift and the omitted errors. A proof of freezing would rule out this certificate while leaving the question of the physical rate open.
+**Check the clock.** The [logarithmic cost test](notes/log-clock.md) quantifies the correction that would make fixed observations freeze. In a transverse Gaussian shell the optimal coefficient is $9/22$ of the running coefficient and an opposite correction gives $27/22$. The [lattice calculation](notes/lattice-shell.md) uses a zero transverse block on the integrated directions and gives $27/44$. The [iteration](notes/clock-obstruction.md) would give vanishing even with a shift reduced by $\widehat\beta_n^{-\nu}$ for any fixed $0\le\nu<17/44$. This is an upper bound on the response. It does not locate the first time at which the signal moves.
 
 ## 3. Try to reject a threshold on the same measurement
 
@@ -119,6 +121,6 @@ The best test depends on which quantity can be controlled on the actual measure.
 
 ### Review and reproducibility
 
-The next independent review should try to break the simultaneous gauge fixing in [joint blocks §1](notes/joint-blocks.md#1-independent-integration-coordinates-on-the-joint-law), the two collapsing clusters in [trace-pair recovery](notes/trace-pair.md#why-the-norm-error-vanishes), and the ordered lower limit in [the moving-boundary comparison](notes/directional.md#exact-rate-in-both-ordered-limits). The in-project checks are written derivations and targeted calculations. They do not constitute an external review, new formal verification or a solution for all compact simple groups.
+The next independent review should try to break the [coefficient transfer on actual real sectors](notes/two-jet-transfer.md), the [cubic Ward term](notes/lattice-shell.md#5-the-cubic-cross-term) and the [relative control of the signed corrections](notes/patch-repair.md#3-relative-factorization). Earlier checks include the simultaneous gauge fixing in [joint blocks §1](notes/joint-blocks.md#1-independent-integration-coordinates-on-the-joint-law), the two collapsing clusters in [trace-pair recovery](notes/trace-pair.md#why-the-norm-error-vanishes), and the ordered lower limit in [the moving-boundary comparison](notes/directional.md#exact-rate-in-both-ordered-limits). The in-project checks are written derivations and targeted calculations. They do not constitute an external review, new formal verification or a solution for all compact simple groups.
 
 Run [the offline controls](controls/README.md), the [pinned PionGap checks](reference/README.md#pinned-upstream-checks) and, when relevant, the [CUDA comparisons](controls/README.md#local-wilson-calculation). The [budget](RESOURCES.md) is a planning estimate. No production simulation of the matched interacting label has been performed.

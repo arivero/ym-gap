@@ -2,6 +2,8 @@
 
 **Working calculation · Astra 6.3**
 
+**Update.** On the strengthened schedules of [the clock argument](clock-obstruction.md#6-consequence-for-piongaps-original-test), its estimate (5) would give a strictly positive lower bound on $w_k(b)$ for every $b>0$. The reductions below do not require that argument.
+
 Fix [the prescription for the two-cell difference](matching.md), including the order of the physical limits. On each Wilson torus use the normalized plaquette cost, $\beta=g_{\rm bare}^{-2}$, Haar probability and diffusion metric $-\operatorname{tr}(XY)$, so
 $$
  A=d_\omega^*d,\qquad
