@@ -2,6 +2,8 @@
 
 **Working derivation · Astra 6.3**
 
+**Strength on the remaining variables.** [The transverse curvature estimate](spatial-kinetic.md) measures the Hessian left on the two spatial slices and on growing runs of consecutive slices.
+
 Fix all spatial links $\mathcal X$ in the actual fundamental $SU(3)$ Wilson cube. The temporal links $V$ across a single step have [the three-dimensional spin law](temporal-spin.md#1-the-conditional-spin-law-and-its-lower-bound). We bound the influence between spatially separated sets in that law, including their nonlinear conditional predictions. Let $\nu$ denote the conditional law in that layer. For two predetermined spatial sets $S,T$ of sites use maximum-norm torus distance $d(S,T)$ in fine steps. Write $[V_S]$ for the tuple modulo **one** common center multiplication over $S$. This retains the relative center orientations within $S$.
 
 With $s=\sqrt{3/\beta}$ and $M=\lceil s^{-6/5}\rceil$, we obtain

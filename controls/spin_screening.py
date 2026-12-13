@@ -65,5 +65,73 @@ def force_comparison():
               f"from conditional moments {expected:+.9f}")
 
 
+def transverse_check():
+    """Midpoint mixed sign and two transverse spaces on a small spatial torus."""
+    rng = np.random.default_rng(99810)
+    gen = basis()
+    sites = np.arange(8).reshape((2,)*3)
+    bonds = [(x, y) for i in range(3)
+             for x, y in zip(sites.flat, np.roll(sites, -1, axis=i).flat)]
+    lower = [special_unitary(rng) for _ in bonds]
+    spins = [special_unitary(rng) for _ in sites.flat]
+    omega = [rng.normal(size=8) for _ in bonds]
+    fields = [np.einsum("a,aij->ij", z, gen) for z in omega]
+    variations = rng.normal(size=(2, 8))
+    v, w = np.einsum("ra,aij->rij", variations, gen)
+
+    def ad(u):
+        return np.einsum("aij,bij->ab", gen.conj(), u @ gen @ adj(u)).real
+
+    def gradient(links):
+        d = np.zeros((8*len(bonds), 8*sites.size))
+        for i, ((x, y), a) in enumerate(zip(bonds, links)):
+            row = slice(8*i, 8*(i+1))
+            d[row, 8*x:8*(x+1)] = -np.eye(8)
+            d[row, 8*y:8*(y+1)] = ad(a)
+        return d
+
+    def subspaces(d):
+        u, vals, _ = np.linalg.svd(d, full_matrices=True)
+        assert vals.min() > 1e-3
+        return u[:, len(vals):], u[:, :len(vals)]
+
+    da = gradient(lower)
+    qa, pa = subspaces(da)
+    n = 16*sites.size
+    assert qa.shape[1] == n
+
+    def midpoint(h):
+        transport = np.zeros((len(bonds)*8,)*2)
+        upper = []
+        errors = []
+        for j, ((x, y), a, omega_e) in enumerate(zip(bonds, lower, fields)):
+            face = rotation(h, omega_e)
+            upper.append(adj(spins[x]) @ adj(face) @ a @ spins[y])
+            half = (face-adj(face))/2
+            half -= np.eye(3)*np.trace(half)/3
+            o = ad(rotation(.5, half) @ spins[x])
+            idx = slice(8*j, 8*(j+1))
+            transport[idx, idx] = o
+            u = spins[x] @ w @ adj(spins[x])
+            direct = -np.trace(v@v@face + face@u@u - 2*v@face@u).real
+            errors.append(abs(direct-np.linalg.norm(variations[0]-o@variations[1])**2))
+        qb, _ = subspaces(gradient(upper))
+        off = qa.T @ transport @ qb
+        singular = np.linalg.svd(off, compute_uv=False)
+        defect = np.linalg.norm(pa.T @ transport @ qb)**2
+        np.testing.assert_allclose(defect, n-singular@singular, atol=1e-12)
+        if h == .01:
+            block = np.block([[np.eye(n), -off], [-off.T, np.eye(n)]])
+            np.testing.assert_allclose(np.linalg.eigvalsh(block),
+                                       np.r_[1-singular, 1+singular[::-1]], atol=2e-13)
+        return np.array([max(errors), defect])
+
+    assert np.max(midpoint(0.)) < 1e-12
+    ratio = midpoint(.01)/midpoint(.005)
+    assert np.all((ratio > 3.8) & (ratio < 4.2))
+    print("Midpoint sign, transverse projection loss and paired eigenvalues pass")
+
+
 if __name__ == "__main__":
     force_comparison()
+    transverse_check()

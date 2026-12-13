@@ -48,7 +48,7 @@ For rate-one Gaussian redraws the scaled correction to a sum of independent slot
 
 [temporal_lines.py](temporal_lines.py) checks the [prediction of long temporal lines](../notes/temporal-lines.md) with the same basis. It gives the coefficients $18c_3=4.549158177\ldots$ and $16c_3=4.043696157\ldots$ for an adjoint and a separated fundamental pair. The product test uses noncommuting matrices. An independent enumeration checks every length on full-rank and singular transfer rings with an indefinite marked kernel.
 
-[spin_screening.py](spin_screening.py) computes the [induced spatial forces](../notes/spin-screening.md#5-what-remains-on-the-spatial-links) on a six-site ring. It differentiates the whole log integral and separately computes the conditional covariance including the coincident-bond correction. The nine-point spin quadrature respects the common center. It does not test the asymptotic range.
+[spin_screening.py](spin_screening.py) computes the [induced spatial forces](../notes/spin-screening.md#5-what-remains-on-the-spatial-links) on a six-site ring. It differentiates the whole log integral and separately computes the conditional covariance including the coincident-bond correction. The nine-point spin quadrature respects the common center. A second calculation on a spatial cube checks the [midpoint transport and transverse spaces](../notes/spatial-kinetic.md#4-both-slices-free) by direct matrix assembly. These checks do not test the asymptotic range.
 
 The script also checks [the midpoint square](../notes/spin-curvature.md) for noncommuting directions and integrates the transverse midpoint covariance separately. Its contribution is $1.10920068\ldots$ and the resulting curvature coefficient is $12c_4=1.85920068\ldots$.
 
