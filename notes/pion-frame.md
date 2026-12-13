@@ -30,11 +30,13 @@ The inclusion need not be finite rank. All arguments below use bounded operators
 
 For any $b>0$, the low subspace of $L$ through $b$ has squared projection onto the retained space at least $1-b\epsilon^2$ after embedding. This is precisely [PionGap (1)][frame]. The closure residual satisfies
 $$
- \boxed{\quad (TW-WB)^*(TW-WB)=C_2-B^2
-       \le\epsilon^2(B-C_2)
-       \le\frac{\epsilon^2}{1+\epsilon^2}(B-B^2) .\quad} \tag{2}
+ \begin{split}
+ E&=(TW-WB)^*(TW-WB)=C_2-B^2,\\
+ E&\le\epsilon^2(B-C_2),\qquad
+ E\le\frac{\epsilon^2}{1+\epsilon^2}(B-B^2).
+ \end{split} \tag{2}
 $$
-The identity is [PionGap (3)][frame]. The first inequality follows by applying (1) to $R\iota^*Wv$, using $LR^2=R-R^2$. The second follows by rearrangement. Thus the residual is small even relative to the small deficit near eigenvalue one.
+The identity is [PionGap (3)][frame]. The first inequality follows by applying (1) to $R\iota^*Wv$, using $LR^2=R-R^2$. The second follows by writing $B-C_2=B-B^2-E$ and moving the term in $E$ to the left. Thus the residual is small even relative to the small deficit near eigenvalue one.
 
 For example, if $B\le q I$ on this centered space, $b\epsilon^2<1$, Proposition 1 gives
 $$
