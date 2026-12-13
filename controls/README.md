@@ -44,6 +44,8 @@ For rate-one Gaussian redraws the scaled correction to a sum of independent slot
 
 ## Conditional update controls
 
+[pullback.py](pullback.py) checks two identities used in the [full measurement chain](../notes/all-scale-pullback.md). A cyclic noise law tests the zero-mass signed difference after matching the good draws. A gas of overlapping supports with signed weights tests the [one-marker conversion](../notes/flag-chains.md) by reconstructing all 19 allowed selections, including a forced replacement with a zero vacuum coefficient allowed on its new label.
+
 [parallel_loss.py](parallel_loss.py) tests the [eight-projection construction](../notes/parallel-loss.md) on a biased eight-spin ring by summing the geometric distribution of update counts and separately iterating the reflections on eight copies. At shift 1 the geometric loss is 0.38676530 and the degree-12 result is 0.38666759. The maximum permitted relative error there is 0.000488.
 
 [temporal_links.py](temporal_links.py), run by `make wilson`, checks the [two-link obstruction](../notes/temporal-links.md). For coincident frames the contribution linear in both noises has rank eight on sixteen real variations. With the quadratic terms included, the projected mixed-map matrix has squared singular values $5/3$ and $3$, each eightfold. The script also checks nine noncommuting examples, a plaquette pair with no common invariant adjoint vector and all 24 coefficient directions of the [missing-layer test](../notes/missing-layer.md).

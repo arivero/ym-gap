@@ -2,6 +2,8 @@
 
 **Working calculation · Astra 6.3**
 
+The [multiscale estimate](flag-chains.md) adds a product bound for a prescribed sequence of boxes and is used in the [full pullback calculation](all-scale-pullback.md).
+
 Use the same [joint Wilson history](matching.md). A flag at level $i$ means an incident plaquette of chord $r(U_p)=\|U_p-I\|_{\rm HS}/\sqrt N$ larger than $t_i=\varpi_i/\sqrt{\widehat\beta_i}$, with $\varpi_i=\exp[(\log\log\widehat\beta_i)^2]$. Here $\widehat\beta_i=\bar\beta+b\log(1/a_i)$ is the reference inverse coupling, distinct from the actual step coupling $\beta_i$. The following probability concerns the actual field $U_i$ sampled from any finer level $n\ge i$.
 
 For a specified site $x$ on the strengthened November schedule,

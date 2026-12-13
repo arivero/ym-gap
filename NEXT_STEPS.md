@@ -69,6 +69,8 @@ Start with gradients of smooth functions of the retained variables in [the condi
 
 ## 2. Bound the spectrum on the retained variables
 
+The [forward comparison](notes/all-scale-pullback.md) now reaches the fixed physical matched level. It excludes weight of $D_k$ above $a^{2-\delta}$ for exact link draws, or $\beta a^{2-\delta}$ for diffusion, for every fixed $\delta>0$ less than two. The [single-insertion argument](notes/flag-chains.md) controls encounters with exceptional regions across all levels. The remaining loss in (5) of the forward comparison comes from nonlinear changes of the analytic predictor. The reverse projection of an arbitrary slow trial is a separate problem.
+
 [PionGap's frame and residual test](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/spectral-matching.md#2-a-certificate-in-the-physical-hilbert-space) now has a Wilson implementation. With $L=\ell^2 A/(\beta a^2)$ put $T=\iota(1+L)^{-1}\iota^*$ on the joint law, where $\iota$ includes functions of fine links. Compress $T$ to the actual bottom field of a growing initial segment and its exceptional information. Call the compression $B$. For $d_m=\mathbb E[d_k\mid U_m]$ in the [common measurement chain](notes/matching.md),
 
 $$
