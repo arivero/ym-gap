@@ -46,6 +46,8 @@ Then [directional (6)](notes/directional.md#a-sufficient-input-with-no-slow-band
 
 **Temporal links matter.** On this same strengthened schedule [all gradients of spatial-link functions](notes/temporal-links.md) fail at every fixed depth, even with arbitrary nonlinear dependence on all the spatial slices and the endpoint rotations in (1) there. The conditional extension should vary with the interior temporal links as well.
 
+**Intermediate slices matter too.** Even a tangent moving every link and reading every temporal link gives zero if it [skips one nearby spatial layer beyond each seam](notes/missing-layer.md). This rules out extension solely by temporal parallel transport. A candidate from the slab should retain the spatial fields throughout the extension.
+
 **First construction to try.** For diffusion choose a link tangent $z_j$ and lower bound each summand by
 
 $$

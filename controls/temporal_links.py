@@ -51,8 +51,25 @@ def adjoint_pair(generators):
     print(f"two plaquette rotations   least squared norm {values.min():.9f}")
 
 
+def four_link_test(generators):
+    """Complex matrix units suffice, since each argument can also be multiplied by i."""
+    units = np.eye(9).reshape(9, 3, 3)
+    a = units[:, None] @ units
+    c = adj(units)[:, None] @ adj(units)
+    # Cycle the trace to the inserted tangent in each of the three slots.
+    x = a[:, :, None, None] @ c
+    y = units[None, :, None, None] @ c @ units[:, None, None, None]
+    z = -adj(units)[None, None, None, :] @ a[:, :, None, None] @ adj(units)[None, None, :, None]
+    coeff = np.einsum("aij,b...ji->ba...", generators, np.stack((x, y, z))).reshape(24, -1)
+    np.testing.assert_allclose(coeff @ adj(coeff), 27*np.eye(24), atol=1e-12)
+    h = 1j*np.diag([1., 1., -2.])
+    assert np.trace(h @ h @ h).imag == 6
+    print("spatial plaquette mixed coefficient rank 24, imaginary cubic trace 6")
+
+
 if __name__ == "__main__":
     base = basis()
     covariance_spaces(base)
     projected_norm(base)
     adjoint_pair(base)
+    four_link_test(base)
