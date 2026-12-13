@@ -10,6 +10,7 @@ check:
 	$(PYTHON) controls/directional.py
 	$(PYTHON) controls/loss_averages.py
 	$(PYTHON) controls/tangent_range.py
+	$(PYTHON) controls/seam_response.py
 	$(PYTHON) controls/staples.py
 	$(PYTHON) controls/block_rate.py
 	$(PYTHON) controls/infrared.py

@@ -44,6 +44,8 @@ For rate-one Gaussian redraws the scaled correction to a sum of independent slot
 
 ## Conditional update controls
 
+[seam_response.py](seam_response.py) checks the [pinned strip comparison](../notes/strip-loss.md) on Gaussian rings and the [boundary-force correction](../notes/seam-response.md) on two conditional circles. The nonlinear quotient rises from 0.454204 to 0.507453 by extending the tangent. The separate full solve gives 0.521828 inside the predicted interval. Both Fourier residual coefficient sums are below $10^{-13}$ in floating point.
+
 [tangent_range.py](tangent_range.py) checks the [flat block norm](../notes/sharp-pullback.md) and optimizes a [translated family of tangents](../notes/tangent-range.md) in a Gaussian model. At depth 512 and mass 0.6 a single spatial site gives 0.005105. The translated family gives 0.357080, within $10^{-7}$ of the full optimum. At zero mass even that optimum falls to 0.001238.
 
 [loss_averages.py](loss_averages.py) tests the [weighted arithmetic loss](../notes/loss-averages.md) on projections with losses only immediately before perfect squares. At depth 65,536 the unweighted average is 0.00390 and the weighted one is 0.62970, approaching $1-e^{-1}$. A separate positive integral checks the spatial filter on phases with energy $\sqrt{x^2+m^2}$ and unit initial density. At $v=0.995$, the limiting neighboring spatial losses are zero for $m=0$ and two for $m=0.4$.

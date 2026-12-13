@@ -40,6 +40,8 @@ $$
 
 Then [directional (6)](notes/directional.md#a-sufficient-input-with-no-slow-band-exclusion) gives $\Delta_\alpha\ge-\log(1-\rho)/(4h)$ in every phase. This would establish a common gap for the specified history. The same test applies to rate-one link draws with $\tau=3\pi^2a^2/(8h^2)$ and their own generator.
 
+**Equivalent time restriction.** The [strip comparison](notes/strip-loss.md) retains at least $\tanh^2(\pi L/(2h))$ of the optimal value in the mesh limit when only links within physical time distance $L$ of the seams can move. Every fixed $L>0$ works. It suffices to obtain a positive average on either individual strip, with the other seam fixed. For diffusion the [conditional response of the two sides](notes/seam-response.md) gives a lower test on the middle slice and a full upper residual. Estimate the two centered boundary forces in (1) there with the conditional resolvent at the prescribed shift.
+
 **First construction to try.** For diffusion choose a link tangent $z_j$ and lower bound each summand by
 
 $$
