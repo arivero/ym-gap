@@ -58,6 +58,8 @@ The [folded tube control](tube_rate.py) tests the [positive interval expansion](
 
 [infrared.py](infrared.py) checks the [spatial volume coefficient](../notes/spatial-volume.md) by integrating in position space and independently taking the momentum norm of single-shell distributions. The two representations of the positive-mass limit use different radial variables. The zero-mass check tests the cubic upper power on a null shell.
 
+[pion_displacement.py](pion_displacement.py) computes the [positive spatial average](../notes/pion-displacement.md) both from the signed spatial response and by a separate proper-time integral. In units $u=1$, a shell of mass $0.8$ at $t=2$, $r=1.5$ gives a signed response of $-0.04334$ and an average of $0.28302$. The second-moment checks include three positive masses, a null atom and a continuous mass distribution reaching zero.
+
 [log_clock.py](log_clock.py) uses the fundamental color matrices in [the transverse Gaussian shell calculation](../notes/log-clock.md). With the optimized quadratic response, zero transverse correction and opposite transverse correction, the relative costs are $9/22$, $27/44$ and $27/22$. This checks the sign and multiplicity of the covariance term. The response of the full interacting Wilson chain has not been evaluated by this calculation.
 
 [pullback.py](pullback.py) checks two identities used in the [full measurement chain](../notes/all-scale-pullback.md). A cyclic noise law tests the zero-mass signed difference after matching the good draws. A gas of overlapping supports with signed weights tests the [one-marker conversion](../notes/flag-chains.md) by reconstructing all 19 allowed selections, including a forced replacement with a zero vacuum coefficient allowed on its new label.

@@ -7,6 +7,7 @@ The [PionGap research questions][next] separate the problem of **detecting** a l
 | PionGap input | Use in this project | What changes on the Wilson history |
 |---|---|---|
 | [One pion, Theorem 3 and (17)–(20)][spin] | [Local smearing and tilted moments](../notes/pion-smearing.md) | Keep the average inside the estimate. Reflection and the forward cone replace the spin-coordinate sign inequalities. The ordinary squared-norm cost drops from exponent eight to four. |
+| [Matched spins, (B9)][displacement] and [longer bonds, (M10)–(M15)][moments] | [Positive displacement law](../notes/pion-displacement.md) | An angular average gives positivity despite the signed spatial correlation of the Wilson stress. A conditional second moment and a single nonzero frequency now test the time tail. No pion measure is substituted for the gauge law. |
 | [Longer bonds, Theorem 2, (M4)–(M8)][longer] | [A local adjoint fluctuation bound](../notes/pion-fluctuation.md) and [cell Poincaré estimate](../notes/good-cells.md) | The link derivative pays for avoiding a fluctuating plaquette rotation. Gauge averaging annihilates the constant-frame signal of an invariant gradient. Equation (4) quantifies the necessary cancellation. The spin value $0.3936/B$ does not transfer. |
 | [Spectral matching, Propositions 1–2 and (3)][frame] and [longer bonds (B3)–(B4)][schur] | [Coverage and the Schur correction](../notes/pion-frame.md) | A bound on **every** low vector follows from conditional variance instead of a thermal trace. The three operators give an error bound uniform in every positive power of the resolvent. |
 | [One time slice, §1, (2)][three] | [Three-time test](../notes/pion-three-times.md) | Certifies an occupied thermal energy-difference band after two-boundary preparation. Long straight-edge trials on a single slice fail. Positive weight in one band does not locate the first state. |
@@ -28,10 +29,12 @@ make piongap
 make piongap PIONGAP=/path/to/piongap
 ```
 
-[The runner](../controls/piongap.py) verifies the 23 file hashes before running copies in a temporary directory here. The geometry check draws its figure only in that copy. The sibling checkout stays untouched. This optional target uses NumPy, SciPy, SymPy, mpmath and Matplotlib. The default local controls use the Python standard library. The seven source checks exercise the spin transfer, longer bonds, scalar recovery, Schwinger pair, energy-density geometry, Wilson estimates and displaced support. Passing checks establish consistency of the tested calculations, without establishing the Wilson gap.
+[The runner](../controls/piongap.py) verifies the 24 file hashes before running copies in a temporary directory here. The geometry check draws its figure only in that copy. The sibling checkout stays untouched. This optional target uses NumPy, SciPy, SymPy, mpmath and Matplotlib. The default local controls use the Python standard library. The seven source checks exercise the spin transfer, longer bonds, scalar recovery, Schwinger pair, energy-density geometry, Wilson estimates and displaced support. Passing checks establish consistency of the tested calculations, without establishing the Wilson gap.
 
 [next]: https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/NEXT.md
 [spin]: https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/lattice/pion-spin/gap.md#8-the-gap-of-the-limiting-field-from-one-local-pion
+[displacement]: https://github.com/arivero/piongap/blob/1f33aa8057d54252f1672ebddbc41d43b553d0cf/lattice/pion-spin/paper.md#the-remaining-spectral-question
+[moments]: https://github.com/arivero/piongap/blob/1f33aa8057d54252f1672ebddbc41d43b553d0cf/papers/pion-range/paper.md#matching-forces-the-mass-adjustment
 [longer]: https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/papers/pion-range/paper.md#the-local-fluctuation-estimate
 [schur]: https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/papers/pion-range/paper.md#the-fluctuation-term-in-the-inverse-covariance
 [frame]: https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/spectral-matching.md#2-a-certificate-in-the-physical-hilbert-space
