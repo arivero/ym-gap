@@ -94,6 +94,10 @@ At 128 sites per cell the overlapping trial gives 0.277272, 0.257599 and 0.20641
 
 [interior.py](interior.py) tests the [energy and momentum square](../notes/interior.md) on a mix of shells, including a mass exactly on the boundary. It compares a rational sum of translated null-shell readings to direct positive quadrature. At $n=256$ the successive ratios for $hm=0,0.5,1$ are 0.112418, 0.081983 and 0.042648. All three are below the massless endpoint 0.11308942. Only a strictly positive deficit surviving unbounded $n$ would establish a common gap.
 
+## Trace-pair normalization
+
+[trace_pair.py](trace_pair.py) computes the [reflected spatial contrast](../notes/trace-pair.md) for action-density Wick products in the leading free frame, with eight colours. With unit reflected separation the coefficient of the target stress difference is 0.999756 at splitting $1/64$, and the relative reflected norm error is 0.000414. The code counts the crossed disconnected products as well as the connected four-cycles. A free Maxwell **trace** would vanish. The nonzero trace-to-action coefficient comes from the interacting construction.
+
 ## Local Wilson calculation
 
 The CPU target also runs [cells.py](cells.py) for the [whole-cell estimate](../notes/good-cells.md). The check uses noncommuting near-identity links, an independent reference completion and large interior gauge rotations. It verifies the spread exit transport, action invariance, the isometric chart and the exact bottom of the linear curl square for sides 2 through 5. At side 5 the matrix has 1,024 scalar columns. The rescaled bottom is 9.54915028, and the directional Wilson Hessian divided by its flat value agrees to within one part in a million. These finite checks address the chart, leaving the exceptional-set probability and the limits to the written proof.

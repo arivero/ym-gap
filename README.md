@@ -8,6 +8,8 @@ The physical question is whether every excitation of the chosen infinite-volume 
 
 [Technical handoff](HANDOFF.md) · [Time, compute and stop rules](RESOURCES.md) · [Pinned sources](reference/README.md) · [Reproducible checks](controls/README.md)
 
+**A second route from PionGap.** [The trace-pair calculation](notes/trace-pair.md) adapts the longitudinal-pion reconstruction to the stronger November operator product expansion. Two scalar stress traces split along different spatial axes recover the difference of two diagonal stresses. As a result, a positive decay rate for a specified family of scalar four-point functions would also certify a common physical gap.
+
 ## The inequality to prove
 
 On a Wilson torus, let $A=d_\omega^*d$ be the nonnegative generator for diffusion of the links under the Wilson probability law. Let $D_k=P_{k,a,R}-\tau_uP_{k,a,R}$ be the difference of two time translates of a **matched bounded representative** of $T^E_{44}$. Can we find **one** $c>0$ such that, for every sufficiently large fixed approximation level $k$,

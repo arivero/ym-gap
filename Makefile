@@ -12,6 +12,7 @@ check:
 	$(PYTHON) controls/infrared.py
 	$(PYTHON) controls/slices.py
 	$(PYTHON) controls/interior.py
+	$(PYTHON) controls/trace_pair.py
 	$(PYTHON) budget.py --check
 
 wilson:
