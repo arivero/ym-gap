@@ -2,11 +2,28 @@
 
 **13 December 2026 · Astra 6.3**
 
-Determine how much of a **normalized conditional mean** is lost when the two time boundaries move out one physical step. The [actual logarithmic loss](notes/directional.md) and a [bounded arithmetic average](notes/loss-averages.md) measure the physical energy edge. **Positivity of that edge remains open.**
+**The positive late loss remains open.** The current calculation is on one physical stress reading. A positive first loss has been obtained for an entire span of initial readings. What matters now is the loss after repeated conditioning. Start with the [joint sweep](notes/joint-sweep.md) or test the same physical edge directly on the [single stopped observable](notes/fixed-stress.md).
 
-**Current priority.** Prove a strictly positive lower bound for $1-C_{j+1}/C_j$ on an unbounded sequence in [the fixed stress calculation (2)](notes/fixed-stress.md). This uses a single observable on one fixed lattice. Its relative error compared with the literal continuum signal decreases exponentially. The [spatial stress bound](notes/spatial-stress-bound.md) gives a second route through the fraction of the late signal captured by the preparations in [the physical test](#4-use-a-physical-test-if-auxiliary-relaxation-is-too-slow).
+## The estimate to attack now
 
-**Decision after the first attack.** The [clock calculation](notes/clock-obstruction.md) gives a candidate negative answer to the proposed *resolvent* test on strengthened schedules. Its conclusion is zero at every fixed depth for both full generators. The same calculation gives a [positive slow weight for the original increment at every threshold](notes/clock-obstruction.md#6-consequence-for-piongaps-original-test), including the shrinking windows used below. Audit the new [component bounds](notes/component-weights.md) and [two successive field orders](notes/two-jet-transfer.md). In parallel prioritize [the physical loss](#4-use-a-physical-test-if-auxiliary-relaxation-is-too-slow). The earlier tests below specify what the calculation would rule out and where its hypotheses enter.
+Use the original Wilson links and all the sampled variables down to one sufficiently fine **fixed** physical level $m$. Let $d$ be the conditional mean of the literal difference at that level. Choose a fixed spacing $l$, with $l=h$ in the basic experiment. Let $P$ redraw the complete joint variables in time intervals of radius $l/3$ centered at multiples of $l$, conditioning on their complement. Let $Q$ do the same with centers displaced by $l/2$. Define
+$$
+       S=(P+Q)/2,\qquad v_0=d,\qquad v_{i+1}=S v_i .
+$$
+**Prove for some $\epsilon>0$**
+$$
+       \inf_{i\ge0}\ \mathcal L\,
+       \frac{\|(1-P)v_i\|^2+\|(1-Q)v_i\|^2}{2\|v_i\|^2}
+                       \ \ge\ \epsilon ,
+       \qquad \mathcal L=\liminf_R\liminf_{a\downarrow0}.
+$$
+Each finite list is taken through the physical limits before increasing its length. At a zero vector use loss one. The quotient is nonincreasing along a nonzero orbit. By [joint sweep (4)](notes/joint-sweep.md#4-a-sharper-rate-for-the-same-target) the estimate would imply a common positive physical gap.
+
+* [The initial bound](notes/joint-sweep.md#2-positive-initial-loss-with-arbitrary-translates) is uniform for all finite spacetime sums of translated stress differences. The sum of the two variances retains terms that can cancel between conditional means.
+* At one sufficiently large fixed slab spacing [an exact component](notes/joint-sweep.md#5-a-positive-contribution-that-survives-every-finite-sweep-depth) gives $r_i\ge c_{m,h}4^{-i}$ at all finite depths in lower limit. The question is whether more of the **surviving norm** can be reached.
+* For a direct test, let $C_j$ be the reflected correlation of the stopped reading as in [fixed stress (2)](notes/fixed-stress.md). Bound $1-C_{j+1}/C_j$ below by a positive constant on any unbounded sequence. These correlations are eventually positive and have exponentially small relative error. This route does not require the auxiliary update estimate.
+
+The original fine-link test is recorded in §1. A [conditional obstruction](notes/clock-obstruction.md) motivated the switch to whole physical intervals. The present positive estimates do not require the obstruction to hold.
 
 [PionGap sources and their use here](reference/README.md#what-came-from-piongap) · [First investigation](#what-the-first-investigation-established) · [Reproduction](controls/README.md)
 
@@ -44,32 +61,14 @@ $$
 
 Then [directional (6)](notes/directional.md#a-sufficient-input-with-no-slow-band-exclusion) gives $\Delta_\alpha\ge-\log(1-\rho)/(4h)$ in every phase. This would establish a common gap for the specified history. The same test applies to rate-one link draws with $\tau=3\pi^2a^2/(8h^2)$ and their own generator.
 
-**Equivalent time restriction.** The [strip comparison](notes/strip-loss.md) retains at least $\tanh^2(\pi L/(2h))$ of the optimal value in the mesh limit when only links within physical time distance $L$ of the seams can move. Every fixed $L>0$ works. It suffices to obtain a positive average on either individual strip, with the other seam fixed. For diffusion the [conditional response of the two sides](notes/seam-response.md) gives a lower test on the middle slice and a full upper residual. Estimate the two centered boundary forces in (1) there with the conditional resolvent at the prescribed shift.
+**Status of that test.** On the strengthened schedules of [the clock argument](notes/clock-obstruction.md), its conclusion is zero at each fixed depth. The argument requires the [modified measuring kernel](notes/auxiliary-kernel.md), the [component bounds](notes/component-weights.md) and [two successive field orders](notes/two-jet-transfer.md). These are new estimates requiring review. The actual logarithmic loss still measures the physical edge.
 
-**Width matters.** With the [common lifted rules and spare support margin](notes/finite-period.md#2-scope-of-the-blocking-argument) the finite-period normalization can be compared on two cubes at unchanged bare coupling. Then every strip shrinking in physical units gives zero, even for arbitrarily many lattice layers. The [high-frequency estimate](notes/finite-period.md#6-consequences-for-the-actual-resolvent-test) also excludes a signal at thresholds diverging relative to the test clock as the cutoff is removed at fixed period.
-
-**Temporal links matter.** On this same strengthened schedule [all gradients of spatial-link functions](notes/temporal-links.md) fail at every fixed depth, even with arbitrary nonlinear dependence on all the spatial slices and the endpoint rotations in (1) there. The conditional extension should vary with the interior temporal links as well.
-
-**Intermediate slices matter too.** Even a tangent moving every link and reading every temporal link gives zero if it [skips one nearby spatial layer beyond each seam](notes/missing-layer.md). This rules out extension solely by temporal parallel transport. A candidate from the slab should retain the spatial fields throughout the extension.
-
-**First construction to try.** For diffusion choose a link tangent $z_j$ and lower bound each summand by
-
-$$
- \frac{|\langle G_j,d_\omega^*z_j\rangle|^2}
-      {\|G_j\|^2(\|d_\omega^*z_j\|^2+\tau\|z_j\|^2)} .
-$$
-
-Start with gradients of smooth functions of the retained variables in [the conditional calculation](notes/smooth-mean.md), pulled back to fine-link tests only when the adjoint and full residual are controlled. Compare with tangents on the fine links near the two slices. For a finite family use its Gram matrix for the denominator and keep every direction outside the trial space in the residual check. [The two-copy formula](notes/resolvent.md#direct-use-on-the-moving-boundaries) evaluates the numerator and normalization with independent interiors at a common exterior. An exterior predictor by itself overestimates the available conditional variance.
-
-**The dynamics now give equivalent positivity tests.** The [full-lattice comparison](notes/full-link-comparison.md) proves $\rho_D/18\le\rho_H\le C\rho_D$ on the prescribed history, also on the corresponding time strips. The exceptional contribution decays with mesh exponent $0.018478\ldots$ before slack, at fixed period and approximation level. The [conditional Poisson construction](notes/rare-staples.md#5-converting-actual-conditional-fluctuations-into-tangents) converts centered link fluctuations to tangents with their summed adjoint unchanged.
-
-**An experiment with eight conditional averages.** Use [parallel loss (3) or (5)](notes/parallel-loss.md). A positive mean squared change of the normalized predictor after a geometric number of exact redraws with mean $8/\lambda$ suffices. The alternative recurrence needs only $O(h/a)$ applications of the eight averages and has a relative error bound. On the strengthened schedule shorter orders of these experiments give zero.
-
-**Trial result.** The [smooth pullback](notes/sharp-pullback.md) reaches lattice distances $\exp(\widehat\beta_n^\alpha)$ for $\alpha<1/4$ with the sharp leading derivative factor. [Any single bounded spatial region](notes/tangent-range.md) loses the entire late signal, even with arbitrary time extent and a fully optimized family inside the region. Use the full spatial sum in [the Fourier Gram calculation](notes/tangent-range.md#summing-translates-before-normalization). The remaining test is concentrated near zero spatial momentum.
-
-**What can already be measured.** The [actual fractional losses](notes/loss-averages.md) have a divergent sum. Their binomial average weighted by the surviving squared norm tends to $1-e^{-2hM_*}$. The same average with the resolvent losses would suffice if bounded below by a positive constant. On a nonzero momentum band even zero mass gives a positive loss. A [spatial filter](notes/loss-averages.md#separating-the-kinematic-cost-with-a-spatial-filter) removes that baseline at fixed filter parameter.
-
-**Decision.** A positive average on an unbounded subsequence is enough. A failure of a particular trial family should be compared with the optimum resolvent loss and the actual logarithmic loss. Only the latter is an exact measure of the physical edge. In the [gapless control](controls/README.md#moving-both-boundaries) the first certificate is above 0.85 and the late average still vanishes.
+| Earlier test | What is available |
+|---|---|
+| Time strips | [A fixed physical width](notes/strip-loss.md) retains a positive fraction of the full optimum. [Shrinking strips](notes/finite-period.md#6-consequences-for-the-actual-resolvent-test) give zero on the strengthened schedule. [Seam response](notes/seam-response.md) gives a conditional inverse and a residual. |
+| Trial directions | [Smooth pullbacks](notes/sharp-pullback.md), [retained gradients](notes/smooth-mean.md), [two-copy evaluation](notes/resolvent.md#direct-use-on-the-moving-boundaries), [temporal links](notes/temporal-links.md), [missing spatial layers](notes/missing-layer.md) and [spatial range](notes/tangent-range.md) specify the coverage needed. |
+| Dynamics | [Full link comparison](notes/full-link-comparison.md) proves $\rho_D/18\le\rho_H\le C\rho_D$. [Conditional Poisson solves](notes/rare-staples.md#5-converting-actual-conditional-fluctuations-into-tangents) preserve the adjoint, and [eight parallel averages](notes/parallel-loss.md) test the same sign. |
+| Physical decisions | [Survival-weighted arithmetic loss](notes/loss-averages.md) and [equal-weight windows](notes/window-loss.md) give the physical decision. [The control](controls/README.md#moving-both-boundaries) illustrates why the first loss alone is insufficient. |
 
 ## 2. Bound the spectrum on the retained variables
 
@@ -83,7 +82,7 @@ $$
  \le C C_k^2\,a^2\beta^{o(1)}/\ell^2 .
 $$
 
-**What to bound now.** Seek a common upper edge below one for the limiting measure of $B$ on $d_m$. Equivalently try [the signed resolvent test (R)](notes/resolvent.md#the-restricted-inequality) at all depths, with the physical limits first. One sufficiently accurate depth per level can already give a positive physical rate by the weaker power criterion there.
+**Earlier target.** A common upper edge below one for the limiting measure of $B$ on $d_m$ would suffice. An equivalent condition is [the signed resolvent test (R)](notes/resolvent.md#the-restricted-inequality) at all depths, with the physical limits first. One sufficiently accurate depth per level can already give a positive physical rate by the weaker power criterion there.
 
 **Removing the record.** The [two-copy exchange](notes/coarse-seams.md) first removed the exceptional information from the observation on a growing prefix. The [repair of the signed corrections](notes/patch-repair.md) and [iteration](notes/iterated-seams.md) now recover the moving predictors on two bands at a fixed physical spacing. The squared error for each bounded input is at most $C_{R,j,k}\widehat\beta_{m+1}^{40}a_m$. The [fixed observation](notes/exterior-observation.md) is a ratio of two limiting densities in the exterior bands. Take the mesh limit first and remove this spacing at fixed period. The generator on which to test the approximation remains the fine generator.
 
@@ -93,9 +92,9 @@ $$
 
 The original question [W](notes/resolvent.md) is whether one positive $c$ annihilates the ordered slow weight of every sufficiently large fixed $D_k$ below $c\beta a^2$. The [two-reading obstruction](notes/matching-cost.md#results) already rules out $c>3B_0^2/(2N)$ with $B_0=-u^{-1}\log(e_1/e_0)$ from the physical increment moments. No numerical value of $B_0$ has been assumed.
 
-For a proposed smaller constant choose a symmetric band of nonstationary time phases, compute the two adjacent moments in [the normalized trial](notes/band-trial.md), and check the sign with the [full residual](notes/resolvent.md#trials-and-full-residuals). A positive lower bound surviving the limits rejects that constant at that level. Failure of (W) requires arbitrarily small thresholds with witnesses at arbitrarily large fixed levels. A slow mode orthogonal to the increment is irrelevant.
+In a test of a proposed smaller constant one can choose a symmetric band of nonstationary time phases, compute the two adjacent moments in [the normalized trial](notes/band-trial.md), and check the sign with the [full residual](notes/resolvent.md#trials-and-full-residuals). A positive lower bound surviving the limits rejects that constant at that level. Failure of (W) requires arbitrarily small thresholds with witnesses at arbitrarily large fixed levels. A slow mode orthogonal to the increment is irrelevant.
 
-For a positive result one can instead work on **one spatial momentum band**. [PionGap's momentum-window argument](https://github.com/arivero/piongap/blob/1f33aa8057d54252f1672ebddbc41d43b553d0cf/papers/sharp-support/paper.md) and [the Wilson shell calculation](notes/momentum-window.md) permit a slowly shrinking annulus. With $s_k=\log(1/a_k)$, a squared slow weight at most $e^{-\delta s_k+o(s_k)}$ there on an unbounded subsequence gives $\Delta_\alpha\ge\sqrt{cN/6}\,\delta/(4+\delta)$. The spatially integrated Hamiltonian at exactly zero momentum cannot serve as this band.
+The earlier sufficient condition can also use **one spatial momentum band**. [PionGap's momentum-window argument](https://github.com/arivero/piongap/blob/1f33aa8057d54252f1672ebddbc41d43b553d0cf/papers/sharp-support/paper.md) and [the Wilson shell calculation](notes/momentum-window.md) permit a slowly shrinking annulus. With $s_k=\log(1/a_k)$, a squared slow weight at most $e^{-\delta s_k+o(s_k)}$ there on an unbounded subsequence gives $\Delta_\alpha\ge\sqrt{cN/6}\,\delta/(4+\delta)$. The spatially integrated Hamiltonian at exactly zero momentum cannot serve as this band.
 
 ## 4. Use a physical test if auxiliary relaxation is too slow
 
@@ -153,6 +152,6 @@ The best test depends on which quantity can be controlled on the actual measure.
 
 ### Review and reproducibility
 
-The next independent review should try to break the [coefficient transfer on actual real sectors](notes/two-jet-transfer.md), the [cubic Ward term](notes/lattice-shell.md#5-the-cubic-cross-term) and the [relative control of the signed corrections](notes/patch-repair.md#3-relative-factorization). Earlier checks include the simultaneous gauge fixing in [joint blocks §1](notes/joint-blocks.md#1-independent-integration-coordinates-on-the-joint-law), the two collapsing clusters in [trace-pair recovery](notes/trace-pair.md#why-the-norm-error-vanishes), and the ordered lower limit in [the moving-boundary comparison](notes/directional.md#exact-rate-in-both-ordered-limits). The in-project checks are written derivations and targeted calculations. They do not constitute an external review, new formal verification or a solution for all compact simple groups.
+The priority checks for independent review are the [change of matching order](notes/stopped-literal.md#3-increasing-the-order-only-on-the-high-tail), [cancellation of untouched signed components](notes/conditional-screening.md#4-cancellation-between-the-two-copies) and [local variation of the stress](notes/stress-response.md#1-two-local-fields-with-different-readings). For the separate clock conclusion check the [coefficient transfer on actual real sectors](notes/two-jet-transfer.md), the [cubic Ward term](notes/lattice-shell.md#5-the-cubic-cross-term) and the [relative control of the signed corrections](notes/patch-repair.md#3-relative-factorization). Earlier checks include the simultaneous gauge fixing in [joint blocks §1](notes/joint-blocks.md#1-independent-integration-coordinates-on-the-joint-law), the two collapsing clusters in [trace-pair recovery](notes/trace-pair.md#why-the-norm-error-vanishes), and the ordered lower limit in [the moving-boundary comparison](notes/directional.md#exact-rate-in-both-ordered-limits). The in-project checks are written derivations and targeted calculations. They do not constitute an external review, new formal verification or a solution for all compact simple groups.
 
 Run [the offline controls](controls/README.md), the [pinned PionGap checks](reference/README.md#pinned-upstream-checks) and, when relevant, the [CUDA comparisons](controls/README.md#local-wilson-calculation). The [budget](RESOURCES.md) is a planning estimate. No production simulation of the matched interacting label has been performed.
