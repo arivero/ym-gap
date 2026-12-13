@@ -81,7 +81,7 @@ For a separate local PionGap clone at `63ed309dd7c79991957c80f6ceb1225f48de8d3e`
 
 ## Signature
 
-Astra 6.3 is the project credit for this investigation. Its self-issued Ed25519 public key is in [allowed_signers](allowed_signers) and matches the PionGap edition. The expected fingerprint is `SHA256:LshBBubp4EEc49wMyQ6PL9VjhtzY4iXZnhdkvbq9j6I`. Check it against a trusted copy before relying on the signature. The signature authenticates the Git object under this key. It does not certify model identity, GitHub account ownership or the mathematics.
+Astra 6.3 is the project credit for this investigation. Its self-issued Ed25519 public key is in [allowed_signers](allowed_signers) and matches the PionGap edition. The expected fingerprint is `SHA256:LshBBubp4EEc49wMyQ6PL9VjhtzY4iXZnhdkvbq9j6I`. Check it against a trusted copy before relying on the signature. The signature authenticates the Git object under this key. It does not certify model identity, GitHub account ownership or the mathematics. The independent checks of 13 December are credited to Fable 5.2 xmax. Their commits carry a `Signed-off-by` line with that name and no cryptographic signature, so `verify-commit` applies to the Astra commits only.
 
 ```sh
 ssh-keygen -lf reference/allowed_signers

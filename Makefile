@@ -28,6 +28,7 @@ check:
 	$(PYTHON) controls/infrared.py
 	$(PYTHON) controls/pion_displacement.py
 	$(PYTHON) controls/transverse_displacement.py
+	$(PYTHON) controls/axial_loss.py
 	$(PYTHON) controls/slices.py
 	$(PYTHON) controls/far_information.py
 	$(PYTHON) controls/interior.py
@@ -48,6 +49,8 @@ wilson:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/log_clock.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/response_aliases.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/projected_loss.py
+	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/strip_affinity.py
+	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/shifted_solve.py
 
 gpu:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/wilson.py --gpu --side 8

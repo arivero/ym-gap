@@ -15,6 +15,8 @@ make check
 
 [pion_frame.py](pion_frame.py) checks the [lower frame and relative Schur bounds](../notes/pion-frame.md) on an exact two-rate model. The least tested slow eigenvalue is $10^{-8}$ and the largest sampled power is $2^{40}$. A separate invisible direction tests why a small residual alone is insufficient.
 
+[shifted_solve.py](shifted_solve.py) checks the [shifted-solve bound on slow weight](../notes/shifted-solve.md) of issue 18. A synthetic spectrum reproduces $(4/9)^{12}=5.94\times10^{-5}$ and shows that a slow weight of $10^{-12}$ is certified only as $1.7\times10^{-8}$. For compact $U(1)$ on a periodic ladder of two plaquettes it diagonalizes link diffusion on the plaquette angles. The lowest rate seen by the exchange difference of the two plaquette energies is 3.17460 at $\beta=8$ and 3.33073 at $\beta=16$, tending to $2\sqrt3$, with weights $1.33\times10^{-3}$ and $1.64\times10^{-9}$. With 144 Wilson words and threshold 2 the least certified slow weight is $1.4\times10^{-7}$ at $\beta=1$ and $7.3\times10^{-4}$ at $\beta=8$, where the true value is zero. This calibrates the certificate at the lattice scale. It gives no residual estimate for the matched four-dimensional source.
+
 ### A whole band can survive the time difference
 
 Take a one-dimensional periodic Gaussian chain as a control with physical period $R$. Write $p=2\pi n/R$ and $x_p=m^2+4a^{-2}\sin^2(pa/2)$. In independent unit-variance Fourier coordinates take diffusion rate $x_p$ on each linear mode. Normalize the field so its covariance has weight $1/(R x_p)$ per frequency. Fix the constant mode to zero for the massless case. This is the linear Gaussian control in reference units. For the increment across $u$ the weight below $b$ is
@@ -149,6 +151,10 @@ The CPU target includes [projected_loss.py](projected_loss.py). It embeds nine e
 ## Spatial and dyadic tests
 
 [infrared.py](infrared.py) integrates the two [free-stress examples and the spatial shell law](../notes/infrared.md). The measured power of the dyadic loss at time 8192 is 6.000000 for the improved massless stress and 7.000231 for the massive pair. For a fixed spatial step $h=1/2$ and increment $u=1$, the relative loss times the depth, at depth 32768, is 0.0000915 on a null shell and 0.2917072 on a unit mass shell. The predicted limits are zero and $7/24$. A finite observation of this ratio cannot prove a positive lower bound at unbounded depths.
+
+[axial_loss.py](axial_loss.py) checks the [two-reading axial loss test](../notes/axial-loss.md) of issue 17 with the standard library. The cosine transform of a shell at displacement $\sqrt{2ut+u^2}$ equals its on-axis value at $t+u$, and at $\sqrt3\,t$ its value at $2t$. For $d\beta_2=s^\alpha ds$ on $(0,1)$ the scaled reading $t^{12+2\alpha}F(t)$ reaches 0.99999 of its closed limit at $t=1024$, and the loss times $t/u$ is 10.9358, 11.9242 and 14.8834 for $\alpha=-1/2,0,3/2$. A unit shell with a tail of weight $10^{-12}$ shows losses 0.781, 0.712 and 0.673 at depths 8, 16 and 32 near the gapped value 0.632, then 0.0030 at depth 4000. The script also checks the Wallis constant $256/315$ and the doubling recursion in exact arithmetic.
+
+[strip_affinity.py](strip_affinity.py) checks the [strip affinity bound](../notes/strip-affinity.md) of issues 12 and 19 and needs NumPy. It evaluates the theta integral from both expansions and inverts it. Shares 0.5 and 0.9 require $Mb^2\ge0.39322$ and $1.74046$. On a ring of ten correlated spins with exact pair redraws it verifies the isometry and the bound with strip centres that move in auxiliary time. For a free lattice field of kinetic mass 0.25195 the integrated share of the two-face predictor in a strip of width $\sqrt t/4$ is 0.99698 of the bound at $t=256$, and $\pi\eta^2/(2b^2)$ equals 0.25555 there and 0.25189 at $t=1024$ with `--deep`. This is a linear Gaussian control. It supplies no share for the Wilson stress predictor.
 
 ## Alternating slices and transfer ratios
 
