@@ -2,6 +2,8 @@
 
 **Working derivation · Astra 6.3**
 
+**Full lattice.** [The count of low-curvature directions](spatial-spectrum.md) includes every time layer and all spatial plaquette terms. It has a four-dimensional leading law in the stated shrinking window.
+
 What force remains on the two spatial slices after the temporal spins have been integrated out? The [range estimate](spin-screening.md#5-what-remains-on-the-spatial-links) shows rapid spatial decay of the induced interaction in mean. Here we compute its leading strength on the actual gauge-invariant directions. In particular we get a **positive curvature of order $\beta$ for one varying spatial slice**, simultaneously on a growing prescribed support. Moving both slices together has a separate family of low directions.
 
 Use the [temporal spin law](temporal-spin.md#1-the-conditional-spin-law-and-its-lower-bound) on adjacent spatial connections $A,B$ and the same metric $-\operatorname{tr}(XY)$, $s^2=3/\beta$, $V_s=N^3$ spatial sites. In left-variation coordinates write
