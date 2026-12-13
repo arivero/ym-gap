@@ -9,6 +9,7 @@ check:
 	$(PYTHON) controls/seam_flow.py
 	$(PYTHON) controls/directional.py
 	$(PYTHON) controls/loss_averages.py
+	$(PYTHON) controls/tangent_range.py
 	$(PYTHON) controls/staples.py
 	$(PYTHON) controls/block_rate.py
 	$(PYTHON) controls/infrared.py

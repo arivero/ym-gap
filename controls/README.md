@@ -44,6 +44,8 @@ For rate-one Gaussian redraws the scaled correction to a sum of independent slot
 
 ## Conditional update controls
 
+[tangent_range.py](tangent_range.py) checks the [flat block norm](../notes/sharp-pullback.md) and optimizes a [translated family of tangents](../notes/tangent-range.md) in a Gaussian model. At depth 512 and mass 0.6 a single spatial site gives 0.005105. The translated family gives 0.357080, within $10^{-7}$ of the full optimum. At zero mass even that optimum falls to 0.001238.
+
 [loss_averages.py](loss_averages.py) tests the [weighted arithmetic loss](../notes/loss-averages.md) on projections with losses only immediately before perfect squares. At depth 65,536 the unweighted average is 0.00390 and the weighted one is 0.62970, approaching $1-e^{-1}$. A separate positive integral checks the spatial filter on phases with energy $\sqrt{x^2+m^2}$ and unit initial density. At $v=0.995$, the limiting neighboring spatial losses are zero for $m=0$ and two for $m=0.4$.
 
 [staples.py](staples.py) enumerates the [exceptional-link neighborhood](../notes/rare-staples.md). It checks that the 6 incident, 48 surrounding and 186 additional plaquettes are distinct between lists. The weighted multiplicity sums are 8 and 11. The resulting bounds on exceptional probabilities have mesh exponents 4.17608 for an exterior and 5.39992 for an occupied link. The latter clears the cost of the $a^2$ clock on a slice and falls short by 0.60008 on the whole lattice.
