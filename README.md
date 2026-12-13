@@ -48,6 +48,7 @@ where $M_{00}$ is the exponential rate of the connected energy-density correlati
 * [PionGap spectral coverage on the Wilson hierarchy](notes/pion-frame.md) bounds the omitted modes and the error of the compressed resolvent uniformly over all powers.
 * [Actual block observations plus sparse exceptions](notes/joint-blocks.md) give a vanishing conditional variance for a growing prefix of the November hierarchy without retaining the whole boundary of each cell.
 * [A smooth approximation to the retained mean](notes/smooth-mean.md) controls the derivative cost when exceptional patches change, using the product metric of the joint block coordinates.
+* [Exceptional coarse plaquettes](notes/coarse-flags.md) have summable probabilities on predetermined local patches of the strengthened history.
 * [All-bond estimates for the conditional means](notes/mean-gradients.md) sum response across scales with coefficient one on the remaining norm. The ordinary gradient is controlled in the predictor variable and the posterior gradient in a weaker norm.
 * [Moving both conditioning boundaries](notes/directional.md) recovers the physical rate from the norm of the remaining mean. A positive average loss certified by one resolvent at each depth would suffice.
 * [A direct comparison for exact heat baths](notes/divergence.md) gives a lower bound at every auxiliary time. Overlap retains a nonzero multiplier at the physical diffusion scale. [The evolving Gaussian seam](controls/README.md#evolving-the-seam-reading) tests both update geometries.
