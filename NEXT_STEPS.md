@@ -81,7 +81,7 @@ $$
 
 **What to bound now.** Seek a common upper edge below one for the limiting measure of $B$ on $d_m$. Equivalently try [the signed resolvent test (R)](notes/resolvent.md#the-restricted-inequality) at all depths, with the physical limits first. One sufficiently accurate depth per level can already give a positive physical rate by the weaker power criterion there.
 
-**Removing the record.** For the moving predictors the [two-copy exchange](notes/coarse-seams.md) removes the exceptional information from the observation on a growing prefix. Even two bands of the noisy field suffice. One may reach spacing $a\,\beta^{1/250+o(1)}$, which still tends to zero. The [gradient on the field alone](notes/retained-gradient.md) now costs $a_m^2$ times a polynomial in $\beta$ after averaging nearby positions. For the raw matched input, (5) there bounds the squared error when stopping at a fixed physical level. The corresponding fixed-level error for the conditional predictors is open.
+**Removing the record.** The [two-copy exchange](notes/coarse-seams.md) first removed the exceptional information from the observation on a growing prefix. The [repair of the signed corrections](notes/patch-repair.md) and [iteration](notes/iterated-seams.md) now recover the moving predictors on two bands at a fixed physical spacing. The squared error for each bounded input is at most $C_{R,j,k}\widehat\beta_{m+1}^{40}a_m$. The [fixed observation](notes/exterior-observation.md) is a ratio of two limiting densities in the exterior bands. Take the mesh limit first and remove this spacing at fixed period. The generator on which to test the approximation remains the fine generator.
 
 ## 3. Try to reject a threshold on the same measurement
 

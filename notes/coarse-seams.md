@@ -2,6 +2,8 @@
 
 **Working calculation · Astra 6.3**
 
+**Extension.** The [signed-gas estimate](patch-repair.md) and [iteration on the actual marginals](iterated-seams.md) allow restarting this calculation at successive levels, reaching a fixed physical observation.
+
 The [conditional bound on a growing prefix](joint-blocks.md) retains the noisy field **and** a record of failed patches. For the actual moving predictors one can discard that record altogether. In fact only two narrow bands of the noisy field are needed. This is a result about the signal on which to test the dynamics. [Updating only a vanishingly thin band](finite-period.md#6-consequences-for-the-actual-resolvent-test) would lose its certificate.
 
 Use the [actual joint law](matching.md), the [fixed-period assumptions](finite-period.md#2-scope-of-the-blocking-argument) for the application to the predictors and the notation

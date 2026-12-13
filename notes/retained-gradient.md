@@ -2,6 +2,8 @@
 
 **Working calculation · Astra 6.3**
 
+**Extension.** The [iterated exchange](iterated-seams.md) now gives a fixed-physical-level error estimate for the conditional predictors too. It uses an additional step on the actual intermediate marginal.
+
 The gradient in [the smooth-record bound](smooth-mean.md) was in a metric that included finer variables. Here we estimate the gradient of the predictor **after conditioning on $W$ alone**, with respect to the actual marginal law of $W$. Two facts are useful. The last noise gives a centered score with bounded components, and the [two-copy exchange](coarse-seams.md) makes the distant components nearly uncorrelated under the posterior. There is also a separate estimate for the matched source on the whole chain.
 
 ## 1. Conditional scores on the growing prefix
