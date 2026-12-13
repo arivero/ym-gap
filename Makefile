@@ -11,6 +11,7 @@ check:
 	$(PYTHON) controls/loss_averages.py
 	$(PYTHON) controls/tangent_range.py
 	$(PYTHON) controls/seam_response.py
+	$(PYTHON) controls/parallel_loss.py
 	$(PYTHON) controls/staples.py
 	$(PYTHON) controls/staple_gram.py
 	$(PYTHON) controls/staple_paths.py
