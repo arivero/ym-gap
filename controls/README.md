@@ -52,6 +52,8 @@ For rate-one Gaussian redraws the scaled correction to a sum of independent slot
 
 [spatial_spectrum.py](spatial_spectrum.py) assembles the spatial gradient and all four shifts on two noncommuting $SU(3)$ arrays. It checks the [covariant curl identity and polarization count](../notes/spatial-spectrum.md), including the correction from the missing longitudinal block. The finite arrays serve as algebraic tests.
 
+[magnetic_weight.py](magnetic_weight.py) compares the [magnetic force](../notes/magnetic-weight.md) with finite differences on noncommuting $SU(3)$ matrices. Sixteen walk moments on a periodic grid agree with the Fourier formula. Direct heat quadrature gives the limiting regularized inverse moments $1/8$ and $c_4/8=0.0193666738\ldots$.
+
 The script also checks [the midpoint square](../notes/spin-curvature.md) for noncommuting directions and integrates the transverse midpoint covariance separately. Its contribution is $1.10920068\ldots$ and the resulting curvature coefficient is $12c_4=1.85920068\ldots$.
 
 The [spin coordinate calculation](../notes/spin-chamber.md#3-the-hessian-in-these-coordinates) is tested by expanding two noncommuting matrix exponentials through second order in the tangent. The test compares the exact bond Hessian in log coordinates with the midpoint square and both electric terms, at two signs of the small-field parameter.

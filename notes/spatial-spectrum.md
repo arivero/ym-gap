@@ -2,6 +2,8 @@
 
 **Working derivation · Astra 6.3**
 
+**Weight of a measurement.** [The magnetic plaquette calculation](magnetic-weight.md) gives an additional power of the threshold for its spatial gradient and computes two regularized inverse moments.
+
 The [two-slice calculation](spatial-kinetic.md#4-both-slices-free) gives two equally large sets of transverse directions near scaled curvature zero and two. It leaves open how many directions are still soft when **all** slices move and the spatial plaquettes are included. We give an upper estimate at every scale and a matching asymptotic in a shrinking window. These are properties of the Hessian at a Wilson sample. They concern neither the spectrum of the Hamiltonian nor that of a stochastic update.
 
 Retain the original $SU(3)$ cube of native side $N$ and the conventions $s^2=3/\beta$ and $-\operatorname{tr}(XY)$ of [the local Wilson calculation](local-wilson-limit.md). Put $V=N^4$. On the spatial marginal let $\mathcal V_{\rm sp}$ be the negative log density relative to product Haar. In the bond tangent space let $Q$ be the direct sum of all the spatial transverse projections of [spatial kinetic §1](spatial-kinetic.md#1-three-consequences), one per time layer. Define
