@@ -13,6 +13,7 @@ check:
 	$(PYTHON) controls/spatial_stress.py
 	$(PYTHON) controls/conditional_screening.py
 	$(PYTHON) controls/corridor_signs.py
+	$(PYTHON) controls/tube_rate.py
 	$(PYTHON) controls/tangent_range.py
 	$(PYTHON) controls/seam_response.py
 	$(PYTHON) controls/parallel_loss.py

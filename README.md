@@ -18,6 +18,8 @@ This project takes up [PionGap's open Wilson estimate](https://github.com/ariver
 
 The [corridor calculation](notes/corridor-screening.md) further reduces the observation to a fraction $O(\log L/L)$ of that fixed lattice for blocks of side $L$. It proves a positive rate for the omitted part by controlling the [full generated interaction](notes/stopped-interaction.md) between two sets of links. The correlations along the retained corridors are still needed.
 
+For [a tube of unrestricted time length](notes/tube-rate.md) we obtain exponential decay inside it with its exterior held fixed, averaged over that exterior. The bound allows any fixed transverse size. Controlling transmission across the full growing spatial volume remains necessary.
+
 On the stopped field, [one redraw of small neighborhoods](notes/stress-response.md#4-a-direct-loss-in-conditional-prediction) removes a fixed positive fraction of the variance of **every spacetime sum of translated stress differences**. This includes arbitrary coefficients and arbitrarily many placements. The constant can depend on the fixed resolution. An exterior conditional mean need not belong to that linear span.
 
 [The nonlinear estimate](notes/nonlinear-response.md) admits every square-integrable function on each of arbitrarily many separated patches with a fixed difference stencil. Another version leaves arbitrary shared arguments on the whole exterior.
