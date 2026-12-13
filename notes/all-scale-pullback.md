@@ -2,6 +2,8 @@
 
 **Working calculation · Astra 6.3**
 
+**Refinement.** The [fourth-moment calculation](color-moments.md) and [finite-difference expansion](quadratic-pullback.md) reduce $1/2+\epsilon$ in the exponent below to arbitrary $\epsilon>0$ with the additional tensor estimates.
+
 We can follow the **actual** noisy Wilson block averages to a **fixed physical scale**, including changes of their hard branches. The main result is an upper bound on the link-draw energy of a pullback. It locates the power of the mesh to within arbitrarily small slack on the fast side. There is still a loss in the logarithmic scale.
 
 Use the [fixed fundamental history and shared kernels](matching.md), with the [support and schedule choices for the flag product estimate](flag-chains.md). Write $K_i$ for the Markov operator pulling a function at $i-1$ up to $i$ and $H=\sum_e(I-E_e)$ for the fine rate-one link generator. At fixed physical period $R$, let $m$ be a sufficiently fine **fixed** level and let $g$ be any bounded gauge-invariant function at that level. Set $h_m=g$, $h_i=K_i h_{i-1}$. Then at $a=a_n$,
