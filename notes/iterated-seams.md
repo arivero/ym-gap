@@ -2,6 +2,8 @@
 
 **Working calculation · Astra 6.3**
 
+**Extension.** The [posterior screening proof](posterior-screening.md) gives exponential decay with the actual separation in (2), even as the period grows, using a local price for the nearer region. The [sum over levels](nonlinear-screening.md) includes a total variation estimate.
+
 The [initial exchange argument](coarse-seams.md) started at the bare Wilson measure. Its prefix could grow with refinement, but its final spacing still had to vanish with the cutoff. Here we start a new single step on the **actual marginal**, using the [relative estimate for the signed gas](patch-repair.md). Iteration takes us to a **fixed physical spacing**. This compares the measurements in norm. The dynamics in the loss test remain those of the original fine links.
 
 Use the [matched increment and actual kernels](matching.md), the [slow flag schedule](coarse-flags.md#which-schedule-and-density-estimates-enter), and the [support margins for the fixed-period comparison](finite-period.md#2-scope-of-the-blocking-argument). Use the same choices before taking the limits. Write $\mu_i$ for the actual law of $U_i$ descended from the fine cutoff $n$. In particular no $\mu_i$ for $i<n$ is replaced by a bare Wilson action. Let $B_i=\widehat\beta_i$ and put
