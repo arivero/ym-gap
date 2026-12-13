@@ -90,6 +90,8 @@ $$
 $$
 Both choices have the required reality. For any other response the full additional price is the nonnegative square in (6). In particular the minimum is **not an upper estimate** on an unknown response. With the opposite sign $PBP=+r^{-1}K_nP$ the relative price is $27/22$, above one. The [matrix calculation](../controls/log_clock.py) checks (6) by differentiating $C$ directly for $SU(3)$ and includes all three choices.
 
+The [full lattice one-step calculation](lattice-shell.md) tests the zero-transverse choice with a [finite covariant change](transverse-change.md) in the measuring kernel. The [tail criterion](tail-clock.md) quantifies the further moment control needed to pass from that coefficient to a loss bound.
+
 ## 3. Interpretation and next estimate
 
 In the minimum-cost model the right side of (3) divided by $a_n^2$ would scale as $B_n^{-13/22}$. A logarithmic slowing is also suggested by the perturbative stochastic-time analysis of [Baulieu and Zwanziger, §6](https://arxiv.org/pdf/hep-th/9909006#page=24) and the discussion of Langevin autocorrelation in [Lüscher and Schaefer, §1](https://arxiv.org/pdf/1103.1810#page=2). An integrated autocorrelation alone cannot imply freezing of a bounded multiplier. A tiny slow component could dominate the integrated correlation while the rest still moves. Equations (1)–(3) say exactly how strong an approximation bound would be needed here.
