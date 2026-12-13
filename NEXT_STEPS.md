@@ -97,6 +97,8 @@ For a positive result one can instead work on **one spatial momentum band**. [Pi
 
 ## 4. Use a physical test if auxiliary relaxation is too slow
 
+**Isolate the distant boundary.** Shifting only the far end of a slab by a fixed distance loses at most [order $R^2$ of conditional mutual information](notes/far-information.md#2-a-difference-of-conditional-informations) about an entire near slab with spatial volume $R^3$. To identify the original squared norms with $e_j$ at every fixed depth, it suffices to control the gain from [revealing a vanishing density of other readings](notes/far-information.md#4-a-one-sided-test-at-the-antipodes) at antipodal conditioning, or the [small-tilt pressure of a time difference](notes/far-information.md#5-a-pressure-test-in-the-original-law). Even if identified, the energy edge of the physical readings would remain to be bounded.
+
 The best test depends on which quantity can be controlled on the actual measure.
 
 | Accessible data | Decisive result |
