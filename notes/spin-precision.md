@@ -2,6 +2,8 @@
 
 **Working derivation · Astra 6.3**
 
+**Extension to distant positions.** [One common center](common-center.md) suffices for any fixed list of predetermined positions with no bound on their pairwise distances.
+
 The sharp leading coefficient in [the two-slice estimate](temporal-spin.md) is a mean square. To pass to a patch containing arbitrarily many polynomially spaced tests we need higher moments. In the notation of that calculation, for every fixed $p<\infty$ we obtain
 $$
      \boxed{\quad

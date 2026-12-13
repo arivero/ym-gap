@@ -46,6 +46,8 @@ For rate-one Gaussian redraws the scaled correction to a sum of independent slot
 
 [temporal_spin.py](temporal_spin.py) checks the [temporal spin calculation](../notes/temporal-spin.md). The spatial return integral gives $c_3=0.252731009859\ldots$ and the coefficient $144c_3=36.39326542\ldots$. Direct four-dimensional Fourier summation and a reduced integral agree on the calibration $c_*=4.72414733\ldots$. Independent random noncommuting matrices test the conditional force, the Casimir subtraction and the energy of a row of the covariant inverse. No ensemble fit enters these values.
 
+[temporal_lines.py](temporal_lines.py) checks the [prediction of long temporal lines](../notes/temporal-lines.md) with the same basis. It gives the coefficients $18c_3=4.549158177\ldots$ and $16c_3=4.043696157\ldots$ for an adjoint and a separated fundamental pair. The product test uses noncommuting matrices. An independent enumeration checks every length on full-rank and singular transfer rings with an indefinite marked kernel.
+
 The script also checks [the midpoint square](../notes/spin-curvature.md) for noncommuting directions and integrates the transverse midpoint covariance separately. Its contribution is $1.10920068\ldots$ and the resulting curvature coefficient is $12c_4=1.85920068\ldots$.
 
 The [spin coordinate calculation](../notes/spin-chamber.md#3-the-hessian-in-these-coordinates) is tested by expanding two noncommuting matrix exponentials through second order in the tangent. The test compares the exact bond Hessian in log coordinates with the midpoint square and both electric terms, at two signs of the small-field parameter.
