@@ -2,6 +2,8 @@
 
 **Working derivation · Astra 6.3**
 
+**A second test.** [The conditional variance calculation](box-variance.md) integrates over the central values before optimizing, and can also integrate over the first exterior shell. The variance proof uses a different threshold from the direct probability of a failed match.
+
 The [charge argument](charge-through-seam.md#5-the-exact-moving-loss) leaves a single question about ordinary Wilson probability. Does the fraction lost at late steps stay positive? Here is a sufficient estimate involving **one fixed physical box** at the original coupling. It has no stress insertions, no spectral cutoff and no growing list of steps. It allows failure at some boundary fields. We obtain a rate in terms of an average of a nonnegative function of the Wilson links on the block boundaries.
 
 We use the original positive Wilson measure with its nearest-plaquette action. This calculation is separate from the [joint sweep](joint-sweep.md) and from the signed effective action of the stopped field. It needs no assumption on a diffusion time. For comparison, [PionGap's Wilson estimate][pion] uses propagation for conditional link updates. We propagate actual changes of conditional **distributions** from the exterior by sampling one block at a time.

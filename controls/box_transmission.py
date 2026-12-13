@@ -34,6 +34,11 @@ def check_step_count():
     assert min(h) > 0
     assert all(x < 5658*y for x, y in zip(apply(h), h))
     print("55 signed permutation classes certify the integer bound 5658")
+    vectors = [tuple(int(axis == j) for j in range(4)) for axis in range(5)]
+    shifts = {tuple(x-y for x, y in zip(v, w)) for v in vectors for w in vectors}
+    box = set(product(range(-1, 2), repeat=4))
+    shell = {tuple(x+y for x, y in zip(i, v)) for i in box for v in shifts} - box
+    assert len(shifts) == 21 and len(shell) == 324
 
 
 def check_coupling():
@@ -72,6 +77,29 @@ def check_coupling():
     print("All pin sets and conditional mixtures pass the exact sampling test")
 
 
+def check_variance():
+    # A binary exterior w determines distributions on a ternary cell u.
+    # The target Y is w itself, making the response bound sharp.
+    k = [[Fraction(1, 2), Fraction(2, 5), Fraction(1, 10)],
+         [Fraction(1, 5), Fraction(1, 3), Fraction(7, 15)]]
+    d2 = [sum((a-b)**2/b for a, b in zip(k[w], k[1-w])) for w in (0, 1)]
+    for j in range(1, 20):
+        t = Fraction(j, 20)
+        p = [t, 1-t]
+        marginal = [sum(p[w]*k[w][u] for w in (0, 1)) for u in range(3)]
+        mean = [p[1]*k[1][u]/marginal[u] for u in range(3)]
+        explained = sum(m*(y-p[1])**2 for m, y in zip(marginal, mean))
+        after = sum(m*y*(1-y) for m, y in zip(marginal, mean))
+        overlap = sum(a*b/m for a, b, m in zip(*k, marginal))
+        assert explained+after == t*(1-t)
+        assert after == t*(1-t)*overlap
+        assert explained == (1/overlap-1)*after
+        # Square (6) to retain only rational operations.
+        assert 4*(explained/after)**2 <= 2*t*(1-t)*d2[0]*d2[1]
+    print("324-step shell and pinned variance identities pass")
+
+
 if __name__ == "__main__":
     check_step_count()
     check_coupling()
+    check_variance()
