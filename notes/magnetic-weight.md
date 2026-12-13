@@ -2,6 +2,8 @@
 
 **Working derivation · Astra 6.3**
 
+**Conditional counterpart.** [The predicted electric energy](electric-weight.md) has the same normalized limiting weights. Its mean squared gradient is one ninth of the magnetic value in the limit.
+
 The [full spatial Hessian count](spatial-spectrum.md) is unweighted. Here we compute the weight with which an **actual magnetic measurement** samples it. A plaquette gives one additional power of the threshold. In particular two regularized inverse moments converge, with the second fixed by the same four-dimensional return integral that enters [the PionGap fluctuation argument](spin-curvature.md).
 
 Use the notation $s^2=3/\beta$, $V=N^4$, $Q$ and $H$ of [the counting estimate](spatial-spectrum.md). For one fixed spatial plaquette $p$ set
