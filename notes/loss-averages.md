@@ -2,7 +2,7 @@
 
 **Working calculation · Astra 6.3**
 
-**Update.** The [ordinary arithmetic calculation](ordinary-loss.md) now uses the Wilson translated Gram matrices to control the unweighted average as well, under [a lower-weight condition near a positive edge](translated-variation.md#3-spectral-examples-and-limits). The binomial result below has no such condition.
+**Update.** The [ordinary arithmetic calculation](ordinary-loss.md) now uses the Wilson translated Gram matrices to control the unweighted average as well, under [a lower-weight condition near a positive edge](half-derivative.md). The binomial result below and the [equal-weight window test](window-loss.md) have no such condition.
 
 Use the [moving-boundary experiment](directional.md), including the **unshifted** Wilson history, the literal local stress difference and the two physical limits in that order. Write
 $$

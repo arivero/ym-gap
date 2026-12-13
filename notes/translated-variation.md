@@ -2,6 +2,8 @@
 
 **Working calculation · Astra 6.3**
 
+**Update.** The [half-derivative estimate](half-derivative.md) gives the sharper condition $o(\sqrt J)$ by using intermediate grid placements. The polynomial proof here still gives a quantitative bound without them.
+
 We sharpen [ordinary loss (1)](ordinary-loss.md#1-statement) for a thin energy distribution. Keep its hypotheses, variables $A_j,q,b_j$ and
 $$
           D_J=1+\log J+\log(1/b_{2J+2}) .

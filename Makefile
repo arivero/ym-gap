@@ -9,6 +9,7 @@ check:
 	$(PYTHON) controls/seam_flow.py
 	$(PYTHON) controls/directional.py
 	$(PYTHON) controls/loss_averages.py
+	$(PYTHON) controls/window_loss.py
 	$(PYTHON) controls/tangent_range.py
 	$(PYTHON) controls/seam_response.py
 	$(PYTHON) controls/parallel_loss.py

@@ -2,7 +2,7 @@
 
 **Working calculation · Astra 6.3**
 
-**Extension.** The [complex-zero estimate](translated-variation.md) gives the conclusions under the weaker condition $\log(1/b_J)=o(\sqrt J/\log J)$. The proof here needs only real polynomial variation and matrix order.
+**Extensions.** The [complex-zero estimate](translated-variation.md) gives the conclusions under the weaker condition $\log(1/b_J)=o(\sqrt J/\log J)$. The [half-derivative bound](half-derivative.md) removes that last logarithm and gives a positive-average implication at the borderline. The [window test](window-loss.md) has no weight assumption at all. The proof here needs only real polynomial variation and matrix order.
 
 The [moving-boundary calculation](directional.md) identifies the average **logarithmic** loss. In general an exponential rate need not give a positive ordinary arithmetic average for nested projections, as the example in [loss averages](loss-averages.md#a-bounded-arithmetic-average-with-an-exact-limit) shows. The Wilson projections have extra structure. After a translation, the order in which the right boundary is discarded stays monotone, while the physical vector moving in that projection is a Laplace transform. This gives a quantitative result for the **ordinary** losses. It is independent of every estimate on the speed of the link dynamics.
 

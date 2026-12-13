@@ -96,6 +96,8 @@ At 128 sites per cell the overlapping trial gives 0.277272, 0.257599 and 0.20641
 
 ### Moving both boundaries
 
+The standard-library [window test](window_loss.py) checks the diameter and arc terms of the [half-disc calculation](../notes/half-derivative.md#2-analyticity-on-the-past-side), the dyadic telescope for a mixture with a very light lowest atom and the width of the analytic packet in [the thin-edge example](../notes/thin-edge.md#2-a-packet-with-an-almost-constant-top). It does not sample the Wilson predictors.
+
 The CPU target includes [projected_loss.py](projected_loss.py). It embeds nine energies in a larger space, discards successive coordinates and checks the compressed Gram matrices in the [ordinary loss calculation](../notes/ordinary-loss.md). They do not commute. An independent quadrature tests the [Poisson integral of the logarithm](../notes/translated-variation.md#1-real-polynomials-and-their-complex-zeros) against the complex zeros of the moving polynomials. This tests the finite identities only.
 
 [directional.py](directional.py) checks the [one-step loss estimate](../notes/directional.md) against conditional Gaussian bridges and periodic Fourier sums. At mass one, period 128 and 64 sites per physical step, the actual loss of squared norm is 0.864662 and the resolvent certifies 0.536989. For a continuum of masses starting at zero, the certificate falls from 0.852864 at depth zero to 0.000621 at depth 4096. For the same density shifted to start at mass $1/2$ it still gives 0.303785 at that depth.
