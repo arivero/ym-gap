@@ -49,6 +49,8 @@ $$
 
 Start with gradients of smooth functions of the retained variables in [the conditional calculation](notes/smooth-mean.md), pulled back to fine-link tests only when the adjoint and full residual are controlled. Compare with tangents on the fine links near the two slices. For a finite family use its Gram matrix for the denominator and keep every direction outside the trial space in the residual check. [The two-copy formula](notes/resolvent.md#direct-use-on-the-moving-boundaries) evaluates the numerator and normalization with independent interiors at a common exterior. An exterior predictor by itself overestimates the available conditional variance.
 
+**Link construction.** The [conditional Poisson solves and exceptional-link estimate](notes/rare-staples.md) convert a family of centered link fluctuations to tangents with their summed adjoint unchanged. On the two slices and up to $O(a^{-\theta})$ neighboring layers for $\theta<0.3999$, the two restricted loss tests agree up to fixed factors in the ordered limits. With all links, diffusion positivity implies link positivity. The reverse bound has an exceptional term.
+
 **Decision.** A positive average on an unbounded subsequence is enough. A failure of a particular trial family should be compared with the optimum resolvent loss and the actual logarithmic loss. Only the latter is an exact measure of the physical edge. In the [gapless control](controls/README.md#moving-both-boundaries) the first certificate is above 0.85 and the late average still vanishes.
 
 ## 2. Bound the spectrum on the retained variables

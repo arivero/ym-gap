@@ -8,6 +8,7 @@ check:
 	$(PYTHON) controls/heat_bath.py
 	$(PYTHON) controls/seam_flow.py
 	$(PYTHON) controls/directional.py
+	$(PYTHON) controls/staples.py
 	$(PYTHON) controls/block_rate.py
 	$(PYTHON) controls/infrared.py
 	$(PYTHON) controls/slices.py

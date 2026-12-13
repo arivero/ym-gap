@@ -44,6 +44,8 @@ For rate-one Gaussian redraws the scaled correction to a sum of independent slot
 
 ## Conditional update controls
 
+[staples.py](staples.py) enumerates the [exceptional-link neighborhood](../notes/rare-staples.md). It checks that the 6 incident, 48 surrounding and 186 additional plaquettes are distinct between lists. The weighted multiplicity sums are 8 and 11. The resulting bounds on exceptional probabilities have mesh exponents 4.17608 for an exterior and 5.39992 for an occupied link. The latter clears the cost of the $a^2$ clock on a slice and falls short by 0.60008 on the whole lattice.
+
 `make check` includes [a Gaussian interface test](heat_bath.py). With cell length and mass one, put two neighbouring sites across a cell boundary and consider their sum. Compare updating the left cell with updating both cells together. The exterior is fixed in each conditional draw.
 
 For a Gaussian interior with mean $\mu$ and precision $K$, write $v=b^\mathsf T x$. A constant tangent $h$ gives the centred weighted divergence $g=h^\mathsf T K(x-\mu)$. The [conditional variance lower bound](../notes/divergence.md#weighted-divergences-with-a-common-potential) is $2b^\mathsf T h-h^\mathsf T K h$. The script solves $K h=b$ by elimination and compares the resulting bound with the independent Dirichlet Green function. Half the optimal tangent recovers exactly three quarters of the variance.
