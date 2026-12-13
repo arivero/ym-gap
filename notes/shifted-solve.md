@@ -15,12 +15,12 @@
 Let $B\ge0$ be self-adjoint, $G=s(B+s)^{-1}$ and $r_j=v_{j-1}-(1+B/s)v_j$ with $v_0=D$. Then $v_j=Gv_{j-1}-Gr_j$ and
 $$
    G^mD-v_m=\sum_{j=1}^mG^{m-j+1}r_j,\qquad
-   \|\mathbf1_{(0,c)}(B)D\|^2\le\Big(\frac{s+c}{s}\Big)^{2m}
-        \Big(\|v_m\|+\sum_{j=1}^m\|r_j\|\Big)^2 .                    \tag{1}
+   \lVert \mathbf1_{(0,c)}(B)D\rVert^2\le\Big(\frac{s+c}{s}\Big)^{2m}
+        \Big(\lVert v_m\rVert+\sum_{j=1}^m\lVert r_j\rVert\Big)^2 .                    \tag{1}
 $$
-The second statement uses $G\ge s/(s+c)$ on the range of $\mathbf1_{(0,c)}(B)$ and $\|G\|\le1$. This is the display of the issue.
+The second statement uses $G\ge s/(s+c)$ on the range of $\mathbf1_{(0,c)}(B)$ and $\lVert G\rVert\le1$. This is the display of the issue.
 
-**The operator.** With $B=A/(\beta a^2)$ the projection is $\mathbf1_{(0,c\beta a^2)}(A)$, the one in PionGap (17) with $\lambda_a=c\beta a^2$. Only the link-diffusion generator $A=d_\omega^*d$ enters. The physical transfer and the heat-bath generator appear nowhere in (1).
+**The operator.** With $B=A/(\beta a^2)$ the projection is $\mathbf1_{(0,c\beta a^2)}(A)$, the one in PionGap (17) with $\lambda_a=c\beta a^2$. Only the link-diffusion generator $A=d_\omega^\ast d$ enters. The physical transfer and the heat-bath generator appear nowhere in (1).
 
 **The trial class.** Any vectors in the domain of $B$ are admissible. The Wilson law and the link metric are invariant under gauge transformations and under the time translation $\tau_u$, so $G$ commutes with both. The exact iterates $G^jD$ are therefore gauge-invariant time differences $(1-\tau_u)G^jP_k$. Gauge averaging is an $L^2$ contraction that commutes with $B$ and fixes $D$, so it can only lower each residual. Trial vectors $w_j-\tau_uw_j$ with gauge-invariant $w_j$ lose nothing. On the lattice of §4 the words that are odd under the time step give the same optimum as all words.
 
@@ -28,12 +28,12 @@ The second statement uses $G\ge s/(s+c)$ on the range of $\mathbf1_{(0,c)}(B)$ a
 
 Let $\nu$ be the spectral measure of $D$ for $B$. For every $c'>c$,
 $$
-   \nu((0,c))\ \le\ \Big(\frac{s+c}{s}\Big)^{2m}\|G^mD\|^2
+   \nu((0,c))\ \le\ \Big(\frac{s+c}{s}\Big)^{2m}\lVert G^mD\rVert^2
      =\int\Big(\frac{s+c}{s+b}\Big)^{2m}d\nu(b)
      \ \le\ \Big(\frac{s+c}{s}\Big)^{2m}\nu((0,c'))
-            +\Big(\frac{s+c}{s+c'}\Big)^{2m}\|D\|^2 .                 \tag{2}
+            +\Big(\frac{s+c}{s+c'}\Big)^{2m}\lVert D\rVert^2 .                 \tag{2}
 $$
-Take the ordered limits at fixed $m$ and then let $m$ grow. The bounded matched representative keeps $\|D_k\|$ bounded at fixed $k$. Thus (W) at $c'$ makes the certificate vanish at every $c<c'$, and a vanishing certificate at $c$ gives (W) at $c$. At a fixed regulator with any weight below $c$ the middle term diverges as $m\to\infty$. The order *cutoff, periods, then $m$* is therefore forced.
+Take the ordered limits at fixed $m$ and then let $m$ grow. The bounded matched representative keeps $\lVert D_k\rVert$ bounded at fixed $k$. Thus (W) at $c'$ makes the certificate vanish at every $c<c'$, and a vanishing certificate at $c$ gives (W) at $c$. At a fixed regulator with any weight below $c$ the middle term diverges as $m\to\infty$. The order is therefore forced: the cutoff first, then the periods, then $m$.
 
 **Heat flow.** Put $s=m/\tau$ and let $m\to\infty$. Then $G^m\to e^{-\tau B}$ and
 $$
@@ -45,21 +45,21 @@ The right side is the autocorrelation of the source under link diffusion after a
 
 ## 3. The residual budget
 
-Suppose the weight below $c'$ is negligible and the target is $\delta^2$. The number of steps is $m\simeq\log(2\|D\|/\delta)/\log\frac{s+c'}{s+c}$ and (1) needs
+Suppose the weight below $c'$ is negligible and the target is $\delta^2$. The number of steps is $m\simeq\log(2\lVert D\rVert/\delta)/\log\frac{s+c'}{s+c}$ and (1) needs
 $$
-   \sum_j\|r_j\|\le\frac\delta2\Big(\frac{s}{s+c}\Big)^m
-       =\frac\delta2\Big(\frac{\delta}{2\|D\|}\Big)^{\kappa(s)},\qquad
+   \sum_j\lVert r_j\rVert\le\frac\delta2\Big(\frac{s}{s+c}\Big)^m
+       =\frac\delta2\Big(\frac{\delta}{2\lVert D\rVert}\Big)^{\kappa(s)},\qquad
    \kappa(s)=\frac{\log(1+c/s)}{\log\frac{s+c'}{s+c}} .
 $$
 The exponent decreases in $s$ to $c/(c'-c)$. For $c'=2c$ it is $1.71$ at $s=c$ and tends to one. Larger shifts cost more steps and less amplification.
 
-**The energy-dual residual.** Since $G^2\le G$, the error also obeys $\|G^mD-v_m\|\le\sum_j\langle r_j,Gr_j\rangle^{1/2}$. Write $B=\mathsf d^*\mathsf d$ with $\mathsf d=d/\sqrt{\beta a^2}$. Then
+**The energy-dual residual.** Since $G^2\le G$, the error also obeys $\lVert G^mD-v_m\rVert\le\sum_j\langle r_j,Gr_j\rangle^{1/2}$. Write $B=\mathsf d^\ast\mathsf d$ with $\mathsf d=d/\sqrt{\beta a^2}$. Then
 $$
-   \langle r,Gr\rangle=\min_\sigma\big\{\|r-\mathsf d^*\sigma\|^2+s\|\sigma\|^2\big\},  \tag{4}
+   \langle r,Gr\rangle=\min_\sigma\big\lbrace \lVert r-\mathsf d^\ast\sigma\rVert^2+s\lVert \sigma\rVert^2\big\rbrace ,  \tag{4}
 $$
-with the minimum at $\sigma=\mathsf d(B+s)^{-1}r$. For the proof put $w=(B+s)^{-1}r$ and $\sigma=\mathsf dw+\rho$. The right side equals $s\langle r,w\rangle+\|\mathsf d^*\rho\|^2+s\|\rho\|^2$. Every trial flux $\sigma$ thus gives an upper bound. With $\sigma=\rho-\mathsf dv_j/s$,
+with the minimum at $\sigma=\mathsf d(B+s)^{-1}r$. For the proof put $w=(B+s)^{-1}r$ and $\sigma=\mathsf dw+\rho$. The right side equals $s\langle r,w\rangle+\lVert \mathsf d^\ast\rho\rVert^2+s\lVert \rho\rVert^2$. Every trial flux $\sigma$ thus gives an upper bound. With $\sigma=\rho-\mathsf dv_j/s$,
 $$
-   \langle r_j,Gr_j\rangle\le\|v_{j-1}-v_j-\mathsf d^*\rho\|^2+s\|\rho-\mathsf dv_j/s\|^2 ,
+   \langle r_j,Gr_j\rangle\le\lVert v_{j-1}-v_j-\mathsf d^\ast\rho\rVert^2+s\lVert \rho-\mathsf dv_j/s\rVert^2 ,
 $$
 which needs $\mathsf dv_j$ and the divergence of a trial flux, with no second derivative of $v_j$. A Galerkin residual tested against the trial basis vanishes identically at the Galerkin solution and carries no information, as the issue says. The control checks (4) with the optimal flux to $10^{-9}$ and with three perturbed fluxes.
 

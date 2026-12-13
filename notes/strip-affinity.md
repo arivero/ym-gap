@@ -16,15 +16,15 @@
 
 Let the axis have $N$ sites, let the strip width $w$ divide $N$ and put $K=N/w$. Let $f=Vv$ be the unit vector of issue 12, $U$ the shift by $w$, and $c_n=\langle v,\tau_{nw}v\rangle=\langle f,U^nf\rangle$ by the isometry and covariance of $V$. Since $U^K=1$, the spectral measure of $f$ sits on the $K$-th roots of unity with weights
 $$
-   \mu_k=\frac1K\sum_{n=0}^{K-1}c_n\,e^{-2\pi ikn/K}\ \ge0 .
+   \mu_k=\frac1K\sum_{n=0}^{K-1}c_n e^{-2\pi ikn/K}\ \ge0 .
 $$
-Let $P$ project on a strip whose centre may depend on the auxiliary time, $p=\|Pf\|^2$ and $z=Pf/\sqrt p$. The strips carrying $z$ and $U^nz$ are disjoint at every auxiliary time for $n\not\equiv0$, so $z$ has weight $1/K$ on each root. Cauchy–Schwarz on each spectral subspace of $\sqrt p=\langle z,f\rangle$ gives
+Let $P$ project on a strip whose centre may depend on the auxiliary time, $p=\lVert Pf\rVert^2$ and $z=Pf/\sqrt p$. The strips carrying $z$ and $U^nz$ are disjoint at every auxiliary time for $n\not\equiv0$, so $z$ has weight $1/K$ on each root. Cauchy–Schwarz on each spectral subspace of $\sqrt p=\langle z,f\rangle$ gives
 $$
  \boxed{\quad p\le\Big(\sum_{k=0}^{K-1}\sqrt{\mu_k/K}\Big)^2
         \le\sum_k\frac{\mu_k}{\phi_k}\qquad
         \Big(\phi_k>0,\ \frac1K\sum_k\phi_k=1\Big).\quad}            \tag{1}
 $$
-The second inequality is the weighted form in the issue, with equality at $\phi_k\propto\sqrt{\mu_k}$. Only the values of the weight at the roots enter. No spectral bins and no limit are used. In the limits of the issue the weights $\mu_k$ become $\theta_a\,dm$ and (1) becomes $\eta\le(\int\sqrt{\theta_a}\,dm)^2$.
+The second inequality is the weighted form in the issue, with equality at $\phi_k\propto\sqrt{\mu_k}$. Only the values of the weight at the roots enter. No spectral bins and no limit are used. In the limits of the issue the weights $\mu_k$ become $\theta_a dm$ and (1) becomes $\eta\le(\int\sqrt{\theta_a} dm)^2$.
 
 ## 2. The theta integral
 
@@ -33,7 +33,7 @@ $$
   \theta_a(x)=\sum_{n\in\mathbb Z}e^{-an^2/2}e^{inx}
      =\sqrt{\frac{2\pi}{a}}\sum_{j\in\mathbb Z}e^{-(x+2\pi j)^2/(2a)} ,
 $$
-which agree to $2\times10^{-13}$ on a grid for $a=0.6,1,2.5$. Write $\mathcal A(a)=(\int\sqrt{\theta_a}\,dm)^2$. Subadditivity of the square root over the images gives $\int\sqrt{\theta_a}\,dm\le(2\pi)^{-1}(2\pi/a)^{1/4}\sqrt{4\pi a}=(2a/\pi)^{1/4}$, which is the closed form $\mathcal A(a)\le\sqrt{2a/\pi}$ of the issue. On 240 values of $a$ between $10^{-4}$ and $25$ the periodic trapezoid rule gives the following.
+which agree to $2\times10^{-13}$ on a grid for $a=0.6,1,2.5$. Write $\mathcal A(a)=(\int\sqrt{\theta_a} dm)^2$. Subadditivity of the square root over the images gives $\int\sqrt{\theta_a} dm\le(2\pi)^{-1}(2\pi/a)^{1/4}\sqrt{4\pi a}=(2a/\pi)^{1/4}$, which is the closed form $\mathcal A(a)\le\sqrt{2a/\pi}$ of the issue. On 240 values of $a$ between $10^{-4}$ and $25$ the periodic trapezoid rule gives the following.
 
 * $\mathcal A$ is increasing, $\mathcal A(a)\le\sqrt{2a/\pi}$ and $\mathcal A(a)\le\sqrt{1-e^{-a}}$. The last is the one-neighbour bound.
 * $\mathcal A(a)/\sqrt{2a/\pi}=1$ within $10^{-12}$ at $a=10^{-3}$. The wrapping correction is exponentially small in $1/a$.
@@ -70,7 +70,7 @@ Strip centres are chosen separately on six intervals of auxiliary time, each max
 
 Twenty random positive weights satisfy the second form of (1) in each row. This small ring is far from saturating the bound.
 
-**The one-neighbour inequality.** With $p_j$ the share of the $j$-th translated strip and $P_j$ its projection, $p_{j+1}-p_j=\operatorname{Re}\langle P_{j+1}(f-Uf),P_{j+1}(f+Uf)\rangle$. Telescoping from a strip $J$ steps to the right uses the strips $1,\ldots,J$ and gives $p_0\le p_J+\|f-Uf\|\,\|f+Uf\|=p_J+2\sqrt{1-c_1^2}$. Averaging with the telescope from the left halves both sums, and the two sides use disjoint strips. Hence
+**The one-neighbour inequality.** With $p_j$ the share of the $j$-th translated strip and $P_j$ its projection, $p_{j+1}-p_j=\operatorname{Re}\langle P_{j+1}(f-Uf),P_{j+1}(f+Uf)\rangle$. Telescoping from a strip $J$ steps to the right uses the strips $1,\ldots,J$ and gives $p_0\le p_J+\lVert f-Uf\rVert \lVert f+Uf\rVert=p_J+2\sqrt{1-c_1^2}$. Averaging with the telescope from the left halves both sums, and the two sides use disjoint strips. Hence
 $$
     p_0\le\frac{p_J+p_{-J}}2+\sqrt{1-c_1^2},
 $$
@@ -80,7 +80,7 @@ which is the inequality of issue 12 after choosing the two end strips with share
 
 Take a Gaussian field on $\mathbb Z_L\times\mathbb Z_P$ with precision $m^2-\Delta$, one axial and one time direction. The observables are the linear functionals $\phi(k)$ with $\langle k,k'\rangle=k^{\mathsf T}Ck'$. The two faces are at times $0$ and $P/2$, and $v$ is the normalized conditional mean of the field at one site at distance $t/2$ from the first face. Reflection through that face gives $\langle v,\tau_xv\rangle=C(x;t)/C(0;t)$, which the control confirms from the kernel.
 
-Cubes are $2\times2$ blocks. On linear functionals $D_zk=QG_zk$ with $Q=C^{-1}$ and $G_z$ the Dirichlet Green function of the block, and $\|D_zk\|^2=k^{\mathsf T}G_zk$. The generator $A$ is a Fourier multiplier. The integrated profile follows by Gauss–Legendre quadrature on doubling intervals of auxiliary time, with total response one within $10^{-9}$. The lattice mass is $m=0.25$, with pole mass $0.24935$ and kinetic mass $M=0.25195$.
+Cubes are $2\times2$ blocks. On linear functionals $D_zk=QG_zk$ with $Q=C^{-1}$ and $G_z$ the Dirichlet Green function of the block, and $\lVert D_zk\rVert^2=k^{\mathsf T}G_zk$. The generator $A$ is a Fourier multiplier. The integrated profile follows by Gauss–Legendre quadrature on doubling intervals of auxiliary time, with total response one within $10^{-9}$. The lattice mass is $m=0.25$, with pole mass $0.24935$ and kinetic mass $M=0.25195$.
 
 | Delay $t$ | Width | $b$ | Share | Bound (1) | Ratio | $\operatorname{erf}$ law | $\pi\eta^2/(2b^2)$ | $\mathcal A^{-1}(\eta)/b^2$ |
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -96,7 +96,7 @@ Cubes are $2\times2$ blocks. On linear functionals $D_zk=QG_zk$ with $Q=C^{-1}$ 
 The share is the largest one among strips of that width. The $\operatorname{erf}$ column is $\operatorname{erf}(\sqrt{a/2})$ with $a=-2\log\langle v,\tau_wv\rangle$. The rows at $t=1024$ come from `--deep`.
 
 1. **An order-one share at width $b\sqrt t$.** The kernel of the predictor on the near face is the positive Poisson kernel, asymptotically Gaussian with variance $t/(2M)$. A response is a local quadratic form in the kernel, so its profile has variance $t/(4M)$. The redraw evolution displaces the kernel by a distance of order $1/M$. This gives the limit $\operatorname{erf}(b\sqrt{M/2})$ for every $b>0$.
-2. **Narrow strips attain the sharp constant.** $\operatorname{erf}(\sqrt{a/2})=\sqrt{2a/\pi}\,(1-a/6+\ldots)$, and the ratio at $b=1/4$ is $0.9973$. The implied bound $\pi\eta^2/(2b^2)$ is $0.25189$ at $t=1024$ against the mass $0.25195$. At finite delay the value lies above the mass, in line with the effective mass of [the axial check](axial-loss.md#2-the-edge-and-the-direction-of-the-inequality).
+2. **Narrow strips attain the sharp constant.** $\operatorname{erf}(\sqrt{a/2})=\sqrt{2a/\pi} (1-a/6+\ldots)$, and the ratio at $b=1/4$ is $0.9973$. The implied bound $\pi\eta^2/(2b^2)$ is $0.25189$ at $t=1024$ against the mass $0.25195$. At finite delay the value lies above the mass, in line with the effective mass of [the axial check](axial-loss.md#2-the-edge-and-the-direction-of-the-inequality).
 3. **Wide strips lose a fixed factor.** At $b=2$ the ratio is $0.894$ and the exact inverse gives $0.192$.
 4. **A vanishing edge.** At $t=128$ and width $8$ the share is $0.200$, $0.146$ and $0.106$ for $m=0.12$, $0.06$ and $0.03$.
 
@@ -104,15 +104,15 @@ This is the one-particle sector of a Gaussian theory with a point source. The st
 
 ## 5. Coherence: why the bound is attained, and what a lower bound needs
 
-Let $y_j$ be the component of $f$ in the $j$-th translated strip, $u_j=U^{-j}y_j$ its translate to the central strip, and $\alpha_j=\|u_j\|$, so $\sum_j\alpha_j^2=1$ and $c_n=\sum_j\langle u_{j+n},u_j\rangle$.
+Let $y_j$ be the component of $f$ in the $j$-th translated strip, $u_j=U^{-j}y_j$ its translate to the central strip, and $\alpha_j=\lVert u_j\rVert$, so $\sum_j\alpha_j^2=1$ and $c_n=\sum_j\langle u_{j+n},u_j\rangle$.
 
-**Coherent components.** If $u_j=\alpha_je$ for one unit vector $e$, then $c$ is the autocorrelation of $\alpha$ and the spectral density is $|\widehat\alpha|^2$. The central share is $\alpha_0^2=(\int\widehat\alpha\,dm)^2$ and the bound is $(\int|\widehat\alpha|\,dm)^2$. Equality holds exactly when $\widehat\alpha\ge0$. A Gaussian amplitude is positive with positive transform, which is the free field of §4.
+**Coherent components.** If $u_j=\alpha_je$ for one unit vector $e$, then $c$ is the autocorrelation of $\alpha$ and the spectral density is $|\widehat\alpha|^2$. The central share is $\alpha_0^2=(\int\widehat\alpha dm)^2$ and the bound is $(\int|\widehat\alpha| dm)^2$. Equality holds exactly when $\widehat\alpha\ge0$. A Gaussian amplitude is positive with positive transform, which is the free field of §4.
 
-**A lower bound.** Suppose $\langle u_i,u_j\rangle\ge\kappa\,\alpha_i\alpha_j$ for all $i,j$ with one $\kappa\in(0,1]$. Then
+**A lower bound.** Suppose $\langle u_i,u_j\rangle\ge\kappa \alpha_i\alpha_j$ for all $i,j$ with one $\kappa\in(0,1]$. Then
 $$
    \max_jp_j\ \ge\ \frac{\kappa}{\sum_nc_n} .                         \tag{2}
 $$
-Indeed $\sum_nc_n=\|\sum_ju_j\|^2\ge\kappa(\sum_j\alpha_j)^2$ and $1=\sum_j\alpha_j^2\le\max_j\alpha_j\sum_j\alpha_j$. In the limits of the issue $\sum_nc_n=\theta_a(0)\le1+\sqrt{2\pi/a}$. With a coherence constant uniform along the sequence, the largest share lies between $\kappa/(1+\sqrt{2\pi/a})$ and $\sqrt{2a/\pi}$. A positive share is then equivalent to a positive edge, and the strip criterion becomes necessary as well as sufficient.
+Indeed $\sum_nc_n=\lVert \sum_ju_j\rVert^2\ge\kappa(\sum_j\alpha_j)^2$ and $1=\sum_j\alpha_j^2\le\max_j\alpha_j\sum_j\alpha_j$. In the limits of the issue $\sum_nc_n=\theta_a(0)\le1+\sqrt{2\pi/a}$. With a coherence constant uniform along the sequence, the largest share lies between $\kappa/(1+\sqrt{2\pi/a})$ and $\sqrt{2a/\pi}$. A positive share is then equivalent to a positive edge, and the strip criterion becomes necessary as well as sufficient.
 
 **Relation to the sign recombination.** The orthogonal recombination of [Magicalliuning, §5][strip] preserves every $c_n$ and makes the largest share of order $\sqrt{w/L}$. By (2) it sends $\kappa$ to zero. Coherence is therefore one precise locality property that the translation scalar products cannot see. In the free field it comes from positivity of the Poisson kernel. Whether any coherence survives for the matched stress predictor is open, and (2) gives no gap by itself since its right side vanishes with the edge.
 
