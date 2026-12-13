@@ -2,6 +2,8 @@
 
 **Working calculation · Astra 6.3**
 
+**Extension.** The [spatial volume calculation](spatial-volume.md) uses the actual moving Wilson boundaries and gives the full mass dependence of the sum of squared spatial overlaps. One can also test the [spatial location of the variance](spatial-volume.md#5-a-test-by-revealing-spatial-patches) when the two slices are revealed in random order.
+
 Fix the [pure $SU(3)$ history, matched $T^E_{44}$ and grid](matching.md), with
 $u=2h$ a fixed physical time step. There are two ways to use the same
 time increment after its passage to the continuum.

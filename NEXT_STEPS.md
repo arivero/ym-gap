@@ -18,6 +18,8 @@ The present explicit lower bound is $1-b_{j+1}/b_j$ for $b_j=(j+1)^{-6}-2(j+2)^{
 
 **The fine variables.** [The information bound](notes/area-information.md) charges a finite price per surface patch across a fixed physical gap, including an exponentially small one-step estimate with input coordinates held fixed. This controls the information carried by the growing number of fine links. The small response required in (4) still has to be proved.
 
+**A direct test using positive quantities.** With $t=2(j+1)h$, bound [the volume of squared spatial overlaps](notes/spatial-volume.md) by $C t^{3/2}$ at an unbounded sequence of depths. The present uniform power is three. Alternatively [reveal the two slices in spatial cells](notes/spatial-volume.md#5-a-test-by-revealing-spatial-patches) and show that a fixed positive fraction of the explained variance comes from cells in a ball of radius $O(\sqrt t)$. Both statements are about the actual prediction at depth $j$.
+
 **An alternative using whole time intervals.** The following update asks for persistence on a single initial reading.
 
 Use the original Wilson links and all the sampled variables down to one sufficiently fine **fixed** physical level $m$. Let $d$ be the conditional mean of the literal difference at that level. Choose a fixed spacing $l$, with $l=h$ in the basic experiment. Let $P$ redraw the complete joint variables in time intervals of radius $l/3$ centered at multiples of $l$, conditioning on their complement. Let $Q$ do the same with centers displaced by $l/2$. Define

@@ -1,5 +1,5 @@
 """Threshold and spatial-spread tests for conserved stresses, no gauge ensemble."""
-from math import exp, expm1, fsum, isclose, log2, pi, sin, sqrt
+from math import exp, expm1, factorial, fsum, isclose, log2, pi, sin, sqrt
 
 
 def integral(f, steps=800):
@@ -81,6 +81,39 @@ def spatial_controls():
             raise ArithmeticError("spatial scaling limit")
 
 
+def volume(t, mass):
+    """Continuous integral of the squared profile by momentum Parseval."""
+    b = mass*t
+
+    def q(z):
+        return sqrt(z*(z+2*b)/(1+b))
+
+    def factor(z):
+        return expm1(-(mass+z/t))/expm1(-(mass+1/t))
+
+    def square(z):
+        if z == 0:
+            return 0
+        return exp(-z)*q(z)**9 * (1+b)/(z+b)*factor(z)**4
+
+    norm = 4*pi*integral(lambda z: q(z)**5*factor(z)**2)
+    return (2*pi*t/sqrt(1+b))**3 * 4*pi*integral(square)/norm**2
+
+
+def volume_controls():
+    constant = 21*pi**1.5/80
+    position = 2*pi*integral(lambda y: sqrt(y)*(1-2*y/3+y*y/15)**2)
+    assert isclose(position, constant, rel_tol=1e-12)
+    t = 10**6
+    for mass in (0.25, 1, 4):
+        ratio = (mass/t)**1.5*volume(t, mass)
+        assert isclose(ratio, constant, rel_tol=5e-5)
+    null = 2*pi*pi*factorial(12)/(2**13*factorial(7)**2)
+    assert isclose(volume(t, 0)/t**3, null, rel_tol=1e-5)
+    print(f"Spatial volume coefficient {constant:.8f} in position and momentum")
+
+
 if __name__ == "__main__":
     gap_controls()
     spatial_controls()
+    volume_controls()
