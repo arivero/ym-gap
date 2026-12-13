@@ -35,6 +35,7 @@ where $M_{00}$ is the exponential rate of the connected energy-density correlati
 * [Wilson propagation and vacuum selection](notes/propagation.md) checks the finite covariance bound and derives the stronger conditional rates using midpoint link times and a complex shift of the limiting resolvent.
 * [A cosine identity with a slow remainder](notes/wave-window.md) keeps the full link rate with nonzero error. It bounds the required slow weight from below using a separated covariance.
 * [Matching and the cost of slow weight](notes/matching-cost.md) converts power decay on a subsequence of levels into a positive physical rate. It also excludes sufficiently large candidate thresholds using finite separated readings.
+* [PionGap’s local-smear method](notes/pion-smearing.md) improves the Wilson squared-norm cost from exponent eight to four and gives the corresponding tilted susceptibility.
 * [Resolvents and full residuals](notes/resolvent.md) checks the restricted inequality and gives a two-sided certificate using only first derivatives of the scalar trial.
 * [The matched two-cell reading and its conditional means](notes/matching.md) fixes the history, the two metrics and the common block kernel.
 * [Local variance under refinement](notes/local-variance.md) bounds the slow projection lost by averaging singles and adjacent pairs. The [sharp staple barrier](notes/staple-barrier.md) gives squared errors vanishing with powers approaching 1.58205 and 0.39786 respectively (rounded). Controlling the remaining conditional mean is open.

@@ -10,6 +10,7 @@ $$
 Let $M_*$ be the lower edge of the **positive** physical energies measured by the padded time difference in the phase average. Equivalently it is the infimum of $M_{00}$ over the selected characters. This follows by continuous nonnegative spectral tests, the positive filter $e^{-2dE}(1-e^{-uE})^2$ for finite $E>0$, and full support as in [the phase argument](propagation.md#5-what-reaches-each-phase). In particular $0\le M_*<\infty$ by [nontriviality and the charge comparison](charge.md). A common lower bound for $M_*$ gives half that bound on the gap of every phase.
 
 ## Results
+The subsequent [positive-smear argument](pion-smearing.md) improves the point cost from eight to four on the same link hypotheses.
 
 1. **A power on any unbounded subsequence suffices.** If $w_k\le\exp[-\delta s_k+o(s_k)]$ along some $k\to\infty$, with $\delta>0$, then
    $$
