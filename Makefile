@@ -15,6 +15,7 @@ check:
 	$(PYTHON) controls/corridor_signs.py
 	$(PYTHON) controls/tube_rate.py
 	$(PYTHON) controls/box_transmission.py
+	$(PYTHON) controls/box_purity.py
 	$(PYTHON) controls/tangent_range.py
 	$(PYTHON) controls/seam_response.py
 	$(PYTHON) controls/parallel_loss.py
