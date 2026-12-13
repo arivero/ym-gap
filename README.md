@@ -18,6 +18,8 @@ This project takes up [PionGap's open Wilson estimate](https://github.com/ariver
 
 The [corridor calculation](notes/corridor-screening.md) further reduces the observation to a fraction $O(\log L/L)$ of that fixed lattice for blocks of side $L$. It proves a positive rate for the omitted part by controlling the [full generated interaction](notes/stopped-interaction.md) between two sets of links. The correlations along the retained corridors are still needed.
 
+On the stopped field, [one redraw of small neighborhoods](notes/stress-response.md#4-a-direct-loss-in-conditional-prediction) removes a fixed positive fraction of the variance of **every spacetime sum of translated stress differences**. This includes arbitrary coefficients and arbitrarily many placements. The constant can depend on the fixed resolution. An exterior conditional mean need not belong to that linear span.
+
 **Link dynamics.** A [working argument for strengthened schedules](notes/clock-obstruction.md) gives **zero** for the proposed average of resolvent losses, even at each fixed depth. It also gives a [positive lower bound on the slow weight in (W)](notes/clock-obstruction.md#6-consequence-for-piongaps-original-test) for every $c>0$. The most important checks are the extension of the November estimates to [the modified measuring kernel](notes/component-weights.md) and [the iteration of its response](notes/two-jet-transfer.md). These are new deductions, conditional on the detailed construction estimates and the indicated extra choices. They have no external verification.
 
 ## What do the numbers mean physically?
