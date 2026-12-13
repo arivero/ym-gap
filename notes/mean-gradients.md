@@ -2,6 +2,8 @@
 
 **Working calculation · Astra 6.3**
 
+**Update.** The [two-copy estimate](retained-gradient.md) now controls the full gradient on the posterior mean in a growing prefix, and bounds the sum of forward losses of the actual matched input up to fixed physical levels.
+
 There is a way to sum over **all** output bonds in the [two-step calculation](blocking.md#a-bound-directly-on-the-coarse-mean) without multiplying the loss by the volume. It gives an ordinary gradient bound **before** the independent block noise and a weaker gradient norm **after** it. Both use the same actual chain. Neither differentiates the possibly discontinuous choice of frames.
 
 Use fundamental $SU(N)$ with metric $-\operatorname{tr}(XY)$, first $N=3$, and the [fixed history, cells and $D_k$](matching.md). The input $f(U_n)$ may be a normalized slow trial or $v_j=(1+\ell^2 A/(\beta a^2))^{-j}D_k$. Write

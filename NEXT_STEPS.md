@@ -81,7 +81,7 @@ $$
 
 **What to bound now.** Seek a common upper edge below one for the limiting measure of $B$ on $d_m$. Equivalently try [the signed resolvent test (R)](notes/resolvent.md#the-restricted-inequality) at all depths, with the physical limits first. One sufficiently accurate depth per level can already give a positive physical rate by the weaker power criterion there.
 
-**Removing the record.** For the moving predictors the [two-copy exchange](notes/coarse-seams.md) removes the exceptional information from the observation on a growing prefix. Even two bands of the noisy field suffice. One may reach spacing $a\,\beta^{1/250+o(1)}$, which still tends to zero. The [smooth record](notes/smooth-mean.md) controls a joint gradient, and the [all-bond estimate](notes/mean-gradients.md) pays for another gradient at each step from one telescoping budget. The remaining questions are how the gradient changes on projecting to the field alone and how far this argument can continue on the true marginal.
+**Removing the record.** For the moving predictors the [two-copy exchange](notes/coarse-seams.md) removes the exceptional information from the observation on a growing prefix. Even two bands of the noisy field suffice. One may reach spacing $a\,\beta^{1/250+o(1)}$, which still tends to zero. The [gradient on the field alone](notes/retained-gradient.md) now costs $a_m^2$ times a polynomial in $\beta$ after averaging nearby positions. For the raw matched input, (5) there bounds the squared error when stopping at a fixed physical level. The corresponding fixed-level error for the conditional predictors is open.
 
 ## 3. Try to reject a threshold on the same measurement
 
