@@ -2,6 +2,8 @@
 
 **Working derivation · Astra 6.3**
 
+**Spatial extension.** [The conditional spatial estimate](spin-screening.md) now extends (3) to arbitrary regions, with exponential dependence on the distance and a bound on the generated spatial interaction.
+
 We return to the **full conditional probability** on a temporal layer of the pure $SU(3)$ Wilson lattice. The spatial links are observed. This is the compact spin law (2) of [the temporal reconstruction](temporal-spin.md#1-the-conditional-spin-law-and-its-lower-bound). Our inputs are the [simultaneous curvature estimate](spin-patches.md), the [two-sample alignment](spin-precision.md) and the [convex region estimate](spin-chamber.md). We use the same normalization $s=\sqrt{3/\beta}$ and native lengths, on the original histories.
 
 Let $\mathcal X$ contain the spatial fields of the two consecutive layers, which may be enlarged to all spatial links. Let $A_V$ be the positive conditional diffusion in the intervening links $V$, in metric $-\operatorname{tr}(XY)$ and with the true Wilson divergence. Let $f$ be bounded and invariant under multiplying every temporal link of the layer by the same element of the center. It may depend arbitrarily on $\mathcal X$. Its active arguments fit in a predetermined spatial cube of native side at most $s^{-P}$ for any fixed $P$. The number of these arguments may grow. Put $f_0=f-\mathbb E[f\mid\mathcal X]$.

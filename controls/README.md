@@ -48,6 +48,8 @@ For rate-one Gaussian redraws the scaled correction to a sum of independent slot
 
 [temporal_lines.py](temporal_lines.py) checks the [prediction of long temporal lines](../notes/temporal-lines.md) with the same basis. It gives the coefficients $18c_3=4.549158177\ldots$ and $16c_3=4.043696157\ldots$ for an adjoint and a separated fundamental pair. The product test uses noncommuting matrices. An independent enumeration checks every length on full-rank and singular transfer rings with an indefinite marked kernel.
 
+[spin_screening.py](spin_screening.py) computes the [induced spatial forces](../notes/spin-screening.md#5-what-remains-on-the-spatial-links) on a six-site ring. It differentiates the whole log integral and separately computes the conditional covariance including the coincident-bond correction. The nine-point spin quadrature respects the common center. It does not test the asymptotic range.
+
 The script also checks [the midpoint square](../notes/spin-curvature.md) for noncommuting directions and integrates the transverse midpoint covariance separately. Its contribution is $1.10920068\ldots$ and the resulting curvature coefficient is $12c_4=1.85920068\ldots$.
 
 The [spin coordinate calculation](../notes/spin-chamber.md#3-the-hessian-in-these-coordinates) is tested by expanding two noncommuting matrix exponentials through second order in the tangent. The test compares the exact bond Hessian in log coordinates with the midpoint square and both electric terms, at two signs of the small-field parameter.
