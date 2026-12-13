@@ -58,6 +58,7 @@ under (W) for fundamental $SU(N)$. This quadruples the conditional one-label rat
 
 | Result | Why it matters |
 |---|---|
+| [One physical box](notes/box-transmission.md) | A bound on the average change of a normalized central density in a box of 81 cells would give exponential decay. An [integer count](controls/box_transmission.py) fixes the sufficient threshold. It remains to estimate the density ratio on the original refining Wilson laws. |
 | [Fixed-resolution reduction](notes/coarse-rate.md) | The covariance discarded above a fixed lattice has a strictly positive rate, uniform in period and cutoff. Its [extension to literal readings](notes/fixed-stress.md) removes the family of matching levels. |
 | [Arbitrary nonlinear observations](notes/nonlinear-screening.md#5-total-variation-for-the-two-regions) | Given the stopped field, the dependence of a region on an entire distant exterior decays exponentially in mean total variation. [An annulus](notes/annulus-prediction.md) bounds the original predictor with no cost for the area of its two time slices. |
 | [Thin corridors](notes/corridor-screening.md) | Keeping a fraction $O(\log L/L)$ of the stopped links suffices to leave an exponentially small correlation error at any fixed large block side $L$. This uses the [full generated interaction](notes/stopped-interaction.md). |

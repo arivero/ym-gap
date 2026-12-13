@@ -10,7 +10,11 @@ The [calculation across the conditioning plane](notes/charge-through-seam.md#5-t
 $$
        \mathcal L\left(1-A_{j+1}/A_j\right)\ge\epsilon>0 .
 $$
-The present explicit lower bound is $1-b_{j+1}/b_j$ for $b_j=(j+1)^{-6}-2(j+2)^{-6}+(j+3)^{-6}$. It gives $8\log J-O(1)$ cumulative loss, while a positive average requires linear growth. No hypothesis about the sharpness of the spectral onset is needed. The update below is a sufficient way to attack this remaining estimate.
+The present explicit lower bound is $1-b_{j+1}/b_j$ for $b_j=(j+1)^{-6}-2(j+2)^{-6}+(j+3)^{-6}$. It gives $8\log J-O(1)$ cumulative loss, while a positive average requires linear growth. No hypothesis about the sharpness of the spectral onset is needed.
+
+**A local target.** In [the box calculation (1)–(3)](notes/box-transmission.md#1-what-to-compute) bound the average failure probability below $1/5658$ at one physical cell length, uniformly as the mesh is removed. All free neighbors must be integrated and the conditional density normalized before comparing exterior fields. The open quantity only reads cell boundaries, and the proof uses the original Wilson probability. The [coupling](notes/box-transmission.md#2-coupling-with-a-single-stationary-sample) allows the worst central values to be rare.
+
+**An alternative using whole time intervals.** The following update asks for persistence on a single initial reading.
 
 Use the original Wilson links and all the sampled variables down to one sufficiently fine **fixed** physical level $m$. Let $d$ be the conditional mean of the literal difference at that level. Choose a fixed spacing $l$, with $l=h$ in the basic experiment. Let $P$ redraw the complete joint variables in time intervals of radius $l/3$ centered at multiples of $l$, conditioning on their complement. Let $Q$ do the same with centers displaced by $l/2$. Define
 $$

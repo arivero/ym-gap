@@ -54,6 +54,8 @@ The [corridor check](corridor_signs.py) tests the exchange-sign identity with a 
 
 The [folded tube control](tube_rate.py) tests the [positive interval expansion](../notes/tube-rate.md#3-positive-interval-expansion-of-the-sign-law) on a sign law with strong nearest couplings and a four-sign term. It uses the squared law so that the symmetrized products are rational. Each cut cancels separately in the numerator. The original, unsquared statement follows from the real exponential identity in the proof.
 
+[box_transmission.py](box_transmission.py) checks the [fixed-box criterion](../notes/box-transmission.md) on the 55 symmetry classes of the allowed four-dimensional steps by integer inequalities. It checks the conditional coupling for all partial neighbor observations in a three-state chain by exact fractions. It does not evaluate the Wilson integral in (1).
+
 [log_clock.py](log_clock.py) uses the fundamental color matrices in [the transverse Gaussian shell calculation](../notes/log-clock.md). With the optimized quadratic response, zero transverse correction and opposite transverse correction, the relative costs are $9/22$, $27/44$ and $27/22$. This checks the sign and multiplicity of the covariance term. The response of the full interacting Wilson chain has not been evaluated by this calculation.
 
 [pullback.py](pullback.py) checks two identities used in the [full measurement chain](../notes/all-scale-pullback.md). A cyclic noise law tests the zero-mass signed difference after matching the good draws. A gas of overlapping supports with signed weights tests the [one-marker conversion](../notes/flag-chains.md) by reconstructing all 19 allowed selections, including a forced replacement with a zero vacuum coefficient allowed on its new label.
