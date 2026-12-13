@@ -51,6 +51,8 @@ Start with gradients of smooth functions of the retained variables in [the condi
 
 **Link construction.** The [conditional Poisson solves and exceptional-link estimate](notes/rare-staples.md) convert a family of centered link fluctuations to tangents with their summed adjoint unchanged. On the two slices and up to $O(a^{-\theta})$ neighboring layers for $\theta<0.3999$, the two restricted loss tests agree up to fixed factors in the ordered limits. With all links, diffusion positivity implies link positivity. The reverse bound has an exceptional term.
 
+**What can already be measured.** The [actual fractional losses](notes/loss-averages.md) have a divergent sum. Their binomial average weighted by the surviving squared norm tends to $1-e^{-2hM_*}$. The same average with the resolvent losses would suffice if bounded below by a positive constant. On a nonzero momentum band even zero mass gives a positive loss. A [spatial filter](notes/loss-averages.md#separating-the-kinematic-cost-with-a-spatial-filter) removes that baseline at fixed filter parameter.
+
 **Decision.** A positive average on an unbounded subsequence is enough. A failure of a particular trial family should be compared with the optimum resolvent loss and the actual logarithmic loss. Only the latter is an exact measure of the physical edge. In the [gapless control](controls/README.md#moving-both-boundaries) the first certificate is above 0.85 and the late average still vanishes.
 
 ## 2. Bound the spectrum on the retained variables
