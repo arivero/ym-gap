@@ -2,6 +2,8 @@
 
 **Working calculation · Astra 6.3**
 
+**Local consequence.** The [redraw calculation](local-redraw.md) gives a uniform total variation estimate inside any fixed physical box. It also recovers the prediction using one side only if the period is sent to infinity at fixed cutoff. Uniformity of that recovery in the required limit order is open.
+
 Consider the [physical moving-boundary experiment](directional.md), with no auxiliary time. At each fixed depth one end is only a fixed physical distance from the stress insertion. The other end is approximately half a period away. Moving that distant end by a fixed distance loses at most **order $R^2$ in conditional mutual information about the entire near slab**, although the spatial volume is $R^3$. This estimate is uniform as the mesh is removed at fixed period. It limits the ways in which the squared prediction norm could differ from the physical reflected pairing.
 
 We give a local consequence and a precise remaining test. The information estimate on its own does not allow division by $R^3$ for a single reading. Many sites might share the same information. The calculation uses the [two-cube pressure comparison](finite-period.md#4-stopping-before-the-two-calibrations-can-separate) and hence its prescription and support margins. It does not use a dynamical scaling law, the [response calculation](clock-obstruction.md) or an infinite-volume Markov property.
