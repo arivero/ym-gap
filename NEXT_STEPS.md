@@ -19,6 +19,25 @@
 
 **Provenance.** The [PionGap source map](reference/README.md#what-came-from-piongap) and the [two GitHub searches](reference/github-2026-12-13.md) give the sources and exact revisions. For the planar measurement compare [Shen, §25](reference/Shen-Wilson-transfer-24692288.md) and [Magicalliuning, §§1–3](https://gist.github.com/Magicalliuning/ca0892771c57d149035c48c5167474ea/58ff2bd54cecaa453f4b1b3284426c4f7b4f6264). For the finite box compare [the endpoint exchange in Ernest Yeung's mathphysics](https://github.com/ernestyalumni/mathphysics/blob/76aec828cbe46f45acd05829c79aa6d6d733a4a2/docs/plans/yang-mills-mass-gap/notes/YM-R13-replica-swap.md#endpoint-exchange) and [the enlargement argument](https://github.com/ernestyalumni/mathphysics/blob/76aec828cbe46f45acd05829c79aa6d6d733a4a2/docs/plans/yang-mills-mass-gap/notes/YM-R134-one-unit-growth.md). The supporting notes credit the other ingredients at their point of use.
 
+## Research discussions
+
+The issues preserve the questions, sources, assumptions and proposed tests at the [13 December checkpoint](https://github.com/arivero/ym-gap/commit/5d0930935027e28fde0ab2ffead77cbad157b141). Start with [#4](https://github.com/arivero/ym-gap/issues/4) for the main estimate and [#5](https://github.com/arivero/ym-gap/issues/5) for its independent review.
+
+| Topic | Open questions at the checkpoint |
+|---|---|
+| Interpreting evidence | [#1 Glueballs and the physical gap](https://github.com/arivero/ym-gap/issues/1) · [#2 Numerical lattice evidence](https://github.com/arivero/ym-gap/issues/2) · [#3 What a four-dimensional disproof would require](https://github.com/arivero/ym-gap/issues/3) |
+| Confinement and the vacuum spectrum | [#14 Long flux tubes in two, three, four and five spacetime dimensions](https://github.com/arivero/ym-gap/issues/14) · [#15 Weinberg’s color-trapping conjecture and Gross’s distinction](https://github.com/arivero/ym-gap/issues/15) |
+| Moving boundaries | [#4 Normalized axial spread](https://github.com/arivero/ym-gap/issues/4) · [#5 The boundary identity and phase selection](https://github.com/arivero/ym-gap/issues/5) · [#12 Variance in a moving strip](https://github.com/arivero/ym-gap/issues/12) |
+| One physical box | [#6 Exchange of opposite observations](https://github.com/arivero/ym-gap/issues/6) · [#7 The 27 electric-flux sectors and the neutral remainder](https://github.com/arivero/ym-gap/issues/7) |
+| Dynamics and local measurements | [#8 Proof thresholds and auxiliary time](https://github.com/arivero/ym-gap/issues/8) · [#9 From plaquettes to matched stress](https://github.com/arivero/ym-gap/issues/9) · [#10 Persistence under slab redraws](https://github.com/arivero/ym-gap/issues/10) · [#11 Color lines and the surviving neutral signal](https://github.com/arivero/ym-gap/issues/11) |
+| Beyond the pure gauge theory | [#13 Group dependence and the low-energy extension](https://github.com/arivero/ym-gap/issues/13) · [#16 Helium-4 binding and iron–nickel matter](https://github.com/arivero/ym-gap/issues/16) |
+
+### A possible application of PionGap
+
+[PionGap's nuclear matching programme](https://github.com/arivero/piongap/blob/1f33aa8057d54252f1672ebddbc41d43b553d0cf/nuclear-mechanics.md#what-must-be-matched) suggests a first prediction for QCD with electromagnetism and the low-energy Fermi interaction for beta processes. Can independently matched few-body interactions reproduce the extra binding of helium-4 without using its mass as an input? The combination $B({}^4\mathrm{He})-B({}^3\mathrm{H})-B({}^3\mathrm{He})+B({}^2\mathrm{H})$ cancels the free nucleon masses and is about $14.320$ MeV from [AME2020](https://amdc.impcas.ac.cn/masstables/Ame2020/filel.html).
+
+The longer-term question is whether an iron–nickel crystal ever minimizes the energy per baryon of neutral matter. [Issue 16](https://github.com/arivero/ym-gap/issues/16) separates the ordinary low-pressure problem from dense matter in weak equilibrium, specifies the competing phases and gives the source tables. Both applications require matter-sector inputs beyond a pure-glue mass gap.
+
 ## The estimate to attack now
 
 The [calculation across the conditioning plane](notes/charge-through-seam.md#5-the-exact-moving-loss) now identifies the original squared prediction $A_j$ with the reflected stress reading $e_j$ at each fixed depth after refinement and period growth. Thus the loss in the actual experiment decreases to its long-run average. For the **physical** fractions it suffices to prove, at any unbounded sequence of individual depths,
