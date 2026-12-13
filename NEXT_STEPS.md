@@ -81,7 +81,7 @@ $$
 
 **What to bound now.** Seek a common upper edge below one for the limiting measure of $B$ on $d_m$. Equivalently try [the signed resolvent test (R)](notes/resolvent.md#the-restricted-inequality) at all depths, with the physical limits first. One sufficiently accurate depth per level can already give a positive physical rate by the weaker power criterion there.
 
-**Two checks before going to a larger scale.** Control the contribution of the exceptional record to the measured mean, and estimate the change of its gradient when the next noisy block is taken. The [smooth record](notes/smooth-mean.md) controls changes of the tests in a joint metric. The [all-bond estimate](notes/mean-gradients.md) pays for a different gradient at each step from one telescoping budget. Neither makes the remaining marginal a bare Wilson action. The current prefix ends at spacing $a\,\beta^{o(1)}$, which still tends to zero. A fixed physical region can contain many exceptional sites even when their density vanishes.
+**Removing the record.** For the moving predictors the [two-copy exchange](notes/coarse-seams.md) removes the exceptional information from the observation on a growing prefix. Even two bands of the noisy field suffice. One may reach spacing $a\,\beta^{1/250+o(1)}$, which still tends to zero. The [smooth record](notes/smooth-mean.md) controls a joint gradient, and the [all-bond estimate](notes/mean-gradients.md) pays for another gradient at each step from one telescoping budget. The remaining questions are how the gradient changes on projecting to the field alone and how far this argument can continue on the true marginal.
 
 ## 3. Try to reject a threshold on the same measurement
 
