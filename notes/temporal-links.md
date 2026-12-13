@@ -2,6 +2,8 @@
 
 **Working calculation · Astra 6.3**
 
+**Positive reconstruction.** [The conditional spin estimate](temporal-spin.md) recovers the adjoint temporal rotation from two spatial slices with mean squared error asymptotic to $144c_3/\beta$. It concerns observable prediction. The calculations below concern the cost in the full divergence of an auxiliary tangent.
+
 An optimal test cannot stay in a [bounded spatial box](tangent-range.md). There is a further restriction even after summing over **the entire spacetime volume**. On the [strengthened schedule of the finite-period estimate](finite-period.md#2-scope-of-the-blocking-argument), gradients of arbitrary smooth functions of **all spatial links at all times** give zero in the prescribed ordered loss test. This includes arbitrary sums and nonlinear processing of spatial-slice predictors. It applies at each fixed depth. Temporal links in the full Wilson adjoint are retained throughout.
 
 We prove the stronger variant below. The proof uses the fundamental $SU(3)$ matrix algebra, including its noncommutative products. The mechanism is absent for the linear Gaussian control in which translated single-time functions can suffice.

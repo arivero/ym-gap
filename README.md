@@ -59,6 +59,7 @@ under (W) for fundamental $SU(N)$. This quadruples the conditional one-label rat
 
 | Result | Why it matters |
 |---|---|
+| [PionGap fluctuations in a Wilson time step](notes/temporal-spin.md) | Two spatial slices recover the adjoint temporal rotation with a sharp leading error. At fixed native offsets the unresolved electric field has the covariance of a three-dimensional gradient. For one electric plaquette energy the predicted fraction of the variance tends to $1/9$. |
 | [One physical box](notes/box-transmission.md) | A bound on the average change of a normalized central density in a box of 81 cells would give exponential decay. [The variance version](notes/box-variance.md) uses an overlap integral and permits averaging the exterior. It remains to bound this response on the original refining Wilson laws. |
 | [One fixed number of links](notes/finite-stop-test.md) | [Localizing two samples](notes/paired-localization.md) retains the full stopped law and places long interactions in rare regions. A finite integral for the remaining ordinary boxes specifies a sufficient bound, still to be verified. |
 | [Fixed-resolution reduction](notes/coarse-rate.md) | The covariance discarded above a fixed lattice has a strictly positive rate, uniform in period and cutoff. Its [extension to literal readings](notes/fixed-stress.md) removes the family of matching levels. |
