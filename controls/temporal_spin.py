@@ -17,6 +17,24 @@ def c3_integral(n):
     return (weights @ (u / np.sqrt(x*(x+4))) @ weights)/(2*np.pi)
 
 
+def curvature(n):
+    # Integrate k4 and partition [0,pi]^3 by the maximum coordinate.
+    # The Jacobian u^2 regularizes the corner singularity.
+    pts, weights = np.polynomial.legendre.leggauss(n)
+    u = np.pi/2*(1+pts[:, None, None])
+    v = (1+pts[None, :, None])/2
+    w = (1+pts[None, None, :])/2
+    x = 4*(np.sin(u/2)**2 + np.sin(u*v/2)**2 + np.sin(u*w/2)**2)
+    def avg(a):
+        return 3*np.einsum("i,j,k,ijk->", weights, weights, weights, a*u**2)/(8*np.pi**2)
+    base = 1/np.sqrt(x*(x+4))
+    c4 = avg(base)
+    magnetic = avg(base + .5*((x+2)*base-1))
+    # The first term is the same-time covariance, the second the
+    # neighboring layer after integrating the temporal cosine.
+    return c4, magnetic
+
+
 def magnetic_integral(n):
     # Integrate out the time frequency analytically.
     points, weights = np.polynomial.legendre.leggauss(n)
@@ -53,6 +71,12 @@ def check_constants():
     assert abs(c-magnetic_fourier(40)) < 1e-10
     print(f"return integral {c3:.12f}, coefficient in beta units {144*c3:.10f}")
     print(f"adjacent magnetic fourth-difference overlap {c:.10f}")
+    c4, magnetic = curvature(42)
+    assert abs(c4-curvature(28)[0]) < 5e-14
+    assert abs(c4-0.15493339023106) < 1e-13
+    assert abs(magnetic-(2*c4-1/8)) < 5e-14
+    assert abs(3-9/4+6*magnetic-12*c4) < 5e-13
+    print(f"midpoint magnetic contribution {6*magnetic:.10f}, curvature {12*c4:.10f}")
 
 
 def check_force():
@@ -70,6 +94,33 @@ def check_force():
     def exp_color(j, h):
         values, u = np.linalg.eigh(-1j*gen[j])
         return (u*np.exp(1j*h*values)) @ adj(u)
+
+    def bracket(u, v):
+        return u @ v - v @ u
+
+    def dot(u, v):
+        return np.vdot(u, v).real
+
+    # Check the sign in the midpoint square in the regime where
+    # the current difference and the electric chord have equal order.
+    for _ in range(10):
+        a, b, d = (np.einsum("a,aij->ij", rng.normal(size=8), gen)
+                   for _ in range(3))
+        lam, vec = np.linalg.eigh(-1j*b)
+        errors = []
+        for r in (.01, .005, .0025):
+            u = a+r*d
+            w = (vec*np.exp(1j*r*lam)) @ adj(vec)
+            k = (w-adj(w))/2
+            k -= np.trace(k)*np.eye(3)/3
+            spec, cols = np.linalg.eigh(-1j*k)
+            mid = (cols*np.exp(-.5j*spec)) @ adj(cols)
+            direct = -np.trace((u @ u+a @ a-2*a @ u) @ w).real
+            square = -np.trace((r*d) @ (r*d) @ w).real-dot(r*d, bracket(k, a))
+            assert abs(direct-square) < 3e-14
+            midpoint = mid @ u @ adj(mid)-a
+            errors.append(abs(direct-dot(midpoint, midpoint)+dot(bracket(k, a), bracket(k, a))/4))
+        assert errors[-1] < errors[0]/20 + 1e-13
 
     points = list(product(range(2), repeat=3))
     size = 8*8*len(points)
