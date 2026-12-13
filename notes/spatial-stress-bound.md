@@ -131,3 +131,28 @@ In particular any positive lower bound on the captured fraction along an unbound
 [stress]: https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=554
 [ope]: https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=594
 [spectral]: https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=750
+
+## 5. Summing every later return to the prepared space
+
+The inverse form in (1) gives a strict bound even after **all** excursions into other physical states. Put $T=e^{-2hH}$, $P=\Pi_h$, $Q=I-P$. On the prepared space let
+$$
+      R_1=PTP,\qquad
+      R_n=PTQ(QTQ)^{n-2}QTP\quad(n\ge2).
+$$
+These are positive operators. They count a step back to the prepared space with all intermediate projections in its orthogonal complement. No sign assumption on individual matrix entries is needed. The total return obeys
+$$
+             \boxed{\quad \sum_{n\ge1} R_n
+                       \le (1/3+o_h(1))I_{\mathcal V_h} .\quad}     \tag{6}
+$$
+In fact put $C(z)=P(I-zT)^{-1}P$ on the prepared space for $0\le z<1$. Block elimination on $Q$ gives
+$$
+                 I-C(z)^{-1}=\sum_{n\ge1}z^n R_n.
+$$
+By (1) and the spectral theorem, $I\le C(z)\le(3/2+o_h(1))I$. Invert and pass to increasing sums. This proves (6) and also gives a uniform bound on the undiscounted sum of the compressed propagators $PT^nP$, including all directions that mix in intermediate steps. For one preparation scale the spatial measure of each propagator is given by the spectral integral in §4 with delay $2nh$.
+
+The spatially resolved version allows an exponential weight. For $0\le v<1$ and the spatial momentum operator $\mathbf P$,
+$$
+      \sum_{n\ge1} e^{2hnv|\mathbf P|} R_n
+          \le [1-(2/3-o_h(1))(1-v)] I_{\mathcal V_h}.
+$$
+Indeed $P,Q$ commute with spatial translations. Apply the same proof to $e^{-2h(H-v|\mathbf P|)}$. On the forward cone its complementary multiplier is at least $(1-v)B_h$ by concavity. The exponentials in the sum are understood fibrewise with this bounded extension. This gives a strict return estimate down to zero spatial momentum. For the gap one still needs control of long excursions at small momentum. The [overlap calculation](stress-capture.md) gives another way of quantifying the contribution of the late states.

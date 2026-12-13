@@ -96,6 +96,8 @@ At 128 sites per cell the overlapping trial gives 0.277272, 0.257599 and 0.20641
 
 ### Moving both boundaries
 
+The [spatial stress check](spatial_stress.py) directly integrates the three ultraviolet radial coefficients at five momenta. It checks the [sum of first returns](../notes/spatial-stress-bound.md#5-summing-every-later-return-to-the-prepared-space) on a noncommuting two-channel compression, then evaluates the [late normalized overlap](../notes/stress-capture.md#3-one-fixed-prescription-for-the-amplitude) on three specified mass and trial pairs. These calculations test the normalization and the overlap formula. They supply no measured mass.
+
 The standard-library [window test](window_loss.py) checks the diameter and arc terms of the [half-disc calculation](../notes/half-derivative.md#2-analyticity-on-the-past-side), the dyadic telescope for a mixture with a very light lowest atom and the width of the analytic packet in [the thin-edge example](../notes/thin-edge.md#2-a-packet-with-an-almost-constant-top). It does not sample the Wilson predictors.
 
 The CPU target includes [projected_loss.py](projected_loss.py). It embeds nine energies in a larger space, discards successive coordinates and checks the compressed Gram matrices in the [ordinary loss calculation](../notes/ordinary-loss.md). They do not commute. An independent quadrature tests the [Poisson integral of the logarithm](../notes/translated-variation.md#1-real-polynomials-and-their-complex-zeros) against the complex zeros of the moving polynomials. This tests the finite identities only.
