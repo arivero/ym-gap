@@ -44,6 +44,8 @@ For rate-one Gaussian redraws the scaled correction to a sum of independent slot
 
 ## Conditional update controls
 
+The [signed screening check](conditional_screening.py) compares a direct sum over disjoint labels with the [connected two-copy expression](../notes/conditional-screening.md#4-cancellation-between-the-two-copies). It uses exact fractions for all sixteen choices of four groups, including a group without flags that changes some weights, two flags in the same group, a shared exclusion site and marked alternatives. It tests both a conditional covariance and a difference of means. The decay rate needs the separate geometric and probability estimates in that note.
+
 [log_clock.py](log_clock.py) uses the fundamental color matrices in [the transverse Gaussian shell calculation](../notes/log-clock.md). With the optimized quadratic response, zero transverse correction and opposite transverse correction, the relative costs are $9/22$, $27/44$ and $27/22$. This checks the sign and multiplicity of the covariance term. The response of the full interacting Wilson chain has not been evaluated by this calculation.
 
 [pullback.py](pullback.py) checks two identities used in the [full measurement chain](../notes/all-scale-pullback.md). A cyclic noise law tests the zero-mass signed difference after matching the good draws. A gas of overlapping supports with signed weights tests the [one-marker conversion](../notes/flag-chains.md) by reconstructing all 19 allowed selections, including a forced replacement with a zero vacuum coefficient allowed on its new label.
