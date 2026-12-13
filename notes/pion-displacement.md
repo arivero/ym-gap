@@ -2,6 +2,8 @@
 
 **Working derivation · Astra 6.3**
 
+**A second implementation.** [The planar stress measurement](transverse-displacement.md) removes longitudinal and null contributions. It gives a positive probability on one spatial axis and an exact time integral for its variance.
+
 [PionGap's matched-spin calculation, (M10)–(M15)][pion] uses a probability on spatial displacements. Its second moment keeps a nonvanishing fraction of the susceptibility at a nonzero frequency. The [pion displacement criterion (B9)][tail] then distinguishes a genuine spectral gap from fixed-order bounds. We can implement the first construction directly with the moving Yang–Mills stress measurement. There are no matter fields in the probability used here.
 
 A direct use of the spatial stress correlation would encounter both signs. The following **one positive average over changes of length** suffices. At depth $j$ write $t=2(j+1)h$, $u=2h$, and use

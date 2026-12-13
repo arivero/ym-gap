@@ -26,6 +26,7 @@ check:
 	$(PYTHON) controls/block_rate.py
 	$(PYTHON) controls/infrared.py
 	$(PYTHON) controls/pion_displacement.py
+	$(PYTHON) controls/transverse_displacement.py
 	$(PYTHON) controls/slices.py
 	$(PYTHON) controls/far_information.py
 	$(PYTHON) controls/interior.py

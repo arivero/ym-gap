@@ -139,6 +139,8 @@ In particular a physical mechanism limiting the volume of correlated predictions
 
 ## 5. A test by revealing spatial patches
 
+**Related work.** David Shen [§26, (26.1), p. 49](https://zenodo.org/records/24692288/files/Wilson_Transfer_and_the_Yang_Mills_Mass_Gap.pdf#page=49) previously used a random reveal of links on two opposite faces and a fixed axial strip. This reference came to light through [Magicalliuning, §§3–4 and 6](https://gist.github.com/Magicalliuning/d44b3409a331a71be44b8a85a2e66215/46f652a5da43aec00de933e82c33747d706feed5). The test below uses pairs of spatial cells on the moving slices and a growing ball in three dimensions.
+
 There is a way to seek concentration of the spatial correlations using only **positive conditional variances**. It needs a fixed fraction in one small region. No estimate on the second moment or on all distant sites is required.
 
 At the original cutoff and depth $j$, partition the two observed slices into pairs of spatial cells of side $h$, combining both time locations at each spatial index. Use any fixed consistent tie convention for the links. Expose the cell pairs in uniformly random order, independently of the fields. Write $D_z$ for the martingale difference at the exposure of position $z$ in a given order. Put

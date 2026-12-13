@@ -2,6 +2,8 @@
 
 **Working calculation · Astra 6.3**
 
+**Another polarization.** [The compact spin-two measurement](transverse-displacement.md#4-a-moment-and-a-directly-measurable-loss) allows zero momentum on a single axis while retaining its transverse momentum distribution.
+
 **Update.** The [clock argument (5)–(6)](clock-obstruction.md#6-consequence-for-piongaps-original-test) would rule out the sufficient power bounds below on its strengthened schedules. It leaves the physical momentum-window question open.
 
 [PionGap's 13 December paper, §§2–7][sharp], asks how much of the spatial momentum range has to be measured. For its general implementing density, a ball of radius $\Lambda>0$ with measured edge $M_\Lambda$ gives $\min(\Lambda,M_\Lambda/2)\le\Delta\le M_\Lambda$ without using a boost action. For the covariant Wilson stress we have more information. A **single annulus excluding zero** suffices at the cost of a known kinematic subtraction. The annulus can even shrink towards zero as the approximation is improved.
