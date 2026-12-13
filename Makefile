@@ -28,6 +28,7 @@ wilson:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/magnetic.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/wilson.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/temporal_links.py
+	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/log_clock.py
 
 gpu:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/wilson.py --gpu --side 8

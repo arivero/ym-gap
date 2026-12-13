@@ -83,6 +83,8 @@ $$
 
 **Removing the record.** The [two-copy exchange](notes/coarse-seams.md) first removed the exceptional information from the observation on a growing prefix. The [repair of the signed corrections](notes/patch-repair.md) and [iteration](notes/iterated-seams.md) now recover the moving predictors on two bands at a fixed physical spacing. The squared error for each bounded input is at most $C_{R,j,k}\widehat\beta_{m+1}^{40}a_m$. The [fixed observation](notes/exterior-observation.md) is a ratio of two limiting densities in the exterior bands. Take the mesh limit first and remove this spacing at fixed period. The generator on which to test the approximation remains the fine generator.
 
+**Check the clock.** The [logarithmic cost test](notes/log-clock.md) quantifies the correction that would make fixed observations freeze. In a transverse Gaussian shell the optimal coefficient is $9/22$ of the running coefficient and an opposite correction gives $27/22$. The sign on the actual measure depends on a realizable lift and the omitted errors. A proof of freezing would rule out this certificate while leaving the question of the physical rate open.
+
 ## 3. Try to reject a threshold on the same measurement
 
 The original question [W](notes/resolvent.md) is whether one positive $c$ annihilates the ordered slow weight of every sufficiently large fixed $D_k$ below $c\beta a^2$. The [two-reading obstruction](notes/matching-cost.md#results) already rules out $c>3B_0^2/(2N)$ with $B_0=-u^{-1}\log(e_1/e_0)$ from the physical increment moments. No numerical value of $B_0$ has been assumed.
