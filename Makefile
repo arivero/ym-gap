@@ -1,6 +1,6 @@
 PYTHON ?= python3
 
-.PHONY: check wilson gpu
+.PHONY: check wilson gpu piongap
 check:
 	$(PYTHON) controls/spectrum.py
 	$(PYTHON) controls/pion_frame.py
@@ -23,3 +23,7 @@ wilson:
 gpu:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/wilson.py --gpu --side 8
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/magnetic.py --gpu --largest 96
+
+PIONGAP ?= ../piongap
+piongap:
+	$(PYTHON) controls/piongap.py "$(PIONGAP)"

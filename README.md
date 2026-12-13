@@ -6,7 +6,7 @@ Research handoff from [PionGap, 12 December 2026](https://github.com/arivero/pio
 
 The physical question is whether every excitation of the chosen infinite-volume vacuum costs at least some fixed energy $\Delta>0$. A local probe can miss the lightest states. The proposed exception is the **total local energy density**. Its spatial charge translates every local field. The [charge review](notes/charge.md) explains why this limits how much low energy the probe can miss.
 
-[Technical handoff](HANDOFF.md) · [Time, compute and stop rules](RESOURCES.md) · [Pinned sources](reference/README.md) · [Reproducible checks](controls/README.md)
+[PionGap results used here](reference/README.md#what-came-from-piongap) · [Technical handoff](HANDOFF.md) · [Time, compute and stop rules](RESOURCES.md) · [Pinned sources](reference/README.md) · [Reproducible checks](controls/README.md)
 
 **A second route from PionGap.** [The trace-pair calculation](notes/trace-pair.md) adapts the longitudinal-pion reconstruction to the stronger November operator product expansion. Two scalar stress traces split along different spatial axes recover the difference of two diagonal stresses. As a result, a positive decay rate for a specified family of scalar four-point functions would also certify a common physical gap.
 
