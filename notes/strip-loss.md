@@ -74,7 +74,7 @@ $$
 $$
 For the prescribed $\tau$ the [cosine taper](directional.md#turning-1-into-a-single-resolvent-estimate) already gives the stronger coefficient one on $r$. The new result is control of the restricted solve itself, and the freedom to choose other widths or shifts.
 
-The [exceptional-link comparison](rare-staples.md#4-which-resolvents-can-now-be-compared) at the physical clock reaches only a shrinking strip. Taking $L=L(a)\to0$ in (1) loses a factor of order $L^2$ and cannot transfer that result to constant physical width. A lower estimate on a single pinned slab of positive physical width remains necessary for this route.
+The [first exceptional-link comparison](rare-staples.md#4-which-resolvents-can-now-be-compared) at the physical clock reaches only a shrinking strip. Taking $L=L(a)\to0$ in (1) loses a factor of order $L^2$. The [stronger comparison](full-link-comparison.md) directly handles every fixed physical width. A positive lower estimate on one pinned slab average remains necessary for this route.
 
 ## Can the geometric factor be sharpened?
 

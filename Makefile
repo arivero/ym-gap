@@ -12,6 +12,8 @@ check:
 	$(PYTHON) controls/tangent_range.py
 	$(PYTHON) controls/seam_response.py
 	$(PYTHON) controls/staples.py
+	$(PYTHON) controls/staple_gram.py
+	$(PYTHON) controls/staple_paths.py
 	$(PYTHON) controls/block_rate.py
 	$(PYTHON) controls/infrared.py
 	$(PYTHON) controls/slices.py

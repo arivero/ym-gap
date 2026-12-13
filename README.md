@@ -12,6 +12,16 @@ $$
 
 This project takes up [PionGap's open Wilson estimate](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/NEXT.md#can-an-energy-density-estimate-give-the-pure-yangmills-gap). The law contains only gauge links. **A positive rate on the interacting history remains unproved.** The calculations below have been checked within this project. External review of the new deductions is still needed.
 
+## What do the numbers mean physically?
+
+Imagine measuring the energy density near the origin and trying to predict its change from two time slices. Move both slices farther away. Write $A_j$ for the mean square of the best prediction after $j$ moves. If $A_j$ decays like $e^{-2Mhj}$, another step removes a fraction $1-e^{-2Mh}$. With a power law $A_j\sim j^{-8}$, even a dramatic initial loss can give way to a vanishing fraction. The [exact result](notes/directional.md#exact-rate-in-both-ordered-limits) identifies the long-run logarithmic rate with the lowest energy seen by the stress measurement. A positive rate would establish a physical mass gap.
+
+The number $7.20$ in the [link comparison](notes/full-link-comparison.md) answers a separate question about errors. At fixed physical volume the number of links grows like $a^{-4}$ and the comparison time like $a^{-2}$. An exceptional configuration with dimensionless action cost $c\beta$ contributes at most $e^{-c\beta}$ up to subleading factors. On our trajectory the combined error is bounded by a constant times
+$$
+       a^{-4}a^{-2}e^{-c\beta}=a^{33c/(4\pi^2)-6+o(1)} .
+$$
+Any cost above $24\pi^2/33=7.17789\ldots$ makes this error vanish. Below it the estimate is inconclusive. The physical parameters stay on the same trajectory throughout. No phase transition occurs in the argument at this number. The finite matrices in the proof encode geometric inequalities among link paths. Their coefficients were found numerically and verified using exact arithmetic.
+
 ## The original Wilson question
 
 On a periodic Wilson lattice let $A=d_\omega^*d$ be the nonnegative generator for diffusion of the links. Let $D_k=P_k-\tau_uP_k$ be the difference of two time translates of [the matched bounded representative](notes/matching.md) of $T^E_{44}$. Does one $c>0$ work for every sufficiently large fixed $k$ in
@@ -34,6 +44,8 @@ under (W) for fundamental $SU(N)$. This quadruples the conditional one-label rat
 
 | Result | Why it matters |
 |---|---|
+| [Link diffusion and exact draws](notes/full-link-comparison.md) | The two positive-average tests are equivalent on the full Wilson history. A local action cost above $7.20$ for exceptional link configurations clears the volume and time costs together. [Exact rational certificates](controls/staple_gram.py) check the matrix inequalities. |
+| [Time strips](notes/strip-loss.md) and [spatial range](notes/tangent-range.md) | Updates within $2h$ of the two conditioning slices retain at least $99.25\%$ of the optimum in the mesh limit. A trial confined to a bounded spatial box loses the late signal. [The seam response](notes/seam-response.md) gives a constructive trial and full error estimate. |
 | [Conditional variance on the actual blocking history](notes/joint-blocks.md) | A growing number of initial steps can be replaced by the noisy coarse field and sparse exceptional information. The squared error on the forced resolvents is $a^2\beta^{o(1)}$ at fixed level. The retained field is still at a shrinking physical scale. |
 | [PionGap's spectral coverage test](notes/pion-frame.md) | The conditional variance supplies the lower frame bound for the whole auxiliary slow space. Compressing the resolvent gives a uniform absolute error over **all** positive powers. Its near-one spectral weight remains to be bounded. |
 | [Moving the two boundaries](notes/directional.md) | The physical rate is recovered from the decay of an exterior conditional mean. A positive average loss certified by one resolvent per physical depth would suffice. This is the [first priority](NEXT_STEPS.md#1-measure-the-loss-as-the-boundaries-move). |

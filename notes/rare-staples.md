@@ -2,6 +2,8 @@
 
 **Working calculation · Astra 6.3**
 
+**Update.** The [extended path comparison](full-link-comparison.md) improves the occupied cost to $7.20$ and proves the full reverse implication. The elementary bounds here explain the smaller neighborhood and give the conditional Poisson construction.
+
 Consider the [moving-boundary loss](directional.md) for Wilson $SU(3)$ on the [specified history](matching.md). One possible construction starts with exact conditional draws on links and converts their fluctuations into link tangents. The [worst single-link barrier](staple-barrier.md) is $1/2$ in units of $\beta$. Using it on every link would lose a power of the mesh. Here we localize the exceptional part on the **actual** Wilson measure.
 
 Write $E_e$ for integration of link $e$ given all other links, $A_e=d_e^*d_e$ for its conditional diffusion, and $H_I=\sum_{e\in I}(1-E_e)$. Put $A_I=\sum_{e\in I} A_e$ and $b_0=33/(4\pi^2)$. We obtain the following two estimates, with arbitrarily small fixed slack $\varepsilon>0$.
