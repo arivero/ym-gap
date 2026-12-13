@@ -16,6 +16,8 @@ The present explicit lower bound is $1-b_{j+1}/b_j$ for $b_j=(j+1)^{-6}-2(j+2)^{
 
 **Using a squared response.** [The variance calculation (1)–(5)](notes/box-variance.md) instead uses a central overlap integral. Its sufficient threshold is $1/324$ on the explained-to-unexplained variance ratio, with the indicated moments over the observed neighbors. A mixed log oscillation below $4\operatorname{arsinh}(1/18)$ suffices uniformly. [The larger box (6)](notes/box-variance.md#4-integrating-the-neighboring-exterior-instead-of-maximizing-over-it) allows the first exterior to be averaged too.
 
+**The fine variables.** [The information bound](notes/area-information.md) charges a finite price per surface patch across a fixed physical gap, including an exponentially small one-step estimate with input coordinates held fixed. This controls the information carried by the growing number of fine links. The small response required in (4) still has to be proved.
+
 **An alternative using whole time intervals.** The following update asks for persistence on a single initial reading.
 
 Use the original Wilson links and all the sampled variables down to one sufficiently fine **fixed** physical level $m$. Let $d$ be the conditional mean of the literal difference at that level. Choose a fixed spacing $l$, with $l=h$ in the basic experiment. Let $P$ redraw the complete joint variables in time intervals of radius $l/3$ centered at multiples of $l$, conditioning on their complement. Let $Q$ do the same with centers displaced by $l/2$. Define
