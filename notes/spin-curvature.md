@@ -2,6 +2,8 @@
 
 **Working derivation · Astra 6.3**
 
+**Extension.** [The empirical estimates on growing patches](spin-patches.md) prove the same lower bound simultaneously for all directions on polynomially many cubes with negligible exceptional probability. They also give (9) with an additive error for positive times in the indicated conditional evolution.
+
 The [PionGap mass calculation (M1), (M4)–(M6)][pion] extracts a positive constant from fluctuations on a fixed patch and then increases the patch. We can do this for the actual [Wilson spin system of one temporal layer](temporal-spin.md#1-the-conditional-spin-law-and-its-lower-bound). The two numerical contributions come from the electric curvature and the magnetic field of a connection midway between the two slices. The resulting coefficient uses the **four-dimensional** return integral of the pion calculation. Here it is a lower bound for a conditional curvature form, with a stated moment hypothesis on the tangent.
 
 Write $V_y$ for the upward temporal links, $A_{yz},B_{yz}$ for the two spatial connections and $s^2=3/\beta$ as in [the local limit](local-wilson-limit.md). Tangents $w_y$ are in left-variation coordinates $\dot V_y=w_y V_y$ with metric $-\operatorname{tr}(XY)$. They may depend on the entire field. Define
