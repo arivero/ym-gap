@@ -2,6 +2,8 @@
 
 **Working derivation · Astra 6.3**
 
+**Extension.** The [literal estimate](stopped-literal.md) now controls the normalized inserted density itself in ordinary moments. With those additional source estimates, [one fixed observable](fixed-stress.md) suffices in place of (3) for a family.
+
 We separate the short-distance part of the transfer from the long-distance part on the **actual** Yang–Mills history. The short-distance contribution to the matched correlation has a strictly positive exponential rate, uniform in the period and in the number of blocking steps. It can be made arbitrarily large in physical units by taking a sufficiently fine **fixed** stop. The long-distance part is a covariance of bounded, exponentially localized functions on the one stopped field. We give both the rate and the remaining physical estimate.
 
 This uses [conditional screening](conditional-screening.md) and the [pinned source construction](../reference/README.md#inputs-from-the-november-yangmills-release). It is an averaged version of the fluctuation and localization steps suggested in [Navstokgap, Lemmas 2–3][nav]. We use neither a spectral-gap assumption on the fine links nor a uniform pointwise estimate for every coarse field. All blocking steps here are the original ones.
