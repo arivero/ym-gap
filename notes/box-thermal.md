@@ -64,10 +64,13 @@ Rows from $0.70$ upward use the lattice pressure and the rows below use the glue
 
 **A proof.** By (1) the open inequality is an upper bound on the coupling integral of a plaquette excess between two periodic boxes, uniform along the returning family. The integrand is the response of one local expectation to halving the period. This is the same information as a finite-volume transfer bound at spatial side $2T$, and no estimate of it is offered here.
 
+**The same scalar elsewhere.** The trace test of [navstokgap's one-slice source][nav], $\mathcal L_R=\log[Z(R/2)/\sqrt{Z(R)}]$ on a box of side $R$, is this quantity at $T=R/2$: $\mathcal L_R=8\hat p=-\tfrac12\log(1-d)$. On the table of §3 it is $0.016$ at $R=1.80$ fm and $0.20$ at $R=1.40$ fm, so its sufficient condition $\mathcal L_R\le CR$ holds there with $C=0.15\ {\rm fm}^{-1}$. The two programmes ask for a bound on one number. (Added 14 December; posted on [navstokgap issue 18](https://github.com/arivero/navstokgap/issues/18#issuecomment-7683994259).)
+
 ```sh
 python3 controls/box_thermal.py
 ```
 
+[nav]: https://github.com/arivero/navstokgap/blob/23bb2c7/notes/mass-gap-obligations-lattice.md#a-one-slice-source-from-a-thermal-trace-bound
 [bors]: https://arxiv.org/abs/1204.6184
 [at]: https://arxiv.org/abs/2007.06422
 [ltw]: https://arxiv.org/abs/hep-lat/0307017

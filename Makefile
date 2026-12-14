@@ -54,11 +54,13 @@ wilson:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/shifted_solve.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/zero_mode_stiffness.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/line_lifetime_table.py
+	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/slice_flow_table.py
 
 gpu:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/wilson.py --gpu --side 8
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/magnetic.py --gpu --largest 96
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/line_lifetime.py --check
+	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/slice_flow.py --check
 
 PIONGAP ?= ../piongap
 piongap:
