@@ -954,10 +954,13 @@ def family(runs, ests, found, brackets, lp):
     return ran, bad
 
 
-def volume_groups(folder, flows):
+def load_sub(folder, sub):
+    """Merged flow_* runs of a subdirectory of the data directory."""
+    return merge([load(p) for p in sorted(glob.glob(os.path.join(folder, sub, "flow_*.json")))])
+
+
+def volume_groups(vol, flows):
     """Groups (beta, runs sorted by N) of volume/flow_* runs plus the main-directory run of that beta."""
-    vol = [load(p) for p in sorted(glob.glob(os.path.join(folder, "volume", "flow_*.json")))]
-    vol = merge(vol)
     groups = []
     for beta in sorted({r["beta"] for r in vol}):
         g = sorted([r for r in vol + flows if abs(r["beta"] - beta) <= 1e-6], key=lambda r: (r["N"], r["name"]))
@@ -972,6 +975,36 @@ def volume_groups(folder, flows):
     return groups
 
 
+def scan_row(r, s, f, lp, bad, where):
+    """Lattice-unit quantities of one run at flow index f (P): values for the assertions and printed cells."""
+    N, t, rs = r["N"], r["t"][f], s["rho_samples"][:, :, 0]
+    with np.errstate(divide="ignore", invalid="ignore"):
+        ml = jack(np.where(rs[:, f, 1] > 0, -np.log(rs[:, f, 1]), np.nan))
+    v = {"N": N, "f": f, "chi": (s["chi"][0][f, 0], s["chi"][1][f, 0]), "ml": ml,
+         "e_c": fmtg(s["e"][0][f, 0], s["e"][1][f, 0]), "chi_c": fmtg(s["chi"][0][f, 0], s["chi"][1][f, 0]),
+         "ce2_c": fmtg(s["chi_e2"][0][f, 0], s["chi_e2"][1][f, 0]), "ml_c": fmt(ml[0], ml[1])}
+    if not lp:
+        return v
+    band = (.5*N, 4.*N)
+    rho, sig = s["rho"][0][f, 0], s["rho"][1][f, 0]
+    fits = []
+    for tmin in (1, 2):
+        if f == 0 or N//2 - tmin + 1 < 3:
+            fits += ["-", "-"]
+            continue
+        A, eA, x, ex = fit_jack(N, rs[:, f], sig, tmin)[:4]
+        fits += [fmt(A, eA, 3), fmt(x/N, ex/N, 3)]
+        v[f"am{tmin}"] = (x/N, ex/N)
+    W = [certify(N, rho, sig, band, z, bad, f"{where} {r['name']} f={f} z={z}") for z in ZS]
+    x, w, _ = lo_measure(N, t)
+    amlo = [np.nan if f == 0 else single_level(N, lo_shape(N, t, 0)[0], sig, tmin)[1]/N for tmin in (1, 2)]
+    v.update(amlo1=amlo[0], fits_c=" ".join(f"{c:>10}" for c in fits),
+             w_c=" ".join(f"{'infeas.' if u is None else f'{u:.4f}':>7}" for u in W),
+             lo_c=" ".join(f"{('-' if np.isnan(u) else f'{u:.3f}'):>7}" for u in amlo),
+             wlo_c=f"{w[(x >= band[0]) & (x <= band[1])].sum():6.3f}")
+    return v
+
+
 def table9(beta, runs, ests, lp, bad):
     print(f"\nTable 9  volume dependence at fixed lattice spacing (P), beta = {beta:g}, lattice units: e, chi "
           "and chi/e^2 are intensive; a m = x/N from the single-level fit; W = certified least weight of "
@@ -981,37 +1014,84 @@ def table9(beta, runs, ests, lp, bad):
     head = f"  {'N':>3} {'t':>6} {'e':>12} {'chi':>12} {'chi/e^2':>11} {'-log rho1':>11}"
     if lp:
         head += (f" {'A(1)':>10} {'am(1)':>10} {'A(2)':>10} {'am(2)':>10} {'W2':>7} {'W3':>7}"
-                 f" {'thr/N':>6} {'amLO':>6} {'WLO':>6}")
+                 f" {'thr/N':>6} {'amLO(1)':>7} {'amLO(2)':>7} {'WLO':>6}")
+    vals = []
     for f in range(4):
         print(f"  f={f}")
         print(head)
         for r, s in zip(runs, ests):
             if f >= len(r["t"]):
                 continue
-            N, t, rs = r["N"], r["t"][f], s["rho_samples"][:, :, 0]
-            with np.errstate(divide="ignore", invalid="ignore"):
-                ml = jack(np.where(rs[:, f, 1] > 0, -np.log(rs[:, f, 1]), np.nan))
-            row = (f"  {N:3} {t:6.3f} {fmtg(s['e'][0][f, 0], s['e'][1][f, 0]):>12} "
-                   f"{fmtg(s['chi'][0][f, 0], s['chi'][1][f, 0]):>12} "
-                   f"{fmtg(s['chi_e2'][0][f, 0], s['chi_e2'][1][f, 0]):>11} {fmt(ml[0], ml[1]):>11}")
+            v = scan_row(r, s, f, lp, bad, "volume")
+            vals.append(v)
+            row = (f"  {r['N']:3} {r['t'][f]:6.3f} {v['e_c']:>12} {v['chi_c']:>12} {v['ce2_c']:>11} "
+                   f"{v['ml_c']:>11}")
             if lp:
-                band = (.5*N, 4.*N)
-                rho, sig = s["rho"][0][f, 0], s["rho"][1][f, 0]
-                fits = []
-                for tmin in (1, 2):
-                    if f == 0 or N//2 - tmin + 1 < 3:
-                        fits += ["-", "-"]
-                        continue
-                    A, eA, x, ex = fit_jack(N, rs[:, f], sig, tmin)[:4]
-                    fits += [fmt(A, eA, 3), fmt(x/N, ex/N, 3)]
-                W = [certify(N, rho, sig, band, z, bad, f"volume {r['name']} f={f} z={z}") for z in ZS]
-                x, w, _ = lo_measure(N, t)
-                amlo = "-" if f == 0 else f"{single_level(N, lo_shape(N, t, 0)[0], sig, 1)[1]/N:.3f}"
-                row += (" " + " ".join(f"{c:>10}" for c in fits) + " "
-                        + " ".join(f"{'infeas.' if v is None else f'{v:.4f}':>7}" for v in W)
-                        + f" {np.arcsinh(np.sin(np.pi/N))*4:6.3f} {amlo:>6} "
-                        f"{w[(x >= band[0]) & (x <= band[1])].sum():6.3f}")
+                row += (f" {v['fits_c']} {v['w_c']} {np.arcsinh(np.sin(np.pi/r['N']))*4:6.3f} "
+                        f"{v['lo_c']} {v['wlo_c']}")
             print(row)
+    return vals
+
+
+def volume_checks(beta, runs, vals, lp):
+    """Assertions g-j on one volume group; returns failures."""
+    bad = []
+
+    def check(name, ok, text):
+        print(f"volume {name}: {text}: {'ok' if ok else 'FAILED'}")
+        if not ok:
+            bad.append(f"volume {name}: {text}")
+
+    for key, name, label in (("chi", "g", "chi_P"), ("ml", "h", "-log rho_P(1)")):
+        pulls = [(abs(a[key][0] - b[key][0])/np.hypot(a[key][1], b[key][1]), a["f"], a["N"], b["N"])
+                 for a in vals for b in vals if a["f"] == b["f"] and a["N"] < b["N"]]
+        worst = max(pulls)
+        check(name, worst[0] <= 3, f"beta = {beta:g}, {label} equal between all N within 3 sd, every f: "
+              f"largest pull {worst[0]:.2f} (f={worst[1]}, N={worst[2]} vs {worst[3]})")
+    ref = [(n, x0) for (n, b), (x0, _) in REF_LEVELS.items() if abs(b - beta) <= 1e-6]
+    if not lp or not ref:
+        print(f"volume i skipped: {'SciPy not available' if not lp else 'no REF_LEVELS entry for this beta'}")
+    else:
+        am = ref[0][1]/ref[0][0]
+        pulls = [(abs(v["am2"][0] - am)/v["am2"][1], v["f"], v["N"]) for v in vals if "am2" in v]
+        worst = max(pulls)
+        check("i", worst[0] <= 3, f"beta = {beta:g}, am(2) within 3 sd of x0/N0 = {am:.5f}, f >= 1: "
+              f"largest pull {worst[0]:.2f} (f={worst[1]}, N={worst[2]})")
+    if lp:
+        last = max(v["f"] for v in vals)
+        lo_ = sorted((v["N"], v["amlo1"]) for v in vals if v["f"] == last)
+        drop = 1 - lo_[-1][1]/lo_[0][1]
+        check("j", drop >= .15, f"beta = {beta:g}, amLO(1) at f={last} falls from {lo_[0][1]:.3f} (N={lo_[0][0]}) "
+              f"to {lo_[-1][1]:.3f} (N={lo_[-1][0]}): {100*drop:.1f} percent >= 15")
+    else:
+        print("volume j skipped: SciPy not available")
+    return bad
+
+
+def table10(runs, lp, bad):
+    """runs: list of (source, run, estimates) of one (N, beta)."""
+    r0 = runs[0][1]
+    print(f"\nTable 10  flow-time dependence at fixed lattice (P), N = {r0['N']}, beta = {r0['beta']:g}, lattice "
+          "units; sources main, volume, flowtime; W = certified least weight of a w in [0.5, 4]; LO on the "
+          "same lattice")
+    head = (f"  {'src':<8} {'t':>6} {'s8t/N':>6} {'eps':>7} {'e':>12} {'chi':>12} {'-log rho1':>11}")
+    if lp:
+        head += (f" {'A(1)':>10} {'am(1)':>10} {'A(2)':>10} {'am(2)':>10} {'W2':>7} {'W3':>7}"
+                 f" {'amLO(1)':>7} {'amLO(2)':>7} {'WLO':>6}")
+    else:
+        head += "  (SciPy not available: fit, W and LO columns skipped)"
+    print(head)
+    order = {"main": 0, "volume": 1, "flowtime": 2}
+    rows = sorted(((r["t"][f], order[src], src, r, s, f) for src, r, s in runs for f in range(1, len(r["t"]))),
+                  key=lambda q: q[:2])
+    for t, _, src, r, s, f in rows:
+        v = scan_row(r, s, f, lp, bad, src)
+        eps = r["eps"][f - 1] if r["eps"] is not None and len(r["eps"]) >= f else np.nan
+        row = (f"  {src:<8} {t:6.3f} {np.sqrt(8*t)/r['N']:6.3f} {num(eps, 5):>7} {v['e_c']:>12} {v['chi_c']:>12} "
+               f"{v['ml_c']:>11}")
+        if lp:
+            row += f" {v['fits_c']} {v['w_c']} {v['lo_c']} {v['wlo_c']}"
+        print(row)
 
 
 def main():
@@ -1073,8 +1153,16 @@ def main():
         print("SciPy not available: Table 7 (single-level description) is skipped")
     bad += level_selftest()
     brackets = table8(flows, ests) if flows else {}
-    for beta, group in volume_groups(folder, flows):
-        table9(beta, group, [estimates(r) for r in group], lp, bad)
+    vol, ft = load_sub(folder, "volume"), load_sub(folder, "flowtime")
+    nvol = 0
+    for beta, group in volume_groups(vol, flows):
+        vals = table9(beta, group, [estimates(r) for r in group], lp, bad)
+        bad += volume_checks(beta, group, vals, lp)
+        nvol += 1
+    for N, beta in sorted({(r["N"], r["beta"]) for r in ft}):
+        same = lambda rs: [r for r in rs if r["N"] == N and abs(r["beta"] - beta) <= 1e-6]
+        table10([(src, r, estimates(r)) for src, rs in (("main", flows), ("volume", vol), ("flowtime", ft))
+                 for r in same(rs)], lp, bad)
     nfam, b = family(flows, ests, found, brackets, lp) if flows else (0, [])
     bad += b
     if checks:
@@ -1090,7 +1178,7 @@ def main():
     assert not bad, "\n".join(bad)
     print(f"assertions: calibration ({len(calib)} files), rho_P(N/8) > 5 sd ({len(flows)} flow files)"
           + (", LP certificates, single-level self-test" if lp else "") + ", level-weight and moment identities"
-          + (", family" if nfam else "") + ": pass")
+          + (", family" if nfam else "") + (", volume" if nvol else "") + ": pass")
 
 
 if __name__ == "__main__":

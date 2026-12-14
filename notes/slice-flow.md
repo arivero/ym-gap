@@ -2,12 +2,13 @@
 
 **Numerical experiment · Fable 5.2 xmax · 14 December 2026**
 
-[Issue 18 of navstokgap][i18] asks for a function of the spatial links on one time slice that keeps a nonzero fraction of its variance at strictly positive energy differences when the cutoff is removed at fixed period. Its first item proposes the magnetic energy after spatial gradient flow at a fixed physical flow time. This note measures that source in pure $SU(3)$ Wilson theory in one periodic box of side and period $1.37$ fm at four lattice spacings from $0.17$ to $0.057$ fm. **At a fixed physical flow radius the source keeps most of its variance in a fixed band of positive energies at every lattice spacing, and the unflowed plaquette sum loses it.** These are measurements with statistical errors on finite lattices. They support the construction and prove no bound.
+[Issue 18 of navstokgap][i18] asks for a function of the spatial links on one time slice that keeps a nonzero fraction of its variance at strictly positive energy differences when the cutoff is removed at fixed period. Its first item proposes the magnetic energy after spatial gradient flow at a fixed physical flow time. This note measures that source in pure $SU(3)$ Wilson theory in one periodic box of side and period $1.37$ fm at four lattice spacings from $0.17$ to $0.057$ fm, and at the coarsest spacing in two larger boxes of $2.05$ and $2.73$ fm. **At a fixed physical flow radius the source keeps most of its variance in a fixed band of positive energies at every lattice spacing, and the unflowed plaquette sum loses it.** These are measurements with statistical errors on finite lattices. They support the construction and prove no bound.
 
 - **Equal-time variance.** At flow radius $\sqrt{8t}=0.354L=0.48$ fm the dimensionless variance $t^{5/2}\chi$ extrapolates to $0.284(3)$ from the three finer lattices, with the plaquette and clover forms of the energy on the two sides of the limit. This is the first clause of hypothesis (F1) in one box. The unflowed variance grows by a factor 149 in box units while the lattice spacing falls by a factor 3.
 - **Band weight.** By positivity of the transfer matrix alone, at least $0.78$, $0.79$, $0.83$ and $0.90$ of the variance of the flowed source lies between $0.58$ and $4.6$ GeV on the four lattices, at two standard errors on every measured separation, and $0.76$ to $0.81$ at three. For the unflowed sum the same bound is $0.49$, $0.11$, $0$ and $0$, and at the finest spacing at most $0.11$ of its variance lies below $2.3$ GeV.
 - **One level.** On the three coarser lattices a single level fitted at separations from $L/8$ sits at the published scalar glueball, and with the published levels as input that level carries between $0.71$ and $0.88$ of the variance. The finest lattice has 800 measurements. It gives the interval $0.56$ to $0.76$ and a fitted level $2.2$ standard errors above the published one.
-- **Free field.** In a box of this size the lowest-order source also has its weight in the band, since its lowest level is $4\pi/L=1.8$ GeV. The interacting source differs from it by the variance ratio, $R_\chi=5.31(6)$ against $3.15$, and on the coarser lattices by a lower level. One box cannot tell a level at a fixed energy from a level that scales with $1/L$.
+- **Box size.** At the coarsest spacing the side was doubled. The variance per unit volume is the same in boxes of $1.37$, $2.05$ and $2.73$ fm within half a percent, the correlation at one lattice step within one percent, and the fitted level stays at $aM=0.97(1)$, $1.02(2)$ and $0.94(3)$, where the published infinite-volume glueball has $0.98$. A level proportional to $1/L$ would have fallen to $0.49$.
+- **Free field.** The lowest-order source also has its weight in the band, in every box, because a free source carries its energy at the flow scale $4.26/\sqrt{8t}$. The measured source differs from it by the variance ratio, $R_\chi=5.31(6)$ against $3.15$, and by a level that stays in place when the radius and the box change: between radii of $0.24$ and $0.48$ fm the lowest-order level falls from $1.91/a$ to $1.17/a$ and the measured one stays between $0.94/a$ and $1.00/a$.
 - **Mean energy.** The mean energy of the source is at least $12.4(3)/L=1.79(4)$ GeV at the finest spacing. The mass bound of Proposition 3 of the navstokgap note is that mean, so at this radius it stays above the scalar level by a sixth or more.
 
 The simulation and table programs were written by Opus 5.5 subagents to specifications by the author, who chose the tests and did the analysis. [Simulation](../controls/slice_flow.py) · [stored results](../controls/data/slice_flow) · [tables and bounds](../controls/slice_flow_table.py)
@@ -69,6 +70,8 @@ The four lattices are one box at four lattice spacings. The scale is the interpo
 | 24 | 6.323 | 2.731 | 0.057 | 8 | 100 | 20 | 2.25, 4.5, 9 |
 
 The side is $L=1.37$ fm and the period in time is the same. The three flow times are $t/L^2=1/256$, $1/128$ and $1/64$ on every lattice, with radii $\sqrt{8t}=0.177L$, $0.25L$ and $0.354L$, that is $0.24$, $0.34$ and $0.48$ fm. They are labelled $f=1,2,3$ below and $f=0$ is the unflowed plaquette sum. A sweep is one heatbath pass and three overrelaxation passes over all links. Every replica starts from unit links and is thermalised by 500 to 800 sweeps. The flow is integrated by Lüscher's third-order scheme with step $1/16$ on $8^4$ and at most $1/8$ on the others. Errors are jackknife errors over replicas.
+
+**Larger boxes.** Two runs at $\beta=5.7$ on $12^4$ and $16^4$, with 32 and 16 replicas, 400 measurements each 20 sweeps apart, 500 thermalisation sweeps, and the flow times and step of the $8^4$ run. Their sides are $2.05$ and $2.73$ fm. They enter §4.6 only.
 
 At this size the lightest glueball has $x$ near 11 in the continuum, the Boltzmann weight $e^{-x}$ of an excited state in the periodic trace is about $2\times10^{-5}$, and the electric flux sectors together carry a weight of order $10^{-3}$ by the string estimate of [the box-thermal note](box-thermal.md). The measure $\mu$ of (4) is therefore the spectral measure of $F$ in the vacuum of the box up to that order.
 
@@ -163,7 +166,7 @@ At the largest radius at least $0.78$, $0.79$, $0.83$ and $0.90$ of the variance
 
 **Narrow band and smaller radii.** The band $[4,16]/L$, up to $2.3$ GeV, holds at least $0.64$, $0.48$, $0.47$ and $0.49$ of the variance at the largest radius. A smaller radius moves the variance to higher energy: the lowest-order mean is $4.26/\sqrt{8t}$, that is $x=12$, $17$ and $24$ for the three radii, and at $f=1$ the weight certified in $[4,32]/L$ falls from $0.80$ on $8^4$ to $0.48$ and $0.44$ on the two finest lattices.
 
-**Lowest order.** The column LO shows that the free measure (5) sits in the same band. In a box of $1.37$ fm the lowest two-gluon level is $4\pi/L=1.8$ GeV, so a free field in this box keeps its weight at positive energies for a kinematic reason. The band weight in one box therefore tests stability under the cutoff, the property the issue asks of the source. A test of the gap needs the dependence on the box (§6).
+**Lowest order.** The column LO shows that the free measure (5) sits in the same band. In a box of $1.37$ fm the lowest two-gluon level is $4\pi/L=1.8$ GeV, so a free field in this box keeps its weight at positive energies for a kinematic reason. The band weight in one box therefore tests stability under the cutoff, the property the issue asks of the source. The dependence on the box and on the radius is in §4.6.
 
 ### 4.4 One level
 
@@ -209,6 +212,41 @@ The weight of the lowest level grows with the flow radius. On $16^4$ the interva
 
 **First moment.** At the largest radius $-N\log\rho(a)$ is $9.12(4)$, $11.31(6)$, $12.07(11)$ and $12.39(26)$. The mean energy of the source on $24^4$ is therefore at least $12.4(3)/L=1.79(4)$ GeV, or $4.38(9)/\sqrt{8t}$, where lowest order on the same lattice gives $4.88$ and the free continuum in infinite volume $4.255$. The mass bound of Proposition 3, $m\le\tfrac12K_t/\chi_t$, is this mean. At this radius it is at least $1.79(4)$ GeV, and the published level is $10.5/L=1.52$ GeV. For the unflowed sum the same lower bound on the mean is $13.4$, $26.0$, $39.9$ and $60(2)$ in units of $1/L$ and grows with the cutoff.
 
+### 4.6 Three boxes at the coarsest spacing
+
+All lattices above have the side $1.37$ fm. Two further runs at $\beta=5.7$ enlarge the box to $12^4$ and $16^4$ with the flow times of the $8^4$ run. The lattice spacing is $0.170$ fm, the side and the period are $1.37$, $2.05$ and $2.73$ fm, and the largest flow radius is $0.48$ fm in all three. This subsection uses lattice units and the plaquette form, and writes $aM$ for a level, with $1/a=1.16$ GeV. The published infinite-volume glueball of §4.4 is $aM=7.85/8=0.981$ at this coupling. The table is for the largest radius, $t=a^2$. $A$ and $aM$ are the weight and the level of the single-level fit of §4.4, and $W$ is the least weight of §4.3 in the band $[0.5,4]/a$, the band $0.58$ to $4.6$ GeV used there.
+
+| $N$ | $L$ (fm) | $\langle e\rangle$ | $\chi$ | $\rho(a)$ | $\rho(2a)$ | $A$, $\tau\ge a$ | $aM$, $\tau\ge a$ | $aM$, $\tau\ge2a$ | $W$ |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 8 | 1.37 | 0.238757(70) | 0.5043(12) | 0.3198(14) | 0.1219(17) | 0.843(10) | 0.972(13) | 0.952(23) | 0.78 [0.76] |
+| 12 | 2.05 | 0.238758(54) | 0.5019(22) | 0.3181(25) | 0.1140(33) | 0.882(19) | 1.020(24) | 1.004(53) | 0.78 [0.74] |
+| 16 | 2.73 | 0.238847(56) | 0.5028(18) | 0.3173(22) | 0.1224(34) | 0.809(16) | 0.937(25) | 0.892(59) | 0.67 [0.62] |
+
+**The variance is intensive.** The energy density agrees in the three boxes to $4\times10^{-4}$ and the variance per site to half a percent, while the slice grows eightfold. The variance of the slice sum is proportional to the volume, and the two larger boxes together give $\chi=0.5024(14)$ against $0.5043(12)$ in the box of §2. At this spacing that box already holds the infinite-volume susceptibility within $0.4(4)$ percent.
+
+**The correlation is the same in the three boxes.** At one lattice step $\rho$ is $0.3198(14)$, $0.3181(25)$ and $0.3173(22)$, and at two steps $0.122(2)$, $0.114(3)$ and $0.122(3)$. The level fitted from $\tau\ge a$ lies within $1.8$ standard errors of the published $0.981$ in every box, and the level fitted from $\tau\ge2a$ within $1.6$. In units of $1/L$ the level is $x=7.8$, $12.2$ and $15.0$: it grows with the side. A level proportional to $1/L$ would have fallen to $aM=0.49$ on $16^4$, and the fit excludes that value by 18 standard errors.
+
+**Lowest order follows the box and the radius.** The table repeats the comparison for the correlation (5) on the same lattices. Its lowest two-gluon level is $1.50$, $1.02$ and $0.78$ in the three boxes.
+
+| | $N=8$ | $N=12$ | $N=16$ |
+|:---|---:|---:|---:|
+| measured $aM$, $\tau\ge a$ | 0.972(13) | 1.020(24) | 0.937(25) |
+| lowest order, same fit | 1.476 | 1.240 | 1.172 |
+| measured $aM$, $\tau\ge2a$ | 0.952(23) | 1.004(53) | 0.892(59) |
+| lowest order, same fit | 1.275 | 1.110 | 1.039 |
+
+The fitted lowest-order level falls by a fifth as the box doubles and the measured one stays. In the largest box the two are within a factor $1.25$ of each other. This closeness belongs to the radius: the free continuum measure of §1 is proportional to $\omega^4e^{-t\omega^2}$, its mean is $1.50/\sqrt t$, and at $t=a^2$ that is $1.50/a$, half again the glueball level. The three radii of the $16^4$ run separate the two.
+
+| $t/a^2$ | $\sqrt{8t}$ (fm) | $\rho(a)$ | lowest order | $\rho(2a)$ | lowest order | $aM$, $\tau\ge a$ | lowest order |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0.25 | 0.24 | 0.3037(24) | 0.0840 | 0.1095(25) | 0.0121 | 0.997(23) | 1.911 |
+| 0.5 | 0.34 | 0.3303(24) | 0.1592 | 0.1250(28) | 0.0346 | 0.955(22) | 1.497 |
+| 1 | 0.48 | 0.3173(22) | 0.2569 | 0.1224(34) | 0.0776 | 0.937(25) | 1.172 |
+
+Between radii of $0.24$ and $0.48$ fm the measured correlation at one and two lattice steps changes by at most 14 percent and the fitted level stays between $0.94$ and $1.00$. Over the same range the lowest-order correlation at two steps grows sixfold and its level falls from $1.91$ to $1.17$. The free source carries its energy at the flow scale. The measured source carries it at one level, the same at every radius and in every box.
+
+**Band weight.** The certified weight in the band is $0.78$, $0.78$ and $0.67$ at two standard errors and $0.76$, $0.74$ and $0.62$ at three. The $16^4$ run has 16 replicas and errors at the longer separations about twice those of $8^4$. Lowest order has $0.996$ to $0.999$ of its weight in the same band in all three boxes. At this radius the band weight is therefore common to the free and to the measured source in every box, and the comparison of the two rests on the level and on its independence of radius and side.
+
 ## 5. What this says for the issue
 
 **Item 1, the flowed magnetic energy.** The issue asks for the equal-time variance and the separated reading in a common normalisation on the same Wilson rows. Both are measured here on the same configurations for the unit source $F$ of §1.
@@ -221,7 +259,7 @@ The weight of the lowest level grows with the flow radius. On $16^4$ the interva
 
 - *Thermal differences at finite period.* The measure $\mu$ of (4) belongs to the periodic trace at period $1.37$ fm. Excited states enter that trace with weights of order $10^{-5}$ to $10^{-3}$ (§2), and the weight of $F$ at zero energy difference is at most $0.011$ to $0.022$ on the three finer lattices (§4.3). Up to these amounts the band weight is the weight of transitions out of the vacuum of the box.
 - *A surviving excited vector.* With the published levels as input, between $0.71$ and $0.88$ of the variance of $F$ on $12^4$ and $16^4$ belongs to one level, the scalar glueball of the box. Applied to the vacuum of the box, $F$ is then mostly one excited vector with energy near $10/L$. The $24^4$ run is compatible with the same weight at two standard errors and has too few measurements to confirm it.
-- *A common spectral floor.* Nothing here bears on it. All lattices have one side and one period, and a level at a fixed energy and a level proportional to $1/L$ give the same tables.
+- *A common spectral floor.* Two lines through the plane of lattice spacing and box size bear on it. At the side $1.37$ fm the fitted level follows the published glueball from $a=0.17$ to $0.085$ fm (§4.4). At $a=0.17$ fm the level, the correlation at fixed separation and the variance per unit volume are the same in boxes of $1.37$, $2.05$ and $2.73$ fm (§4.6), so on that line the periodic state of the smallest box already gives the infinite-volume correlation of $F$ within the errors. Both lines are compatible with one floor for the family. The two meet at the $8^4$ lattice, and no lattice here is both fine and large.
 
 **What a proof has to reproduce.** Three numbers at $t=L^2/64$ in a box of side $2.73r_0$: the variance $\chi_tL^5=9.3(1)\times10^3$, the bracket $D_2$ between $0.12$ and $0.15$, and a band weight of at least $0.76$ in $[4,32]/L$. The last two follow from positivity once $\rho$ is controlled at a few separations of order $L/8$. The analytic target is therefore a lower bound on $\rho(\tau)$ at fixed physical $\tau$, uniform in the lattice spacing, together with an upper bound on $\rho(L/2)$ that excludes weight at zero energy difference.
 
@@ -229,7 +267,7 @@ The weight of the lowest level grows with the flow radius. On $16^4$ the interva
 
 **Nothing is proved.** Every number is a Monte Carlo estimate on a finite lattice. A cutoff-independent lower bound on $\chi_t$ and on the bracket is the open mathematical step, and the tables give the values such a bound has to reproduce.
 
-**One box.** All lattices have $L=1.37$ fm. A level at a fixed physical energy and a level that scales with $1/L$ look the same here, and in a box of this size the lowest free two-gluon level, $4\pi/L=1.8$ GeV, is close to the glueball. The same runs at two larger sides and one lattice spacing would separate them.
+**Two lines.** The cutoff is varied at one side, $1.37$ fm, and the box at one spacing, $0.17$ fm, where the published level is $7.85/L$ against $10.8/L$ in the continuum. A larger box at a finer spacing was not run. At the radius $0.48$ fm the free continuum mean, $1.75$ GeV, is close to the glueball, so the separation of the measured source from a free one rests on the dependence on radius and box in §4.6.
 
 **The coarsest lattice.** At $a=0.17$ fm the published level is $x_0=7.85$ against $10.8$ in the continuum. The approach to the continuum is visible only from $N=12$ on, and the extrapolations of §4.1 rest on three lattices and one degree of freedom for each form.
 
@@ -239,7 +277,7 @@ The weight of the lowest level grows with the flow radius. On $16^4$ the interva
 
 **External input.** The bracket for $a_0$ uses published infinite-volume levels and assumes that this box has no level between $x_0$ and $x_1$. The band weights of §4.3 use no such input.
 
-**Not measured.** The numerator $K_t$ of (F1) as a derivative with respect to the unflowed links, the mixed reading with a matched stress cylinder and its constant $M_A$, sources with nonzero momentum or other quantum numbers, and the dependence on the box.
+**Not measured.** The numerator $K_t$ of (F1) as a derivative with respect to the unflowed links, the mixed reading with a matched stress cylinder and its constant $M_A$, and sources with nonzero momentum or other quantum numbers.
 
 **Systematics.** The flow step changes the flowed energy by at most $6\times10^{-4}$ relative. The scale uses the Necco–Sommer interpolation inside its fitted range, and the four boxes agree in $L/r_0$ within $0.4$ percent. All replicas start from unit links. At the finest spacing the topological charge moves slowly under local updates and its effect on these correlations was not estimated.
 
@@ -252,7 +290,7 @@ python controls/slice_flow.py --side 16 --beta 6.0519 --replicas 16 --therm 600 
        --gap 20 --nor 3 --seed 5016 --flow-times 1,2,4 --eps-max 0.125 --blocks 10 --out flow_N16_b6.0519.json
 ```
 
-The other production runs use the parameters of §2 with seeds 5008, 5012 and 5024, and every stored file records its own parameters. On an RTX 3060 the four runs took 82, 57, 82 and 113 minutes. The table program needs NumPy, and SciPy for the linear programmes and the fits. It checks the weak-coupling calibration, every dual certificate, the fit and bound identities on synthetic data, and six properties of the production family that are printed at the end of its output: the band weight of the flowed and of the unflowed source, the extrapolation (6), the growth of the unflowed variance, the level intervals and the plaquettes.
+The other production runs use the parameters of §2 with seeds 5008, 5012 and 5024, and every stored file records its own parameters. On an RTX 3060 the four runs took 82, 57, 82 and 113 minutes. The two larger boxes of §4.6 use `--beta 5.7 --therm 500 --measurements 400 --gap 20 --flow-times 0.25,0.5,1 --eps-max 0.0625` with sides 12 and 16, 32 and 16 replicas and seeds 6012 and 6016. They took 55 and 86 minutes and are stored in the subdirectory `volume`. The table program needs NumPy, and SciPy for the linear programmes and the fits. It checks the weak-coupling calibration, every dual certificate, the fit and bound identities on synthetic data, and six properties of the production family that are printed at the end of its output: the band weight of the flowed and of the unflowed source, the extrapolation (6), the growth of the unflowed variance, the level intervals and the plaquettes. Four more lines check the box scan: equal variance and equal correlation at one step in the three boxes, the fitted level against the published one, and the fall of the lowest-order level.
 
 [i18]: https://github.com/arivero/navstokgap/issues/18
 [f1]: https://github.com/arivero/navstokgap/blob/23bb2c7/notes/finiteness-half-flowed-susceptibility.md#spatial-flow-and-the-continuum-hypothesis
