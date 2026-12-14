@@ -1081,7 +1081,7 @@ def table10(runs, lp, bad):
     else:
         head += "  (SciPy not available: fit, W and LO columns skipped)"
     print(head)
-    order = {"main": 0, "volume": 1, "flowtime": 2}
+    order, out = {"main": 0, "volume": 1, "flowtime": 2}, []
     rows = sorted(((r["t"][f], order[src], src, r, s, f) for src, r, s in runs for f in range(1, len(r["t"]))),
                   key=lambda q: q[:2])
     for t, _, src, r, s, f in rows:
@@ -1092,6 +1092,73 @@ def table10(runs, lp, bad):
         if lp:
             row += f" {v['fits_c']} {v['w_c']} {v['lo_c']} {v['wlo_c']}"
         print(row)
+        out.append((t, src, r, s, f, v))
+    return out
+
+
+AW_LOW = 1.0   # threshold a*omega of the low-energy weight in Table 10b and check l
+
+
+def table10b(rows):
+    """Second block of Table 10 (P, lattice units); returns per-row values for the flow-time checks."""
+    r0 = rows[0][2]
+    print(f"\nTable 10b  flow-time dependence at fixed lattice (P), N = {r0['N']}, beta = {r0['beta']:g}, lattice "
+          f"units; LO on the same lattice; meanLO = mean of a omega under the LO measure; U(z) = upper bound "
+          f"on the weight at a omega < {AW_LOW:g} (Table 4c), LO(<{AW_LOW:g}) = LO weight there")
+    print(f"  {'src':<8} {'t':>6} {'Rchi':>12} {'RchiLO':>7} {'rho(1)':>11} {'LO(1)':>7} {'rho(2)':>11} {'LO(2)':>7}"
+          f" {'-logLO1':>8} {'meanLO':>7} {'U z=2':>6} {'U z=3':>6} {f'LO(<{AW_LOW:g})':>7}")
+    vals = []
+    for t, src, r, s, f, v in rows:
+        N = r["N"]
+        rhoLO, rchiLO = lo_shape(N, t, 0)[:2]
+        x, w, w0 = lo_measure(N, t)
+        rho, sig = s["rho"][0][f, 0], s["rho"][1][f, 0]
+        u = [upper_below(N, rho, sig, N*AW_LOW, z) for z in ZS]
+        low = w[x/N < AW_LOW].sum() + w0
+        d = dict(t=t, src=src, chi=v["chi"], ml=v["ml"], mlLO=-np.log(rhoLO[1]), u3=u[1], low=low)
+        vals.append(d)
+        print(f"  {src:<8} {t:6.3f} {fmt(s['Rchi'][0][f, 0], s['Rchi'][1][f, 0], 3):>12} {rchiLO:7.3f} "
+              f"{fmt(rho[1], sig[1]):>11} {rhoLO[1]:7.4f} {fmt(rho[2], sig[2]):>11} {rhoLO[2]:7.4f} "
+              f"{d['mlLO']:8.3f} {(w*x/N).sum():7.3f} {u[0]:6.3f} {u[1]:6.3f} {low:7.3f}")
+    return vals
+
+
+def flow_checks(vals):
+    """Assertions k, l, m on one Table 10 block; returns failures."""
+    bad = []
+
+    def check(name, ok, text):
+        print(f"flow {name}: {text}: {'ok' if ok else 'FAILED'}")
+        if not ok:
+            bad.append(f"flow {name}: {text}")
+
+    pairs = [(a, b) for i, a in enumerate(vals) for b in vals[i + 1:] if abs(a["t"] - b["t"]) <= 1e-12
+             and a["src"] != b["src"]]
+    if pairs:
+        pulls = [(abs(a[k][0] - b[k][0])/np.hypot(a[k][1], b[k][1]), k, a["t"], a["src"], b["src"])
+                 for a, b in pairs for k in ("chi", "ml")]
+        worst = max(pulls)
+        check("k", worst[0] <= 3, f"chi and -log rho(1) agree between sources at common t within 3 sd: "
+              f"largest pull {worst[0]:.2f} ({'chi' if worst[1] == 'chi' else '-log rho1'}, t = {worst[2]:g}, "
+              f"{worst[3]} vs {worst[4]})")
+    else:
+        print("flow k skipped: no flow time shared by two sources")
+    tmax = max(v["t"] for v in vals)
+    last = [v for v in vals if abs(v["t"] - tmax) <= 1e-12]
+    gap = min(v["low"] - v["u3"] for v in last)
+    check("l", gap >= .1, f"t = {tmax:g}: U(a omega < {AW_LOW:g}) at z = 3 below LO(<{AW_LOW:g}) by at least 0.1: "
+          + ", ".join(f"{v['src']} U = {v['u3']:.3f} vs LO {v['low']:.3f}" for v in last))
+    ts = sorted({round(v["t"], 12) for v in vals})
+    if len(ts) >= 2:
+        a = [v for v in vals if abs(v["t"] - ts[-2]) <= 1e-12][-1]
+        b = [v for v in vals if abs(v["t"] - ts[-1]) <= 1e-12][-1]
+        pull = (b["ml"][0] - a["ml"][0])/np.hypot(a["ml"][1], b["ml"][1])
+        check("m", pull > 5 and b["mlLO"] < a["mlLO"],
+              f"-log rho(1) rises from t = {ts[-2]:g} to {ts[-1]:g} by more than 5 sd while LO falls: "
+              f"{fmt(*a['ml'])} -> {fmt(*b['ml'])} ({pull:.1f} sd), LO {a['mlLO']:.3f} -> {b['mlLO']:.3f}")
+    else:
+        print("flow m skipped: needs two flow times")
+    return bad
 
 
 def main():
@@ -1154,15 +1221,17 @@ def main():
     bad += level_selftest()
     brackets = table8(flows, ests) if flows else {}
     vol, ft = load_sub(folder, "volume"), load_sub(folder, "flowtime")
-    nvol = 0
+    nvol = nflow = 0
     for beta, group in volume_groups(vol, flows):
         vals = table9(beta, group, [estimates(r) for r in group], lp, bad)
         bad += volume_checks(beta, group, vals, lp)
         nvol += 1
     for N, beta in sorted({(r["N"], r["beta"]) for r in ft}):
         same = lambda rs: [r for r in rs if r["N"] == N and abs(r["beta"] - beta) <= 1e-6]
-        table10([(src, r, estimates(r)) for src, rs in (("main", flows), ("volume", vol), ("flowtime", ft))
-                 for r in same(rs)], lp, bad)
+        rows = table10([(src, r, estimates(r)) for src, rs in (("main", flows), ("volume", vol), ("flowtime", ft))
+                        for r in same(rs)], lp, bad)
+        bad += flow_checks(table10b(rows))
+        nflow += 1
     nfam, b = family(flows, ests, found, brackets, lp) if flows else (0, [])
     bad += b
     if checks:
@@ -1178,7 +1247,8 @@ def main():
     assert not bad, "\n".join(bad)
     print(f"assertions: calibration ({len(calib)} files), rho_P(N/8) > 5 sd ({len(flows)} flow files)"
           + (", LP certificates, single-level self-test" if lp else "") + ", level-weight and moment identities"
-          + (", family" if nfam else "") + (", volume" if nvol else "") + ": pass")
+          + (", family" if nfam else "") + (", volume" if nvol else "")
+          + (", flow time" if nflow else "") + ": pass")
 
 
 if __name__ == "__main__":
