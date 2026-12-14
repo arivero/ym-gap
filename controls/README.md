@@ -52,6 +52,10 @@ For rate-one Gaussian redraws the scaled correction to a sum of independent slot
 
 [spin_screening.py](spin_screening.py) computes the [induced spatial forces](../notes/spin-screening.md#5-what-remains-on-the-spatial-links) on a six-site ring. It differentiates the whole log integral and separately computes the conditional covariance including the coincident-bond correction. The nine-point spin quadrature respects the common center. A second calculation on a spatial cube checks the [midpoint transport and transverse spaces](../notes/spatial-kinetic.md#4-both-slices-free) by direct matrix assembly. These checks do not test the asymptotic range.
 
+[zero_mode_stiffness.py](zero_mode_stiffness.py) tests the [stiffness formula (2)](../notes/line-lifetime.md#3-a-screening-mass) for the eight soft modes of one temporal layer. On a $4^3$ lattice it finds the exact minimizer for random backgrounds, forms the exact Hessian and reduces it to the constant modes. The transverse two-slice commutator formula agrees to relative order $s$. The same formula with the average connection, or without the transverse projection, misses by a third or more. The backgrounds are random test fields with no Boltzmann weight.
+
+[line_lifetime_table.py](line_lifetime_table.py) tabulates the [stored output](data/line_lifetime) of the [two-copy simulation](#two-copy-simulation-of-temporal-lines) for the [line-lifetime note](../notes/line-lifetime.md). It forms jackknife errors over replicas, compares the adjoint rate with $18G(N,\mu^2)$ at $\mu^2=36(c_4-\tfrac18)/\beta$, fits the screening mass to the connected pair correlation and lists the order parameter of the conditional measure against $\beta$. It runs no simulation. Its assertions concern Casimir ratios, uniformity in the line length, the electric fraction and the fitted mass on the lattices where the zero-momentum modes of the torus are negligible.
+
 [spatial_spectrum.py](spatial_spectrum.py) assembles the spatial gradient and all four shifts on two noncommuting $SU(3)$ arrays. It checks the [covariant curl identity and polarization count](../notes/spatial-spectrum.md), including the correction from the missing longitudinal block. The finite arrays serve as algebraic tests.
 
 [magnetic_weight.py](magnetic_weight.py) compares the [magnetic force](../notes/magnetic-weight.md) with finite differences on noncommuting $SU(3)$ matrices. Sixteen walk moments on a periodic grid agree with the Fourier formula. Direct heat quadrature gives the limiting regularized inverse moments $1/8$ and $c_4/8=0.0193666738\ldots$.
@@ -211,3 +215,16 @@ Every CPU/GPU block agreed within absolute tolerance $10^{-13}$. Roundoff and QR
 | Analytic limit | 29.608813 | 2.876087 | −1.686312 | −17.322090 |
 
 The RTX 3060 run on 13 December 2026 used CuPy 14.2.0. The largest absolute CPU/GPU difference in these scaled second variations was $7.94\times10^{-8}$. The sign concerns a particular noncommuting tangent at a stationary background, with no sampling of its probability.
+
+### Two-copy simulation of temporal lines
+
+[line_lifetime.py](line_lifetime.py) samples the four-dimensional $SU(3)$ Wilson measure on a periodic $N^4$ lattice with CUDA kernels in double precision: Cabibbo–Marinari heatbath with Kennedy–Pendleton sampling, overrelaxation, checkerboard order and a counter-based Philox generator, for several independent replicas in one batch. At each measurement two copies of the temporal links are updated with the spatial links frozen, which samples the conditional law exactly, and overlaps of the two copies give the [predicted fraction of temporal lines](../notes/line-lifetime.md#1-the-two-copy-estimator). An Opus 5.5 subagent wrote the program to a specification by Fable 5.2 xmax.
+
+`make gpu` runs its self-test, `.venv-gpu/bin/python controls/line_lifetime.py --check`. The test covers the generator against known-answer vectors, the moments of the heatbath sampler, conservation of the action by overrelaxation, the $\beta=6$ plaquette on $12^4$, the weak-coupling plaquette series at $\beta=48$, invariance of the temporal plaquette under the inner updates with the spatial links bit-identical, the exact values with no inner sweep, gauge covariance of every measured quantity and a NumPy recomputation of the loop overlaps. A production run is
+
+```sh
+.venv-gpu/bin/python controls/line_lifetime.py --side 16 --beta 24 --replicas 8 --therm 300 \
+    --measurements 12 --gap 10 --inner 64 --nor 3 --seed 16024 --out run_N16_b24.json
+```
+
+The files in [data/line_lifetime](data/line_lifetime) are the output of such runs on an RTX 3060 on 13 and 14 December 2026. Files `run_*` are the weak-coupling series, `scan_*`, `fine_*` and `k*_*` the study of the conditional order near $\beta=5.25$, and `plateau_*` a test of the number of inner sweeps. Each holds its parameters and per-replica sums, so the numbers in the note can be recomputed by `python3 controls/line_lifetime_table.py`. The simulation samples finite lattices at fixed couplings. It gives no bound and says nothing about the continuum limit or the color-neutral stress.
