@@ -13,7 +13,15 @@
 
 The simulation and table programs were written by Opus 5.5 subagents to specifications by the author, who chose the tests and did the analysis. [Simulation](../controls/slice_flow.py) · [stored results](../controls/data/slice_flow) · [tables and bounds](../controls/slice_flow_table.py)
 
-**Related work.** The spatial gradient flow as a smearing for glueball operators is due to [Sakai and Sasaki][ss], who extract glueball masses in the continuum limit from flowed Wilson loops in a variational basis at fixed physical volume. The source used here is of their kind. Of their paper I read the abstract and the sections that define the flow and the lattices. In that part there is no equal-time susceptibility of the flowed energy and no bound on spectral weight. Hypothesis (F1), the mass bound that follows from it and the Maxwell control are in [the navstokgap note on the flowed susceptibility][f1]. The published glueball levels of §4.4 are from [Athenodorou and Teper][at], whose tables I read. I did not search the lattice literature further, so the susceptibility of a flowed energy density at fixed physical radius may have been measured elsewhere.
+**Related work.** The bibliographic search was done by an Opus 5.5 subagent, which read the passages named in brackets. I checked those of the first, third and last entry against the texts.
+
+- [Sakai and Sasaki][ss] introduced the spatial gradient flow as a smearing for glueball operators [§II B, §IV, §V A]. Their flowed $A_1^{++}$ plaquette operator is the source of this note. On $32^4$ at $\beta=6.4$, a box of $1.6$ fm, its effective-mass plateau is the same at three flow times once the flow is long enough (their Fig. 5), and they take the continuum limit of three glueball masses with a variational basis of flow times. They report masses. They quote the radius of the spatial flow as $\sqrt{6t}$. In that convention the radii here are $0.21$, $0.29$ and $0.42$ fm and theirs $0.34$, $0.44$ and $0.49$ fm.
+- [Chowdhury, Harindranath and Maiti][chm] extract the scalar glueball from the slice-averaged action density after the four-dimensional flow, with a plateau common to four flow times [full read], and [in a second paper][chm2] its vacuum matrix element [§2 to §4].
+- [García Vera and Sommer][gvs] define $H_E$, the one-slice susceptibility of the action density after the four-dimensional flow divided by $t_0^{3/2}\langle E\rangle^2$. This is $R_\chi$ of (3) for their flow and operator. They extrapolate it to the continuum for $SU(3)$ to $SU(8)$ at $t=t_0$, where $\sqrt{8t_0}\approx L/3.3$, with open boundaries in time [§2.3, §4, §5.2, Table 3]. The continuum fit of their Table 3 evaluates to about 11 for $SU(3)$, and $R_\chi=5.31(6)$ here belongs to the magnetic energy under the spatial flow.
+- Bounds on the weight of a positive spectral measure in an energy window, with dual certificates, are posed by [Mutzel and Tilloy][mt] [§II, §IV], and for general linear functionals of the measure by [Lawrence][dual] [§III]. The linear programme of §1 is an instance with the periodic kernel (4), and the bound from the other side in §4.3 is Markov's inequality.
+- The published levels and plaquettes of §3 and §4.4 are from [Athenodorou and Teper][at] [Tables 1, 3 and 7].
+
+Hypothesis (F1), the mass bound that follows from it and the Maxwell control are in [the navstokgap note on the flowed susceptibility][f1]. The search found none of the following: the spatial-flow values $t^{5/2}\chi$ and $R_\chi$, the lowest-order value of §1, the free measure proportional to $\omega^4e^{-t\omega^2}$, the weight of the level, the scan in the box, and the band weights of this source.
 
 ## 1. The source and its normalisation
 
@@ -21,7 +29,7 @@ Work on a periodic $N^4$ lattice with the Wilson action at coupling $\beta=6/g_0
 $$
    \partial_tV_t(x,i)=-g_0^2\big(\partial_{x,i}S_3(V_t)\big)V_t(x,i),\qquad V_0=U ,                 \tag{1}
 $$
-with $S_3$ the Wilson action of the three-dimensional slice. The flowed links at time $x_0$ are a function of the unflowed spatial links at the same $x_0$ and of nothing else. In lattice units a mode of momentum $k$ is damped by $e^{-t\hat k^2}$ and the smoothing radius is $\sqrt{8t}$. Two discretisations of the magnetic energy density $\tfrac14G^a_{ij}G^a_{ij}$ are measured on the flowed links,
+with $S_3$ the Wilson action of the three-dimensional slice. The flowed links at time $x_0$ are a function of the unflowed spatial links at the same $x_0$ and of nothing else. In lattice units a mode of momentum $k$ is damped by $e^{-t\hat k^2}$ and the smoothing radius is quoted as $\sqrt{8t}$, the convention of the four-dimensional flow. The root-mean-square spread of the three-dimensional kernel is $\sqrt{6t}$. Two discretisations of the magnetic energy density $\tfrac14G^a_{ij}G^a_{ij}$ are measured on the flowed links,
 $$
    e_P(x)=2\sum_{i<j}\operatorname{Re}\operatorname{tr}\big[1-V_{ij}(x)\big],\qquad
    e_C(x)=-\sum_{i<j}\operatorname{tr}\big[\hat G_{ij}(x)^2\big],
@@ -184,7 +192,7 @@ A single level $\rho(\tau)=A\kappa_\tau(x/L)$ is fitted from $\tau_{\min}$ to $L
 
 A single level describes the correlation from $\tau=a$ on every lattice. In the fixed physical window $\tau\ge L/8$ the level is $x=7.78(10)$, $9.54(36)$, $11.2(7)$ and $14.5(1.8)$ on the four lattices, and the same fit of the lowest-order correlation gives $11.81$, $11.77$, $12.44$ and $12.41$. On the three coarser lattices the fitted level lies below the lowest-order one by 40, 6 and $1.7$ standard errors. The $24^4$ run resolves no difference. The fits from $\tau=a$ have smaller errors and rise with $N$, since $a$ is a shrinking physical separation and the window admits more of the excited levels. The rows for $f=1,2$ are in the output of the table program. The level fitted from $\tau=a$ rises as the radius falls, to $11.7(3)$ and $13.7(3)$ on $16^4$.
 
-**Published levels.** Athenodorou and Teper give the lightest $A_1^{++}$ glueball in infinite volume at eight couplings. Linear interpolation in $\beta$ between their neighbouring couplings gives $x_0=NaM=7.85$, $9.64$, $10.34$ and $10.50$ on the four lattices, and their continuum value $M/\sqrt\sigma=3.405(21)$ with $r_0\sqrt\sigma=1.160(6)$ gives $x_0=10.8$. The lowest excited level in the same sector is the smaller of their first excited $A_1^{++}$ glueball and a pair of flux tubes winding around the box, $x_1=15.0$, $16.3$, $18.0$ and $18.0$. With these two numbers as input, positivity brackets the weight $a_0$ of the lowest level at every separation: $a_0\le\rho(\tau)/\kappa_\tau(x_0)$, and $a_0\ge[\rho(\tau)-\kappa_\tau(x_1)]/[\kappa_\tau(x_0)-\kappa_\tau(x_1)]$ when no level lies between. The last column lowers $x_0$ by 3 percent, the size of the finite-volume shift they report in a box somewhat smaller than this one.
+**Published levels.** Athenodorou and Teper give the lightest $A_1^{++}$ glueball in infinite volume at eight couplings. Linear interpolation in $\beta$ between their neighbouring couplings gives $x_0=NaM=7.85$, $9.64$, $10.34$ and $10.50$ on the four lattices, and their continuum value $M/\sqrt\sigma=3.405(21)$ with $r_0\sqrt\sigma=1.160(6)$ gives $x_0=10.8$. The lowest excited level in the same sector is the smaller of their first excited $A_1^{++}$ glueball and a pair of flux tubes winding around the box, $x_1=15.0$, $16.3$, $18.0$ and $18.0$. With these two numbers as input, positivity brackets the weight $a_0$ of the lowest level at every separation: $a_0\le\rho(\tau)/\kappa_\tau(x_0)$, and $a_0\ge[\rho(\tau)-\kappa_\tau(x_1)]/[\kappa_\tau(x_0)-\kappa_\tau(x_1)]$ when no level lies between. The last column lowers $x_0$ by 3 percent. At $\beta=6.235$ they find the level $3.9(1.2)$ percent lower in a box of $1.16$ fm than in boxes of $1.67$ and $2.19$ fm, which agree with each other.
 
 | $N$ | $f$ | $\tau/L$ | $\rho$ | upper | lower | lower, $0.97x_0$ |
 |---:|---:|---:|---:|---:|---:|---:|
@@ -243,7 +251,7 @@ The fitted lowest-order level falls by a fifth as the box doubles and the measur
 | 0.5 | 0.34 | 0.3303(24) | 0.1592 | 0.1250(28) | 0.0346 | 0.955(22) | 1.497 |
 | 1 | 0.48 | 0.3173(22) | 0.2569 | 0.1224(34) | 0.0776 | 0.937(25) | 1.172 |
 
-Between radii of $0.24$ and $0.48$ fm the measured correlation at one and two lattice steps changes by at most 14 percent and the fitted level stays between $0.94$ and $1.00$. Over the same range the lowest-order correlation at two steps grows sixfold and its level falls from $1.91$ to $1.17$. The free source carries its energy at the flow scale. The measured source carries it at one level, the same at every radius and in every box.
+Between radii of $0.24$ and $0.48$ fm the measured correlation at one and two lattice steps changes by at most 14 percent and the fitted level stays between $0.94$ and $1.00$. Over the same range the lowest-order correlation at two steps grows sixfold and its level falls from $1.91$ to $1.17$. The free source carries its energy at the flow scale. The measured source carries it at one level, the same at every radius and in every box. That the level of this operator stops moving with the flow time was found by Sakai and Sasaki at $\beta=6.4$. The table adds the lowest-order control and the normalised correlation.
 
 **Band weight.** The certified weight in the band is $0.78$, $0.78$ and $0.67$ at two standard errors and $0.76$, $0.74$ and $0.62$ at three. The $16^4$ run has 16 replicas and errors at the longer separations about twice those of $8^4$. Lowest order has $0.996$ to $0.999$ of its weight in the same band in all three boxes. At this radius the band weight is therefore common to the free and to the measured source in every box, and the comparison of the two rests on the level and on its independence of radius and side.
 
@@ -297,4 +305,9 @@ The other production runs use the parameters of §2 with seeds 5008, 5012 and 50
 [maxwell]: https://github.com/arivero/navstokgap/blob/23bb2c7/notes/finiteness-half-flowed-susceptibility.md#free-maxwell-susceptibility-and-derivative-calculation
 [sharp]: https://github.com/arivero/navstokgap/blob/23bb2c7/notes/dobrushin-uniqueness-wilson.md#spectral-weight-of-a-sharp-slice-after-cutoff-removal
 [ss]: https://arxiv.org/abs/2211.15176
+[chm]: https://arxiv.org/abs/1402.7138
+[chm2]: https://arxiv.org/abs/1509.07959
+[gvs]: https://arxiv.org/abs/1805.11070
+[mt]: https://arxiv.org/abs/2606.09791
+[dual]: https://arxiv.org/abs/2408.11766
 [at]: https://arxiv.org/abs/2007.06422
