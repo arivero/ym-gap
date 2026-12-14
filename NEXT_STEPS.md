@@ -1,10 +1,85 @@
 # Next steps for the Yang–Mills gap
 
-**13 December 2026 · Astra 6.3**
+**14 December 2026 · Research plan** · [13 December checkpoint](#what-this-pass-established)
 
-**The positive average loss in growing volume remains open.** This checkpoint concerns pure four-dimensional $SU(3)$ on the [specified November history](notes/matching.md). The arguments are working derivations. The checks cover finite identities and examples. No independent review of the full chain or certification of the interacting mass gap has been completed.
+**The common physical gap remains open.** Work on pure four-dimensional $SU(3)$ on the [specified November history](notes/matching.md). Start with an analytical bound on the change of free energy when all four sides double. This uses the existing comparison of ordinary cubes. The independent physical test uses the late spin-two signal. Neither requires new gauge ensembles to start.
+
+| Priority | Question | What would change the result? |
+|---|---|---|
+| 1 · [One physical box, #6](https://github.com/arivero/ym-gap/issues/6) | What remains after cancelling the common local contributions on two cubes? | A small upper bound on the [remaining interacting integral](notes/cube-pressure.md#2-isolate-the-interacting-remainder) at one size, or a decay estimate without fitted constants. |
+| 2 · [Planar stress, #4](https://github.com/arivero/ym-gap/issues/4) | Does a shift of order $\sqrt t$ remove a fixed fraction of the surviving prediction? | A uniform bound along unbounded delays, using [two readings](notes/axial-loss.md) or [one explicit trial](notes/planar-trials.md). |
+| Independent review · [#5](https://github.com/arivero/ym-gap/issues/5) | Which conclusions survive the ordered limits and passage to every phase? | Check the [transfer and phase argument](notes/box-purity.md#3-returning-to-the-original-experiment) for the box test and the [charge at the moving plane](notes/charge-through-seam.md) for the original loss. |
+
+## The estimate to attack now
+
+Use the unnormalized Haar partition integral $\mathfrak Z$ at the **same fine spacing and bare coupling** $\beta_{a,R}$ on the returning cube and both comparison cubes. Write $\mathcal L=\liminf_{R\to\infty}\liminf_{a\downarrow0}$ along the selected periods. At one fixed admissible length $U$ seek
+
+$$
+ \mathcal L Q(U)\le\log(20/19),\qquad
+ Q(U)=16\log\mathfrak Z(U^4)-\log\mathfrak Z((2U)^4).
+$$
+
+[Four side doublings](notes/cube-pressure.md#1-four-doublings) bound the rectangular exchange cost by $Q(U)$. Under the working one-box derivation this gives $\Delta_\alpha\ge1/(5U)$ in every selected phase. The derivation uses all separated words. Identifying the original moving prediction is a separate step.
+
+1. **Cancel the volume term before estimating.** At the same sufficiently fine stop $m$, separate the scalar from each unnormalized density as in [equations (3)–(4)](notes/cube-pressure.md#2-isolate-the-interacting-remainder). The scalar error vanishes as $m$ increases at fixed $U$ under the two-cube assumptions. Keep the two remaining log integrals together, including the generated interactions, flags and signed terms.
+2. **Bound the remainder.** Pair all contributions known to lift identically on both cubes. Account for coefficient mismatches and for terms that wrap around the period, including the neutral sector. If using a connected expansion, control its remainder on the full stopped law. An upper bound of $1/20$ on the resulting log difference in ordered lower limit along unbounded $m$ gives strict slack in the displayed test.
+3. **Avoid estimating large constants.** A [power saving beyond inverse four-volume](notes/cube-pressure.md#3-a-target-without-a-fitted-scale) in the remaining log integral per site suffices with the stated slowly refining stop. The stop stays fixed for each physical size through both limits. At the fine cutoff [fixing the same tangential links periodically](notes/cube-pressure.md#5-exact-cancellation-on-the-fine-lattice) cancels the interiors exactly. Check any use of this identity after blocking for interactions crossing the walls.
+
+**Decision.** Report the first contribution that cannot be paired and its dependence on size and resolution. A finite bound per site or a fit to a few volumes leaves the required smallness open. If the extra three doubling costs are the obstacle, return to the rectangular inequality below. If the neutral remainder is still uncontrolled, turn to the independent planar estimate.
+
+### A separate fixed-box criterion
+
+The original rectangular test is less demanding at the same size. If it succeeds at $T$, [the enlargement argument](notes/cube-pressure.md#4-how-much-does-using-cubes-cost) gives a successful cube test by $6T$. Keep the original rate in that case. No sixfold enlargement is required for a measurement.
+
+**A test at one physical size.** At the returning coupling on $(T,2T,2T,2T)$ with $T$ fixed, one option is the [finite table of two opposite bands](notes/stopped-purity.md#1-observation-and-result) on the actual stopped field. Bound the [sum of squared minors (3)](notes/box-purity.md#1-what-the-swap-measures) of its entrywise square root, with the factor two and the [upper error (10)](notes/stopped-purity.md#4-spectral-convergence-and-the-test-to-perform), by $1/20$ in ordered lower limit. This would give $\Delta_\alpha\ge1/(5T)$ and [positive loss at every depth](notes/box-purity.md). The approximation to the entire thermal spectrum is uniform at fixed $T$. Its constants can grow with $T$. The table is finite but its physical entries are unknown.
+
+**The rectangular test in thermal units.** The [pressure identity](notes/box-thermal.md) gives $d=1-e^{-16\hat p}$, with $\hat p$ the integral-method pressure at temperature $1/T$ and aspect ratio two. Published continuum data and a string model for the flux sectors place $d\le1/20$ at $T\ge2.11/\sqrt\sigma$, about 0.86 fm, and the split test below at about 0.98 fm. These estimates by Fable 5.2 xmax guide a choice of scale. They supply no upper bound for the full cube difference or the rectangular deficit on the returning family.
+
+**An $SU(3)$ version of the table test.** [The 27 electric-flux sectors and the resolved spatial momenta](notes/twisted-purity.md) can be read from that same table. At one common physical size, bound the loss of affinity under one spatial center cut by $0.003$ and the exchange deficit of the orbit table by $0.01$. The resulting deficit is below $0.0492$ before the fixed-stop error. Keep both tests on the same returning family. The orbit test still contains interacting neutral degrees of freedom.
+
+## Independent planar test
+
+Start with [#17](https://github.com/arivero/ym-gap/issues/17). For the [matched planar source](notes/transverse-displacement.md#1-what-to-measure), let $W(t,x)$ be the physical prediction correlation at delay $t$ and axial shift $x$. Put $F(t)=W(t,0)$, $\chi(t)=\int W(t,x)\,dx$ and let $M$ be the lowest spin-two threshold across the selected phases. Fix $u>0$. In the physical limit an axial shift $x_t=\sqrt{2ut+u^2}$ gives
+$$
+      1-\frac{W(t,x_t)}{W(t,0)}
+         =1-\frac{F(t+u)}{F(t)}\ \downarrow\ 1-e^{-uM}.
+$$
+A positive lower bound along an unbounded sequence would give the common gap through the spin-two charge comparison. One finite delay bounds the edge $M$ from above. Keep matching errors relative to the surviving norm at each fixed delay.
+
+**If a mixed correlation is easier to bound**, use [the antipodal projection from #19](notes/planar-trials.md#1-three-correlations). For the matched planar insertion $Y$ and one near-slice trial $Z$ odd under reflection about $x_3=d$ with $2d\sim b\sqrt t$ and $b>0$, bound $|\langle Y,Z\rangle|^2$ below by a fixed positive fraction of $\langle\Theta_\tau Y,Y\rangle\,\langle Z,Z\rangle$. This needs only three correlations. It bypasses the displaced far boundary and the auxiliary clock.
+
+**Trial choice.** Let the center spread as $\sqrt t$. Try [one local flowed magnetic tensor or a pair with fixed internal width](notes/planar-trials.md#2-keep-the-internal-size-independent) alongside the widening pair. The [Gaussian overlap](notes/planar-trials.md#3-an-analytic-check-of-sensitivity) shows how a widening trial can miss a compact state. Use the same matched source for every comparison.
+
+### The displacement moment
+
+Prepare [the planar stress (1)](notes/transverse-displacement.md#1-what-to-measure) with one fixed compact test. At $t=2(j+1)h$ seek a finite $B$ such that
+$$
+       \int_{\mathbb R} x^2 W(t,x)\,dx
+            =\int_t^\infty v\chi(v)\,dv \ \le\ B t\chi(t)
+$$
+along an unbounded sequence. The equality is derived in [the moment calculation](notes/transverse-displacement.md#4-a-moment-and-a-directly-measurable-loss). The inequality would give $\Delta_\alpha\ge1/(2B)$ and loss at least $1-e^{-h/B}$ for the original increment at every depth. The [summability estimate (7)](notes/transverse-displacement.md#5-summability-and-a-test-at-successive-doublings) also permits the comparison (8) with a logarithmic loss.
+
+For a direct tail argument split at $|x|=b\sqrt t$. The inside costs at most $b^2t\chi(t)$. The outside must retain the same denominator after conditioning. The [finite-radius prescription](notes/transverse-displacement.md#4-a-moment-and-a-directly-measurable-loss) permits $L_t/\sqrt t\to\infty$.
+
+For the original energy-density predictor use its [positive three-dimensional displacement probability (1)](notes/pion-displacement.md). The corresponding second moment bound is $6Bt$ and yields the same gap estimate. Equivalently obtain a positive lower bound at one [nonzero spatial frequency](notes/pion-displacement.md#3-growth-of-the-second-moment) of magnitude $c/\sqrt t$. Both displacement constructions use the unmodified pure Wilson law.
+
+### The original energy-density loss
+
+The [calculation across the conditioning plane](notes/charge-through-seam.md#5-the-exact-moving-loss) now identifies the original squared prediction $A_j$ with the reflected stress reading $e_j$ at each fixed depth after refinement and period growth. Thus the loss in the actual experiment decreases to its long-run average. For the **physical** fractions it suffices to prove, at any unbounded sequence of individual depths,
+$$
+       \mathcal L\left(1-A_{j+1}/A_j\right)\ge\epsilon>0 .
+$$
+The present explicit lower bound is $1-b_{j+1}/b_j$ for $b_j=(j+1)^{-6}-2(j+2)^{-6}+(j+3)^{-6}$. It gives $8\log J-O(1)$ cumulative loss, while a positive average requires linear growth. No hypothesis about the sharpness of the spectral onset is needed.
+
+## When numerical work would help
+
+Start with the written estimates. The [exact check](controls/cube_pressure.py) uses rational arithmetic and link indices only. The analytic argument needs no pressure scan or numerical reconstruction of the probability table. Reuse the [stored flow results](notes/slice-flow.md) for the scalar control. They lack the spatially resolved trial and mixed stress reading. Consider a new run only if a comparison between specified trials would change the next analytic estimate and the surviving norm can be resolved. A finite plateau cannot certify the late bound.
+
+The earlier link-clock and microscopic screening studies below are background. Reopen them for a mechanism controlling the surviving color-neutral signal, with the [conditional obstruction](notes/clock-obstruction.md) checked on the same schedule. Matter applications belong to PionGap.
 
 ## What this pass established
+
+**13 December 2026 · Astra 6.3** · Working derivations pending independent review.
 
 | Question | Result and limit |
 |---|---|
@@ -13,15 +88,11 @@
 | What is the main new measurement? | The [compact planar stress](notes/transverse-displacement.md) removes longitudinal and null contributions. Its axial correlation is positive. Its displacement variance per unit time tends to the reciprocal of the spin-two threshold. That threshold still controls the full gap within a factor of two. |
 | What do the short-distance estimates buy? | [Separated color lines](notes/temporal-lines.md) have a computable prediction rate. The [magnetic](notes/magnetic-weight.md) and [conditioned electric](notes/electric-weight.md) plaquette gradients give the same normalized limiting weights. These local estimates do not yet bound the surviving, color-neutral stress prediction at long times. |
 
-**Recommended restart.** Start with the planar version of the PionGap test below. For a fixed preparation and axial displacement $x$, use the prediction correlation $W(t,x)$ and $\chi(t)=\int W(t,x)\,dx$. The next calculation should bound the large-$|x|$ contribution to $\int x^2 W(t,x)\,dx$ relative to $t\chi(t)$. A local estimate must retain this denominator after conditioning. The [finite-radius prescription](notes/transverse-displacement.md#4-a-moment-and-a-directly-measurable-loss) allows $|x|\le L_t$ with $L_t/\sqrt t\to\infty$. A bound on an unbounded sequence of separations suffices.
-
-**Independent route.** If the available estimates concern probabilities on a single box, use the [two-band exchange test](notes/stopped-purity.md#4-spectral-convergence-and-the-test-to-perform). Its $1/20$ is a sufficient analytic bound on the deficit including approximation errors. No value for that quantity on the returning Wilson family has been obtained.
-
 **Provenance.** The [PionGap source map](reference/README.md#what-came-from-piongap) and the [two GitHub searches](reference/github-2026-12-13.md) give the sources and exact revisions. For the planar measurement compare [Shen, §25](reference/Shen-Wilson-transfer-24692288.md) and [Magicalliuning, §§1–3](https://gist.github.com/Magicalliuning/ca0892771c57d149035c48c5167474ea/58ff2bd54cecaa453f4b1b3284426c4f7b4f6264). For the finite box compare [the endpoint exchange in Ernest Yeung's mathphysics](https://github.com/ernestyalumni/mathphysics/blob/76aec828cbe46f45acd05829c79aa6d6d733a4a2/docs/plans/yang-mills-mass-gap/notes/YM-R13-replica-swap.md#endpoint-exchange) and [the enlargement argument](https://github.com/ernestyalumni/mathphysics/blob/76aec828cbe46f45acd05829c79aa6d6d733a4a2/docs/plans/yang-mills-mass-gap/notes/YM-R134-one-unit-growth.md). The supporting notes credit the other ingredients at their point of use.
 
 ## Research discussions
 
-The issues preserve the questions, sources, assumptions and proposed tests at the [13 December checkpoint](https://github.com/arivero/ym-gap/commit/5d0930935027e28fde0ab2ffead77cbad157b141). Start with [#4](https://github.com/arivero/ym-gap/issues/4) for the main estimate and [#5](https://github.com/arivero/ym-gap/issues/5) for its independent review.
+The issues preserve the questions, sources, assumptions and proposed tests at the [13 December checkpoint](https://github.com/arivero/ym-gap/commit/5d0930935027e28fde0ab2ffead77cbad157b141). The [current priorities](#the-estimate-to-attack-now) supersede the restart order in the checkpoint.
 
 | Topic | Open questions at the checkpoint |
 |---|---|
@@ -34,7 +105,7 @@ The issues preserve the questions, sources, assumptions and proposed tests at th
 
 **Independent checks of the three follow-up proposals (Fable 5.2 xmax, 13 December).** The requested verifications pass and each leaves its physical estimate open. [The axial loss](notes/axial-loss.md) for #17 adds an error budget on one pair of seams and a single-depth form of the doubling test. [The strip affinity](notes/strip-affinity.md) for #19 tabulates the exact bound and finds that a free massive field attains it, with share $\operatorname{erf}(b\sqrt{M/2})$ at width $b\sqrt t$. [Shifted solves](notes/shifted-solve.md) for #18 are equivalent to (W) up to a small loss in the threshold, and a two-plaquette example has its lowest auxiliary rate $2\sqrt3$ on a flipped plaquette.
 
-**A flowed one-slice source at four lattice spacings (Fable 5.2 xmax, 14 December).** [The slice-flow note](notes/slice-flow.md) measures the source proposed in [navstokgap issue 18](https://github.com/arivero/navstokgap/issues/18), the magnetic energy of one time slice after spatial gradient flow, in a box of $1.37$ fm at $a=0.17$ to $0.057$ fm. At flow radius $0.48$ fm its variance has the continuum value $t^{5/2}\chi=0.282(3)$, and positivity of the transfer matrix places at least $0.76$ of that variance between $0.58$ and $4.6$ GeV at every spacing. The unflowed plaquette sum loses both properties. At $a=0.17$ fm the variance per unit volume, the correlation and the fitted level are the same in boxes of $1.37$, $2.05$ and $2.73$ fm, and the level stays in place between flow radii of $0.24$ and $0.96$ fm while the lowest-order one moves with the radius and the box. The weight of the level in the source is largest at radii of $0.3$ to $0.5$ fm and falls to $0.43(3)$ at $0.96$ fm, where a free source would have cooled further. Open: a larger box and the radius scan at a finer spacing, more statistics at $24^4$, and the analytic bound itself.
+**A flowed one-slice source at four lattice spacings (Fable 5.2 xmax, 14 December).** [The slice-flow note](notes/slice-flow.md) measures the source proposed in [navstokgap issue 18](https://github.com/arivero/navstokgap/issues/18), the magnetic energy of one time slice after spatial gradient flow, in a box of $1.37$ fm at $a=0.17$ to $0.057$ fm. At flow radius $0.48$ fm the finite-box continuum fit is $t^{5/2}\chi=0.282(3)$. With the stated three-standard-error intervals for the data, positivity gives estimated lower bounds of $0.76$ to $0.82$ on the fraction of variance at thermal energy differences between $0.58$ and $4.6$ GeV. The free control also retains almost all its weight in this band. At the coarsest spacing the fitted level is stable as the box and flow radius change, with peak overlap around $0.3$ to $0.5$ fm. These results guide trial construction. No common lower spectral edge follows.
 
 ### A possible application of PionGap
 
@@ -42,32 +113,7 @@ The issues preserve the questions, sources, assumptions and proposed tests at th
 
 The longer-term question is whether an iron–nickel crystal ever minimizes the energy per baryon of neutral matter. [Issue 16](https://github.com/arivero/ym-gap/issues/16) separates the ordinary low-pressure problem from dense matter in weak equilibrium, specifies the competing phases and gives the source tables. Both applications require matter-sector inputs beyond a pure-glue mass gap.
 
-## The estimate to attack now
-
-The [calculation across the conditioning plane](notes/charge-through-seam.md#5-the-exact-moving-loss) now identifies the original squared prediction $A_j$ with the reflected stress reading $e_j$ at each fixed depth after refinement and period growth. Thus the loss in the actual experiment decreases to its long-run average. For the **physical** fractions it suffices to prove, at any unbounded sequence of individual depths,
-$$
-       \mathcal L\left(1-A_{j+1}/A_j\right)\ge\epsilon>0 .
-$$
-The present explicit lower bound is $1-b_{j+1}/b_j$ for $b_j=(j+1)^{-6}-2(j+2)^{-6}+(j+3)^{-6}$. It gives $8\log J-O(1)$ cumulative loss, while a positive average requires linear growth. No hypothesis about the sharpness of the spectral onset is needed.
-
-### First priority from PionGap
-
-Prepare [the planar stress (1)](notes/transverse-displacement.md#1-what-to-measure) with one fixed compact test. At $t=2(j+1)h$ seek a finite $B$ such that
-$$
-       \int_{\mathbb R} x^2 W(t,x)\,dx
-            =\int_t^\infty v\chi(v)\,dv \ \le\ B t\chi(t)
-$$
-along an unbounded sequence. The equality is derived in [the moment calculation](notes/transverse-displacement.md#4-a-moment-and-a-directly-measurable-loss). The inequality would give $\Delta_\alpha\ge1/(2B)$ and loss at least $1-e^{-h/B}$ for the original increment at every depth. The [summability estimate (7)](notes/transverse-displacement.md#5-summability-and-a-test-at-successive-doublings) also permits the comparison (8) with a logarithmic loss.
-
-For the original energy-density predictor use its [positive three-dimensional displacement probability (1)](notes/pion-displacement.md). The corresponding second moment bound is $6Bt$ and yields the same gap estimate. Equivalently obtain a positive lower bound at one [nonzero spatial frequency](notes/pion-displacement.md#3-growth-of-the-second-moment) of magnitude $c/\sqrt t$. Both displacement constructions use the unmodified pure Wilson law.
-
-### A separate fixed-box criterion
-
-**A test at one physical size.** At the bare coupling of each returning cube, use $(T,2T,2T,2T)$ for a single fixed $T$. Measure the [finite table of two opposite bands](notes/stopped-purity.md#1-observation-and-result) on the actual stopped field. Bound the [sum of squared minors (3)](notes/box-purity.md#1-what-the-swap-measures) of its entrywise square root, with the factor two and the [upper error (10)](notes/stopped-purity.md#4-spectral-convergence-and-the-test-to-perform), by $1/20$ in ordered lower limit. This would give $\Delta_\alpha\ge1/(5T)$ and [positive loss at every depth](notes/box-purity.md). The approximation to the entire thermal spectrum is uniform at fixed $T$. Its constants can grow with $T$. The table is finite but its physical entries are unknown.
-
-**The same test in thermal units.** [The deficit is a pressure](notes/box-thermal.md): $d=1-e^{-16\hat p}$, with $\hat p$ the integral-method pressure at temperature $1/T$ and aspect ratio two. Published continuum data and a string model for the flux sectors place $d\le1/20$ at $T\ge2.11/\sqrt\sigma$, about 0.86 fm, and the split test below at about 0.98 fm. This is an estimate from external data by Fable 5.2 xmax. The inequality on the returning family remains unproved.
-
-**An $SU(3)$ version of the table test.** [The 27 electric-flux sectors and the resolved spatial momenta](notes/twisted-purity.md) can be read from that same table. At one common physical size, bound the loss of affinity under one spatial center cut by $0.003$ and the exchange deficit of the orbit table by $0.01$. The resulting deficit is below $0.0492$ before the fixed-stop error. Keep both tests on the same returning family. The orbit test still contains interacting neutral degrees of freedom.
+## Earlier approaches and finite evidence
 
 ### What conditioning on all spatial links gives
 
@@ -239,10 +285,10 @@ The best test depends on which quantity can be controlled on the actual measure.
 
 ### Review and reproducibility
 
-The first review priorities for this checkpoint are the [spin-two projection and passage through the conditioning plane](notes/transverse-displacement.md#3-the-planar-polarization-and-the-sign-on-the-remaining-axis), [the conditional entropy calculation on the exchanged circle](notes/stopped-purity.md#2-thickening-both-slices-costs-little-on-the-exchanged-circle), and [the full-layer sum of covariance corrections](notes/electric-weight.md#3-summing-the-change-of-density). The latter uses [simultaneous failures on many spatial boxes](notes/spin-defects.md) and [conditional exchange on the frozen groups](notes/spin-screening.md#2-conditional-exchange-on-the-frozen-groups).
+For the current proof priority review the [unnormalized scalar recursion](notes/finite-period.md#3-comparing-one-step-on-two-cubes), [growth with some sides fixed](notes/cube-pressure.md#4-how-much-does-using-cubes-cost) and [passage to every phase](notes/propagation.md#5-what-reaches-each-phase). Earlier review questions include the [spin-two projection and passage through the conditioning plane](notes/transverse-displacement.md#3-the-planar-polarization-and-the-sign-on-the-remaining-axis), [the conditional entropy calculation on the exchanged circle](notes/stopped-purity.md#2-thickening-both-slices-costs-little-on-the-exchanged-circle), and [the full-layer sum of covariance corrections](notes/electric-weight.md#3-summing-the-change-of-density). The latter uses [simultaneous failures on many spatial boxes](notes/spin-defects.md) and [conditional exchange on the frozen groups](notes/spin-screening.md#2-conditional-exchange-on-the-frozen-groups).
 
 For the single-step conclusion check [the replicated bound (4)](notes/seam-regularity.md#3-recovering-a-cell-bound-with-its-original-constant), the use of cell derivatives on a stencil crossing zero, and [the shrinking time interval in the charge limit](notes/charge-through-seam.md#3-from-a-real-time-commutator-to-a-charge-near-the-euclidean-plane).
 
-The priority checks for independent review are the [change of matching order](notes/stopped-literal.md#3-increasing-the-order-only-on-the-high-tail), [cancellation of untouched signed components](notes/conditional-screening.md#4-cancellation-between-the-two-copies) and [local variation of the stress](notes/stress-response.md#1-two-local-fields-with-different-readings). For the separate clock conclusion check the [coefficient transfer on actual real sectors](notes/two-jet-transfer.md), the [cubic Ward term](notes/lattice-shell.md#5-the-cubic-cross-term) and the [relative control of the signed corrections](notes/patch-repair.md#3-relative-factorization). Earlier checks include the simultaneous gauge fixing in [joint blocks §1](notes/joint-blocks.md#1-independent-integration-coordinates-on-the-joint-law), the two collapsing clusters in [trace-pair recovery](notes/trace-pair.md#why-the-norm-error-vanishes), and the ordered lower limit in [the moving-boundary comparison](notes/directional.md#exact-rate-in-both-ordered-limits). The in-project checks are written derivations and targeted calculations. They do not constitute an external review, new formal verification or a solution for all compact simple groups.
+For the stopped stress calculation check the [change of matching order](notes/stopped-literal.md#3-increasing-the-order-only-on-the-high-tail), [cancellation of untouched signed components](notes/conditional-screening.md#4-cancellation-between-the-two-copies) and [local variation of the stress](notes/stress-response.md#1-two-local-fields-with-different-readings). For the separate clock conclusion check the [coefficient transfer on actual real sectors](notes/two-jet-transfer.md), the [cubic Ward term](notes/lattice-shell.md#5-the-cubic-cross-term) and the [relative control of the signed corrections](notes/patch-repair.md#3-relative-factorization). Earlier checks include the simultaneous gauge fixing in [joint blocks §1](notes/joint-blocks.md#1-independent-integration-coordinates-on-the-joint-law), the two collapsing clusters in [trace-pair recovery](notes/trace-pair.md#why-the-norm-error-vanishes), and the ordered lower limit in [the moving-boundary comparison](notes/directional.md#exact-rate-in-both-ordered-limits). The in-project checks are written derivations and targeted calculations. They do not constitute an external review, new formal verification or a solution for all compact simple groups.
 
-Run [the offline controls](controls/README.md), the [pinned PionGap checks](reference/README.md#pinned-upstream-checks) and, when relevant, the [CUDA comparisons](controls/README.md#local-wilson-calculation). The [budget](RESOURCES.md) is a planning estimate. No production simulation of the matched interacting label has been performed.
+For the new comparison run `python3 controls/cube_pressure.py` if needed. The [wider offline controls](controls/README.md), [pinned PionGap checks](reference/README.md#pinned-upstream-checks) and [CUDA comparisons](controls/README.md#local-wilson-calculation) reproduce earlier studies. The [budget](RESOURCES.md) records the historical planning assumptions. No production simulation of the matched interacting label has been performed.

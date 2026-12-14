@@ -16,6 +16,7 @@ check:
 	$(PYTHON) controls/tube_rate.py
 	$(PYTHON) controls/box_transmission.py
 	$(PYTHON) controls/box_purity.py
+	$(PYTHON) controls/cube_pressure.py
 	$(PYTHON) controls/twisted_purity.py
 	$(PYTHON) controls/box_thermal.py
 	$(PYTHON) controls/tangent_range.py

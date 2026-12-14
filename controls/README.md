@@ -2,6 +2,10 @@
 
 All paths below start at the repository root. The [experiment specification](../NEXT_STEPS.md#fix-the-experiment-once) sets the notation. These small calculations check formulas and expose false inferences. They provide no sample of an interacting continuum Wilson law.
 
+## Two cubes
+
+Run `python3 controls/cube_pressure.py` for the [two-cube argument](../notes/cube-pressure.md). It checks the four doubling weights, encloses the growth constants with the rational logarithm bounds from [box_purity.py](box_purity.py), and checks the tangential wall assignments on cells of sides two and three. It uses no link samples. The interacting log integral is still unknown. The [planar trial comparison](../notes/planar-trials.md) uses an analytic Gaussian integral.
+
 ## Spectral controls
 
 ```sh

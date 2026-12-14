@@ -22,8 +22,8 @@ GLUEBALLS = ((0, "0++", 3.405), (0, "0++*", 5.855), (2, "2++", 4.894),
              (1, "1-+", 8.48), (1, "1-+*", 8.57), (1, "1-+**", 8.66),
              (2, "2+-", 8.74), (4, "4+-", 9.02))
 SPECIES = [(2*j+1, m/TC) for j, _, m in GLUEBALLS]
-# p/T'^4 below T_c. The paper fixes its integration constant at the lowest
-# temperature with a glueball gas extended by a Hagedorn spectrum.
+# p/T'^4 below T_c. Table 1. Section 6.1 specifies Meyer's lattice data
+# for the entropy normalization and compares with a Hagedorn model.
 LATTICE = ((.70, .0015), (.74, .0023), (.78, .0033), (.82, .0046),
            (.86, .0064), (.90, .0087), (.94, .0118), (.98, .0164))
 TOP = 2500                      # largest |n|^2 in the shell tables

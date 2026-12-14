@@ -1,8 +1,16 @@
 # What to budget for the Yang–Mills search
 
-**Planning date · 12 December 2026.** Start with four working days to check the reductions. If they survive, finish a three-week pilot. A responsible estimate can price those experiments and reviews. The evidence gives no reliable time, dollar total or probability for proving a four-dimensional mass gap.
+## Current allocation · 14 December 2026
+
+Start with written estimates. No new ensemble, GPU time or measured pressure is needed for the [two-cube comparison](notes/cube-pressure.md). Its [optional check](controls/cube_pressure.py) uses only rational arithmetic and lattice indices.
+
+1. Bound the [remaining log integrals](notes/cube-pressure.md#2-isolate-the-interacting-remainder) jointly. Keep a record of what cancels, what depends on the period, and how the unpaired terms scale. Use the [decay criterion](notes/cube-pressure.md#3-a-target-without-a-fitted-scale) where constants are unavailable.
+2. If the cubical upper bound loses too much, isolate the [rectangular exchange cost](notes/box-purity.md). If both estimates stall on the neutral sector, try the [planar inequality](NEXT_STEPS.md#independent-planar-test). Review the passage to the selected phases independently.
+3. Reuse existing scalar data. Before proposing any further simulation, specify which analytic choice depends on the result. For a single [odd trial](notes/planar-trials.md#1-three-correlations), three correlations on the same ensemble suffice to test sensitivity. A fit at finite delay cannot supply the uniform bound.
 
 ## A decision after each stage
+
+**Historical planning scenario · 12 December 2026.** The figures below illustrate costs at the original assumptions. The current priorities above replace the earlier allocation to link dynamics. The evidence gives no reliable time, dollar total or probability for proving a four-dimensional mass gap.
 
 These totals are **cumulative**. One block is six hours of one agent, including its tool waits. The schedule assumes two workers each completing one block per weekday, with expert review in parallel. Six-hour blocks are a planning unit. Some arguments need several consecutive blocks of attention. A single worker roughly doubles the scheduled days. Quotas, queueing and reviewer availability can extend elapsed time.
 
@@ -12,11 +20,7 @@ These totals are **cumulative**. One block is six hours of one agent, including 
 | Decide whether to pursue the Wilson estimate | 24 | 144 | 12 | 14.4 M | 1,920–8,160 | 30–50 |
 | Conditional research extension | 120 | 720 | 60 | 72 M | 9,600–40,800 | 120–200 |
 
-**Days 1–4.** Have one researcher independently reconstruct the real-time support and charge argument and another reconstruct the Wilson bound and matching. Trade derivations for adversarial review after writing both. Deliver a list of hypotheses with source locations, proof details for any missing steps and one verified normalization. A defect in the charge proof directs work to the all-words version. A defect in the covariance bound needs repair before relying on either Wilson route.
-
-**Days 5–12.** Spend eight more blocks on the conditional mean and variance of the [resolvent family](notes/resolvent.md), four on trial functions that could defeat the estimate and four on independent review and reconciliation. Within the first eight, reserve two for [exact conditional updates](notes/bath-flow.md). Test whether a weighted divergence supplies a lower bound that survives refinement, using the overlapping Gaussian bridge as a control. The highest-value output would be an estimate that survives an additional blocking step with a summable loss. A counterexample must specify which hypothesis fails and what happens to the measured overlap. If the result is another equivalent formulation or only finite-volume evidence, end the pilot and choose a different mechanism.
-
-**Up to week 12, conditional on demonstrated progress.** Extend only with a reviewed estimate that improves control as the cutoff is refined, or a tested escape from a concrete obstruction. Try to close the scale iteration, bound the matching errors and repeat the proof on the precise Wilson history. Review again after every 24 blocks. A proof for one $SU(3)$ history would still require independent mathematical scrutiny and a separate assessment of other groups and the [Clay requirements](https://www.claymath.org/millennium/yang-mills-the-maths-gap/). No formalization or review of a completed Millennium proof is included in these numbers.
+**Decision rule.** Extend a line of work when a reviewed estimate improves control as the cutoff is refined or the volume grows, or when a concrete obstruction has been overcome. If the result is another equivalent formulation or only finite-volume evidence, identify the missing estimate and change mechanism. A proof for one $SU(3)$ history would still require independent mathematical scrutiny and a separate assessment of other groups and the [Clay requirements](https://www.claymath.org/millennium/yang-mills-the-maths-gap/).
 
 ## Why these orders of magnitude?
 

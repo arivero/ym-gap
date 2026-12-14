@@ -10,6 +10,8 @@
 * At the threshold the route would give $\Delta\ge0.10\sqrt\sigma$, about 48 MeV. At $T=3.1/\sqrt\sigma$ the same route would give $1.42\sqrt\sigma$, against the lightest mass $3.405\sqrt\sigma$.
 * A direct numerical check needs $\hat p$ within $6\times10^{-4}$ on lattices with spatial side twice the time extent. Published errors at larger aspect ratio are already smaller.
 
+**Scope of the estimate.** This is the last of the [four doublings on two cubes](cube-pressure.md#1-four-doublings). The other three costs are nonnegative. The estimate of $0.86$ fm does not locate the threshold for their sum. The [analytic plan](../NEXT_STEPS.md#the-estimate-to-attack-now) needs no pressure scan.
+
 ## 1. The identity
 
 Write $n=T/a$ and let $P_n$ be the mean plaquette $\langle\operatorname{Re}\operatorname{tr}U_p\rangle/3$ on the $n\times(2n)^3$ lattice and $P_{2n}$ the one on $(2n)^4$, at the same coupling. With Haar probability, $Z=1$ at $\beta=0$ and $\partial_\beta\log Z=-6V(1-P)$ on a lattice of $V$ sites. Box purity (4) is $H=Z(2n,2n,2n,2n)/Z(n,2n,2n,2n)^2$. Differentiating and integrating from zero,
@@ -28,7 +30,7 @@ In the continuum, with $1+S(\tau)=\sum_ie^{-\tau(E_i-E_0)}$ on the spatial torus
 
 All inputs are continuum values for pure $SU(3)$.
 
-* **Bulk pressure.** [Borsányi, Endrődi, Fodor, Katz and Szabó, Table 1][bors] give $p/T'^4$ at temperatures $T'=0.70,0.74,\ldots,0.98\ T_c$, from lattices of aspect ratio 8 and 16. The values are $0.0015(1)$, $0.0023$, $0.0033(1)$, $0.0046(2)$, $0.0064(3)$, $0.0087(3)$, $0.0118(3)$, $0.0164(4)$. Their integration constant at the lowest temperature comes from a glueball gas with a Hagedorn continuation. At aspect ratio two, $\log(1+S_{\rm bulk})=8\ p/T'^4$.
+* **Bulk pressure.** [Borsányi, Endrődi, Fodor, Katz and Szabó, Table 1][bors] give $p/T'^4$ at temperatures $T'=0.70,0.74,\ldots,0.98\ T_c$, from lattices of aspect ratio 8 and 16. The values are $0.0015(1)$, $0.0023$, $0.0033(1)$, $0.0046(2)$, $0.0064(3)$, $0.0087(3)$, $0.0118(3)$, $0.0164(4)$. Section 2 describes a possible glueball-gas normalization. [Section 6.1](https://arxiv.org/pdf/1204.6184#page=8) specifies Meyer's lattice data for the entropy integration constant and discusses the Hagedorn spectrum as a model comparison. To estimate the bulk term at aspect ratio two we use $\log(1+S_{\rm bulk})=8\ p/T'^4$.
 * **Glueballs.** The twenty states of [Athenodorou and Teper, Table 17][at], from $3.405(21)\sqrt\sigma$ for $0^{++}$ to $9.02\sqrt\sigma$, as a free Bose gas on the periodic box. This is used below $0.70\ T_c$ and as a comparison. The lattice pressure is $1.21$ and $1.24$ times the gas of these states at $0.70$ and $0.78\ T_c$. The sum over box momenta agrees with the infinite-volume gas within $3\times10^{-4}$ at aspect ratio two.
 * **Scale.** $T_c/\sqrt\sigma=0.6462(30)$ from [Lucini, Teper and Wenger][ltw], and $\sqrt\sigma=485(6)$ MeV from Athenodorou and Teper for the conversion to fm.
 * **Flux sectors.** A sector with $k$ nonzero components among the three $\mathbb Z_3$ fluxes is a closed string of length $\ell=2T\sqrt k$ with the Nambu–Goto ground energy $\sigma\ell\sqrt{1-2\pi/(3\sigma\ell^2)}$ and two transverse momenta on the box. There are 26 such sectors. Excited string levels are neglected. This is a model. A measurement on the box would include these sectors automatically.

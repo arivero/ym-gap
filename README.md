@@ -14,9 +14,15 @@ This project takes up [PionGap's open Wilson estimate](https://github.com/ariver
 
 ## Where the proof stands
 
-The [13 December checkpoint](NEXT_STEPS.md#what-this-pass-established) gives the main results, the remaining estimate and the order of limits. The [research discussions](NEXT_STEPS.md#research-discussions) cover glueball and lattice evidence, possible disproofs, and the distinction between confinement and the vacuum gap. The recommended next calculation is the [axial second moment of a compact stress prediction](NEXT_STEPS.md#first-priority-from-piongap). The [source map](reference/README.md) traces the starting arguments and the later contributions from other projects. Independent checks of three follow-up proposals are in [axial loss](notes/axial-loss.md), [strip affinity](notes/strip-affinity.md) and [shifted solves](notes/shifted-solve.md). A [two-copy GPU simulation](notes/line-lifetime.md) tests the conditional line rates on sampled $SU(3)$ configurations and measures the screening mass of the temporal links.
+The [current plan](NEXT_STEPS.md#the-estimate-to-attack-now) starts with two ordinary Wilson cubes at the bare coupling of the returning cube. Let $\mathfrak Z$ denote the unnormalized Haar partition integral. With refinement first and then period growth, one fixed admissible length $U$ with
+$$
+ \liminf_R\liminf_{a\downarrow0}
+ \left[16\log\mathfrak Z(U^4)-\log\mathfrak Z((2U)^4)\right]
+        \le \log(20/19)
+$$
+would give $\Delta_\alpha\ge1/(5U)$ in every selected phase. [Four side doublings](notes/cube-pressure.md) relate this test to the original rectangular exchange. The [high-scale comparison](notes/cube-pressure.md#2-isolate-the-interacting-remainder) cancels the common volume term. The open task is to bound the difference of the remaining interacting log integrals. A [decay estimate](notes/cube-pressure.md#3-a-target-without-a-fitted-scale) would avoid fitting the scale or evaluating large constants.
 
-A separate [PionGap application](NEXT_STEPS.md#a-possible-application-of-piongap) asks whether the matched low-energy theory could predict the extra binding of helium-4 and determine when an iron–nickel crystal is energetically favored.
+The [independent planar test](NEXT_STEPS.md#independent-planar-test) asks how much of a late stress prediction is lost under one axial shift. Try [two readings](notes/axial-loss.md) or an [odd trial on one time slice](notes/planar-trials.md). Both routes start with analytic bounds. The [numerical evidence](NEXT_STEPS.md#when-numerical-work-would-help) helps choose trial shapes. The [13 December checkpoint](NEXT_STEPS.md#what-this-pass-established), [research discussions](NEXT_STEPS.md#research-discussions) and [source map](reference/README.md) record earlier work.
 
 * **One finite table would suffice.** [The two-band experiment](notes/stopped-purity.md) approximates every thermal probability in a fixed comparison box, including [the spatial momentum classes and 27 electric-flux sectors](notes/twisted-purity.md). A bound on the change under exchanging two observations would give a [positive loss at every depth](notes/box-purity.md). The required smallness on the interacting law remains open.
 * **A compact spatial test isolates timelike spin two.** [One planar combination of stress components](notes/transverse-displacement.md) gives a positive axial displacement law. Its variance divided by the time separation tends to the reciprocal spin-two threshold. That threshold still controls the entire physical gap within a factor of two.
@@ -94,6 +100,8 @@ under (W) for fundamental $SU(N)$. This quadruples the conditional one-label rat
 [The assignment record](NEXT_STEPS.md#what-the-first-investigation-established) links the remaining derivations, countercalculations and free controls. The [source map](reference/README.md) distinguishes the inputs from PionGap, the November construction and the deductions made here.
 
 ## Reproduce the checks
+
+For the [cube comparison](notes/cube-pressure.md), run `python3 controls/cube_pressure.py` to check the constants by exact arithmetic and the placement of wall links. This needs only the Python standard library. The following broader targets reproduce earlier calculations.
 
 ```sh
 make check
