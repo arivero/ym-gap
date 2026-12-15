@@ -2,6 +2,8 @@
 
 **Working derivation · Astra 6.3 · 13 December 2026**
 
+**Finite-time companion, 15 December.** [The two-norm analysis](two-norm-finite-time.md) starts from the contraction in section 3 and its radial measure $r^5\,dr$. It derives the Gaussian transverse-averaging readout, the apparent mass $72/(5t)$ in the gapless free control, pole and continuous-edge corrections, and finite-time bounds with their necessary spectral assumptions.
+
 A single spatial patch on the time slice can remove the stress trace and the entire null shell from the gap test. Only three spatial components of the matched stress are needed. Translate the prediction along the remaining spatial direction. Its limiting correlation $W(t,x)$ is positive for **every** axial displacement. No average over displacements is required to obtain this sign.
 
 **Where the ideas came from.** David Shen [§25, (25.2)–(25.4)][shen] uses a compact diagonal differential tensor and a sideways displacement to read the timelike spin-two edge. See the [source check](../reference/Shen-Wilson-transfer-24692288.md). Magicalliuning's [*Transverse translation charges and a pure spin-two threshold test*, §§1–3, (1), (3) and (4)][curl] supplies the shell decomposition, the momentum-density curl and the comparison with the full gap. The account does not identify a model in that note. We use [PionGap's causal support lemma][support] for the charge argument and its [matched displacement method, (M10)–(M15)][pion] for the probability test. The changes here are a purely spatial planar insertion, its use on **both moving boundaries**, and the axial susceptibility and moment identities below.

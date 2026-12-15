@@ -1,6 +1,6 @@
 PYTHON ?= python3
 
-.PHONY: check wilson gpu piongap
+.PHONY: check wilson gpu piongap two-norm
 check:
 	$(PYTHON) controls/spectrum.py
 	$(PYTHON) controls/pion_frame.py
@@ -62,6 +62,9 @@ gpu:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/magnetic.py --gpu --largest 96
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/line_lifetime.py --check
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/slice_flow.py --check
+
+two-norm:
+	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/two_norm.py
 
 PIONGAP ?= ../piongap
 piongap:

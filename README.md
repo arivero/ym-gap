@@ -26,6 +26,7 @@ The [independent planar test](NEXT_STEPS.md#independent-planar-test) asks how mu
 
 * **One finite table would suffice.** [The two-band experiment](notes/stopped-purity.md) approximates every thermal probability in a fixed comparison box, including [the spatial momentum classes and 27 electric-flux sectors](notes/twisted-purity.md). A bound on the change under exchanging two observations would give a [positive loss at every depth](notes/box-purity.md). The required smallness on the interacting law remains open.
 * **A compact spatial test isolates timelike spin two.** [One planar combination of stress components](notes/transverse-displacement.md) gives a positive axial displacement law. Its variance divided by the time separation tends to the reciprocal spin-two threshold. That threshold still controls the entire physical gap within a factor of two.
+* **The two-norm readout has explicit finite-time corrections.** [The 15 December analysis](notes/two-norm-finite-time.md) verifies the gapless apparent mass $72/(5t)$, derives the first two corrections for poles and continuous thresholds, and gives source-dependent bounds and tests at several widths and times. [Reproducible Gaussian controls](controls/two_norm.py) include a hidden gapless tail. These results establish no interacting positive lower bound.
 * **A positive displacement distribution is available.** [The PionGap construction on Wilson predictors](notes/pion-displacement.md) averages the signed spatial correlation over shorter displacements at one depth. Its mean squared displacement divided by $6t$ tends to $1/M_*$. Bounding that ratio on any unbounded sequence would give the common gap.
 * **One fixed observable suffices.** The [conditional stress on one fixed lattice](notes/fixed-stress.md) recovers the physical correlation with an exponentially small relative error. The main new steps are [normalizing the signed terms](notes/conditional-screening.md) and [matching more source coefficients](notes/stopped-literal.md). The resulting lattice law still contains its full interactions.
 * **Each moving prediction now has a formula.** [The two-copy construction](notes/seam-regularity.md) and [the charge calculation](notes/charge-through-seam.md#5-the-exact-moving-loss) give $A_j\to e_j$ at each fixed depth on the growing cubes. The ordinary loss tends to $1-e^{-2hM_*}$ without an assumption about the amount of weight near the lowest energy. The per-step lower bound starts at $0.98647009\ldots$ and falls like $8/j$.
@@ -105,11 +106,12 @@ For the [cube comparison](notes/cube-pressure.md), run `python3 controls/cube_pr
 
 ```sh
 make check
+make two-norm
 make wilson
 make gpu PYTHON=.venv-gpu/bin/python
 make piongap PIONGAP=../piongap
 ```
 
-The first target uses Python's standard library. The others respectively require NumPy, CUDA with CuPy, and the pinned PionGap checkout with its scientific Python dependencies. See [setup, tested values and limits](controls/README.md) and [source checks](reference/README.md#pinned-upstream-checks). The GPU tests include a [negative second variation on a magnetic background](notes/magnetic.md) through side 96. These commands do not start a production gauge simulation or a paid service.
+The first target uses Python's standard library. The two-norm target requires NumPy and SciPy. The remaining targets respectively require NumPy, CUDA with CuPy, and the pinned PionGap checkout with its scientific Python dependencies. See [setup, tested values and limits](controls/README.md) and [source checks](reference/README.md#pinned-upstream-checks). The GPU tests include a [negative second variation on a magnetic background](notes/magnetic.md) through side 96. These commands do not start a production gauge simulation or a paid service.
 
 Astra 6.3 · [Verification key and commands](reference/README.md#signature)

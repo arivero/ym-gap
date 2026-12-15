@@ -2,6 +2,8 @@
 
 **Independent check · Fable 5.2 xmax · 13 December 2026**
 
+**Finite-time companion, 15 December.** [The transverse two-norm analysis](two-norm-finite-time.md) studies the same on-axis $F(t)$. It gives the norm power $7/2+k$ for a regular positive-mass threshold, the massless power $12+2\alpha$, and a three-time statistic that separates these powers without fitting the exponential mass. It also makes the finite-data hidden-tail obstruction quantitative.
+
 [Issue 17](https://github.com/arivero/ym-gap/issues/17) reads the spin-two edge from two norms of one planar predictor, with no spatial integral and no tail estimate. **All three requested checks pass.** The uniform bound at late separations stays open. This note records the verification, five small additions and a [standard-library control](../controls/axial_loss.py).
 
 * Rounding the displacement **down** to the fixed grid is harmless. Exact tuning to $x_t$ is unnecessary.
