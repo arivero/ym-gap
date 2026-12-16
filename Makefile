@@ -1,6 +1,6 @@
 PYTHON ?= python3
 
-.PHONY: check wilson gpu piongap two-norm charge-pdfs baryon-charge gluon-threshold
+.PHONY: check wilson gpu piongap two-norm charge-pdfs baryon-charge gluon-threshold lepton-frame
 check:
 	$(PYTHON) controls/spectrum.py
 	$(PYTHON) controls/pion_frame.py
@@ -77,9 +77,12 @@ gluon-threshold:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/framed_gluons.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/gap_response.py
 
+lepton-frame:
+	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/lepton_frame.py
+
 charge-pdfs:
 	$(PYTHON) controls/render_charge_note.py composite-charge fourth-color baryon-charge
-	$(PYTHON) controls/render_charge_note.py gluon-threshold gluon-trigger framed-gluons gap-response
+	$(PYTHON) controls/render_charge_note.py gluon-threshold gluon-trigger framed-gluons gap-response lepton-frame
 
 PIONGAP ?= ../piongap
 piongap:

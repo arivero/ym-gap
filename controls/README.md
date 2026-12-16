@@ -8,6 +8,8 @@ The [Fock-space check](composite_charge.py) implements the quark annihilators wi
 
 Run `make baryon-charge` with NumPy and SciPy for [the graded box](../notes/baryon-charge.md). The [script](baryon_charge.py) encloses the reference margin with rational arithmetic, tests a mixed-action path and resolves the graded mixed derivative in a two-pole matrix model. It checks the real-mass projector derivative, the contact commutator, the ordinary charge-coverage bound and an explicit light pole with unscaled susceptibility of order $T^6$. Noncommuting constant links test the winding cancellation for both Wilson color representations. These finite checks leave the local and thermal hypotheses of the continuum estimates open.
 
+Run `make lepton-frame` with NumPy for [the lepton candidate](../notes/lepton-frame.md). The [exterior-algebra calculation](lepton_frame.py) checks the exchange coefficients and the square for mixed anti-up modes, both repairs, all six left-handed weak blocks and their adjoint actions. It checks the color kinetic identity and uses rational logarithm bounds for the two interacting lattice examples of (23). The finite spinor calculation includes no elementary lepton modes.
+
 ## Creation thresholds and the current
 
 Run `make gluon-threshold` with NumPy and SciPy. The four scripts cover different operations.

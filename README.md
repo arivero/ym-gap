@@ -55,6 +55,8 @@ The earlier sufficient test used individual links at a prescribed update time. A
 
 In the [baryon–meson–lepton construction](notes/composite-charge.md) ([PDF](notes/composite-charge.pdf)), the two intermediate spins cancel in the square of a single charge. A finite quark algebra fixes a ratio of transition strengths and tests how much the mass splittings break this action. The [fourth-color comparison](notes/fourth-color.md) ([PDF](notes/fourth-color.pdf)) separates the role of a gauge generator from the extra symmetry acting on the charge. It also identifies a chiral combination of baryon and lepton sources in an auxiliary theory with three vacua. The physical spectrum and the extension of a common charge to the gauge field remain open.
 
+[Three weak doublet sources from the same anti-$uds$ charge](notes/lepton-frame.md) ([PDF](notes/lepton-frame.pdf)) use five quark flavors without a top constituent. The weak current acts on the antiquark in the third meson. An explicit Pauli contraction obstructs the single-orbital square and a separated-orbital charge closes on all six left-handed rest blocks. These sources carry antibaryon number in ordinary QCD. The [occupied-band test](notes/lepton-frame.md#4a-a-nonzero-breaking-bound-on-an-interacting-gauge-law) proves a lower bound on current nonconservation in the interacting lattice example at very heavy Wilson masses.
+
 [The charged susceptibility](notes/baryon-charge.md) ([PDF](notes/baryon-charge.pdf)) gives two conditional estimates on a periodic box. Compact smearing and a charged spectral identity separate the vacuum excursions from the signed excited trace. Under uniform local chiral product estimates and an ordinary real-source heat bound the two-period subtraction gives an extensive mixed derivative. The sharp mass needs a further contact comparison. The [Wilson endpoint estimate](notes/baryon-charge.md#8-matching-and-the-disappearance-of-odd-states) does not control the intermediate physical threshold. See [the decision](NEXT_STEPS.md#the-graded-start-and-the-pure-endpoint) and [the source record](reference/baryon-charge.md).
 
 ## What do the numbers mean physically?
@@ -127,11 +129,12 @@ make check
 make two-norm
 make gluon-threshold
 make baryon-charge
+make lepton-frame
 make wilson
 make gpu PYTHON=.venv-gpu/bin/python
 make piongap PIONGAP=../piongap
 ```
 
-The first target uses Python's standard library. The two-norm and both charge and threshold targets require NumPy and SciPy. The remaining targets respectively require NumPy, CUDA with CuPy, and the pinned PionGap checkout with its scientific Python dependencies. See [setup, tested values and limits](controls/README.md) and [source checks](reference/README.md#pinned-upstream-checks). The GPU tests include a [negative second variation on a magnetic background](notes/magnetic.md) through side 96. These commands do not start a production gauge simulation or a paid service.
+The first target uses Python's standard library. The two-norm and charge calculations use NumPy and SciPy. The lepton-frame check uses NumPy. The remaining targets respectively require NumPy, CUDA with CuPy, and the pinned PionGap checkout with its scientific Python dependencies. See [setup, tested values and limits](controls/README.md) and [source checks](reference/README.md#pinned-upstream-checks). The GPU tests include a [negative second variation on a magnetic background](notes/magnetic.md) through side 96. These commands do not start a production gauge simulation or a paid service.
 
 Astra 6.3 · [Verification key and commands](reference/README.md#signature)
