@@ -32,7 +32,7 @@ $$
 
 Only a fixed numerical factor is needed here and it can be enlarged. For $\lambda\ge1$ a common $C_\lambda$ suffices.
 
-To prove this allow any positive law on a subset of whole groups and $*$ satisfying (1), including after fixing other signs. For an available group $A$ let $D(A)$ bound the oscillation of the expected terminal sign on fixing the entire assignment in $A$, uniformly over such laws. Use 2 for a terminal group. For a nonterminal group fix two assignments and let $W_0,W_1$ be the resulting weights on the remaining sites. Their interpolated weights $W_0^{1-t}W_1^t$ still satisfy (1) on the remaining sites because the log is a convex combination. No sign symmetry of these intermediate laws is required. With $G$ equal to the sign at $*$, the expectation difference is
+To prove this allow any positive law on a subset of whole groups and ${\ast}$ satisfying (1), including after fixing other signs. For an available group $A$ let $D(A)$ bound the oscillation of the expected terminal sign on fixing the entire assignment in $A$, uniformly over such laws. Use 2 for a terminal group. For a nonterminal group fix two assignments and let $W_0,W_1$ be the resulting weights on the remaining sites. Their interpolated weights $W_0^{1-t}W_1^t$ still satisfy (1) on the remaining sites because the log is a convex combination. No sign symmetry of these intermediate laws is required. With $G$ equal to the sign at ${\ast}$, the expectation difference is
 
 $$
                    \int_0^1\operatorname{Cov}_t(G,D)\thinspace dt,\qquad

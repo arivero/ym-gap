@@ -8,13 +8,13 @@ This removes the freedom to choose cutoff-dependent tests in one version of the 
 
 ## 1. Choosing the observed links
 
-Use the [same literal increment and normalization](directional.md), and denote its fine predictor by $G_j$. Write $G_{k,j}$ for the bounded matched version. Keep $j$ fixed, then $R$ sufficiently large. Use $S_m$ from [iterated (1)](iterated-seams.md) and a deterministic band radius $C_1 S_m$ covering the two supports there. The generation of a level-$m$ link from finer variables has physical dependence radius at most
+Use the [same literal increment and normalization](directional.md), and denote its fine predictor by $G_j$. Write $G_{k,j}$ for the bounded matched version. Keep $j$ fixed, then $R$ sufficiently large. Use $S_m$ from [iterated (1)](iterated-seams.md) and a deterministic band radius $C_1 S_m$ covering the two supports there. The generation of a level $m$ link from finer variables has physical dependence radius at most
 
 $$
           C\sum_{i>m}(1+J_i)a_{i-1}\le C_2 S_m
 $$
 
-by the [actual stencil calculation on p. 340][pull], increasing the constant to include incident links. Take both observation centers farther out than the original seams by a distance $v_m$ between $(C_1+C_2+3)S_m$ and $(C_1+C_2+5)S_m$, rounded to a level-$m$ multiple. Keep the $U_m$ links in the two bands of radius $C_1 S_m$ about the new centers. Denote the resulting data by $Y_m$. For large $m$ the two bands fit. All links used to generate them belong to the original exterior $\mathcal F_j$.
+by the [actual stencil calculation on p. 340][pull], increasing the constant to include incident links. Take both observation centers farther out than the original seams by a distance $v_m$ between $(C_1+C_2+3)S_m$ and $(C_1+C_2+5)S_m$, rounded to a level $m$ multiple. Keep the $U_m$ links in the two bands of radius $C_1 S_m$ about the new centers. Denote the resulting data by $Y_m$. For large $m$ the two bands fit. All links used to generate them belong to the original exterior $\mathcal F_j$.
 
 For either $f=G_j$ or $G_{k,j}$ the exterior data obey
 
@@ -43,7 +43,7 @@ at fixed $R$. Matching here uses the fixed-period cell estimate of [Lemma 33.1][
 
 ## 2. Reading at a fixed stop
 
-Use normalized Haar products on the level-$m$ links. Let $p_{n,m}$ be the density of $U_m$ and $q_{n,m}$ the signed density with insertion $D_\star$, both divided by the original unmarked partition function. For the latter transfer each single insertion separately, restore the prescribed physical factors and subtract. With $y$ the observed links and $z$ all the other links at that stop, the observation in (2) is
+Use normalized Haar products on the level $m$ links. Let $p_{n,m}$ be the density of $U_m$ and $q_{n,m}$ the signed density with insertion $D_\star$, both divided by the original unmarked partition function. For the latter transfer each single insertion separately, restore the prescribed physical factors and subtract. With $y$ the observed links and $z$ all the other links at that stop, the observation in (2) is
 
 $$
             F_{n,m}(y)=\frac{\int q_{n,m}(y,z)\thinspace dz}
@@ -65,7 +65,7 @@ $$
  \quad}                                                         \tag{4}
 $$
 
-In particular $\lim_n\|G_j\|^2$ exists at fixed $R$ and equals $\lim_m\int|F_{R,j,m}(y)|^2 p_m(y,z)\thinspace dy\thinspace dz$ with $p_m=\lim_n p_{n,m}$. Indeed the fixed-$m$ norms have limits and their approximation error tends to zero with $m$. This controls both upper and lower mesh limits. The same argument applies to scalar products of any fixed list, using all the indicated bands at one common level. This does not equate $A_j$ with the shifted-antipode norm $e_j$ at positive depth.
+In particular $\lim_n\|G_j\|^2$ exists at fixed $R$ and equals $\lim_m\int|F_{R,j,m}(y)|^2 p_m(y,z)\thinspace dy\thinspace dz$ with $p_m=\lim_n p_{n,m}$. Indeed the fixed $m$ norms have limits and their approximation error tends to zero with $m$. This controls both upper and lower mesh limits. The same argument applies to scalar products of any fixed list, using all the indicated bands at one common level. This does not equate $A_j$ with the shifted-antipode norm $e_j$ at positive depth.
 
 ## 3. Using it in the loss test
 

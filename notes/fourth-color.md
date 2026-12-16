@@ -240,7 +240,7 @@ This is a vector leptoquark test. It involves a lepton pair in the effective fou
 
 ## 6. A zero-cost change of source can hide a decoupled lepton
 
-Equation (8) gives a stringent control. In the direct $SU(3)$ theory choose canonical kinetic terms in the **primed** singlet variables, with otherwise arbitrary supersymmetric color dynamics as in (4). The $L_i,N'_i$ sector is then free and decoupled. The original source $N_u$ still contains $-y M_{ss}/\mu_u$ and (10) still holds. In particular a nonzero chiral product can be a result of the choice of operator alone. The criterion for physical mixing must include a current or particle pole with independently normalized residue.
+Equation (8) gives a stringent control. In the direct $SU(3)$ theory choose canonical kinetic terms in the **primed** singlet variables, with otherwise arbitrary supersymmetric color dynamics as in (4). The $L_i,N'_ i$ sector is then free and decoupled. The original source $N_u$ still contains $-y M_{ss}/\mu_u$ and (10) still holds. In particular a nonzero chiral product can be a result of the choice of operator alone. The criterion for physical mixing must include a current or particle pole with independently normalized residue.
 
 There is also a problem with simply choosing the original coordinates canonical everywhere. In the classical three-color scalar potential take a common color direction with $p_s,c_s$ conjugate and of modulus $r$, all other colored fields zero,
 
@@ -289,7 +289,7 @@ $$
  \tag{15}
 $$
 
-Indeed the matrix element is the squared norm of row two of $D^{-1}$. The direct and induced terms in this channel have the same phase. There is no destructive interference between them in the specified block. Extra mediators, noncanonical kinetic terms, soft masses and further operators need new matching. The parameters in this tree exercise need not be the physical quark masses. The earlier [$LQD^c$ and $U^cD^cD^c$ analysis](https://arxiv.org/pdf/2012.11623#page=2) and the [single-pole calculation](https://github.com/arivero/piongap/blob/6a0c2ac7c560454df82ac63dafb3207bcabb6167/papers/charged-supercurrents/neutron-current.md#two-measurable-coupling-relations) give the closely related low-energy exchange.
+Indeed the matrix element is the squared norm of row two of $D^{-1}$. The direct and induced terms in this channel have the same phase. There is no destructive interference between them in the specified block. Extra mediators, noncanonical kinetic terms, soft masses and further operators need new matching. The parameters in this tree exercise need not be the physical quark masses. The earlier $LQD^c$ and $U^cD^cD^c$ [analysis](https://arxiv.org/pdf/2012.11623#page=2) and the [single-pole calculation](https://github.com/arivero/piongap/blob/6a0c2ac7c560454df82ac63dafb3207bcabb6167/papers/charged-supercurrents/neutron-current.md#two-measurable-coupling-relations) give the closely related low-energy exchange.
 
 The neutral component includes the operator $\epsilon_{abc}(u_R^{a\thinspace t} C d_R^b)(s_L^{c\thinspace t} C\nu_L)$ up to phase and conjugation, where $C$ is spinor charge conjugation. It has a vacuum-to-hyperon test and the crossed proton-to-kaon test. Indeed for any additive flavor weights,
 
@@ -297,7 +297,7 @@ $$
  (uud)-(u\bar s)=(udd)-(d\bar s)=uds .
 $$
 
-An additive selection rule allowing this neutral $uds$ mixing cannot by itself forbid both crossed reactions. Replacing the charged component's $u$ with a charm quark leaves the displayed neutral test. The strange channel and the neutron channel differ when strangeness is exact in the undeformed strong Hamiltonian. For scalar $[ud]$ and exact isospin the vacuum-to-$uds$ source is isoscalar. A full flavor singlet also has zero octet residue at exact vector $SU(3)$ flavor symmetry.
+An additive selection rule allowing this neutral $uds$ mixing cannot by itself forbid both crossed reactions. Replacing the charged component's $u$ with a charm quark leaves the displayed neutral test. The strange channel and the neutron channel differ when strangeness is exact in the undeformed strong Hamiltonian. For scalar $[ud]$ and exact isospin the vacuum-to-*uds* source is isoscalar. A full flavor singlet also has zero octet residue at exact vector $SU(3)$ flavor symmetry.
 
 **Numerical check against an independent observation.** Suppose the ordinary low-energy theory is reached with one dominant chiral operator and an effectively massless accessible neutrino. Use the normalization in [Yoo et al., (2), Table VIII](https://arxiv.org/pdf/2111.01608#page=21),
 

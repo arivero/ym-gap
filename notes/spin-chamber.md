@@ -15,7 +15,7 @@ Use the notation of [spin curvature](spin-curvature.md), including the metric, $
 
 ## 1. Subtract the measured longitudinal fluctuation
 
-Use the spatial covariant gradient $D_A q$ on sites, with $(D_A q)_{yz}=\operatorname{Ad}_{A_{yz}}q_z-q_y$ on positive bonds. For a fixed integer $n$ put
+Use the spatial covariant gradient $D_A q$ on sites, with $(D_A q)_ {yz}=\operatorname{Ad}_ {A_{yz}}q_z-q_y$ on positive bonds. For a fixed integer $n$ put
 
 $$
      G_n^A=\tfrac1{12}\sum_{r=0}^{n-1}(I-D_A^{\ast}D_A/12)^r,\quad
@@ -86,7 +86,7 @@ $$
                    \max_e r(W_e)\le C_n\tau .                    \tag{5}
 $$
 
-The two terms in the group multiplication are $\exp(\operatorname{Ad}_A\omega_z)$ and $\exp(-\omega_y)$ on either side of $W^{\ast}$. Their first variation differs from the additive one by a factor $O(r(W^{\ast}))$. The reference bound on this chord follows from (2) and the original chord tests. As a result (4) implies the same upper bound with $9+2\epsilon$ for the **true** $E$ on all bonds starting in each cube. The omitted $O(l^2)$ bonds cost $C_n s^{-2\eta}/l=o(1)$ in the average. The estimate also bounds $l^{-3}\sum |E|^2$ by a constant, by taking the trace and using $\|\operatorname{ad}_E\|_{\rm F}^2=6|E|^2$.
+The two terms in the group multiplication are $\exp(\operatorname{Ad}_ A\omega_z)$ and $\exp(-\omega_y)$ on either side of $W^{\ast}$. Their first variation differs from the additive one by a factor $O(r(W^{\ast}))$. The reference bound on this chord follows from (2) and the original chord tests. As a result (4) implies the same upper bound with $9+2\epsilon$ for the **true** $E$ on all bonds starting in each cube. The omitted $O(l^2)$ bonds cost $C_n s^{-2\eta}/l=o(1)$ in the average. The estimate also bounds $l^{-3}\sum |E|^2$ by a constant, by taking the trace and using $\|\operatorname{ad}_ E\|_ {\rm F}^2=6|E|^2$.
 
 For an actual independent $V$ given $A,B,V^0$, a common branch satisfying (4) exists except with negligible joint probability. Use [spin precision (5)](spin-precision.md#4-a-common-center-on-a-connected-patch) with a slightly smaller tolerance to fit the logarithms. The empirical estimate for $E$ itself gives the upper matrix bound with $9+\epsilon/2$. Apply (5) for its affine version. This is a joint probability statement. We have imposed no uniform lower probability at arbitrary pairs of spatial slices.
 

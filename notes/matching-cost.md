@@ -16,16 +16,12 @@ The subsequent [positive-smear argument](pion-smearing.md) improves the point co
 
 1. **A power on any unbounded subsequence suffices.** If $w_k\le\exp[-\delta s_k+o(s_k)]$ along some $k\to\infty$, with $\delta>0$, then
 
-   $$
-     M_{\ast}\ \ge\ \gamma\thinspace \frac{\delta}{8+\delta}. \tag{1}
-   $$
+   $$M_{\ast}\ \ge\ \gamma\thinspace \frac{\delta}{8+\delta}. \tag{1}$$
 
    More generally replace $8$ by any nonnegative $v$ for which $V_k\le\exp[v s_k+o(s_k)]$ there. If $V_k$ is uniformly bounded, mere convergence $w_k\to0$ along that subsequence gives $M_{\ast}\ge\gamma$.
 2. **There is a converse obstruction above the physical threshold.** For any $\gamma>M_{\ast}$ and every $b$ with $M_{\ast}<b<\gamma$, all sufficiently large fixed $k$ obey
 
-   $$
-     w_k\ge C_b(1+V_k)^{-b/(\gamma-b)}. \tag{2}
-   $$
+   $$w_k\ge C_b(1+V_k)^{-b/(\gamma-b)}. \tag{2}$$
 
    The positive constant can depend on $\gamma$, the history and fixed geometry. A gapless phase would force $w_k\ge\exp[-o(s_k)]$ in the sense $\liminf_k s_k^{-1}\log w_k\ge0$ at **every** fixed positive threshold.
 3. **A nonzero range of thresholds already fails.** Let $e_0,e_1$ be the two finite continuum increment pairings at delays zero and $u$ in the average, and put $B=-u^{-1}\log(e_1/e_0)$. Both are strictly positive, $B<\infty$, and $M_{\ast}\le B$. In particular every diffusion candidate $c>3B^2/(2N)$ fails for every sufficiently large fixed $k$. The analogous rate-one link bath exclusion is $c_{\rm h}>3B^2/2$. This gives a bound in terms of actual separated readings. There is no numerical value for $B$ assumed here. One can replace $B$ by $B_n=-u^{-1}\log(e_{n+1}/e_n)$ at any fixed delay. The ratios increase by Cauchy–Schwarz and converge to the upper support edge because their geometric means do. Thus $B_n\downarrow M_{\ast}$. This does not evaluate the endpoint from a finite list.

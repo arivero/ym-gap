@@ -50,7 +50,7 @@ $$
 
 Count each spatial bond once. No other plaquette uses these temporal links, so (2) also holds when fixing every other temporal layer. It is an exact nearest-neighbor spin action with two spatial connections and the global symmetry $V\mapsto z V$, $z^3=1$.
 
-Write $L_a=\operatorname{ad}_{T_a}$ in the orthonormal metric of the local calculation. Then $\sum_a L_a^2=-6I_8$, $\|L_a\|_{\rm F}^2=6$. For a scalar tangent $q_y\in\mathfrak{su}(3)$ at each temporal link, the temporal Hessian of the full negative log weight satisfies
+Write $L_a=\operatorname{ad}_ {T_a}$ in the orthonormal metric of the local calculation. Then $\sum_a L_a^2=-6I_8$, $\|L_a\|_ {\rm F}^2=6$. For a scalar tangent $q_y\in\mathfrak{su}(3)$ at each temporal link, the temporal Hessian of the full negative log weight satisfies
 
 $$
  s^2\thinspace \nabla_V^2 S(q,q)=
@@ -154,7 +154,7 @@ $$
              \|D(I-P^n)\|\le n\mu^2/12
 $$
 
-on the counting space. The same norm bounds the output at a single site in mean square by stationarity after summing and dividing by volume. Also $D$ is a contraction. For a fixed local approximation and fixed $n$, $P^nY$ tends in moments to the scalar lazy average of the corresponding Gaussian polynomials. The spatial covariances of these centered polynomials tend to zero at infinity. For individual curvatures this follows by Fourier integration of the bounded matrix multiplier in (1) of the local calculation. For polynomials it follows by Gaussian pairings. Therefore the variance of their lazy average tends to zero as $n\to\infty$ by splitting pairs of walk endpoints at a fixed distance and using the vanishing return probability. This proves (8) by taking the small-spacing limit first, then $n\to\infty$ and the local approximation error to zero. The same averaging statement for the fixed-$n$ limit holds in $L^4$ by interpolation with higher bounded moments and the walk representation.
+on the counting space. The same norm bounds the output at a single site in mean square by stationarity after summing and dividing by volume. Also $D$ is a contraction. For a fixed local approximation and fixed $n$, $P^nY$ tends in moments to the scalar lazy average of the corresponding Gaussian polynomials. The spatial covariances of these centered polynomials tend to zero at infinity. For individual curvatures this follows by Fourier integration of the bounded matrix multiplier in (1) of the local calculation. For polynomials it follows by Gaussian pairings. Therefore the variance of their lazy average tends to zero as $n\to\infty$ by splitting pairs of walk endpoints at a fixed distance and using the vanishing return probability. This proves (8) by taking the small-spacing limit first, then $n\to\infty$ and the local approximation error to zero. The same averaging statement for the fixed $n$ limit holds in $L^4$ by interpolation with higher bounded moments and the walk representation.
 
 ## 4. Averaging the noisy plaquette reading
 
@@ -224,7 +224,7 @@ $$
         s^2 X_{y,a} S=-\sum_{z\sim y}\langle T_a,k(W_{yz})\rangle .
 $$
 
-Use all six bonds directed from $y$. Also $\mathcal T_{yz}R_z=\operatorname{Ad}_{W_{yz}}R_y$. Thus, using negative divergence only in the temporal variables of this layer,
+Use all six bonds directed from $y$. Also $\mathcal T_{yz}R_z=\operatorname{Ad}_ {W_{yz}}R_y$. Thus, using negative divergence only in the temporal variables of this layer,
 
 $$
  \begin{split}
@@ -265,7 +265,7 @@ $$
 
 The resulting differences are bounded by a constant times those row differences plus $C g(x-z) r(W_{yz})$ per bond. The second squared sum costs $C s^2/\mu=o(1)$. This proves the claimed tail and (14).
 
-We will use uniform integrability of $\|d_V^{\ast} U_x/s\|^2$. Truncate the coefficient row smoothly to a ball of radius $2D_0$ with cutoff one on the radius-$D_0$ ball and differences $O(1/D_0)$. For the error, the same estimates as in (14) give vanishing upper-limit norm as $D_0\to\infty$. The only extra term, after first passing to fixed-radius scalar limits, is at most
+We will use uniform integrability of $\|d_V^{\ast} U_x/s\|^2$. Truncate the coefficient row smoothly to a ball of radius $2D_0$ with cutoff one on the radius $D_0$ ball and differences $O(1/D_0)$. For the error, the same estimates as in (14) give vanishing upper-limit norm as $D_0\to\infty$. The only extra term, after first passing to fixed-radius scalar limits, is at most
 
 $$
                    C D_0^{-2} \sum_{|y-x|\le 3D_0} g_0(x-y)^2=o(1).
@@ -282,7 +282,7 @@ $$
        \|\operatorname{skew}((G C R)_x R_x^\top)\|_2=o(s).        \tag{15}
 $$
 
-Indeed $C_y=O(s^2)$ in every fixed moment. Its skew part is $O(s^3)$ since the quadratic term of $I-\operatorname{Ad}_W+\operatorname{ad}_{k(W)}$ is $-\operatorname{ad}_{\log W}^2/2$. This gives the first bound of (15) by (7), and the skew part of $C$ itself costs at most $C s^3/\mu^2=o(s)$ even before the final skew projection. The local Gaussian limit shows that $\operatorname{sym}(C_y)/s^2$ has mean limit $c I$ for a fixed scalar $c$, since the color contraction is invariant and the adjoint is irreducible. It converges locally in moments in the tree frames to a quadratic Gaussian polynomial. The scalar term $c s^2 GR$ contributes $o(s)$ to the desired skew estimate. In fact (13)–(14) and the first bound of (15) imply $\|(DR)_x-R_x\|_2=O_\lambda(s^{2/3})$. Use $s^2 GR=(s^2/\mu^2)DR$ and $\operatorname{skew}(R_x R_x^\top)=0$.
+Indeed $C_y=O(s^2)$ in every fixed moment. Its skew part is $O(s^3)$ since the quadratic term of $I-\operatorname{Ad}_ W+\operatorname{ad}_ {k(W)}$ is $-\operatorname{ad}_ {\log W}^2/2$. This gives the first bound of (15) by (7), and the skew part of $C$ itself costs at most $C s^3/\mu^2=o(s)$ even before the final skew projection. The local Gaussian limit shows that $\operatorname{sym}(C_y)/s^2$ has mean limit $c I$ for a fixed scalar $c$, since the color contraction is invariant and the adjoint is irreducible. It converges locally in moments in the tree frames to a quadratic Gaussian polynomial. The scalar term $c s^2 GR$ contributes $o(s)$ to the desired skew estimate. In fact (13)–(14) and the first bound of (15) imply $\|(DR)_ x-R_x\|_ 2=O_\lambda(s^{2/3})$. Use $s^2 GR=(s^2/\mu^2)DR$ and $\operatorname{skew}(R_x R_x^\top)=0$.
 
 For the centered symmetric part set
 
@@ -316,7 +316,7 @@ $$
                                       \|D_y^n\|_4=0
 $$
 
-by the fixed-$n$ averaging argument in (8) on the centered polynomials. The $E^n$ term costs at most $C s^3\sqrt n/\mu^2=o(s)$ at fixed $n$.
+by the fixed $n$ averaging argument in (8) on the centered polynomials. The $E^n$ term costs at most $C s^3\sqrt n/\mu^2=o(s)$ at fixed $n$.
 
 Finally apply the walk formula for $\mu^2 G$ to $D_y^n R_y$. The transported $D_y^n$ remains symmetric. When taking the skew part at $x$ we may thus subtract $R_x$ from $\mathcal T_\gamma R_y$ in each term. Use Hölder and (16) for every path length, followed by the geometric length average of $\sqrt{\text{length}}$, at most $C/\mu$. The second norm after multiplication by $s^2$ is at most
 
@@ -422,7 +422,7 @@ $$
                          =H_z-H_y+o_{L^2}(1).                    \tag{18}
 $$
 
-Indeed $\operatorname{ad}_{E_{yz}}$ in that frame is $(\operatorname{Ad}_{W_{yz}}-I)/s+O_{L^2}(s)$ by (4) of the local calculation. In these frames $\operatorname{Ad}_{W_{yz}}$ is the product of the bottom bond, $T_z$, the inverse top bond and $T_y^\top$, all in the adjoint representation. Each spatial bond in its own transported frame tends to identity at fixed offsets. Insert $T=\bar T+sD$ and subtract the conditional expectation. The product term $sD_z D_y^\top$ with its intervening rotations tends to zero in $L^2$, since $sD_z$ is bounded and tends to zero in probability and $\|D_y\|^2$ is uniformly integrable. The product with both means tends to identity in probability, since the original plaquette does and the residuals vanish before division by $s$. Thus the linear terms reduce to $\operatorname{ad}_{H_z}-\operatorname{ad}_{H_y}$ in $L^2$, using again uniform integrability. This proves (18) by the isometry factor six.
+Indeed $\operatorname{ad}_ {E_{yz}}$ in that frame is $(\operatorname{Ad}_ {W_{yz}}-I)/s+O_{L^2}(s)$ by (4) of the local calculation. In these frames $\operatorname{Ad}_ {W_{yz}}$ is the product of the bottom bond, $T_z$, the inverse top bond and $T_y^\top$, all in the adjoint representation. Each spatial bond in its own transported frame tends to identity at fixed offsets. Insert $T=\bar T+sD$ and subtract the conditional expectation. The product term $sD_z D_y^\top$ with its intervening rotations tends to zero in $L^2$, since $sD_z$ is bounded and tends to zero in probability and $\|D_y\|^2$ is uniformly integrable. The product with both means tends to identity in probability, since the original plaquette does and the residuals vanish before division by $s$. Thus the linear terms reduce to $\operatorname{ad}_ {H_z}-\operatorname{ad}_ {H_y}$ in $L^2$, using again uniform integrability. This proves (18) by the isometry factor six.
 
 The limiting error covariance is the spatial **gradient projection** $d_{\rm sp}\Delta_{\rm sp}^{-1}d_{\rm sp}^{\ast}$ in each color. In particular a finite divergence-free test of the electric field in the common frame is recovered with vanishing mean squared error. For any one oriented plaquette and one color the total limiting variance is $1/2$ by (1) of the local calculation, and the lost variance is $1/3$ by the three-dimensional gradient projection. The two slices retain variance $1/6$, a fraction **one third**.
 

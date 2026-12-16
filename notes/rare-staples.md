@@ -188,7 +188,7 @@ $$
 
 Indeed the lower multiplier on $A_I$ is $x/[(1+\lambda)x+6\beta\lambda]$. The lower inequality requires no boundedness and applies to the **full** generators. In particular $\rho_{\rm link}\ge \rho_{\rm diff}/18$.
 
-For an arbitrary fixed finite list of the [normalized $G_j$](directional.md), take the bounded matched inputs first. At each fixed $j$ the normalizations are bounded below on the ordered tails and the $L^2$ replacement error goes to zero with matching. Both multipliers have norm at most one. For any deterministic $I$ in at most $O_{R,j}(a^{-\theta})$ layers, with
+For an arbitrary fixed finite list of the [normalized](directional.md) $G_j$, take the bounded matched inputs first. At each fixed $j$ the normalizations are bounded below on the ordered tails and the $L^2$ replacement error goes to zero with matching. Both multipliers have norm at most one. For any deterministic $I$ in at most $O_{R,j}(a^{-\theta})$ layers, with
 
 $$
                   0\le\theta<b_0c_2-5=0.39992\ldots ,

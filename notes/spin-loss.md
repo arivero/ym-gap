@@ -88,7 +88,7 @@ $$
 
 This includes functions which are not invariant under the center. Only $f$ needs that invariance.
 
-Indeed subtract the conditional mean of $f$ on $\mathcal E$ using (3). The remaining pairing is the expectation of the conditional covariance on the active cube. For each good exterior of conditional domain mass $p$, its difference from $p\thinspace \operatorname{Cov}_\nu(f,g)$ is at most $C(1-p)\|g\|_\infty$, by the covariance of a mixture. The same estimate holds for discarded exteriors with $p=0$. On $\nu$ use Cauchy–Schwarz and the [convex Poincaré estimate](spin-chamber.md#5-the-common-magnetic-lower-bound), bounding the variance of $f$ by one. The derivative of the exponential in the fixed frames is contractive, so after averaging
+Indeed subtract the conditional mean of $f$ on $\mathcal E$ using (3). The remaining pairing is the expectation of the conditional covariance on the active cube. For each good exterior of conditional domain mass $p$, its difference from $p\thinspace \operatorname{Cov}_ \nu(f,g)$ is at most $C(1-p)\|g\|_ \infty$, by the covariance of a mixture. The same estimate holds for discarded exteriors with $p=0$. On $\nu$ use Cauchy–Schwarz and the [convex Poincaré estimate](spin-chamber.md#5-the-common-magnetic-lower-bound), bounding the variance of $f$ by one. The derivative of the exponential in the fixed frames is contractive, so after averaging
 
 $$
                  \mathbb E[p\thinspace \nu |d_Q g|^2]

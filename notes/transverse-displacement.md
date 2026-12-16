@@ -174,7 +174,7 @@ $$
                            \qquad (s>0).
 $$
 
-Use $|\widehat g|\le\|g\|_1$ and the remaining exponential in $\sqrt s$. Monotonicity of $\chi$ on $[t_j/2,t_j]$ gives the series. In particular $t^9\chi(t)\to0$. Equation (2) also gives finiteness of $\int_{t_0}^\infty\int t^6x^2 W(t,x)\thinspace dx\thinspace dt$. These are absolute estimates. The normalization by the surviving signal in (2) is still essential.
+Use $|\widehat g|\le\|g\|_ 1$ and the remaining exponential in $\sqrt s$. Monotonicity of $\chi$ on $[t_j/2,t_j]$ gives the series. In particular $t^9\chi(t)\to0$. Equation (2) also gives finiteness of $\int_{t_0}^\infty\int t^6x^2 W(t,x)\thinspace dx\thinspace dt$. These are absolute estimates. The normalization by the surviving signal in (2) is still essential.
 
 For example, a sufficient comparison on a late dyadic sequence is
 

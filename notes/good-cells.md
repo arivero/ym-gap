@@ -4,7 +4,7 @@
 
 The [direct bisection estimate](blocking.md) pays for the worst exterior at every interface. Here a small-field estimate on a gauge slice and a separate probability bound give a vanishing error for the **whole** first and second cells on the actual Wilson history. Both the boundary and the exceptional interiors retained in the simultaneous version are specified below.
 
-Use the [same fundamental $SU(3)$ law and metric](matching.md), with constants depending on $N$ for fundamental $SU(N)$. Take a nonwrapping box $Q=\{0,\ldots,L\}^4$ in native site units, interior $C=\{1,\ldots,L-1\}^4$, $L\ge2$. Resample all positive links $I$ with at least one endpoint in $C$. All plaquettes touching $I$ are in $Q$. Let $E_I$ condition on the exterior. Use $\mathcal E_I$ for the integrated sum of the link gradient squares in $I$. For $\beta\ge1$, bounded gauge-invariant form-domain functions obey
+Use the same fundamental $SU(3)$ [law and metric](matching.md), with constants depending on $N$ for fundamental $SU(N)$. Take a nonwrapping box $Q=\{0,\ldots,L\}^4$ in native site units, interior $C=\{1,\ldots,L-1\}^4$, $L\ge2$. Resample all positive links $I$ with at least one endpoint in $C$. All plaquettes touching $I$ are in $Q$. Let $E_I$ condition on the exterior. Use $\mathcal E_I$ for the integrated sum of the link gradient squares in $I$. For $\beta\ge1$, bounded gauge-invariant form-domain functions obey
 
 $$
  \boxed{\quad

@@ -4,7 +4,7 @@
 
 The effective action at an intermediate level has a signed sum over sets of exceptional sites. An absolute bound on individual terms does not bound the logarithm of their sum. That is a problem for [exchanging the interiors of two copies](coarse-seams.md) after the first steps. Here we get a **relative** bound on fields with separated clusters of exceptions. The tools are a four-dimensional filling argument, the positivity of the actual marginal and the exponential support reserve of the individual coefficients.
 
-Use the [actual fundamental $SU(3)$ history](matching.md), the [slow stage choices](coarse-flags.md#which-schedule-and-density-estimates-enter) and the true law of $U_i$ obtained from a finer cutoff $n\ge i$. Write $B=\widehat\beta_i$ for the reference inverse coupling, $r=\lceil(\log B)^2\rceil$ for the cover radius, $t=\varpi_i/\sqrt B$ for the flag threshold and $w=\exp(-\varpi_i^{1/5})$. All large-$i$ estimates here are at fixed physical period $R$, uniform in $n\ge i$. The high polynomial powers of $B$ give convenient room in the estimates. They are still small compared with the native side $R/a_i$.
+Use the actual fundamental $SU(3)$ [history](matching.md), the [slow stage choices](coarse-flags.md#which-schedule-and-density-estimates-enter) and the true law of $U_i$ obtained from a finer cutoff $n\ge i$. Write $B=\widehat\beta_i$ for the reference inverse coupling, $r=\lceil(\log B)^2\rceil$ for the cover radius, $t=\varpi_i/\sqrt B$ for the flag threshold and $w=\exp(-\varpi_i^{1/5})$. All large $i$ estimates here are at fixed physical period $R$, uniform in $n\ge i$. The high polynomial powers of $B$ give convenient room in the estimates. They are still small compared with the native side $R/a_i$.
 
 ## 1. Filling a marked region
 

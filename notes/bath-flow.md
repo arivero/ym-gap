@@ -75,7 +75,7 @@ $$
 
 since $\sup_{x\ge0}x e^{-2sx}=1/(2e\thinspace s)$. On the specified growing prefix $K=\beta^{o(1)}$, so the bound vanishes for each fixed $k$ uniformly over $s\ge s_0>0$. This is an upper bound on the part lost to integrating the unrecorded variables. It leaves the entire recorded mean to estimate.
 
-A parallel comparison for the rate-$1/16$ physical blocks follows by replacing $\tau$ by $18\beta/(NM^2)$ and multiplying the right side of (2) by 32, with $M$ sites per cell. At a fixed positive block threshold it only gives a constant bound, since $32(1+18K/(NM^2))\ge32$. It cannot transfer the vanishing conclusion at that scale.
+A parallel comparison for the rate $1/16$ physical blocks follows by replacing $\tau$ by $18\beta/(NM^2)$ and multiplying the right side of (2) by 32, with $M$ sites per cell. At a fixed positive block threshold it only gives a constant bound, since $32(1+18K/(NM^2))\ge32$. It cannot transfer the vanishing conclusion at that scale.
 
 ## The bounded disjoint countertest
 

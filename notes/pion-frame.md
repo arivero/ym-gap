@@ -14,7 +14,7 @@ $$
  L=\ell^2 A/(\beta a^2),\quad R=(1+L)^{-1}.
 $$
 
-Here $R$ only in this note denotes the resolvent. The same proof applies to $L=\ell^2 A_{\rm link}/a^2$ by [the link bath comparison (2)](bath-flow.md#transferring-the-sparse-estimates-to-actual-link-baths). Embed fine functions isometrically by $\iota$ into the centered invariant joint space. Let $P$ condition on the actual level-$m$ field **and** the specified exceptional information, and $Q=1-P$. These subspaces preserve gauge invariance under the simultaneous gauge action. The rooted tree gauge is unique with roots fixed. Under a prior gauge change, after tree fixing only the bottom-root gauge lifted constantly through the hierarchy remains, so the recorded relative links are conjugated and their test sizes are unchanged.
+Here $R$ only in this note denotes the resolvent. The same proof applies to $L=\ell^2 A_{\rm link}/a^2$ by [the link bath comparison (2)](bath-flow.md#transferring-the-sparse-estimates-to-actual-link-baths). Embed fine functions isometrically by $\iota$ into the centered invariant joint space. Let $P$ condition on the actual level $m$ field **and** the specified exceptional information, and $Q=1-P$. These subspaces preserve gauge invariance under the simultaneous gauge action. The rooted tree gauge is unique with roots fixed. Under a prior gauge change, after tree fixing only the bottom-root gauge lifted constantly through the hierarchy remains, so the recorded relative links are conjugated and their test sizes are unchanged.
 
 The input from the Wilson calculation is
 

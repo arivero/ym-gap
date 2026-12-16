@@ -5,7 +5,7 @@
 The missing step in the [baryon–meson–lepton charge](composite-charge.md) was the last spinor. Can it be built from the same five quark flavors as the intermediate mesons, with the top absent as a constituent? We give an explicit answer at the level of local operators and a finite rest algebra.
 
 * Complete two color triplets with the labels $\overline{[ud]}$ and $\overline{[us]}$. The third dressed quark has precisely the flavor of the endpoint $f[ds]\to f\bar u\to L_f$ for any spectator $f$. It is a quark and four antiquarks. For commuting triplet fields, the product of the lightest and heaviest **squared** vector masses in the classical kinetic matrix measures its total local fermion weight.
-* In the fermion algebra the same-mode construction fails through an extra contraction. We compute its size. Orthogonal modes or an explicit number-dependent correction restore the action. With separated orbitals, one neutral anti-$uds$ charge closes on all six members of three weak doublets of rest blocks. The last doublet gets its weak action from the antiquark. All three have the same unit charged-current matrix on their weak labels.
+* In the fermion algebra the same-mode construction fails through an extra contraction. We compute its size. Orthogonal modes or an explicit number-dependent correction restore the action. With separated orbitals, one neutral anti-*uds* charge closes on all six members of three weak doublets of rest blocks. The last doublet gets its weak action from the antiquark. All three have the same unit charged-current matrix on their weak labels.
 * The physical interpretation faces a stringent test. In ordinary vectorlike QCD the proposed terminal operators have baryon number $-1$. In the positive bare-mass Wilson regime a pion comparison puts **each** above a charged pseudoscalar threshold. With those flavor rules they cannot provide light leptons below the pion. In a theory with just the diagonal $B-L$ assignment, additional mixing, anomaly cancellation and independent weak-current measurements are needed.
 
 Thus the construction supplies the second spinor without adding a fourth color or elementary lepton in the finite algebra. Section 4A proves a lower bound on current nonconservation on two occupied gluonic bands of an interacting lattice model. The observed lepton poles, their interactions and a common microscopic supercurrent remain open. No mass gap of QCD or pure Yang–Mills is assumed to have been proved.
@@ -115,7 +115,7 @@ $$
  \tag{6}
 $$
 
-if the bracket has expectation error at most $\varepsilon_{\rm alg}$. Apply the spectral theorem to each image. A missing sector supplies the zero vector and can be dropped from the minimum. The estimate applies in a rest eigenspace or in a fixed momentum fiber when such charges exist. With spontaneous breaking the [local current test](gluon-threshold.md#4-a-quantitative-test-of-local-charge-breaking) avoids a global charge acting on the vacuum. Counting only spin-$1/2$ fermions of weights $\pm1$ does not close the charged vector sector.
+if the bracket has expectation error at most $\varepsilon_{\rm alg}$. Apply the spectral theorem to each image. A missing sector supplies the zero vector and can be dropped from the minimum. The estimate applies in a rest eigenspace or in a fixed momentum fiber when such charges exist. With spontaneous breaking the [local current test](gluon-threshold.md#4-a-quantitative-test-of-local-charge-breaking) avoids a global charge acting on the vacuum. Counting only spin $1/2$ fermions of weights $\pm1$ does not close the charged vector sector.
 
 ## 2. Five-quark states and a nilpotence obstruction
 
@@ -247,7 +247,7 @@ $$
 
 In the last expression the upper $c$ on $b_R$ is a color index. The uncontracted left-handed spinor is $S$. This placement is necessary if the bottom spectator is right-handed and the terminal field is to be left-handed. The last row uses a different Lorentz contraction from a scalar-frame column times $b_R$. It has the same two-antidiquark **flavors** on its charged component.
 
-To see the common weak singlet explicitly, $X^a S_{j,\alpha}$ has hypercharge zero, no weak index and flavor $q_{\ast}$. Its trace is the anti-$uds$ source. The three intermediate color-contracted scalar mesons are
+To see the common weak singlet explicitly, $X^a S_{j,\alpha}$ has hypercharge zero, no weak index and flavor $q_{\ast}$. Its trace is the anti-*uds* source. The three intermediate color-contracted scalar mesons are
 
 $$
         (U Q_1),\qquad (U Q_2),\qquad(\tilde{\bar Q}_1 b_R) .
@@ -430,7 +430,7 @@ The real part of the very same plaquette has no positive lower edge by [the thre
 
 ## 5. What has been resolved?
 
-A fourth color is unnecessary for the following limited result. An ordinary color epsilon and two antidiquark labels give six left-handed weak components and their six right-handed charge labels. The finite odd operator has the same anti-$uds$ flavor at each step. An orthogonality or exchange mechanism is needed for the square. A vector-mass product controls the total fermion normalization when the scalar pairs can be treated as commuting fields. The [four-color embedding](fourth-color.md) makes a different prediction about vector exchange.
+A fourth color is unnecessary for the following limited result. An ordinary color epsilon and two antidiquark labels give six left-handed weak components and their six right-handed charge labels. The finite odd operator has the same anti-*uds* flavor at each step. An orthogonality or exchange mechanism is needed for the square. A vector-mass product controls the total fermion normalization when the scalar pairs can be treated as commuting fields. The [four-color embedding](fourth-color.md) makes a different prediction about vector exchange.
 
 There are independent reasons to retain the word **candidate**.
 

@@ -6,7 +6,7 @@
 
 There is a way to sum over **all** output bonds in the [two-step calculation](blocking.md#a-bound-directly-on-the-coarse-mean) without multiplying the loss by the volume. It gives an ordinary gradient bound **before** the independent block noise and a weaker gradient norm **after** it. Both use the same actual chain. Neither differentiates the possibly discontinuous choice of frames.
 
-Use fundamental $SU(N)$ with metric $-\operatorname{tr}(XY)$, first $N=3$, and the [fixed history, cells and $D_k$](matching.md). The input $f(U_n)$ may be a normalized slow trial or $v_j=(1+\ell^2 A/(\beta a^2))^{-j}D_k$. Write
+Use fundamental $SU(N)$ with metric $-\operatorname{tr}(XY)$, first $N=3$, and the [fixed history, cells](matching.md) and $D_k$. The input $f(U_n)$ may be a normalized slow trial or $v_j=(1+\ell^2 A/(\beta a^2))^{-j}D_k$. Write
 
 $$
  f_i=\mathbb E[f\mid U_i],\qquad
@@ -74,7 +74,7 @@ $$
   =\langle g-f_i,J_Q-d_\mu^{\ast}h\rangle_{\rm joint}.
 $$
 
-The squared norm of the last difference is $\mathbb E|J_Q|^2-\|d_\mu^{\ast}h\|_\mu^2$. For each $Q$ apply the [weighted Hodge identity](propagation.md#2-a-finite-inverse-between-two-supports) on the output product. The Ricci tensor is $N/2$ in this metric, since it is minus a quarter of the Killing form. The noise potential has Hessian at most $(z_i/N)I$ by the same trace estimate and product structure. Average the resulting bound on $\|J_Q\|_{K_Q}^2+\|d_1h\|_{K_Q}^2$ to prove (3). No convexity assumption on the posterior was used.
+The squared norm of the last difference is $\mathbb E|J_Q|^2-\|d_\mu^{\ast}h\|_ \mu^2$. For each $Q$ apply the [weighted Hodge identity](propagation.md#2-a-finite-inverse-between-two-supports) on the output product. The Ricci tensor is $N/2$ in this metric, since it is minus a quarter of the Killing form. The noise potential has Hessian at most $(z_i/N)I$ by the same trace estimate and product structure. Average the resulting bound on $\|J_Q\|_ {K_Q}^2+\|d_1h\|_ {K_Q}^2$ to prove (3). No convexity assumption on the posterior was used.
 
 In particular let $C_i=\nabla_\mu^{\ast}\nabla$ on one-forms. Dropping the two negative terms and taking the dual norm gives
 
@@ -144,7 +144,7 @@ The step may depend on the input and torus. This choice is made within each fini
 
 Suppose a normalized gauge-invariant slow trial has $|\langle f,D_k\rangle|\ge\alpha>0$ along some realizing tails at fixed $k$. The [common kernel identity](matching.md#a-target-for-a-conditional-variance-estimate) gives $|\langle f_i,d_i\rangle|\ge\alpha$ with $d_i=\mathbb E[d_k\mid U_i]$ at every step. Thus $\|f_i\|\ge\alpha/(2C_k)$ after enlarging $C_k$ to bound the unpulled cylinders. The predictor reading $m_i(Q)$ at the selected step has a norm at least $\alpha/(2C_k)-(\beta_i H_n)^{-1/2}$ and retains the overlap with $d_i$ up to $2C_k(\beta_i H_n)^{-1/2}$. Its paired test is on the joint law, including the sampled choices. A putative obstruction must survive even this all-bond estimate. For $v_j$ the additive budgets hold with $\|v_j\|^2\le4C_k^2$ in place of one.
 
-One such overlap is available **without** assuming that the fine trial is slow. Let $G_k$ be the [conditional mean of $D_k$ on the antipodal reflection slices](slices.md#a-bounded-preparation-at-the-antipodes). On the admitted tails take $f=G_k/\|G_k\|$. It is a gauge-invariant unit trial with $\langle f,D_k\rangle=\|G_k\|$. For all sufficiently large fixed $k$ this stays bounded away from zero since $\|G_k\|^2$ matches the strictly positive filtered pairing $e_0$ up to vanishing level error. Thus the small-gradient predictor above can carry a nonzero measured overlap in the actual Wilson hierarchy. This is also a test of the units of the estimate.
+One such overlap is available **without** assuming that the fine trial is slow. Let $G_k$ be the conditional mean of $D_k$ [on the antipodal reflection slices](slices.md#a-bounded-preparation-at-the-antipodes). On the admitted tails take $f=G_k/\|G_k\|$. It is a gauge-invariant unit trial with $\langle f,D_k\rangle=\|G_k\|$. For all sufficiently large fixed $k$ this stays bounded away from zero since $\|G_k\|^2$ matches the strictly positive filtered pairing $e_0$ up to vanishing level error. Thus the small-gradient predictor above can carry a nonzero measured overlap in the actual Wilson hierarchy. This is also a test of the units of the estimate.
 
 **Remaining scale problem.** A gradient small in lattice units need not be small compared with $\beta_i a_i^2$. A smooth collective reading can vary very little per link. Equation (1) also leaves open the derivative of the actual map from the incoming links to the sampled predictor. Equation (4) leaves high connection frequencies unbounded. Thus the volume factor in the earlier single-bond sum has been avoided for these two norms, while a scale-sharp bound on the measured collective component is still needed.
 

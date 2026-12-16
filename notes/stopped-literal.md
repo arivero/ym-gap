@@ -19,7 +19,7 @@ $$
               f_{zy}(X)=\mathbb E[O_n(z)O_n(y)\mid X].
 $$
 
-The expectation includes the actual high fields. The centers belong to the fixed [physical $h$ grid](matching.md), with $m$ sufficiently high that $h/a_i\gg M_i^2$ for every $i\ge m$, $M_i=\lceil(\log\widehat\beta_i)^2\rceil$. Use distinct centers in the product. For every fixed $p<\infty$, $p\ge1$,
+The expectation includes the actual high fields. The centers belong to the fixed physical $h$ [grid](matching.md), with $m$ sufficiently high that $h/a_i\gg M_i^2$ for every $i\ge m$, $M_i=\lceil(\log\widehat\beta_i)^2\rceil$. Use distinct centers in the product. For every fixed $p<\infty$, $p\ge1$,
 
 $$
              \boxed{\quad
@@ -39,7 +39,7 @@ $$
  \end{split}                                                     \tag{2}
 $$
 
-Here $X_{z,l}$ keeps the stop links in the radius-$l$ box, $l\le R/(4a_m)$. The positive constant $c$ may be decreased from that of the earlier estimate. The four readings of an increment pairing therefore have a positive rate of conditional screening at **one fixed physical spacing**.
+Here $X_{z,l}$ keeps the stop links in the radius $l$ box, $l\le R/(4a_m)$. The positive constant $c$ may be decreased from that of the earlier estimate. The four readings of an increment pairing therefore have a positive rate of conditional screening at **one fixed physical spacing**.
 
 ## 2. A small moment for general marked densities
 
@@ -122,7 +122,7 @@ $$
                     \qquad(i_0\le i\le k)
 $$
 
-in the level-$i$ high-horizon encoding for a fixed sufficiently small $\zeta>0$. The unit is included in this estimate. The actual cylinder is the canonical coefficient list times its threshold factors and $a_k^{-D}$. Since the threshold factors and full-group stencil costs are subexponential, its supremum is bounded by $a_k^{-D} H_k e^{o(s_k)}$, proving (4). A bound by the full inverse coordinate map without the initial estimate would lose this conclusion.
+in the level $i$ high-horizon encoding for a fixed sufficiently small $\zeta>0$. The unit is included in this estimate. The actual cylinder is the canonical coefficient list times its threshold factors and $a_k^{-D}$. Since the threshold factors and full-group stencil costs are subexponential, its supremum is bounded by $a_k^{-D} H_k e^{o(s_k)}$, proving (4). A bound by the full inverse coordinate map without the initial estimate would lose this conclusion.
 
 ### Simultaneous control of the two positions
 

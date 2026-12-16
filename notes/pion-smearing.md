@@ -47,14 +47,12 @@ $$
 
 Only the centered version is needed. To check the dependence on $i$:
 
-1. By p. 340 the support and choice radius is at most $C(1+J_k)a_k$, using the geometric sum of finer lengths. It fits strictly inside the centered $a_i$ cell, with radius at most $a_i/4$ by the choice of $C_{\ast}$. The copied choices are disjoint, so the replication of the separate pullbacks is the joint expectation of the corresponding level-$k$ cylinders.
+1. By p. 340 the support and choice radius is at most $C(1+J_k)a_k$, using the geometric sum of finer lengths. It fits strictly inside the centered $a_i$ cell, with radius at most $a_i/4$ by the choice of $C_{\ast}$. The copied choices are disjoint, so the replication of the separate pullbacks is the joint expectation of the corresponding level $k$ cylinders.
 2. Use the first admitted stop $j\ge i$ with $a_i/a_j\ge c_1 M_j^2$ in [(23.13)][cells]. Then $j\le k$. The copies are aligned through $j$ and satisfy the separation requirements there and at all finer levels. Their singleton coordinates have the same bounds as the translated origin columns through this stop. Matching was imposed at the coarser $m_0$ for the isolated origin column. A joint transfer past $j$ is unnecessary, as specified for (23.15) on p. 264.
 3. For example subtract the literal representative. Use the joint initialization (33.3) and its signed restriction on pp. 338–340. Its $e^{o(s_k)}$ cost uses the fixed weight, stencils, site multiplicities and the terminal coordinate bound at $m_0$. The marker separation needed for the new replication is exactly the one just checked. By (22.6) and Theorem 22.4 the per-copy envelope at $j$ costs at most $e^{o(s_k)}e^{-\zeta(s_k-s_j)}$ for the scheduled discrepancy exponent $\zeta>0$. The alignment needed for the isolated estimates follows by translation to the center of each copied array through $j$, using the common hierarchy-preserving offsets there.
 4. Instead of treating the fixed-stop constant in (23.15) as uniform, use the actual terminal price [(22.15)–(22.16)][terminal]. After the replication root it costs $a_j^{-4}$, subexponential marker factors and
 
-   $$
-   \exp[C_{J_j,L_j}(1+\log\widehat\beta_j)(a_i/a_j)^4].
-   $$
+   $$\exp[C_{J_j,L_j}(1+\log\widehat\beta_j)(a_i/a_j)^4].$$
 
    By minimality of $j$, $a_i/a_j\le C L_j M_j^2$ for large $i$. The delay and log-length comparisons in (23.14) give $o(s_j)$ in this exponent and $s_j-s_i=o(s_j)$. This is uniform as $o(s_k)$ over the indicated range, splitting off finitely many small $i$. Dropping the discrepancy gain and adding the literal term from Lemma 23.2 proves (3). At a **fixed** side $h$ keep the discrepancy gain, giving $z_h(P_k-O)\le\eta_k\to0$ for the literal cutoff $O$.
 
@@ -83,7 +81,7 @@ $$
 
 This also follows by applying translations to the padded physical vectors. With $B=-u^{-1}\log(e_1/e_0)$ from [the two point readings](matching-cost.md#results), take $r$ so small that $\sqrt3\thinspace r(B+1/h)<\pi/2$. The transform has strictly positive real part for $E\le B+1/h$, by $|\mathbf p|\le E$. Since $M_{\ast}\le B$, the infimum of the measured support is unchanged. This argument uses no positivity of unsmeared spatial stress correlations.
 
-The fixed-$k$ smeared readings still give the two positive Hankel tests. Their supports have a fixed padding margin. Apply [the positive spectral mass comparison](matching-cost.md#use-positivity-before-comparing-late-times) with the cost (4) and the same edge $M_{\ast}$. This proves (1)–(2). For translated block draws, a corresponding result holds with the slow-weight hypothesis on the **smeared** vector itself, if the tiling step divides $u$ and the smear is even in time. Fine translations of the original vector need not commute with that generator.
+The fixed $k$ smeared readings still give the two positive Hankel tests. Their supports have a fixed padding margin. Apply [the positive spectral mass comparison](matching-cost.md#use-positivity-before-comparing-late-times) with the cost (4) and the same edge $M_{\ast}$. This proves (1)–(2). For translated block draws, a corresponding result holds with the slow-weight hypothesis on the **smeared** vector itself, if the tiling step divides $u$ and the smear is even in time. Fine translations of the original vector need not commute with that generator.
 
 ## A second use of the pion result
 

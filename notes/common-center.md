@@ -75,7 +75,7 @@ $$
                                                                     \tag{4}
 $$
 
-Indeed for a prescribed plaquette in each patch the joint exponential chord bound follows by [side-two replication](local-wilson-limit.md#2-uniform-moments). Use finitely many classes by orientation and coordinate parities for common tilings, then Hölder with the corresponding fixed loss in the exponential rate. To take the maxima raise the product to an arbitrarily high fixed integer power $p$, bound each maximum by a sum over $O(l^4)$ possible faces, use the joint moment just obtained and take the $p$th root. The cost $l^{4/p}$ fits the claimed allowance. The same exponential bound with a union over witnesses gives a cost smaller than every prescribed power of $s$ per patch for the chord failures at $s|\log s|$.
+Indeed for a prescribed plaquette in each patch the joint exponential chord bound follows by [side-two replication](local-wilson-limit.md#2-uniform-moments). Use finitely many classes by orientation and coordinate parities for common tilings, then Hölder with the corresponding fixed loss in the exponential rate. To take the maxima raise the product to an arbitrarily high fixed integer power $p$, bound each maximum by a sum over $O(l^4)$ possible faces, use the joint moment just obtained and take the $p$-th root. The cost $l^{4/p}$ fits the claimed allowance. The same exponential bound with a union over witnesses gives a cost smaller than every prescribed power of $s$ per patch for the chord failures at $s|\log s|$.
 
 For an entry $Z$ of $Z_Q$ the [local divergence identity (8)](local-wilson-limit.md#5-a-local-inverse-useful-for-the-noisy-measurements) and its proof give, on the full Wilson law,
 

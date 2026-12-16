@@ -149,7 +149,7 @@ $$
                                    \le d\log((d+1)/\epsilon).
 $$
 
-Write $\operatorname{Var}_{x}$ for total variation on $[-1/2,1/2]$. Between the zeros of $p_j'p_{j+1}-p_j p_{j+1}'$ the function $g_j$ is monotone. If the numerator is identically zero the variation is zero. Counting the other zeros gives
+Write $\operatorname{Var}_ {x}$ for total variation on $[-1/2,1/2]$. Between the zeros of $p_j'p_{j+1}-p_j p_{j+1}'$ the function $g_j$ is monotone. If the numerator is identically zero the variation is zero. Counting the other zeros gives
 
 $$
       \operatorname{Var}_{x}g_j\le(4m+1)c_j,\qquad

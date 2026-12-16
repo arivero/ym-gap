@@ -177,7 +177,7 @@ Indeed all charges kill $a$, and one chirality also kills $A a$ by (7). Apply (7
 
 In a compatible matter model $D$ has weight $+1$ and can mix a baryon, an antilepton and a gluino–gluon spinor with these charges. Other conserved quantum numbers still apply. The $N_u$ singlet of [fourth color, (7)](fourth-color.md) has weight two. Its variation contains the conjugate neutrino. The variation of $m_s M_{ss}$ contains **both** $m_s c_s\psi_{p_s}$ and $m_s p_s\psi_{c_s}$. The first can overlap with $[ud]s$ if the diquark residue is present. In the pure gauge multiplet the variation contains the gluino–field-strength operator. We can test a shared pole without calling a particle the generator.
 
-There is also a selection rule. At rest $A a$ for a spinless vacuum is a scalar killed by both $Q_\alpha^\dagger$. The [eight-state block, (7)–(8)](composite-charge.md) has a spinor as the common kernel of those adjoints. Hence a complete estimate must allow a different block beginning with spin zero. A spin-$1/2$ pole with the right flavor can have zero overlap with $D$.
+There is also a selection rule. At rest $A a$ for a spinless vacuum is a scalar killed by both $Q_\alpha^\dagger$. The [eight-state block, (7)–(8)](composite-charge.md) has a spinor as the common kernel of those adjoints. Hence a complete estimate must allow a different block beginning with spin zero. A spin $1/2$ pole with the right flavor can have zero overlap with $D$.
 
 ### Decomposition of the mixed derivative
 
@@ -185,7 +185,7 @@ For now assume $P_0$ has rank three, all even. This will follow from the thermal
 
 The discrete symmetry and invertibility cycle the three even charge spaces, so each has dimension one. In an orthonormal basis $C$ is a weighted cyclic shift with weights $a_i$, $\prod a_i=1$. Put $p_C=\sum|a_i|^2$. The ground mixed response is $p_C/3\ge1$ in scaled variables. The shift with weights $2,1,1/2$ gives $7/4$ despite exact same-chirality moments. This ambiguity is why we need the odd transitions.
 
-Use $\operatorname{Tr}_0$ for the trace on the three vacua and sum over $\mathcal D=D_\alpha,\widetilde D_\alpha$ for both spin components. Define
+Use $\operatorname{Tr}_ 0$ for the trace on the three vacua and sum over $\mathcal D=D_\alpha,\widetilde D_\alpha$ for both spin components. Define
 
 $$
  J(f)=\sum_{\mathcal D}\operatorname{Tr}_0
@@ -341,7 +341,7 @@ $$
  \tag{20}
 $$
 
-On a ground vector the right side of (19) acts as $Q_1^\dagger Q_2^\dagger K$. On the energy-$e$ space the two charges together have norm at most $4e$ by (7). By (9),
+On a ground vector the right side of (19) acts as $Q_1^\dagger Q_2^\dagger K$. On the energy $e$ space the two charges together have norm at most $4e$ by (7). By (9),
 
 $$
  I_2(A)=4W\left(\|H^{-1/2}U A P_0\|_{\rm HS}^2
@@ -576,7 +576,7 @@ $$
  \tag{L3}
 $$
 
-For each common real time the spatial kernel has sup norm $O(r^{-3})$ and the anticommutator has overlap volume $O(s^3)$. Apply the proof of (18) and then average time. To commute powers of $rH$ through the convolution, put the time derivatives on the largest time kernel. Its order-$j$ derivative costs $C_j r^{-j}$ in $L^1$. Input powers are absorbed by $K_r$ since $s\le r$. Intermediate probability convolutions do not enlarge these constants. At equal or comparable scales the original bound suffices. For an even field this proves the corresponding estimate without the factor $(s/r)^{3/2}$.
+For each common real time the spatial kernel has sup norm $O(r^{-3})$ and the anticommutator has overlap volume $O(s^3)$. Apply the proof of (18) and then average time. To commute powers of $rH$ through the convolution, put the time derivatives on the largest time kernel. Its order $j$ derivative costs $C_j r^{-j}$ in $L^1$. Input powers are absorbed by $K_r$ since $s\le r$. Intermediate probability convolutions do not enlarge these constants. At equal or comparable scales the original bound suffices. For an even field this proves the corresponding estimate without the factor $(s/r)^{3/2}$.
 
 For either $\Xi=\Phi,\Psi$ and an offset $z$ of length at most $C_1r$, descent gives
 
@@ -1154,7 +1154,7 @@ $$
  \tag{47}
 $$
 
-On $[0,3]$ this lies between zero and one for $q_J$, and $|q'_J|\le C\sqrt J$. On the good set the derivative improves by $e^{-cJ/B_0^2}$. Integrate from $q_J(3)=1$ and use the singular-value Lipschitz bound $\|\partial_{\rho_i}D_i\|\le1$. This gives
+On $[0,3]$ this lies between zero and one for $q_J$, and $|q'_ J|\le C\sqrt J$. On the good set the derivative improves by $e^{-cJ/B_0^2}$. Integrate from $q_J(3)=1$ and use the singular-value Lipschitz bound $\|\partial_{\rho_i}D_i\|\le1$. This gives
 
 $$
  |1-R_f|+\sum_i|\partial_{\rho_i}R_f|

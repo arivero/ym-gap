@@ -17,7 +17,7 @@ $$
 
 No degree bound, lower-dimensional projection within the patch or common spectral orientation is needed. The patch can include all link orientations. Gauge invariance is allowed and suffices in applications.
 
-Write $\mu_m$ for the stopped law, $A,H$ for its link diffusion and rate-one exact draws, and $I$ for the union of the patches in the stencils, including their translates. Put $M=\sum_z\|F_z\|_{L^2(\mu_m)}^2$. There are $c_{m,N}>0$ and $C<\infty$ independent of the functions and their number such that
+Write $\mu_m$ for the stopped law, $A,H$ for its link diffusion and rate-one exact draws, and $I$ for the union of the patches in the stencils, including their translates. Put $M=\sum_z\|F_z\|_ {L^2(\mu_m)}^2$. There are $c_{m,N}>0$ and $C\lt \infty$ independent of the functions and their number such that
 
 $$
  \boxed{\quad

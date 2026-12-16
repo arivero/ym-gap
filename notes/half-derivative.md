@@ -144,7 +144,7 @@ $$
 
 Taking absolute values in (4) before this cancellation would not be justified.
 
-For $k(t)=\mathbf1_{t>0}/\sqrt t$ the Abel identity gives $D G=2 k*dG$, with $dG$ the distributional derivative measure. Indeed integrate that measure over $(t-s,t]$ first and then integrate $s^{-3/2}$. Also $k*k=\pi\mathbf1_{t>0}$ by a direct beta integral. These convolutions are locally absolutely integrable using the total variation measure and support bounded below. Thus $G=(2\pi)^{-1} k*D G$ almost everywhere. Since $\|k(\cdot+v)-k\|_1=4\sqrt v$ for $v>0$, (5) yields
+For $k(t)=\mathbf1_{t>0}/\sqrt t$ the Abel identity gives $D G=2 k{\ast}dG$, with $dG$ the distributional derivative measure. Indeed integrate that measure over $(t-s,t]$ first and then integrate $s^{-3/2}$. Also $k{\ast}k=\pi\mathbf1_{t>0}$ by a direct beta integral. These convolutions are locally absolutely integrable using the total variation measure and support bounded below. Thus $G=(2\pi)^{-1} k{\ast}D G$ almost everywhere. Since $\|k(\cdot+v)-k\|_ 1=4\sqrt v$ for $v>0$, (5) yields
 
 $$
        \boxed{\quad \int_{\mathbb R}|G(t+v)-G(t)|\thinspace dt

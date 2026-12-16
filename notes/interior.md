@@ -4,7 +4,7 @@
 
 The mass question can be moved to an **interior** spectral interval away from both ends of the [two-slice multiplier](transfer.md). A weighted square in energy and momentum recovers the integrated invariant-mass distribution of the stress reading, including a possible null shell. A second version uses only a fixed spatial averaging operation repeated four times per time step. Its massless limiting ratio is **0.11308942**, with the maximum at nonzero spatial momentum. Both statements concern the ordered Wilson limits. Neither provides the required strict deficit on the interacting theory.
 
-Use the [same fundamental $SU(3)$ history, matched label and physical grid](matching.md), $u=2h$, $d=h$. Write $d\bar\mu$ for the phase average of the centered $T_{00}$ two-point measures, with all spatial momenta retained. By [the shell identity and its averaging argument](infrared.md#what-follows-from-the-stress-identities),
+Use the same fundamental $SU(3)$ [history, matched label and physical grid](matching.md), $u=2h$, $d=h$. Write $d\bar\mu$ for the phase average of the centered $T_{00}$ two-point measures, with all spatial momenta retained. By [the shell identity and its averaging argument](infrared.md#what-follows-from-the-stress-identities),
 
 $$
  d\bar\mu=|\mathbf p|^4\frac{d^3\mathbf p}{2E}\thinspace d\bar\sigma(s),

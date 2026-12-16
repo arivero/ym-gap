@@ -63,7 +63,7 @@ $$
  \qquad 0\le t\le\gamma L . \tag{5}
 $$
 
-This identity lives after the two physical limits. No finite-lattice wave equation in spacetime, or uniform-in-$z$ lattice expansion, was assumed.
+This identity lives after the two physical limits. No finite-lattice wave equation in spacetime, or uniform-in $z$ lattice expansion, was assumed.
 
 ## Retaining the slow part
 

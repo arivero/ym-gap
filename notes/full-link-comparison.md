@@ -35,7 +35,7 @@ $$
 
 All norms here integrate over the full Wilson law. The supremum norm is essential. The local law can still have [competing wells at a fixed exterior](staple-barrier.md).
 
-To see why the number matters, use $f=\tau(A+\tau)^{-1}g$, initially for bounded $g$. By Markov contraction $\|f\|_\infty\le\|g\|_\infty$. The variational formula $\langle g,K(K+t)^{-1}g\rangle=\inf_v(\|g-v\|^2+\langle v,Kv\rangle/t)$, followed by (2) on every link, gives
+To see why the number matters, use $f=\tau(A+\tau)^{-1}g$, initially for bounded $g$. By Markov contraction $\|f\|_ \infty\le\|g\|_ \infty$. The variational formula $\langle g,K(K+t)^{-1}g\rangle=\inf_v(\|g-v\|^2+\langle v,Kv\rangle/t)$, followed by (2) on every link, gives
 
 $$
  r_H(g)\le C'_\varepsilon r_D(g)
@@ -50,7 +50,7 @@ $$
                   =0.0184783\ldots-b_0\varepsilon+o(1) .
 $$
 
-Fix a sufficiently small positive $\varepsilon$ once. For the normalized literal means use [directional (2)–(3)](directional.md#exact-rate-in-both-ordered-limits) to replace them by normalized bounded matched means at each fixed finite list. Each of the latter has bounded supremum on the ordered tails at its fixed level. Let the mesh go to zero at fixed period, then let the period grow, then remove the matching level at this finite list. Both multipliers have norm at most one. This proves $\mathcal U[r_H(g)-C'_\varepsilon r_D(g)]_+=0$ for every fixed depth. Average each fixed list before the outer upper limit. The other direction of (1) is [the unrestricted lower comparison (7)](rare-staples.md#4-which-resolvents-can-now-be-compared). The same proof works with any subset of the links in both generators.
+Fix a sufficiently small positive $\varepsilon$ once. For the normalized literal means use [directional (2)–(3)](directional.md#exact-rate-in-both-ordered-limits) to replace them by normalized bounded matched means at each fixed finite list. Each of the latter has bounded supremum on the ordered tails at its fixed level. Let the mesh go to zero at fixed period, then let the period grow, then remove the matching level at this finite list. Both multipliers have norm at most one. This proves $\mathcal U[r_H(g)-C'_ \varepsilon r_D(g)]_ +=0$ for every fixed depth. Average each fixed list before the outer upper limit. The other direction of (1) is [the unrestricted lower comparison (7)](rare-staples.md#4-which-resolvents-can-now-be-compared). The same proof works with any subset of the links in both generators.
 
 ## 2. The exceptional set can be chosen at the stationary points
 

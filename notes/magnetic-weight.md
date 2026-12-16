@@ -94,7 +94,7 @@ $$
                  \mathbb E\|\widetilde H-\mathscr L\|_1\le C s V . \tag{6}
 $$
 
-Here $\|\cdot\|_1$ is trace norm. Indeed (2) there bounds the transverse error by $CsV$ in mean trace norm, by Hölder on the fourth-power estimate. Replacing the transverse compression by $L_\perp$ costs $C s^2 V$. Finally the two gradient arrays in (5) there have bounded operator norms and squared Frobenius distance at most $C s^2 V$ in mean. Factor their difference of squares and apply the trace norm bound by the product of two Frobenius norms. This gives (6).
+Here $\|\cdot\|_ 1$ is trace norm. Indeed (2) there bounds the transverse error by $CsV$ in mean trace norm, by Hölder on the fourth-power estimate. Replacing the transverse compression by $L_\perp$ costs $C s^2 V$. Finally the two gradient arrays in (5) there have bounded operator norms and squared Frobenius distance at most $C s^2 V$ in mean. Factor their difference of squares and apply the trace norm bound by the product of two Frobenius norms. This gives (6).
 
 For a fixed smooth rapidly decreasing function $f$ and $0<x\le1$ we get
 

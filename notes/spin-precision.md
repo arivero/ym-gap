@@ -26,7 +26,7 @@ $$
 
 with no volume factor, for each fixed integer $k\ge1$. The proof uses the bounded locality of the original plaquettes. In particular it does not require a bound on the unscaled score over the whole lattice.
 
-Here is an integration by parts proof. Expand the $2k$th moment for a real array, using separate numbered copies. On taking one divergence out by parts, its derivative acts only on the other factors. When it hits another divergence use
+Here is an integration by parts proof. Expand the $2k$-th moment for a real array, using separate numbered copies. On taking one divergence out by parts, its derivative acts only on the other factors. When it hits another divergence use
 
 $$
         D_i D_j^{\ast} h_j
@@ -56,7 +56,7 @@ $$
                            \le C_j s^j\mu^{-(m+1)/2}.
 $$
 
-Indeed square each scalar chain and sum its successive bond positions starting at the last end, with only bounded shifts for the two endpoints. In the product rule for $Z'_x/s$, the remaining sum in $y$ against $h_0(e-y)$ costs its absolute sum by convolution from the spatial $y$ indices to the link indices $e$. More explicitly take the $L^p$ norm first in each entry and use the counting square norm of those bounds, an upper bound since $p\ge2$. The scalar Green bounds are deterministic. Multiplication by $\mu^2$ leaves at most $C_{j,p}\mu^{3/2}(s/\sqrt\mu)^j$. This proves (3). Equations (2)–(3) give
+Indeed square each scalar chain and sum its successive bond positions starting at the last end, with only bounded shifts for the two endpoints. In the product rule for $Z'_ x/s$, the remaining sum in $y$ against $h_0(e-y)$ costs its absolute sum by convolution from the spatial $y$ indices to the link indices $e$. More explicitly take the $L^p$ norm first in each entry and use the counting square norm of those bounds, an upper bound since $p\ge2$. The scalar Green bounds are deterministic. Multiplication by $\mu^2$ leaves at most $C_{j,p}\mu^{3/2}(s/\sqrt\mu)^j$. This proves (3). Equations (2)–(3) give
 
 $$
                          \|(D(M-R))_x\|_p\le C_p s .             \tag{4}
@@ -85,7 +85,7 @@ $$
                      C_p(s^3/\mu^2+s^3/\mu^3)=O_p(s).
 $$
 
-For this order bound one can use the whole symmetric part in the argument of [temporal spin §6](temporal-spin.md#6-removing-the-symmetric-error). It has moments $O_p(s^2)$ and the skew part of $C$ itself costs $O_p(s^3)$. For clarity the walk displacement estimate (16) there holds in every fixed $L^{2k}$. In its martingale proof expand $|a+b|^{2k}$ at the preceding partial sum $a$ and the new difference $b$. The linear contribution averages to zero. The remaining terms have expectations bounded by $C_k\sum_{j=2}^{2k}\|a\|_{2k}^{2k-j}s^j$. Induction bounds the $2k$th moment through $n$ by $C'_k n^k s^{2k}$. Subtract the forward and transported reverse sums as in that proof. Hölder now bounds the skew projection after a walk of length $n$ by $C_p s^3\sqrt n$ on the unaveraged symmetric input. Sum the geometric lengths and the Green factor $\mu^{-2}$ to obtain the displayed order.
+For this order bound one can use the whole symmetric part in the argument of [temporal spin §6](temporal-spin.md#6-removing-the-symmetric-error). It has moments $O_p(s^2)$ and the skew part of $C$ itself costs $O_p(s^3)$. For clarity the walk displacement estimate (16) there holds in every fixed $L^{2k}$. In its martingale proof expand $|a+b|^{2k}$ at the preceding partial sum $a$ and the new difference $b$. The linear contribution averages to zero. The remaining terms have expectations bounded by $C_k\sum_{j=2}^{2k}\|a\|_ {2k}^{2k-j}s^j$. Induction bounds the $2k$-th moment through $n$ by $C'_ k n^k s^{2k}$. Subtract the forward and transported reverse sums as in that proof. Hölder now bounds the skew projection after a walk of length $n$ by $C_p s^3\sqrt n$ on the unaveraged symmetric input. Sum the geometric lengths and the Green factor $\mu^{-2}$ to obtain the displayed order.
 
 Together with (4) this makes the full perturbation of $R_x$ in (5) of temporal spin $O_p(s^{2/3})$ and its skew projection $O_p(s)$ for every fixed moment. On a fixed small neighborhood use the polar Taylor formula with the quadratic remainder in $L^p$ bounded by $C_p s^{4/3}$. Off it use boundedness of the orthogonal estimates and Markov with a sufficiently high fixed moment. Thus $\|\widehat R_x-R_x\|_p\le C_p s$. Conditional Jensen and the triangle inequality give (1).
 

@@ -124,11 +124,11 @@ on the two unit tangents with intervening unitaries, also for inverse
 links. Use lattices large enough to have distinct plaquette edges.
 
 **Exact baths.** Write $Q_i=I-E_i$ for the orthogonal complement of
-expectation given the exterior. Set $(d_0 f)_i=\sqrt{r_i}Q_i f$ at
+expectation given the exterior. Set $(d_0 f)_ i=\sqrt{r_i}Q_i f$ at
 rate $r_i$. For disjoint updates with no plaquette meeting both, the
 two interiors conditional on the rest have a product law. Thus the
 two projections commute. Include precisely these unordered pairs as
-rows $(Cv)_{ij}=\sqrt{r_j}Q_jv_i-\sqrt{r_i}Q_iv_j$. Then $Cd_0=0$
+rows $(Cv)_ {ij}=\sqrt{r_j}Q_jv_i-\sqrt{r_i}Q_iv_j$. Then $Cd_0=0$
 and $B=d_0d_0^{\ast}+C^{\ast}C$ is positive with the required intertwining.
 The two $ij$ entries $\sqrt{r_i r_j} Q_iQ_j$ and
 $-\sqrt{r_i r_j} Q_jQ_i$ cancel. Remaining off-diagonal entries

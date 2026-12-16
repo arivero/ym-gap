@@ -182,7 +182,7 @@ Hence $d\mu=|\widetilde g|^{-2}\thinspace d\langle b(g),E b(g)\rangle$.
 Scaling a smooth Fourier cutoff equal to one on the unit ball gives
 polynomial growth of its ball masses by Schwartz continuity of $b$.
 Density now extends the norm identity. Centring removes the atom at
-zero. Thus $\Delta=\inf\sigma(H|_{\Omega^\perp})\le M_{00}$,
+zero. Thus $\Delta=\inf\sigma(H|_ {\Omega^\perp})\le M_{00}$,
 where $M_{00}=\inf_{\operatorname{supp}\mu}p^0$.
 
 Take $0<M<M_{00}$. In the region $0<p^0<M/2$ cover by countably many

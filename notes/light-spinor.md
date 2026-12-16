@@ -70,7 +70,7 @@ $$
       \qquad a_{\mathbf n}=\prod_j t_j^{n_j}/n_j!,
 $$
 
-the vectors $k(r)_{\mathbf n}=\sqrt{a_{\mathbf n}}r^{\mathbf n}$ give a Gram factorization. There is also a factorization
+the vectors $k(r)_ {\mathbf n}=\sqrt{a_{\mathbf n}}r^{\mathbf n}$ give a Gram factorization. There is also a factorization
 
 $$
      O_e(r)K_I(r,r')=\langle k(r),l(r')\rangle .
@@ -118,7 +118,7 @@ This controls the high tail without a fitted upper energy or a bound on the dime
 
 ## 3. A normalized local odd operator
 
-At each site add two canonical two-component fermion annihilators $b_x,l_x$. Their creators carry the same charge $-1$. The intended labels are anti-$uds$ and a neutral lepton. The first can be realized as a singlet in the dressed variables, using the conjugate of the third-component operator [equation (2)](framed-gluons.md#1-fields-and-probes). Only this singlet is needed here. We specify the spinor algebra in the physical coordinates, without identifying it with a measured baryon. The involution $\mathcal C_g$ leaves these coordinates fixed. It is a symmetry of the bosonic variables, distinct from physical charge conjugation of the fermions.
+At each site add two canonical two-component fermion annihilators $b_x,l_x$. Their creators carry the same charge $-1$. The intended labels are anti-*uds* and a neutral lepton. The first can be realized as a singlet in the dressed variables, using the conjugate of the third-component operator [equation (2)](framed-gluons.md#1-fields-and-probes). Only this singlet is needed here. We specify the spinor algebra in the physical coordinates, without identifying it with a measured baryon. The involution $\mathcal C_g$ leaves these coordinates fixed. It is a symmetry of the bosonic variables, distinct from physical charge conjugation of the fermions.
 
 Choose the light and heavy one-site modes $\xi=(b+l)/\sqrt2$ and $\zeta=(b-l)/\sqrt2$. On fermion number one use
 
@@ -360,7 +360,7 @@ By nonnegativity this bounds the exceptional fraction in either integral. Since 
 
 ### A nonzero response below that threshold
 
-Use $O_e$ from §2. Let $L_e$ generate the link rotation $V_e\mapsto\exp(iu\thinspace \operatorname{diag}(1,-1,0))V_e$ at $u=0$. Thus $D_e=L_e O_e=\operatorname{Re}((V_e)_{11}+(V_e)_{22})$, while $L_e S_y=0$ for every $y$. Write $L_e^\epsilon$ for the central difference of these two translations at $\pm\epsilon$. For this test use the bounded one-link generator
+Use $O_e$ from §2. Let $L_e$ generate the link rotation $V_e\mapsto\exp(iu\thinspace \operatorname{diag}(1,-1,0))V_e$ at $u=0$. Thus $D_e=L_e O_e=\operatorname{Re}((V_e)_ {11}+(V_e)_ {22})$, while $L_e S_y=0$ for every $y$. Write $L_e^\epsilon$ for the central difference of these two translations at $\pm\epsilon$. For this test use the bounded one-link generator
 
 $$
       p_e^\epsilon=-\tfrac i2\{D_e,L_e^\epsilon\},\qquad
@@ -421,7 +421,7 @@ The gluonic probe has nonzero norm as well, since $\langle O_e^2\rangle\ge e^{-c
 
 Now use $A_\epsilon(t)=\mathbf1_{[0,h]}(H)[Q^\epsilon(t),O_e]\Omega$. Both $Q^\epsilon\Omega$ and $O_e\Omega$ have the gap (16). The frequency exclusion and (14) hold at each fixed $\epsilon$ with $\delta=\theta_s-h$ by the same two orderings. Equations (17)–(20) give a lower limit greater than $0.0037$ for the rate in (14) as $\epsilon\downarrow0$, uniformly in the resulting bound over volumes and scalar regulators. This proves an obstruction to conservation **with a dynamical spinor determinant and a verified low response**. It uses neither the bare symmetry bracket nor an isolated fermion pole.
 
-**The separation is analytical.** In particular one can arrange a low response below any prescribed $h>0$ with $h<\theta_s$, if the parameters of (15) may be chosen. Take $0<\log(1+m_0)<h$. By continuity there is a neighborhood of zero spatial momentum on which $E_k\le h'<h$ and the positive free coefficient is bounded below. This neighborhood contains a strictly positive fraction of the spatial grid points uniformly in box size, using periodic space. Thus the free time-$n$ reading is at least $c_{\ast}e^{-nh'}$ with $c_{\ast}>0$ independent of volume. For general $m_0$, the uniform inverse error is $\eta/m_0^2$ and the one-link oscillation bound is $22\tau+4\eta/m_0$. First choose $n$ so the free lower comparison, including the two Haar factors, beats the equal-time upper bound times $e^{-nh}$ by a strict margin. Then take sufficiently small **nonzero** $\eta$. The comparison persists uniformly. This argument allows the coupling size to depend on $h,m_0$. It proves no uniform result at zero input mass.
+**The separation is analytical.** In particular one can arrange a low response below any prescribed $h>0$ with $h\lt \theta_s$, if the parameters of (15) may be chosen. Take $0\lt \log(1+m_0)\lt h$. By continuity there is a neighborhood of zero spatial momentum on which $E_k\le h'\lt h$ and the positive free coefficient is bounded below. This neighborhood contains a strictly positive fraction of the spatial grid points uniformly in box size, using periodic space. Thus the free time $n$ reading is at least $c_{\ast}e^{-nh'}$ with $c_{\ast}>0$ independent of volume. For general $m_0$, the uniform inverse error is $\eta/m_0^2$ and the one-link oscillation bound is $22\tau+4\eta/m_0$. First choose $n$ so the free lower comparison, including the two Haar factors, beats the equal-time upper bound times $e^{-nh}$ by a strict margin. Then take sufficiently small **nonzero** $\eta$. The comparison persists uniformly. This argument allows the coupling size to depend on $h,m_0$. It proves no uniform result at zero input mass.
 
 ## 8. What scales, and what survives a change of cutoff?
 

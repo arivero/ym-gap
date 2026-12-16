@@ -21,7 +21,7 @@ Choose one sufficiently fine allowed $h=a_{m_0}$ for this label as in Lemma 33.1
 
 ## Constructing the common law
 
-Start with $U_n=U\sim\omega$. At step $m\to m-1$ use the actual incoming coupling $\beta_m$ and the specified block penalty $\kappa$ of §7.1, pp. 36–38. Form the frames on the smoothing patches using the minimizing branch or its eligible axial alternatives. Form each predictor $Q_b$ from the framed length-$L_m$ transports using the minimizing branch or the prescribed weighted sample. Draw each site and bond choice once, sharing it wherever that site or bond occurs. Conditional on the predictors the next field has density
+Start with $U_n=U\sim\omega$. At step $m\to m-1$ use the actual incoming coupling $\beta_m$ and the specified block penalty $\kappa$ of §7.1, pp. 36–38. Form the frames on the smoothing patches using the minimizing branch or its eligible axial alternatives. Form each predictor $Q_b$ from the framed length $L_m$ transports using the minimizing branch or the prescribed weighted sample. Draw each site and bond choice once, sharing it wherever that site or bond occurs. Conditional on the predictors the next field has density
 
 $$
 \prod_b Z_{\beta_m\kappa}^{-1}

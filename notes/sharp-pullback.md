@@ -22,7 +22,7 @@ $$
 
 Let $g$ be bounded and gauge invariant at level $m$, depending on a predetermined list of at most $\exp(C_{\ast} B^\alpha)$ bonds for a fixed $C_{\ast}$. The list may be widely dispersed. The level $m$, list and $g$ may depend on the regulators. Write $\|\cdot\|_i$ for the $L^2(\mu_i)$ norm and $d$ for the group derivative with all links included in its square sum.
 
-There is a smooth gauge-invariant fine function $F$ with $\|F\|_\infty\le\|g\|_\infty$ such that, for every fixed $\alpha<\nu<1/2-q$ and $E_n=\exp(-B^\nu)$ on sufficiently fine tails,
+There is a smooth gauge-invariant fine function $F$ with $\|F\|_ \infty\le\|g\|_ \infty$ such that, for every fixed $\alpha\lt \nu<1/2-q$ and $E_n=\exp(-B^\nu)$ on sufficiently fine tails,
 
 $$
  \boxed{\quad
@@ -49,7 +49,7 @@ The $\beta_i$ in this display are the actual couplings. The cost uses the **lost
 
 ## 1. Cutting off the branch changes
 
-Set $t=B^{-q}$ and $d_i=C_0(1+J_i)(1+L_i)$ with $C_0$ sufficiently large. On the prefix in question, $\widehat\beta_i/B\to1$, $\beta_i/B\to1$, and $d_i=B^{o(1)}$ uniformly, by (4.1) and the [schedule bounds](mean-gradients.md#a-consequence-on-the-november-sequence). In particular $t\gg t_i=\varpi_i/\sqrt{\widehat\beta_i}$. For any specified level-$i$ plaquette,
+Set $t=B^{-q}$ and $d_i=C_0(1+J_i)(1+L_i)$ with $C_0$ sufficiently large. On the prefix in question, $\widehat\beta_i/B\to1$, $\beta_i/B\to1$, and $d_i=B^{o(1)}$ uniformly, by (4.1) and the [schedule bounds](mean-gradients.md#a-consequence-on-the-november-sequence). In particular $t\gg t_i=\varpi_i/\sqrt{\widehat\beta_i}$. For any specified level $i$ plaquette,
 
 $$
  \mu_i\{r(U_p)>t\}
@@ -76,7 +76,7 @@ $$
 
 On every relevant patch with all chords at most $2t$, a local axial gauge puts all links within $C d_i t$ of the identity by sliding the last path step. Thus all needed predictors use the deterministic minimizing branches with room to spare, by [the local chart bounds](joint-blocks.md#2-local-tests-and-the-small-chart). The branches remain valid on a neighborhood of the support of $\chi_i$. The output noise has smooth density in its centers, so even for bounded measurable $g$ the successful part extends smoothly on this neighborhood. Outside the support the product is zero. Gauge covariance of the kernel and invariance of the cutoffs preserve gauge invariance.
 
-The exact joint representation is $f_i=\mathbb E[g(U_m)\prod_{j=m+1}^i\chi_j(U_j)\mid U_i]$. By (3), the union bound and contraction, every $\|f_i-h_i\|_i$ is at most $E_n\|g\|_\infty$. The same estimate holds for $\|(d\chi_i)K_i f_{i-1}\|_i$, since $|d\chi_i|\le C t^{-1}$ times the list size and it vanishes unless a test has chord above $t$. All these estimates hold with any fixed exponent strictly between $\nu$ and $1/2-q$ in place of $\nu$. This slack absorbs finite sums, square roots of probability bounds, and the number of steps below. Independence across levels was never used.
+The exact joint representation is $f_i=\mathbb E[g(U_m)\prod_{j=m+1}^i\chi_j(U_j)\mid U_i]$. By (3), the union bound and contraction, every $\|f_i-h_i\|_ i$ is at most $E_n\|g\|_ \infty$. The same estimate holds for $\|(d\chi_i)K_i f_{i-1}\|_ i$, since $|d\chi_i|\le C t^{-1}$ times the list size and it vanishes unless a test has chord above $t$. All these estimates hold with any fixed exponent strictly between $\nu$ and $1/2-q$ in place of $\nu$. This slack absorbs finite sums, square roots of probability bounds, and the number of steps below. Independence across levels was never used.
 
 ## 2. A sharp one-step derivative on invariant functions
 
@@ -212,7 +212,7 @@ $$
 
 since the sum contains $a_m^2/\beta_{m+1}$. Here $a_m E_n/a_n\to0$. The construction therefore controls the ultraviolet error at a growing lattice length.
 
-For the target in [the moving-boundary calculation](directional.md), the distance must remain physical. The factor $E_n/a_n$ in a direct fixed-$c$ application can grow. A reading at a fixed physical level has exponentially many ancestors relative to the applicability of (3), and summing the nonlinear losses in (5) all the way to that level would also exceed the available bound. In particular a smooth pullback on the prefix does not by itself establish either freezing or positive average loss at the physical scale.
+For the target in [the moving-boundary calculation](directional.md), the distance must remain physical. The factor $E_n/a_n$ in a direct fixed $c$ application can grow. A reading at a fixed physical level has exponentially many ancestors relative to the applicability of (3), and summing the nonlinear losses in (5) all the way to that level would also exceed the available bound. In particular a smooth pullback on the prefix does not by itself establish either freezing or positive average loss at the physical scale.
 
 [kernel]: https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=37
 [frame]: https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=79

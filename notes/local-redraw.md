@@ -63,7 +63,7 @@ $$
                               + Q|e|+P|e| .                        \tag{5}
 $$
 
-For an error bounded by $\sum_i |a_i^- b_i^+|$ with each factor in its indicated half, both error expectations are at most $\sum_i\|a_i^-\|_{L^2(P)}\|b_i^+\|_{L^2(P)}$. Thus this criterion also allows errors measured in ordinary **one-sided** norms. The one-sided term $V$ costs nothing in (5).
+For an error bounded by $\sum_i |a_i^- b_i^+|$ with each factor in its indicated half, both error expectations are at most $\sum_i\|a_i^-\|_ {L^2(P)}\|b_i^+\|_ {L^2(P)}$. Thus this criterion also allows errors measured in ordinary **one-sided** norms. The one-sided term $V$ costs nothing in (5).
 
 For equality of the moving and antipodal norms in the prescribed order it suffices to do the following for each $j,k$ and each tolerance. Fix the physical box and strip, make the two error terms small in the ordered upper limit, and keep the sum of the suprema in (5) bounded independently of the cutoff and period. Even $o(\sqrt R)$ after the mesh upper limit suffices. One can subsequently remove the tolerance and the matched label as in [the antipodal test](far-information.md#4-a-one-sided-test-at-the-antipodes). The conditional differences do not use the fine generator or any time scaling for it.
 
@@ -73,7 +73,7 @@ Here is a construction of (4) with arbitrarily small uniform error when the mesh
 
 Fix temporal gauge in the strip by transports from time zero along the time lines. Denote the spatial variables in these frames at successive times by $x_t$. The gauge can be used as a coordinate change for the spatial links with the temporal links held fixed. This preserves Haar and sets all the temporal transports in the interior plaquettes to one. Each $x_t$ uses only its own side of zero. Gauge-invariant continuous cylinder functions strictly inside the strip thus become continuous functions of finitely many $x_t$. The argument below concerns such functions first.
 
-Suppose the earliest occupied layer is $t-1<0$. Let $v$ be the finite list of spatial links read there, let $u$ be the same link positions at $t$, and let $y$ include every other needed argument at times $\ge t$. Add to $y$ the spatial neighbors of $u$ and the time-$t+1$ matching links. Redraw only $u$. Its conditional density relative to product Haar is proportional to
+Suppose the earliest occupied layer is $t-1<0$. Let $v$ be the finite list of spatial links read there, let $u$ be the same link positions at $t$, and let $y$ include every other needed argument at times $\ge t$. Add to $y$ the spatial neighbors of $u$ and the time $t+1$ matching links. Redraw only $u$. Its conditional density relative to product Haar is proportional to
 
 $$
        k(v,u)H(u;y),\qquad

@@ -16,7 +16,7 @@ The last two quantities are the vacuum forced cap and the divisor for a forced s
 
 ## Statement
 
-Let $o_i$ be the successive nearest-block ancestors of a specified fine site. Let $\mathcal B_i$ be deterministic boxes about $o_i$ of radius at most $C_{\ast}(1+J_i)(1+L_i)$ in level-$i$ units, for a fixed $C_{\ast}$. Let $B_i$ denote the presence of a flag at any site in $\mathcal B_i$. For a sufficiently high but fixed stop $m$, every cutoff $n>m$ and every subset $S\subset\{m+1,\ldots,n\}$,
+Let $o_i$ be the successive nearest-block ancestors of a specified fine site. Let $\mathcal B_i$ be deterministic boxes about $o_i$ of radius at most $C_{\ast}(1+J_i)(1+L_i)$ in level $i$ units, for a fixed $C_{\ast}$. Let $B_i$ denote the presence of a flag at any site in $\mathcal B_i$. For a sufficiently high but fixed stop $m$, every cutoff $n\gt m$ and every subset $S\subset\lbrace m+1,\ldots,n\rbrace$,
 
 $$
        \boxed{\quad
@@ -25,7 +25,7 @@ $$
        \quad}                                                     \tag{1}
 $$
 
-The bound is uniform over fine origins and in the choice of $S$. We allow $C_{R,m}$ to depend on the fixed physical period, as the mesh limit is taken first. The same proof allows increased fixed polynomial box sizes provided a previously chosen site projects within $O(r_i)$ of the next one at each insertion. For the stated boxes it suffices to include the fixed-$L$ geometry requirement $C_{\ast}(1+J_i)(1+L_i)\ll r_i$ in the [plateau delays][schedule]. At a fixed stage $J,L$ are fixed and $r_i$ grows. Use the same choices throughout the history.
+The bound is uniform over fine origins and in the choice of $S$. We allow $C_{R,m}$ to depend on the fixed physical period, as the mesh limit is taken first. The same proof allows increased fixed polynomial box sizes provided a previously chosen site projects within $O(r_i)$ of the next one at each insertion. For the stated boxes it suffices to include the fixed $L$ geometry requirement $C_{\ast}(1+J_i)(1+L_i)\ll r_i$ in the [plateau delays][schedule]. At a fixed stage $J,L$ are fixed and $r_i$ grows. Use the same choices throughout the history.
 
 The proof uses **only one marker**, regardless of the number of scales. We multiply the incoming insertion by a new bad-site indicator before carrying it through the next kernel.
 

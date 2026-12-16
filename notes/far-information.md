@@ -123,7 +123,7 @@ The necessity of some additional argument can be seen with identically repeated 
 
 ## 4. A one-sided test at the antipodes
 
-We can put the unknown extra gain in (6) at precisely the **antipodal** geometry, where the original norm has a reflected formula. Translate the left endpoint of the depth-$j$ experiment to zero, write $L=R/2$ and $d=2jh$, and denote the translated reading by $D$. Take $s$ large enough to contain its full matched support. Write $F_-,F_0,F_+$ for its predictions given $X_0$ and respectively $X_{L-d},X_L,X_{L+d}$. Then
+We can put the unknown extra gain in (6) at precisely the **antipodal** geometry, where the original norm has a reflected formula. Translate the left endpoint of the depth $j$ experiment to zero, write $L=R/2$ and $d=2jh$, and denote the translated reading by $D$. Take $s$ large enough to contain its full matched support. Write $F_-,F_0,F_+$ for its predictions given $X_0$ and respectively $X_{L-d},X_L,X_{L+d}$. Then
 
 $$
       \|F_+\|^2\le\|F_0\|^2\le\|F_-\|^2,\qquad

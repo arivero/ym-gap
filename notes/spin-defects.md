@@ -32,7 +32,7 @@ $$
         G=(\mathcal L_\Lambda+\mu^2)^{-1},\qquad D=\mu^2 G .
 $$
 
-Use the polar factor of $(D M_{\rm mag})_x$ where $M_{\rm mag}$ denotes the two-slice magnetic reading called $M$ in temporal spin. Choose a bounded measurable orthogonal completion also at singular matrices. Denote the estimate by $\widehat R_x$. It uses only spatial data in a fixed enlargement of $\Lambda$.
+Use the polar factor of $(D M_{\rm mag})_ x$ where $M_{\rm mag}$ denotes the two-slice magnetic reading called $M$ in temporal spin. Choose a bounded measurable orthogonal completion also at singular matrices. Denote the estimate by $\widehat R_x$. It uses only spatial data in a fixed enlargement of $\Lambda$.
 
 On **one full Wilson sample**, use a spacetime patch of radius $C L$ around the test containing all the following paths, temporal and spatial incidence lists, and the truncations of the local inverse. Define $H=1+\max_{p\ \mathrm{in\ patch}} r(U_p)/s$. For every integer $p\ge1$ and any bounded nonnegative function $W$ of links off the patch,
 
@@ -52,7 +52,7 @@ $$
                   |E_y|+|E'_y|\le C H^C .
 $$
 
-Here $h_0$ is the summable first-moment envelope of the absolute differentiated walk sums there. Indeed each shifted comparison uses at most $C(1+|e-y|)$ plaquettes. This factor is summable against the envelopes for $v_L$ and $dG_L c$. The tail $\|P^L c\|_1$ costs $O(s^2)$. In $E'_y$ there are only the incident differentiated spatial bonds and a convolution of $h_0$ with a bounded Green entry. The inverse derivative is on the interior restriction, with no variable crossing the Dirichlet boundary in $\mathcal L_\Lambda$.
+Here $h_0$ is the summable first-moment envelope of the absolute differentiated walk sums there. Indeed each shifted comparison uses at most $C(1+|e-y|)$ plaquettes. This factor is summable against the envelopes for $v_L$ and $dG_L c$. The tail $\|P^L c\|_ 1$ costs $O(s^2)$. In $E'_ y$ there are only the incident differentiated spatial bonds and a convolution of $h_0$ with a bounded Green entry. The inverse derivative is on the interior restriction, with no variable crossing the Dirichlet boundary in $\mathcal L_\Lambda$.
 
 For the scaled derivatives $D_i=sX_i$ of [spin precision (2)](spin-precision.md#1-a-weighted-divergence-bound-of-fixed-order), the **counting** square norm at each field satisfies
 
@@ -69,7 +69,7 @@ $$
 
 **Temporal divergence.** Use the notation $Y=d_V^{\ast} U_x/s$, $Z=U_x/s$ of [spin precision §3](spin-precision.md#3-the-temporal-divergence-and-the-polar-factor) for one matrix component. Now $|\langle Z,d_VY\rangle|\le C H^C$ pointwise. To see the bound, the score has size $C H/s$ at each link, and $Z_y$ and its first two spin derivatives cost $C s\thinspace g(x-y)$. The terms with a derivative on the coefficient or its divergence cost $C(sH+s^2)/\mu$. The action Hessian term uses the row energy above plus $C s^2 H^2/\mu$ from one-step transports and $C s H/\mu$ from the chord remainder, by [temporal spin (3)](temporal-spin.md#1-the-conditional-spin-law-and-its-lower-bound). These quantities are bounded by $C H^C$. Integrating $W Y^{2p-1}$ against the divergence and applying Young therefore give $\mathbb E W |Y|^{2p}\le C_p\mathbb E W H^{C_p}$.
 
-**Skew projection.** The full $G C R$ term of temporal spin (13) costs $C s^2 H^2/\mu^2$. The skew part of $C$ itself costs $C s^3 H^3$ per site. For the transported symmetric part apply the forward and reverse martingale calculation of [temporal spin (16)](temporal-spin.md#6-removing-the-symmetric-error) at fixed field on the finite cube. Use a simple walk that holds with identity transport for every proposed exit. It is reversible in the uniform law on $\Lambda$. Every one-step transported change in $R$ has size at most $C s H$. The moment expansion in spin precision §3 then gives a $2p$th moment at most $C_p n^p s^{2p}H^{2p}$ for a path of $n$ steps starting uniformly. To fix its starting site at $x$ costs at most $|\Lambda|\le C s^{-3}$ in the moment. The killed paths used in the inverse are obtained by retaining only paths without a proposed exit, which decreases this positive upper bound. After subtracting $R_x$ inside the skew projection of a transported symmetric input, sum the geometric average of $\sqrt n$. The resulting pointwise bound on the skew part relative to $R_x$ is
+**Skew projection.** The full $G C R$ term of temporal spin (13) costs $C s^2 H^2/\mu^2$. The skew part of $C$ itself costs $C s^3 H^3$ per site. For the transported symmetric part apply the forward and reverse martingale calculation of [temporal spin (16)](temporal-spin.md#6-removing-the-symmetric-error) at fixed field on the finite cube. Use a simple walk that holds with identity transport for every proposed exit. It is reversible in the uniform law on $\Lambda$. Every one-step transported change in $R$ has size at most $C s H$. The moment expansion in spin precision §3 then gives a $2p$-th moment at most $C_p n^p s^{2p}H^{2p}$ for a path of $n$ steps starting uniformly. To fix its starting site at $x$ costs at most $|\Lambda|\le C s^{-3}$ in the moment. The killed paths used in the inverse are obtained by retaining only paths without a proposed exit, which decreases this positive upper bound. After subtracting $R_x$ inside the skew projection of a transported symmetric input, sum the geometric average of $\sqrt n$. The resulting pointwise bound on the skew part relative to $R_x$ is
 
 $$
          C_p H^{C_p}
@@ -79,7 +79,7 @@ $$
 
 This is where the factor $s^{-3}$ in (2) enters.
 
-For the polar estimate the error is bounded by a fixed constant times the skew error plus the square of the full perturbation. Locally this is Taylor's theorem at an orthogonal matrix. Outside that neighborhood it follows by boundedness of the two orthogonal matrices. The $4p$th moment of the full perturbation is bounded with the same weight by $C_p s^{8p/3}\mathbb E W H^{C_p}$, using the full symmetric estimate and the divergence estimates. This proves (2).
+For the polar estimate the error is bounded by a fixed constant times the skew error plus the square of the full perturbation. Locally this is Taylor's theorem at an orthogonal matrix. Outside that neighborhood it follows by boundedness of the two orthogonal matrices. The $4p$-th moment of the full perturbation is bounded with the same weight by $C_p s^{8p/3}\mathbb E W H^{C_p}$, using the full symmetric estimate and the divergence estimates. This proves (2).
 
 ## 3. Combining the witnesses
 

@@ -74,9 +74,9 @@ $$
                         \quad(1\le p<\infty).                     \tag{4}
 $$
 
-The site field $q$ need not be observed. At each site let $s q_y^A$ be the small logarithm of $V'_y V_y^{-1}$ after removal of its nearest center, set to zero outside a fixed small neighborhood. Define $s q_y^B$ the same way for $(V'_y)^{-1} V_y$. Their $p$th norms are $O_p(s)$ before dividing by $s$, by [spin precision (1)](spin-precision.md) and the local inverse of the adjoint modulo center. For any one bond the labels at its ends agree outside an event negligible at every order, by the electric chord bounds and the relative plaquette identity of [spin precision §4](spin-precision.md#4-a-common-center-on-a-connected-patch). The same holds for the reversed step.
+The site field $q$ need not be observed. At each site let $s q_y^A$ be the small logarithm of $V'_ y V_y^{-1}$ after removal of its nearest center, set to zero outside a fixed small neighborhood. Define $s q_y^B$ the same way for $(V'_ y)^{-1} V_y$. Their $p$-th norms are $O_p(s)$ before dividing by $s$, by [spin precision (1)](spin-precision.md) and the local inverse of the adjoint modulo center. For any one bond the labels at its ends agree outside an event negligible at every order, by the electric chord bounds and the relative plaquette identity of [spin precision §4](spin-precision.md#4-a-common-center-on-a-connected-patch). The same holds for the reversed step.
 
-On this event $W'_e=\exp(s\operatorname{Ad}_{A_e}q_z^A)W_e\exp(-s q_y^A)$. Taylor expansion of $k$ gives (4) on the first slice. The error is bounded by a constant times
+On this event $W'_ e=\exp(s\operatorname{Ad}_ {A_e}q_z^A)W_e\exp(-s q_y^A)$. Taylor expansion of $k$ gives (4) on the first slice. The error is bounded by a constant times
 
 $$
         s(|q_y^A|+|q_z^A|)^2+
@@ -94,7 +94,7 @@ $$
         \le \tfrac12\mathbb E\|\mathcal R\|^2\le C s^2 V_s.         \tag{5}
 $$
 
-For unit transverse tests supported on $b$ specified bonds, the supremum of the conditional quadratic form is bounded by $\tfrac12\mathbb E[\sum_{e\in S}|\mathcal R_e|^2\mid\mathcal X]$. Its $p$th norm as a random function of $\mathcal X$ is at most $C_p b s^2$. The support can be disconnected. This uses exactly $D^{\ast}v=0$ on the whole grid, including at the support boundary.
+For unit transverse tests supported on $b$ specified bonds, the supremum of the conditional quadratic form is bounded by $\tfrac12\mathbb E[\sum_{e\in S}|\mathcal R_e|^2\mid\mathcal X]$. Its $p$-th norm as a random function of $\mathcal X$ is at most $C_p b s^2$. The support can be disconnected. This uses exactly $D^{\ast}v=0$ on the whole grid, including at the support boundary.
 
 ## 3. Direct second variation and a single free slice
 
@@ -107,7 +107,7 @@ $$
 
 where $H_{\rm dir}$ is the negative second derivative of $\sum_e\operatorname{Re}\operatorname{tr} W_e$. For $w=0$ it is the sum of $-\operatorname{Re}\operatorname{tr}(v_e^2 W_e)$. This lies below $\sum_e |v_e|^2$ since $-v_e^2$ is positive Hermitian. Its deficit is nonnegative and at most $C\sum_e r(W_e)^2 |v_e|^2$ by the Hermitian part of $I-W_e$. Thus (5) and the chord bound give (1).
 
-For support $S$ the $p$th norm of the supremum of the direct deficit over unit vectors is bounded by $C_p b s^2$ by summing the local bounds. The same holds for the covariance by (5). Use this on both neighboring temporal integrals. At $b\le\beta^{1-\delta}$ their combined deficit has norm $O_p(\beta^{-\delta})$ for each fixed $p$. Markov at tolerance $\beta^{-\delta/2}$ gives negligible exceptional probability.
+For support $S$ the $p$-th norm of the supremum of the direct deficit over unit vectors is bounded by $C_p b s^2$ by summing the local bounds. The same holds for the covariance by (5). Use this on both neighboring temporal integrals. At $b\le\beta^{1-\delta}$ their combined deficit has norm $O_p(\beta^{-\delta})$ for each fixed $p$. Markov at tolerance $\beta^{-\delta/2}$ gives negligible exceptional probability.
 
 Include the spatial magnetic plaquettes of the slice. On a face, cycle and transport the four tangent factors to one base so the word is $\prod_{i=1}^4\exp(tu_i)\thinspace U_p$ with $\|u_i\|$ equal to the corresponding bond length of the variation, including inverse links. At $U_p=I$ the negative real trace Hessian is $|\sum_i u_i|^2$. Replacing $I$ in the second derivative by $U_p$ costs at most $C r(U_p)\sum_i|u_i|^2$. This uses the fixed transports at the evaluation point. For all faces meeting $S$ the chord is at most $s|\log s|$ outside a negligible event. Each bond belongs to a bounded number of faces. The scaled magnetic term therefore loses only $o(1)$ in the lower bound. This proves (2). The spatial marginal and the conditional density of that slice given all other spatial slices have the same Hessian in its own variables.
 
@@ -192,7 +192,7 @@ $$
                                       \sum_{j=1}^m\|v_j\|^2 .     \tag{10}
 $$
 
-This includes motions chosen after observing the spatial links. For each of the $m+1$ interfaces the expectation of the direct square in §4 is at least $(\|v_{j+1}\|-\|v_j\|)^2$ by orthogonality of $O$. Its error and the conditional covariance on the two supports cost at most $\beta^{-\delta/2}m^{-2}$ times their summed squared norm except with negligible probability. Indeed their $p$th norms as worst unit errors are bounded by $C_p b s^2$ by (4)–(5) and the chord bound. The stated threshold is larger by order $\beta^{\delta/2}$ or more. Apply Markov with any sufficiently high fixed power and sum the failure probabilities over the polynomial list of interfaces. The magnetic lower error per layer from §3 costs at most $C s|\log s|=o(m^{-2})$. Finally the ordinary Dirichlet difference form on the scalar sequence $\|v_j\|$ with zero endpoints has first eigenvalue $4\sin^2(\pi/(2(m+1)))$ by the sine basis. This proves (10).
+This includes motions chosen after observing the spatial links. For each of the $m+1$ interfaces the expectation of the direct square in §4 is at least $(\|v_{j+1}\|-\|v_j\|)^2$ by orthogonality of $O$. Its error and the conditional covariance on the two supports cost at most $\beta^{-\delta/2}m^{-2}$ times their summed squared norm except with negligible probability. Indeed their $p$-th norms as worst unit errors are bounded by $C_p b s^2$ by (4)–(5) and the chord bound. The stated threshold is larger by order $\beta^{\delta/2}$ or more. Apply Markov with any sufficiently high fixed power and sum the failure probabilities over the polynomial list of interfaces. The magnetic lower error per layer from §3 costs at most $C s|\log s|=o(m^{-2})$. Finally the ordinary Dirichlet difference form on the scalar sequence $\|v_j\|$ with zero endpoints has first eigenvalue $4\sin^2(\pi/(2(m+1)))$ by the sine basis. This proves (10).
 
 These time lengths grow in lattice units and shrink in physical units. For $m=1$ the sine factor is two, recovering the constant in (2). The bound concerns the Hessian at the sampled field, without assuming convexity throughout a chart of field configurations.
 

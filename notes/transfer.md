@@ -8,9 +8,9 @@ There are two unconditional bounds on the weight near equal transfer eigenvalues
 
 ## The finite operator
 
-Use the [fixed pure fundamental $SU(3)$ history and normalized stress](matching.md). As in [the slice calculation](slices.md#geometry-and-the-original-test) put $u=2h$, $R=2Mh$, with the insertion $Y_k$ at $h$ and $D_k=Y_k-\tau_uY_k$. The subscript $\star$ denotes the corresponding literal cutoff fields. All time shifts below are physical. We use $k$ fixed over the mesh and period limits and only afterwards take $k\to\infty$.
+Use the fixed pure fundamental $SU(3)$ [history and normalized stress](matching.md). As in [the slice calculation](slices.md#geometry-and-the-original-test) put $u=2h$, $R=2Mh$, with the insertion $Y_k$ at $h$ and $D_k=Y_k-\tau_uY_k$. The subscript $\star$ denotes the corresponding literal cutoff fields. All time shifts below are physical. We use $k$ fixed over the mesh and period limits and only afterwards take $k\to\infty$.
 
-On gauge-invariant functions of a spatial slice with the product Haar inner product, let $T$ be transfer across **$h$**, the $(h/a)$th power of the positive one-mesh transfer of [§23.3, pp. 265–266][transfer]. Keep half of each spatial endpoint plaquette weight at each end of a slab. The temporal Haar integrals implement gauge averaging and $Z=\operatorname{Tr}T^{2M}$. On the half-circle from $0$ to $Mh$ the unmarked kernel is $K_M=T^M$. For a gauge-invariant cylinder $F$ strictly inside that half put
+On gauge-invariant functions of a spatial slice with the product Haar inner product, let $T$ be transfer across **$h$**, the $(h/a)$-th power of the positive one-mesh transfer of [§23.3, pp. 265–266][transfer]. Keep half of each spatial endpoint plaquette weight at each end of a slab. The temporal Haar integrals implement gauge averaging and $Z=\operatorname{Tr}T^{2M}$. On the half-circle from $0$ to $Mh$ the unmarked kernel is $K_M=T^M$. For a gauge-invariant cylinder $F$ strictly inside that half put
 
 $$
  W(F)(x,y)=Z^{-1/2}K_M(x,y)\thinspace \mathbb E[F\mid X_0=x,X_M=y].
@@ -23,7 +23,7 @@ $$
  \tag{1}
 $$
 
-In particular $W(D_k)$ is the [bounded preparation at the antipodes](slices.md#a-bounded-preparation-at-the-antipodes) in a different inner product convention. The fixed-$h$ cell estimates there imply
+In particular $W(D_k)$ is the [bounded preparation at the antipodes](slices.md#a-bounded-preparation-at-the-antipodes) in a different inner product convention. The fixed $h$ cell estimates there imply
 
 $$
  \|W(D_\star)\|_{\rm HS},\thinspace \|W(D_k)\|_{\rm HS}\le K_h,\qquad
@@ -57,7 +57,7 @@ $$
  \tag{4}
 $$
 
-These are scalar identities on the nonzero entries. No inverse transfer is applied to an arbitrary vector. Put $\mu=\sum_{i,j}|W(Y)_{ij}|^2\delta_{x_{ij}}$, summing only positive eigenvalues. By (1) and (4),
+These are scalar identities on the nonzero entries. No inverse transfer is applied to an arbitrary vector. Put $\mu=\sum_{i,j}|W(Y)_ {ij}|^2\delta_{x_{ij}}$, summing only positive eigenvalues. By (1) and (4),
 
 $$
  b_n=\omega((\Theta Y)\tau_{nu}Y)=\int x^n\thinspace d\mu(x),\qquad
@@ -104,7 +104,7 @@ $$
 
 With $D_k$ the left side tends to zero as $k\to\infty$ by (2). In fact the difference in the two finite tests is bounded by $4K_h\|\varphi\|_\infty\eta_k$, also for bounded measurable $\varphi$.
 
-To check (7), the moments (5) for $Y_\star$ tend at each fixed $n$ to the literal separated continuum moments, by [the grid and point convergence argument](propagation.md#4-removing-c_k-and-matching-the-two-cells). These limiting moments $b_n$ are bounded in $n$ by the fixed-cell estimate. Suppose convergence of the test in (7) fails. Select periods realizing that failure and then sufficiently small meshes at each such period realizing it while approximating successively longer finite lists of the moments. This selection uses their ordered convergence. The resulting measures $\mu$ are tight by the first moment and have uniformly integrable $n$th powers by the $(n+1)$st moment, discarding finitely many indices at each order. Every weak limit is supported on $[0,1]$ by boundedness of the entire limiting moment sequence. Its moments determine it by polynomial approximation.
+To check (7), the moments (5) for $Y_\star$ tend at each fixed $n$ to the literal separated continuum moments, by [the grid and point convergence argument](propagation.md#4-removing-c_k-and-matching-the-two-cells). These limiting moments $b_n$ are bounded in $n$ by the fixed-cell estimate. Suppose convergence of the test in (7) fails. Select periods realizing that failure and then sufficiently small meshes at each such period realizing it while approximating successively longer finite lists of the moments. This selection uses their ordered convergence. The resulting measures $\mu$ are tight by the first moment and have uniformly integrable $n$-th powers by the $(n+1)$-st moment, discarding finitely many indices at each order. Every weak limit is supported on $[0,1]$ by boundedness of the entire limiting moment sequence. Its moments determine it by polynomial approximation.
 
 The unique limiting measure is the pushforward under $x=e^{-2hE}$ of the uncentered phase average tilted by $e^{-2hE}$, since these are precisely the separated readings at $(n+1)2h$. This may include a constant term at $x=1$ from the phase expectations. Multiplication by $(1-x)^2$ kills that term. The continuous test $\varphi(\psi(x))(1-x)^2$ has growth at most quadratic, controlled by the third moment. Its limit gives (7), contradicting the selected failure. This argument also shows that the contribution of the reversed ratios $x>1$ to the **increment** vanishes. The continuous majorant $(x-1)_+^2$ has limiting integral zero.
 
@@ -156,8 +156,7 @@ Let $A_p$ be the inserted strip operator, divided by $\sqrt Z$, on the **shorter
 
 $$
  \frac{\|T A_p-A_p T\|_{\rm HS}^2}
-      {\|T A_p\|_{\rm HS}^2+\|A_p T\|_{\rm HS}^2}
- =
+      {\|T A_p\|_{\rm HS}^2+\|A_p T\|_{\rm HS}^2} =
  \frac{\int (1-\sqrt x)^2 |p(x)|^2(1-x)^2\thinspace d\mu(x)}
       {\int (1+x)|p(x)|^2(1-x)^2\thinspace d\mu(x)} .
  \tag{10}

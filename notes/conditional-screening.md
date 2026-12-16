@@ -11,7 +11,7 @@ The issue in iterating this statement is normalization. In [the two-copy estimat
 Fix a sufficiently fine but **fixed** stop $m$ and write $X=U_m$. Take a finer cutoff $n\ge m$. A real bounded pair of observations $F,G$ on the joint chain, with anchors $x,y$ at level $m$, is admitted if the four unnormalized densities with insertions $1,F,G,FG$ at that stop have the common [source representation (22.7)–(22.8)][multiple] with the following bounds.
 
 * Write $B=\widehat\beta_m$, $r=\lceil(\log B)^2\rceil$, $\varpi=\exp((\log\log B)^2)$, $t=\varpi/\sqrt B$, $w=\exp(-\varpi^{1/5})$. The vacuum forced terms obey the [site-hit bound (1)](patch-repair.md#2-a-lower-bound-for-one-isolated-cluster) with an arbitrarily large **fixed** exponent $A$ chosen below. Use the same real density and clipped bulk estimates as there. All constants, covers and charts use the slow schedule of [coarse flags](coarse-flags.md#which-schedule-and-density-estimates-enter).
-* Each marked coefficient of the regular exponent and each marked alternative of a forced coefficient has a complete support $Z$ containing its marks' anchors. Keep the final one-plaquette reads of [§7.4][vacuum] as well. At each of the two marks the sum of absolute value bounds of the terms containing it, weighted by $\exp(A d_r(Z))$, is bounded by a fixed constant $D$. This constant can depend on the preparation and $m$, independently of the period, cutoff and separation on the tails. A scalar singleton in the exponent can use its own anchor as support. The norm is taken before the normalization by the observed marginal. Here $d_r$ is the minimum number of radius-$r$ balls covering the support with nearest-neighbor connected union.
+* Each marked coefficient of the regular exponent and each marked alternative of a forced coefficient has a complete support $Z$ containing its marks' anchors. Keep the final one-plaquette reads of [§7.4][vacuum] as well. At each of the two marks the sum of absolute value bounds of the terms containing it, weighted by $\exp(A d_r(Z))$, is bounded by a fixed constant $D$. This constant can depend on the preparation and $m$, independently of the period, cutoff and separation on the tails. A scalar singleton in the exponent can use its own anchor as support. The norm is taken before the normalization by the observed marginal. Here $d_r$ is the minimum number of radius $r$ balls covering the support with nearest-neighbor connected union.
 * The same singleton expression is used when the other marker is removed. The vacuum terms are unchanged on deleting all markers. These are precisely the consistency rules for the two square-zero markers of (22.7). The [application to the matched readings](coarse-rate.md) checks these inputs at a single stop for all sufficiently large fixed matching levels. The extra exponents are simultaneous finite demands in the pre-block choices of §§16.1 and 22.1.
 
 Use native distances and put $b=\lceil B^{12}\rceil$. For a positive dimensional constant $c_0$ and a finite $C$ depending on the stop and observations,
@@ -22,7 +22,7 @@ $$
                    \le C e^{-c_0 d(x,y)/b} .\quad}                \tag{1}
 $$
 
-With just the singleton hypotheses let $f(X)=\mathbb E[F\mid X]$. If $X_{x,L}$ denotes the observed links in a radius-$L$ box, then
+With just the singleton hypotheses let $f(X)=\mathbb E[F\mid X]$. If $X_{x,L}$ denotes the observed links in a radius $L$ box, then
 
 $$
      \boxed{\quad
@@ -70,7 +70,7 @@ $$
                                                                     \tag{4}
 $$
 
-The sum of the absolute bounds costs at most $3^{|I|}\|k\|_\infty$. An $r$-ball with the one-plaquette enlargement touches at most one group since $l/r\to\infty$. Hence $|I|\le d_r(Z_\alpha)$ with a fixed factor allowed for the read convention. A forced occurrence can be nonzero only if $A'$ contains every group supplying one of its recorded flags. Each summand keeps $A'$ as a set of required activations. Several such requirements combine by **union**. In particular the coefficient attached to a chosen requirement is independent of which additional groups are active.
+The sum of the absolute bounds costs at most $3^{|I|}\|k\|_ \infty$. An $r$-ball with the one-plaquette enlargement touches at most one group since $l/r\to\infty$. Hence $|I|\le d_r(Z_\alpha)$ with a fixed factor allowed for the read convention. A forced occurrence can be nonzero only if $A'$ contains every group supplying one of its recorded flags. Each summand keeps $A'$ as a set of required activations. Several such requirements combine by **union**. In particular the coefficient attached to a chosen requirement is independent of which additional groups are active.
 
 Take the log of the unconstrained disjoint gas with the flag and source variables. This has constant one before taking the log, since every forced label has a flag. Its connected terms are the usual overlapping tuples with weight
 
@@ -80,7 +80,7 @@ $$
                      (-\mathbf1_{Z_i\cap Z_j\ne\varnothing}) .
 $$
 
-This follows by expanding the disjointness product over pairs and grouping connected components before exponentiation, with repeated labels treated as distinct occurrences. The finite nilpotent algebra bounds the number of nonzero factors by the number of flags. Add the regular marked exponent to this log. Call one term of the result an atom. It retains all its occurrences, the union of their activation sets, their flags and markers and the complete read positions. Its length $q_\nu$ is the sum of their cover numbers, at least one. For a regular term use its single cover number. Each atom's positions fit a connected union of at most $C q_\nu$ radius-$r$ balls, including the final reads.
+This follows by expanding the disjointness product over pairs and grouping connected components before exponentiation, with repeated labels treated as distinct occurrences. The finite nilpotent algebra bounds the number of nonzero factors by the number of flags. Add the regular marked exponent to this log. Call one term of the result an atom. It retains all its occurrences, the union of their activation sets, their flags and markers and the complete read positions. Its length $q_\nu$ is the sum of their cover numbers, at least one. For a regular term use its single cover number. Each atom's positions fit a connected union of at most $C q_\nu$ radius $r$ balls, including the final reads.
 
 For later use fix a large numerical $D_0$. With the initial exponent sufficiently large, after a fixed rescaling of the two source amplitudes downwards the atom weights have
 
@@ -143,7 +143,7 @@ For $d\ge C b$ we have $q\gg B^4$ and $2B^4u\le q$ on the tail. This pays (3). I
 
 ## 6. Summing the connected terms
 
-Use one last tiling with sides between $r$ and $2r$. A radius-$r$ ball with the read enlargement meets a bounded number of these tiles. Each marked small cell meets at most $C l^4$ tiles. Hence the connected union just constructed lies inside a connected set of at most $C_4 q$ tiles containing the root. The number of choices of such sets is at most $\exp(C_5 q)$ with constants independent of the level, by the same tree traversal. Here and in §5 the hierarchy is used only for the plaquette estimate. The three counting tilings need no arithmetic alignment with it.
+Use one last tiling with sides between $r$ and $2r$. A radius $r$ ball with the read enlargement meets a bounded number of these tiles. Each marked small cell meets at most $C l^4$ tiles. Hence the connected union just constructed lies inside a connected set of at most $C_4 q$ tiles containing the root. The number of choices of such sets is at most $\exp(C_5 q)$ with constants independent of the level, by the same tree traversal. Here and in §5 the hierarchy is used only for the plaquette estimate. The three counting tilings need no arithmetic alignment with it.
 
 For a prescribed tile set in this last count, the exponential-weighted sum of the available atom weights in either copy is at most $C q r^4\sqrt w$ by (5), using just one hit per atom. Drop all restrictions in summing their exponential products with both copies distinguished. The resulting factor is at most $\exp(2C q r^4\sqrt w)$. In doing this we are bounding the **one component** after all untouched components have been summed. We do not apply this absolute bound to the whole lattice. Each selected component uses its activation sets to specify its touched groups, so there is no further multiplicity for the choices of these groups. The optional extra group in the distance estimate need not be selected in the product. Restoring the fixed marker amplitudes costs one constant.
 
@@ -155,7 +155,7 @@ $$
                    \le C' e^{-c' d/l}.
 $$
 
-The exceptional event costs at most $C e^{-c d/b}$ times the original bounded-observation costs, since the conditional covariance is at most $2\|F\|_\infty\|G\|_\infty$ and a difference of conditional means at most $2\|F\|_\infty$. This is where bounded **actual** inputs are useful. No uniform bound on the literal cutoff variance is being used. For the second estimate apply Jensen to the difference between the two conditional copies to obtain (2). Increasing the fixed constants for distances below $C b$ proves (1) and (2) as claimed.
+The exceptional event costs at most $C e^{-c d/b}$ times the original bounded-observation costs, since the conditional covariance is at most $2\|F\|_ \infty\|G\|_ \infty$ and a difference of conditional means at most $2\|F\|_ \infty$. This is where bounded **actual** inputs are useful. No uniform bound on the literal cutoff variance is being used. For the second estimate apply Jensen to the difference between the two conditional copies to obtain (2). Increasing the fixed constants for distances below $C b$ proves (1) and (2) as claimed.
 
 The exponential rates here are for propagation after conditioning on $X$. Averaging over the remaining $X$ leaves the actual covariance of the two localized conditional means. The [next calculation](coarse-rate.md) keeps this contribution explicitly.
 

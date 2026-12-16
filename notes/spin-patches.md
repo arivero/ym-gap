@@ -100,7 +100,7 @@ $$
            C_k\big((s l)^2+l^{-3}(1+\log l)(1+s l)\big).
 $$
 
-For example the two contributions before dividing by $\|Z\|_{2k}^{2k-2}$ are bounded by $\|R\|_{2k}\|Z\|_{2k}^{2k-1}$ and $(2k-1)\|\langle U,dZ\rangle\|_k\|Z\|_{2k}^{2k-2}$. The bound on the squared norm is a positive power of $s$ independent of the fixed $k$, up to logarithms. Increasing $k$ at fixed tolerance proves (4). This step keeps the derivative on the empirical moment itself. Ordinary local moment convergence without that step would be insufficient for polynomially many patches.
+For example the two contributions before dividing by $\|Z\|_ {2k}^{2k-2}$ are bounded by $\|R\|_ {2k}\|Z\|_ {2k}^{2k-1}$ and $(2k-1)\|\langle U,dZ\rangle\|_ k\|Z\|_ {2k}^{2k-2}$. The bound on the squared norm is a positive power of $s$ independent of the fixed $k$, up to logarithms. Increasing $k$ at fixed tolerance proves (4). This step keeps the derivative on the empirical moment itself. Ordinary local moment convergence without that step would be insufficient for polynomially many patches.
 
 ## 3. Restoring the raw entries
 
@@ -148,7 +148,7 @@ $$
 
 for every fixed $k$. The estimate is uniform over this class. Here are the details that permit the directions to depend on the sampled field.
 
-Normalize $\|f\|_\infty\le1$ and let $u=T_r f$. Then $\|u\|_\infty\le1$, $\|A_Vu\|_2\le C/r$ and $\|d_Vu\|_2\le C/\sqrt r$. The integrated Bochner identity and the deterministic lower bound $-C/s^2$ on the temporal Hessian imply that $\|\nabla^2_V u\|_2$ is bounded by a fixed power of $1/s$. The same holds for the fourth norm of the **whole gradient length**. Indeed integrate the divergence of $|d_Vu|^2 d_Vu$ against $u$. Cauchy–Schwarz and $|d|du|^2|\le2|\nabla^2u||du|$ give
+Normalize $\|f\|_ \infty\le1$ and let $u=T_r f$. Then $\|u\|_ \infty\le1$, $\|A_Vu\|_ 2\le C/r$ and $\|d_Vu\|_ 2\le C/\sqrt r$. The integrated Bochner identity and the deterministic lower bound $-C/s^2$ on the temporal Hessian imply that $\|\nabla^2_V u\|_ 2$ is bounded by a fixed power of $1/s$. The same holds for the fourth norm of the **whole gradient length**. Indeed integrate the divergence of $|d_Vu|^2 d_Vu$ against $u$. Cauchy–Schwarz and $|d|du|^2|\le2|\nabla^2u||du|$ give
 
 $$
              \||d_Vu|\|_4^2\le \|A_Vu\|_2+2\|\nabla_V^2u\|_2 .

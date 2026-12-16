@@ -149,7 +149,7 @@ $$
              \frac{\pi^2/2}{(2\pi)^4}\thinspace x^2(1+o(1)).
 $$
 
-Multiply by the eight colors, bound the discarded counts by their dimensions and sum. This proves (7). For a fixed $x>0$ take $l=\lceil1+|\log s|\rceil$ and use the exact sine symbol in the Riemann sum. Its level sets have Lebesgue measure zero by first fixing all but one frequency. This gives the asserted fixed-$x$ limit for the site operator.
+Multiply by the eight colors, bound the discarded counts by their dimensions and sum. This proves (7). For a fixed $x>0$ take $l=\lceil1+|\log s|\rceil$ and use the exact sine symbol in the Riemann sum. Its level sets have Lebesgue measure zero by first fixing all but one frequency. This gives the asserted fixed $x$ limit for the site operator.
 
 ## 4. Counting the true Hessian eigenvalues
 

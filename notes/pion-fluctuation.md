@@ -20,7 +20,7 @@ $$
 
 This is a nonnegative multiplication matrix depending only on the plaquette. At a fixed $W$ it always has null directions. The assertion includes $f$ that depend on the very link being averaged. It refers to the ordinary derivative of the Lie algebra coordinates in a fixed frame.
 
-Write $X_i$ for derivatives along $W\mapsto e^{tT_i}W$ in an orthonormal basis, and $s_i=X_i\log\rho$. Put $F=\|f\|_\rho$, $D=\|\nabla_e f\|_\rho$, and $Z=\||s|\thinspace |f|\|_\rho$. Haar integration by parts gives
+Write $X_i$ for derivatives along $W\mapsto e^{tT_i}W$ in an orthonormal basis, and $s_i=X_i\log\rho$. Put $F=\|f\|_ \rho$, $D=\|\nabla_e f\|_ \rho$, and $Z=\||s|\thinspace |f|\|_ \rho$. Haar integration by parts gives
 
 $$
  Z^2\le K\beta F^2+2ZD,\qquad Z\le \sqrt{K\beta}\thinspace F+2D.

@@ -84,7 +84,7 @@ Put $B=\dot H_s$. The action derivative must be represented by this $B$ after in
 $$
  (P^\Gamma)'=2T\sum_i \Gamma_i
    \left[\frac{e^{-2T E_i}}{Z_{2T}^\Gamma}-
-         \frac{e^{-T E_i}}{Z_T^\Gamma}\right](B_c)_{ii} .
+         \frac{e^{-T E_i}}{Z_T^\Gamma}\right] (B_c)_{ii} .
  \tag{4}
 $$
 

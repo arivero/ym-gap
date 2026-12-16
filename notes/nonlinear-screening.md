@@ -15,7 +15,7 @@ $$
 
 These are physical lengths, with $\lambda\to0$ as the fixed level $m$ is chosen increasingly fine. Take $m$ sufficiently high that $\lambda_{i+1}/\lambda_i\le1/2$ at all $i>m$. This follows from $L_i\ge3$ and the adjacent reference-coupling ratios. The observation kernels are the original, positive ones.
 
-Suppose $F$ is a bounded gauge-invariant function of the fine links in a set $S$, and $G$ is any such function outside its radius-$r$ neighborhood in physical distance. Let $N$ be the number of cubes of side $\lambda$ needed to cover $S$. Use the actual torus distances. Then
+Suppose $F$ is a bounded gauge-invariant function of the fine links in a set $S$, and $G$ is any such function outside its radius $r$ neighborhood in physical distance. Let $N$ be the number of cubes of side $\lambda$ needed to cover $S$. Use the actual torus distances. Then
 
 $$
  \boxed{\quad
@@ -24,7 +24,7 @@ $$
        \quad}                                                     \tag{1}
 $$
 
-In addition, with $X_A$ the observed stop links in a region $A$ and $S_u$ the radius-$u$ neighborhood,
+In addition, with $X_A$ the observed stop links in a region $A$ and $S_u$ the radius $u$ neighborhood,
 
 $$
  \begin{split}

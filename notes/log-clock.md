@@ -46,7 +46,7 @@ Indeed $B_i-B_{i-1}=b_0\log L_i$. The sum of the squared relative increments con
 
 Here is a test of the size and sign of that budget. It is an optimization in a specified continuum quadratic model. Its use for the exact marginal, its nonlinear predictors and the full lattice Dirichlet form is an open step.
 
-Use the construction metric $-\operatorname{tr}/N$ in this section so that the free small-field covariance is $g^2$ times the transverse propagator and $C_A=2N^2$ in $b_0=11 C_A/(24\pi^2)$. The fixed factor in the link diffusion metric does not enter the relative cost. For a constant color one-form $h_\mu$ of unit norm let $K_\mu=-i\operatorname{ad}_{h_\mu}$ on the complexified color space. These matrices are Hermitian and $\sum_\mu\operatorname{tr}K_\mu^2=C_A$. For $k\ne0$ write
+Use the construction metric $-\operatorname{tr}/N$ in this section so that the free small-field covariance is $g^2$ times the transverse propagator and $C_A=2N^2$ in $b_0=11 C_A/(24\pi^2)$. The fixed factor in the link diffusion metric does not enter the relative cost. For a constant color one-form $h_\mu$ of unit norm let $K_\mu=-i\operatorname{ad}_ {h_\mu}$ on the complexified color space. These matrices are Hermitian and $\sum_\mu\operatorname{tr}K_\mu^2=C_A$. For $k\ne0$ write
 
 $$
  r=|k|,\quad n=k/r,\quad P=I-nn^\mathsf T,\quad Q=nn^\mathsf T,\quad
@@ -99,7 +99,7 @@ $$
 
 In the last norm $K_nP$ is the tensor product of the color matrix and the transverse projector. In $\|KP\|$ it is the projected row. The three copies of the longitudinal cost come from one square and two off-diagonal terms of the covariance derivative. In particular dropping the cubic cross term changes the answer.
 
-The angular mean of $\operatorname{tr}K_n^2$ is $C_A/4$. Thus both $\|KP\|_{\rm HS}^2$ and $\|K_nP\|_{\rm HS}^2$ average to $3C_A/4$. The radial integral of $r^{-4}$ with the displayed normalization is $\log L/(8\pi^2)$. The minimum is attained at $PBP=-r^{-1}K_nP$. We get
+The angular mean of $\operatorname{tr}K_n^2$ is $C_A/4$. Thus both $\|KP\|_ {\rm HS}^2$ and $\|K_nP\|_ {\rm HS}^2$ average to $3C_A/4$. The radial integral of $r^{-4}$ with the displayed normalization is $\log L/(8\pi^2)$. The minimum is attained at $PBP=-r^{-1}K_nP$. We get
 
 $$
  \boxed{\quad

@@ -43,7 +43,7 @@ The proposed creation energy requires a choice.
 * An adjoint line ending on field strengths measures a static-source sector. A common residual mass cancels in a splitting of two channels of that source. See [Philipsen, (5.2)–(5.6)](https://arxiv.org/pdf/hep-lat/0112047#page=13), [Marsh and Lewis, Table IV and §III.C](https://arxiv.org/pdf/1309.1627#page=10) and [the subtraction in Ayala and Pineda, (3)](https://arxiv.org/pdf/2505.18827#page=2). Sea quarks allow further screening channels. Using a supercharge in this sector requires its action on the line too.
 * In the construction below a **dynamical color frame** made from two triplets gives local gauge-invariant electric fields with linear overlap onto all eight vector polarizations in color space. We use these for (1). They need neither an external source nor a gauge-fixed positivity assumption.
 
-A supersymmetric Higgs vacuum can have massive vectors. For instance put $h=\zeta=0$ in (2) below and choose $P=C=\operatorname{diag}(v,v,0)$. Every auxiliary field vanishes, and all eight gauge modes have a positive quadratic mass. Thus a trigger needs additional physics. We test the baryonic vertex that implements the [anti-$uds$ charge proposal](composite-charge.md).
+A supersymmetric Higgs vacuum can have massive vectors. For instance put $h=\zeta=0$ in (2) below and choose $P=C=\operatorname{diag}(v,v,0)$. Every auxiliary field vanishes, and all eight gauge modes have a positive quadratic mass. Thus a trigger needs additional physics. We test the baryonic vertex that implements the [anti-*uds* charge proposal](composite-charge.md).
 
 ## 2. A model in which the implication runs in the proposed direction
 
@@ -183,7 +183,7 @@ $$
  \tag{10}
 $$
 
-With $a_0^2=\|M\|_{\rm op}^2+l^2$, put
+With $a_0^2=\|M\|_ {\rm op}^2+l^2$, put
 $q(t)=(t+\sqrt{t^2+4a_0^2})/2$. The two largest eigenvalues are bounded by $q(\pm\gamma+e)$. Their product is at most $a_0^2 e^{e/a_0}<2$, since $q(t)q(-t)=a_0^2$ and $(\log q)'\le1/(2a_0)$. Hence $s_P^2s_C^2\ge s_{\min}(M)^4/2>1/4$.
 
 Let $N_P,N_C$ project onto the unit normals along $p^\dagger,c$. Then $\|N_C-N_P\|_F^2=2(1-\xi^2)$. In the pairing of $R$ with $N_C-N_P$, the active fields contribute at least $(s_P^2+s_C^2)(1-\xi^2)$. For the $a$ term use $N_P\le I$ to bound its negative contribution by $\|(I-N_C)a\|^2\le\|C_2a\|^2/s_C^2$. Similarly use $\|bP_2\|^2/s_P^2$ for $b$. The scalar part of $R$ drops out. With $A=s_P^2+s_C^2\ge1$ this gives
@@ -206,7 +206,7 @@ $$
  \tag{11}
 $$
 
-Differentiate $\sqrt{\prod_i(\nu_i+t)}$ and keep the terms differentiating the two smaller factors. Their sum gives the integrand lower bound. Exchange the frames for $\gamma<-e$. In (7), if $\gamma>e$, $\|P\|_{\rm op}^2\ge\|M\|_{\rm op}$ by $PP^\dagger\ge C^\dagger C$. Also $\nu_1+\Delta\ge\|P\|_{\rm op}^2-2e$. The analogous statement holds for negative $\gamma$. We conclude
+Differentiate $\sqrt{\prod_i(\nu_i+t)}$ and keep the terms differentiating the two smaller factors. Their sum gives the integrand lower bound. Exchange the frames for $\gamma<-e$. In (7), if $\gamma\gt e$, $\|P\|_ {\rm op}^2\ge\|M\|_ {\rm op}$ by $PP^\dagger\ge C^\dagger C$. Also $\nu_1+\Delta\ge\|P\|_ {\rm op}^2-2e$. The analogous statement holds for negative $\gamma$. We conclude
 
 $$
         |\gamma|\le e+2|\tau|/\zeta,\qquad
@@ -373,7 +373,13 @@ $$
             \begin{pmatrix}g^2+2h^2&-2hy\\ -2hy&y^2\end{pmatrix}.
 $$
 
-The four Weyl masses for each orientation are the two singular values of $\left(\begin{smallmatrix}g&-h\\0&y\end{smallmatrix}\right)$ each twice, including the gaugino. The determinant test uses $g^2>2h^2$ for the scalars and $g y\ne0$ for the fermions. Dropping the four $X$ components in these directions would leave massless fermions with flavor.
+The four Weyl masses for each orientation are the two singular values of
+
+$$
+\left(\begin{smallmatrix}g&-h\cr 0&y\end{smallmatrix}\right)
+$$
+
+each twice, including the gaugino. The determinant test uses $g^2>2h^2$ for the scalars and $g y\ne0$ for the fermions. Dropping the four $X$ components in these directions would leave massless fermions with flavor.
 
 In total these are 52 real scalar coordinates before removing eight gauge directions, 34 Weyl fields and eight vectors. With $\mu,d_x>0$ and (4), only (13) is massless in the physical spectrum of the quadratic theory. The [calculation](../controls/gluon_trigger.py) takes derivatives of (2)–(3) in the original coordinates and compares the entire spectra, the gauge null vectors and the Goldstino direction.
 

@@ -59,7 +59,7 @@ $$
 
 Here $s_k=\log(1/a_k)$ and $\mathcal F_j$ is the original fine exterior. The first two bounds are (4) and (9) of that calculation. For the last, first condition at the fine field. This pulls $Y_{k,n}$ back by the original positive kernels. Its support is strictly inside the initial positive half on the tails, and disjoint from that of the reflected partner. The squared error at the antipodes is the reflected pairing of the discrepancy with itself. To bound it use the same two-marker projection proof as in [stopped literal §§3–4](stopped-literal.md#simultaneous-control-of-the-two-positions). In that proof the one-discrepancy bound (7) holds also with **just one** factor replaced and either original or matched second factor. To upgrade that small moment for a mixed comparison by (8), telescope in the approximation level of **both** positions as follows.
 
-For a pair of different approximation levels $k\le l\le n$, compare the two-cylinder product at $(k,l)$ with that at $(k,l+1)$, including the final change to the literal second factor. At $l$ propagate the singleton discrepancy from $l$ toward $k$. At $k$ multiply by the actual first cylinder, with the original support separation. The following simpler bound suffices at this insertion: in the complete representation at $k$ the already-arrived singleton has budget at most $H_l e^{o(s_l)}$ in the horizon-$D$ encoding by the discrepancy estimate. The first cylinder in this encoding has budget $H_k e^{o(s_k)}$. Use the same mask attachment at $k$ as in (33.3). Below $k$ the first cylinder costs at most $H_k e^{D(s_k-s_i)+o(s_k)}$ at $i$, and the other singleton stays bounded by $H_l e^{o(s_l)}$ since its own reference match is unchanged on deleting the first mark. The two-radius bound gives physical product cost at the stop at most
+For a pair of different approximation levels $k\le l\le n$, compare the two-cylinder product at $(k,l)$ with that at $(k,l+1)$, including the final change to the literal second factor. At $l$ propagate the singleton discrepancy from $l$ toward $k$. At $k$ multiply by the actual first cylinder, with the original support separation. The following simpler bound suffices at this insertion: in the complete representation at $k$ the already-arrived singleton has budget at most $H_l e^{o(s_l)}$ in the horizon $D$ encoding by the discrepancy estimate. The first cylinder in this encoding has budget $H_k e^{o(s_k)}$. Use the same mask attachment at $k$ as in (33.3). Below $k$ the first cylinder costs at most $H_k e^{D(s_k-s_i)+o(s_k)}$ at $i$, and the other singleton stays bounded by $H_l e^{o(s_l)}$ since its own reference match is unchanged on deleting the first mark. The two-radius bound gives physical product cost at the stop at most
 
 $$
                      C_{m,D}\exp[-(D-4)s_l+4s_k+o(s_l)].
@@ -69,7 +69,7 @@ This uses only (21.10), (22.6) and (22.8)–(22.10) exactly as in the simultaneo
 
 ## 3. The direction of comparison
 
-Write $g_k=\mathbb E[Y_{k,n}\mid\mathcal F_j]$ under the actual joint law. It is bounded by the first quantity in (4). On the large-period tails all links read in $\mathcal F_j$ lie beyond radius $7r/8$ about $z_0$. The inner cylinder fits in the radius-$r/8$ box for large $j$. By (3),
+Write $g_k=\mathbb E[Y_{k,n}\mid\mathcal F_j]$ under the actual joint law. It is bounded by the first quantity in (4). On the large-period tails all links read in $\mathcal F_j$ lie beyond radius $7r/8$ about $z_0$. The inner cylinder fits in the radius $r/8$ box for large $j$. By (3),
 
 $$
  \begin{split}

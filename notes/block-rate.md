@@ -108,7 +108,7 @@ On the right edge, group both $W(w)$ terms back together and use (4). The factor
 
 Apply the maximum principle to $H$ to obtain $|H|\le C(V+e^{rK}\delta)$ throughout. One proof uses the boundedness for each fixed $r$, multiplies by $e^{\nu\zeta^2}$ on expanding rectangles and lets $\nu\downarrow0$. The locally uniform limits for the modulus of $W$ suffice for the vertical edge estimates. At $w=1$ the first term inside the brackets of (6) is $e^{rK}\mu([1,\infty))$ and the second has modulus at most $2e^{rK}\delta$. Add the low mass at cost $\delta$. This proves (2) with exponent $K$.
 
-Given $\kappa'<\kappa(\lambda)$, first choose a fixed $s>1$ in (1) giving more than $\kappa'$. Sending $\epsilon\downarrow0$, $\theta\uparrow1$ and $B\to\infty$ makes its strip integral converge to that value. At fixed $s$, the tails are bounded by $C_s(1+|y|)e^{-2|y|}$ for parameters sufficiently close to their limits. The maximized $K$ is at least this fixed-$s$ value for the chosen parameters. This proves (2) for every stated exponent.
+Given $\kappa'\lt \kappa(\lambda)$, first choose a fixed $s>1$ in (1) giving more than $\kappa'$. Sending $\epsilon\downarrow0$, $\theta\uparrow1$ and $B\to\infty$ makes its strip integral converge to that value. At fixed $s$, the tails are bounded by $C_s(1+|y|)e^{-2|y|}$ for parameters sufficiently close to their limits. The maximized $K$ is at least this fixed $s$ value for the chosen parameters. This proves (2) for every stated exponent.
 
 ## Size and use of the bound
 
@@ -136,4 +136,4 @@ $$
  M_{\ast}\ge\frac{\kappa(\lambda)}{2\ell}\frac{\delta_0}{v+\delta_0}.
 $$
 
-As in the link case, this uses fixed-$k$ positive moments before matching. The small-threshold weight of the actual increment and the uniform control of conditional means along the heat flow remain unresolved.
+As in the link case, this uses fixed $k$ positive moments before matching. The small-threshold weight of the actual increment and the uniform control of conditional means along the heat flow remain unresolved.

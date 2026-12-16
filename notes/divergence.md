@@ -73,6 +73,12 @@ $$
 
 Under (W) the squared bath weight has ordered upper limit at most $4C_k^2\eta/\lim b_a$ at fixed $k$. This excludes surviving weight concentrated at zero as $\eta\downarrow0$. An open interval at a fixed $\eta$ is stronger. In particular one cannot use (W) on $D_k$ as if it also applied to $v_s$. The operators need not commute.
 
-For a concrete test of that inference take $P$ projecting on the first coordinate in two dimensions, $D=(0,1)$, $H=b(1-P)+\delta\left(\begin{smallmatrix}1&1\\1&1\end{smallmatrix}\right)$ with $b,\delta>0$. Then $H\ge b(1-P)$ but its lower eigenvalue $\lambda_-=(b+2\delta-\sqrt{b^2+4\delta^2})/2$ lies in $(0,\delta)$. The normalized vector proportional to $(1,(\lambda_- -\delta)/\delta)$ has nonzero overlap with $D$. This example tests only the operator inference. A Wilson obstruction would require an actual trial with surviving overlap on the specified history.
+For a concrete test of that inference take $P$ projecting on the first coordinate in two dimensions, $D=(0,1)$,
+
+$$
+H=b(1-P)+\delta\left(\begin{smallmatrix}1&1\cr 1&1\end{smallmatrix}\right)
+$$
+
+with $b,\delta>0$. Then $H\ge b(1-P)$ but its lower eigenvalue $\lambda_-=(b+2\delta-\sqrt{b^2+4\delta^2})/2$ lies in $(0,\delta)$. The normalized vector proportional to $(1,(\lambda_- -\delta)/\delta)$ has nonzero overlap with $D$. This example tests only the operator inference. A Wilson obstruction would require an actual trial with surviving overlap on the specified history.
 
 A sufficient next estimate is $\mathcal U\|Pv_s\|^2=0$ at every fixed $s$ with a common $c>0$. Indeed in unscaled bath time $t=s/\lambda$ the norm derivative is $-2\mathcal V(v_s)$. Integrate the resulting scalar inequality with source $2b_a\|Pv_s\|^2$ on each finite interval. Reverse Fatou in both limits applies by $4C_k^2$ domination. The limiting squared norm is at most $4C_k^2 e^{-2(\lim b_a)t}$, excluding every lower bath band by the spectral theorem. Proving this dynamical input remains open.

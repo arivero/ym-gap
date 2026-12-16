@@ -4,7 +4,7 @@
 
 **Extension.** The [spatial volume calculation](spatial-volume.md) uses the actual moving Wilson boundaries and gives the full mass dependence of the sum of squared spatial overlaps. One can also test the [spatial location of the variance](spatial-volume.md#5-a-test-by-revealing-spatial-patches) when the two slices are revealed in random order.
 
-Fix the [pure $SU(3)$ history, matched $T^E_{44}$ and grid](matching.md), with
+Fix the pure $SU(3)$ [history](matching.md), matched $T^E_{44}$ and grid, with
 $u=2h$ a fixed physical time step. There are two ways to use the same
 time increment after its passage to the continuum.
 
@@ -176,7 +176,7 @@ history and its particular stress normalization.
   momenta. The canonical pair coefficient
   $-p_\mu q_\nu-p_\nu q_\mu+\eta_{\mu\nu}P^2/2$ plus the improvement
   $(P_\mu P_\nu-\eta_{\mu\nu}P^2)/2$ is
-  $(p-q)_\mu(p-q)_\nu/2$. Consequently
+  $(p-q)_ \mu(p-q)_ \nu/2$. Consequently
   $C(t)=\frac18\int(E_p-E_q)^4e^{-t(E_p+E_q)}d\Pi_m(p)d\Pi_m(q)$.
   With $y=t(E_p-m)$ and $z=t(E_q-m)$ the rescaled integral
   $e^{2mt}t^7 C(t)$ has integrand proportional to

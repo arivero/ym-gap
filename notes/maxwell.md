@@ -50,7 +50,7 @@ $$
 
 The curl removes longitudinal modes. Hence the diffusion test below $c\beta a^2$ retains the sums of squared momenta plus squared masses below $Nc$ in the mesh limit.
 
-A rate-one exact redraw of all colours at link $e$ integrates the whitened directions $K^{1/2}\mathbf e_{e,b}/\sqrt{D_a}$ over colours $b$, where $D_a=6+a^2m^2$ is the diagonal of $K$. Write $P_e$ for their orthogonal projection. For $m=0$ the redraw varies the representative along the link, then projects back to the quotient. More precisely it integrates along the affine subspace with these whitened directions keeping their orthogonal complement fixed. This is well-defined independently of any representative. Conditioning on every other coordinate **of a gauge-fixed array** could instead freeze the link. At $m>0$ the redraw is ordinary Gaussian conditioning on every other link. In both cases $\sum_e P_e=K/D_a$. Conditional expectation on the $j$th Hermite space acts as $(1-P_e)^{\otimes j}$, as is seen by conditioning the generating function $\exp(\langle z,X\rangle-|z|^2/2)$.
+A rate-one exact redraw of all colours at link $e$ integrates the whitened directions $K^{1/2}\mathbf e_{e,b}/\sqrt{D_a}$ over colours $b$, where $D_a=6+a^2m^2$ is the diagonal of $K$. Write $P_e$ for their orthogonal projection. For $m=0$ the redraw varies the representative along the link, then projects back to the quotient. More precisely it integrates along the affine subspace with these whitened directions keeping their orthogonal complement fixed. This is well-defined independently of any representative. Conditioning on every other coordinate **of a gauge-fixed array** could instead freeze the link. At $m>0$ the redraw is ordinary Gaussian conditioning on every other link. In both cases $\sum_e P_e=K/D_a$. Conditional expectation on the $j$-th Hermite space acts as $(1-P_e)^{\otimes j}$, as is seen by conditioning the generating function $\exp(\langle z,X\rangle-|z|^2/2)$.
 
 The actual bath and the additive approximation on this space are
 
@@ -90,14 +90,14 @@ $$
 
 where $\theta$ reverses the fourth coordinate. Indeed the free massless curl covariance is the projector $\Pi(p)$ onto two-forms with a leg along $p$. Reflection on two-forms equals $-S$, giving the trace $\operatorname{tr}(\Pi(\theta p)\Pi(q))$. In a basis with the first two axes spanning $\theta p,q$ there is one common plane and two further squared cosines. The two Wick contractions give the coefficient $d_G/2$.
 
-At $m=0$ the leading small-$\Lambda$ term of (1) is
+At $m=0$ the leading small $\Lambda$ term of (1) is
 
 $$
  \boxed{\quad\frac{d_G u^2}{40960\pi^4}\Lambda^5
    +O_{\rho,u}(\Lambda^6).\quad} \tag{2}
 $$
 
-To check the constant, average the angular bracket times $(p_4+q_4)^2$ at fixed radii. The cross term is odd and the squared cosine averages to $1/4$ when integrating over the other direction. The result is $3(p^2+q^2)/8$. The integral of squared radius on the eight-dimensional ball is $\pi^4\Lambda^5/30$. At each even order $j\ge4$ every incoming momentum has squared norm below $\Lambda$. For each individual plane the fraction of a one-slot variance there is $O_\rho(\Lambda^2)$ by bounded covariance and positive total variance. Its degree-$j$ tensor belongs to the symmetric powers of the colour span of that plane, on which the one-slot compression is a scalar. Its squared restricted norm is therefore at most $O_\rho(\Lambda^2)^j$ times its squared full norm, with a common base independent of $j$. Sum the finite list of planes by Cauchy–Schwarz. Apply the same estimate to both placements of the increment. This bounds all higher orders together by $O_\rho(\Lambda^8)$, sufficient for (2) to hold for the **bounded** reading too.
+To check the constant, average the angular bracket times $(p_4+q_4)^2$ at fixed radii. The cross term is odd and the squared cosine averages to $1/4$ when integrating over the other direction. The result is $3(p^2+q^2)/8$. The integral of squared radius on the eight-dimensional ball is $\pi^4\Lambda^5/30$. At each even order $j\ge4$ every incoming momentum has squared norm below $\Lambda$. For each individual plane the fraction of a one-slot variance there is $O_\rho(\Lambda^2)$ by bounded covariance and positive total variance. Its degree $j$ tensor belongs to the symmetric powers of the colour span of that plane, on which the one-slot compression is a scalar. Its squared restricted norm is therefore at most $O_\rho(\Lambda^2)^j$ times its squared full norm, with a common base independent of $j$. Sum the finite list of planes by Cauchy–Schwarz. Apply the same estimate to both placements of the increment. This bounds all higher orders together by $O_\rho(\Lambda^8)$, sufficient for (2) to hold for the **bounded** reading too.
 
 Consequently both slow-weight hypotheses fail in the massless control at every fixed $\rho$. For $m>0$ there is no weight below or at $\Lambda=2m^2$, and (1) is strictly positive above it. For the massless diffusion the scaled resolvent moment at reference length $\ell$ has asymptotic
 

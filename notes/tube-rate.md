@@ -114,7 +114,7 @@ $$
                \exp\left[\sum_{l\ge2}2(n_0+2l+2)e^{-(K-1)l}\right].
 $$
 
-Use exponential Markov and the same large-$K$ choice. We may include extra independent intervals in this upper estimate.
+Use exponential Markov and the same large $K$ choice. We may include extra independent intervals in this upper estimate.
 * On the remaining at least $n_0/2$ cuts, the only way to avoid a break is for **each** corresponding adjacent interval to be open. Its conditional probability is at most $1-e^{-C_m qL}$ by (2). The independent domination therefore gives a cost at most $\exp[-n_0 e^{-C_m qL}/2]$.
 
 Since $n_0\ge d/(2L)-O(1)$ in the folded geometry, these estimates prove (1) and the stated rate in $q$. All three counts were made on the segment or with anchored extensions from it. Neither the number of other time layers nor the number of other spatial links enters the constant.
@@ -187,4 +187,4 @@ $$
                                               \mid\mathcal F_j].
 $$
 
-The expectation of their conditional covariance given $\mathcal E$ is exactly $\|G\|^2$, by the two projection identities and $\mathcal E\subseteq\sigma(X)$. Use $\|G\|_\infty\le 2\|F\|_\infty$ in (7). With $s_k$ just above a sufficiently small fixed multiple of $jh$ the two supremum costs $e^{8s_k+o(s_k)}$ still leave a positive exponential. The two $L^2$ errors for the actual literal reading in annulus (4), followed by contraction, are exponentially small as well. This proves (6) with $k$ always fixed at each physical delay through the two limiting operations.
+The expectation of their conditional covariance given $\mathcal E$ is exactly $\|G\|^2$, by the two projection identities and $\mathcal E\subseteq\sigma(X)$. Use $\|G\|_ \infty\le 2\|F\|_ \infty$ in (7). With $s_k$ just above a sufficiently small fixed multiple of $jh$ the two supremum costs $e^{8s_k+o(s_k)}$ still leave a positive exponential. The two $L^2$ errors for the actual literal reading in annulus (4), followed by contraction, are exponentially small as well. This proves (6) with $k$ always fixed at each physical delay through the two limiting operations.

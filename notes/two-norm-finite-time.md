@@ -196,8 +196,7 @@ $$
 $$
 
 Use the beta integral and
-$\int_0^\infty x^{b-1}K_0(x)\thinspace dx
-=2^{b-2}\Gamma(b/2)^2$, which also follows directly from (3).
+$\int_0^\infty x^{b-1}K_0(x)\thinspace dx =2^{b-2}\Gamma(b/2)^2$, which also follows directly from (3).
 In these conventions $F_0(t)$ is proportional to $t^{-12-2\alpha}$.
 The smoothing multiplier is $e^{-aX/t}$, not $e^{-aX}$.
 Expanding its expectation and then the inverse cube root gives

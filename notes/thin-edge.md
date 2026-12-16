@@ -142,7 +142,7 @@ $$
  \end{split}                                                     \tag{5}
 $$
 
-Here $s$ is a real boundary displacement, separate from the mass variable. The operators commute with all spatial translations. The constants can give $\|D_0\|\le1/2$ and $\|E D_0\|\le M/2$ with $E$ the energy multiplication operator. Indeed $\|T^l\|\le e^{-Ml}$, the quantities $e^{|\mathbf p|}\|1\|_{\mathbf p}^2$ and $e^{|\mathbf p|}\|E1\|_{\mathbf p}\|1\|_{\mathbf p}$ are uniformly bounded by $E\ge|\mathbf p|$ and the tilt, and the packets have bounded energy support and (4). Thus $B_0=I$ and the family is norm continuous and satisfies
+Here $s$ is a real boundary displacement, separate from the mass variable. The operators commute with all spatial translations. The constants can give $\|D_0\|\le1/2$ and $\|E D_0\|\le M/2$ with $E$ the energy multiplication operator. Indeed $\|T^l\|\le e^{-Ml}$, the quantities $e^{|\mathbf p|}\|1\|_ {\mathbf p}^2$ and $e^{|\mathbf p|}\|E1\|_ {\mathbf p}\|1\|_ {\mathbf p}$ are uniformly bounded by $E\ge|\mathbf p|$ and the tilt, and the packets have bounded energy support and (4). Thus $B_0=I$ and the family is norm continuous and satisfies
 
 $$
          0\le B_{s+u}\le B_s\le I,\qquad T^u B_{s+u} T^u\le B_s

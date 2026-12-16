@@ -13,7 +13,7 @@ As before $B_n=\widehat\beta_n$, $\lambda$ is the shift for rate-one link draws 
 
 ## 1. A local bilinear target
 
-Use the notation of [the lattice calculation](lattice-shell.md#2-conditional-covariance-and-counting-normalization). The classical incoming precision is $K$. Write $K_\mu=-i\operatorname{ad}_{h_\mu}$ for a constant four-vector $h$ of unit norm in the construction metric, $k=rn$, $r>0$, $|n|=1$, and $K_n=\sum n_\mu K_\mu$. Let $\pi_k$ be the exact lattice transverse projection at $k$ in midpoint phases. Choose a smooth radial function $0\le\chi_L\le1$ supported in $1/L<r<1$, equal to one on $2/L\le r\le1/2$. Define a translation-invariant fine operator by
+Use the notation of [the lattice calculation](lattice-shell.md#2-conditional-covariance-and-counting-normalization). The classical incoming precision is $K$. Write $K_\mu=-i\operatorname{ad}_ {h_\mu}$ for a constant four-vector $h$ of unit norm in the construction metric, $k=rn$, $r>0$, $|n|=1$, and $K_n=\sum n_\mu K_\mu$. Let $\pi_k$ be the exact lattice transverse projection at $k$ in midpoint phases. Choose a smooth radial function $0\le\chi_L\le1$ supported in $1/L\lt r<1$, equal to one on $2/L\le r\le1/2$. Define a translation-invariant fine operator by
 
 $$
                        Z_h(k)=-\chi_L(r)K_n\pi_k/r .

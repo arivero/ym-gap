@@ -22,7 +22,7 @@ $$
 
 They lower the same $R$ by one. If $B$ and $L$ are separately exact, the two terms are different weight components. A single invariant charge line under both symmetries could not have those two weights. In the finite construction only the common grading is required. The spinor's **action** is specified first. A pole in a baryon interpolating field and a pole in a supercurrent may mix, or only one may occur.
 
-The five binding flavors $u,c,d,s,b$ of [Rivero, Tables 1 and 2](https://arxiv.org/pdf/hep-ph/0512065#page=3) give six mixed diquark labels and six charged mesons of each sign. The symmetric down-down labels number six. Removing the meson singlet leaves twelve neutral labels. The counting includes a right-handed neutrino per generation for the neutral assignment and three additional charge-$4/3$ diquarks. See [the flavor classification](https://arxiv.org/pdf/1111.7230#page=1). The top is absent as a binding constituent. Below, a spin-singlet, color-antitriplet pair of ordinary quarks is flavor **antisymmetric**. This uses only the distinct-flavor part of the proposal. We test an explicit block of the charge before attempting a full three-generation assignment.
+The five binding flavors $u,c,d,s,b$ of [Rivero, Tables 1 and 2](https://arxiv.org/pdf/hep-ph/0512065#page=3) give six mixed diquark labels and six charged mesons of each sign. The symmetric down-down labels number six. Removing the meson singlet leaves twelve neutral labels. The counting includes a right-handed neutrino per generation for the neutral assignment and three additional charge $4/3$ diquarks. See [the flavor classification](https://arxiv.org/pdf/1111.7230#page=1). The top is absent as a binding constituent. Below, a spin-singlet, color-antitriplet pair of ordinary quarks is flavor **antisymmetric**. This uses only the distinct-flavor part of the proposal. We test an explicit block of the charge before attempting a full three-generation assignment.
 
 [Miyazawa, §§3, 5 and (20)](https://academic.oup.com/ptp/article-pdf/36/6/1266/5156437/36-6-1266.pdf#page=5) already grouped baryon, antibaryon, pseudoscalar, scalar and vector channels. [Hwa and Nuyts](https://doi.org/10.1103/PhysRev.151.1215) investigated partially conserved three-quark currents. [Catto, (45)–(47)](https://arxiv.org/pdf/hep-th/9811069#page=8) developed bilocal quark–diquark transformations. The [light-front assignments in Nielsen and Brodsky, Table 4](https://arxiv.org/pdf/1802.09652#page=15) have other spin and orbital pairings. [PionGap (1)–(5)](https://github.com/arivero/piongap/blob/6a0c2ac7c560454df82ac63dafb3207bcabb6167/papers/charged-supercurrents/neutron-current.md) computed a mixed adjoint contact and isolated the distinct-flavor $uds$ vertex. Our question is what the **same-chirality square** requires when the two steps share an antiquark, with a lepton as the second spinor endpoint.
 
@@ -75,9 +75,9 @@ $$
  \tag{3}
 $$
 
-Here $\|\cdot\|_F$ is the Frobenius norm. The contraction fixes the meson antiquark spin to $\alpha$ and leaves $\epsilon_{s\alpha}W_{ri,s}/\sqrt2$ up to an overall sign. The inequality uses $|\operatorname{tr}K|\le\sqrt{\operatorname{rank}K}\|K\|_F$ and $\operatorname{rank}(YF)\le2$. It is sharp for a multiple of a rank-two orthogonal projection. The missing third up constituent matters. With three independent intermediate flavors a multiple of the identity is possible.
+Here $\|\cdot\|_ F$ is the Frobenius norm. The contraction fixes the meson antiquark spin to $\alpha$ and leaves $\epsilon_{s\alpha}W_{ri,s}/\sqrt2$ up to an overall sign. The inequality uses $|\operatorname{tr}K|\le\sqrt{\operatorname{rank}K}\|K\|_ F$ and $\operatorname{rank}(YF)\le2$. It is sharp for a multiple of a rank-two orthogonal projection. The missing third up constituent matters. With three independent intermediate flavors a multiple of the identity is possible.
 
-If $F$ has row rank two the lower bound is at least $\sigma_{\min}(F)^2\|Y\|_F^2/4$. Thus every active charged-lepton row needs another contribution. For just $F_{ub}\ne0$ this conclusion applies to the $\bar u$ column, leaving $\bar c$ mesons free. The argument does not eliminate additional spin, orbital or multi-hadron channels. It identifies exactly the cancellation they must provide in this truncation.
+If $F$ has row rank two the lower bound is at least $\sigma_{\min}(F)^2\|Y\|_ F^2/4$. Thus every active charged-lepton row needs another contribution. For just $F_{ub}\ne0$ this conclusion applies to the $\bar u$ column, leaving $\bar c$ mesons free. The argument does not eliminate additional spin, orbital or multi-hadron channels. It identifies exactly the cancellation they must provide in this truncation.
 
 ## 3. Restoring nilpotence with the vector channel
 
@@ -90,8 +90,8 @@ $$
  \tag{4}
 $$
 
-The lepton inherits the spectator spin. Electric charge, color and the $R$ shift are unchanged. Now $\{A_\beta,B_\alpha^{\rm sp}\}$ is proportional to
-$\epsilon_{\alpha\beta}\sum_{r,i,s}(GF)_{ri}\ell_s^\dagger W_{ri,s}$.
+The lepton inherits the spectator spin. Electric charge, color and the $R$ shift are unchanged. Now $\lbrace A_\beta,B_\alpha^{\rm sp}\rbrace$ is proportional to
+$\epsilon_{\alpha\beta}\sum_{r,i,s}(GF)_ {ri}\ell_s^\dagger W_{ri,s}$.
 Consequently
 
 $$
@@ -142,7 +142,7 @@ $$
  \tag{8}
 $$
 
-One proof is to identify it with a spectator spinor tensored with $\Lambda^\bullet\mathbb C^2$. The charge is exterior multiplication by $g e_\alpha$, with the top wedge positive in the order $\uparrow,\downarrow$. This gives the standard massive spin-$1/2$ Clifford vacuum, and levels $1/2$, $0\oplus1$, $1/2$. Here its endpoints are a baryon and a lepton. The new input relative to a representation count is the fermion realization and the exchange factor $3/2$. With different spectator flavor outside the pair the factor is one before other overlaps are included.
+One proof is to identify it with a spectator spinor tensored with $\Lambda^\bullet\mathbb C^2$. The charge is exterior multiplication by $g e_\alpha$, with the top wedge positive in the order $\uparrow,\downarrow$. This gives the standard massive spin $1/2$ Clifford vacuum, and levels $1/2$, $0\oplus1$, $1/2$. Here its endpoints are a baryon and a lepton. The new input relative to a representation count is the fermion realization and the exchange factor $3/2$. With different spectator flavor outside the pair the factor is one before other overlaps are included.
 
 For example, the following are flavor assignments of interpolators, with zero relative orbital angular momentum.
 

@@ -53,7 +53,7 @@ $$
  \right].                                                       \tag{3}
 $$
 
-Indeed $|v_t|_1\le |v_r|_1\prod_{i=t+1}^r 2\lambda_i$ and the initial aligned distance is at most the initial unadjusted one. This expansion propagates each Taylor error through an exact matrix product. It never replaces a product of Jacobians by a product of their norms at every step. Since $4\lambda_i\le4/27$ and $|v_r|_1\le1$ on a sufficiently high tail, the bracket has nonnegative deterministic majorants on the coefficients with sum at most $\widehat\beta_r^C$. Such factors are paid only once per interval, including a possible first interval at the cutoff.
+Indeed $|v_t|_ 1\le |v_r|_ 1\prod_{i=t+1}^r 2\lambda_i$ and the initial aligned distance is at most the initial unadjusted one. This expansion propagates each Taylor error through an exact matrix product. It never replaces a product of Jacobians by a product of their norms at every step. Since $4\lambda_i\le4/27$ and $|v_r|_ 1\le1$ on a sufficiently high tail, the bracket has nonnegative deterministic majorants on the coefficients with sum at most $\widehat\beta_r^C$. Such factors are paid only once per interval, including a possible first interval at the cutoff.
 
 ## 3. Averaging the products and controlling the exceptional steps
 

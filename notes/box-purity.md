@@ -160,14 +160,14 @@ $$
 
 This uses the single top vector of the strictly positive kernel. The second estimate follows by raising each entry to a power. It controls arbitrary fixed mesh-aligned shifts, even when $R/(2T)$ is nonintegral.
 
-We detail the passage to the physical gap since a bond label can have large bare variance. Use first a bounded matched preparation $Y$ in a fixed interval $(0,b)$ and its increment $D=Y-\tau_uY$ with $u>0$ a fixed grid delay. Let $V$ be the inserted transfer of $Y$ on $(0,b)$ with the same Perron normalization. Positive kernels give $|V(x,y)|\le\|Y\|_\infty K_b(x,y)$ and thus $\|V\|_{\rm op}\le\|Y\|_\infty$. Put $B=V K_u-K_u V$ and $Z_R=\operatorname{Tr} K_R$. In [the two-slice representation (1)](transfer.md), the entry of $\tau_{ku}D$ is
+We detail the passage to the physical gap since a bond label can have large bare variance. Use first a bounded matched preparation $Y$ in a fixed interval $(0,b)$ and its increment $D=Y-\tau_uY$ with $u>0$ a fixed grid delay. Let $V$ be the inserted transfer of $Y$ on $(0,b)$ with the same Perron normalization. Positive kernels give $|V(x,y)|\le\|Y\|_ \infty K_b(x,y)$ and thus $\|V\|_ {\rm op}\le\|Y\|_ \infty$. Put $B=V K_u-K_u V$ and $Z_R=\operatorname{Tr} K_R$. In [the two-slice representation (1)](transfer.md), the entry of $\tau_{ku}D$ is
 
 $$
            Z_R^{-1/2}\lambda_i^{ku/a} B_{ij}
                      \lambda_j^{(R/2-b-u-ku)/a}.
 $$
 
-At each fixed $k$ the squared norm in columns $j>0$ is bounded by $4\|Y\|_\infty^2\sum_{j>0}\lambda_j^{R/(2a)}$ once $R\ge4(b+u+ku)$. Here $Z_R\ge1$. Column zero has no entry in row zero because $B_{00}=0$. Its squared norm contracts by at least the factor $e^{-2\gamma ku}$ in the sense of an upper bound relative to $k=0$. Consequently the limiting reflected norm squared after shifting the increment by $ku$ is at most $e^{-2\gamma ku}$ times the initial limiting norm squared.
+At each fixed $k$ the squared norm in columns $j>0$ is bounded by $4\|Y\|_ \infty^2\sum_{j>0}\lambda_j^{R/(2a)}$ once $R\ge4(b+u+ku)$. Here $Z_R\ge1$. Column zero has no entry in row zero because $B_{00}=0$. Its squared norm contracts by at least the factor $e^{-2\gamma ku}$ in the sense of an upper bound relative to $k=0$. Consequently the limiting reflected norm squared after shifting the increment by $ku$ is at most $e^{-2\gamma ku}$ times the initial limiting norm squared.
 
 Apply this to each fixed matching approximation and then remove the approximation in reflected norm using [the separated-cell replacement](propagation.md#4-removing-c_k-and-matching-the-two-cells). In detail the bound holds with an additive error tending to zero at fixed approximation as $R$ grows. The two norms at fixed $k$ and zero differ from the literal ones by at most their respective matching errors, tending to zero as the approximation is removed. No convergence of the bounded approximants themselves is required. This works for **every** separated positive-time word, by telescoping the finitely many matched factors in its reflected Gram matrix. All shifts and both reflected halves fit before the physical limits. The approximation constants can depend on the word and on its fixed grid.
 

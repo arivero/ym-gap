@@ -8,7 +8,7 @@ Write $I(A;B)$ for mutual information of the indicated random variables, in natu
 
 ## 1. Statement
 
-Let $S$ be a set in physical coordinates on the original cube. Take $U$ to be the fine links in $S$, $V$ any fine links outside the distance-$r$ neighborhood of $S$, and $N$ a cover count of $S$ by cubes of side $r$. Use maximum distance on the torus. Assign links by initial sites, allowing harmless fixed reductions of the separation to include endpoints. Let
+Let $S$ be a set in physical coordinates on the original cube. Take $U$ to be the fine links in $S$, $V$ any fine links outside the distance $r$ neighborhood of $S$, and $N$ a cover count of $S$ by cubes of side $r$. Use maximum distance on the torus. Assign links by initial sites, allowing harmless fixed reductions of the separation to include endpoints. Let
 
 $$
      B_i=\widehat\beta_i,\quad D_i=\lceil B_i^{32}\rceil,\quad
@@ -31,7 +31,7 @@ $$
 
 The constants are independent of the period and cutoff on the admitted tails. For any fixed $r>0$ these bounds are finite per initial covering cube. There is no cost for the number of fine coordinates revealed outside the gap.
 
-For example, consider **all** links inside a cube of physical side $s$ and all links outside its radius-$r$ enlargement. The fine links in a one-plaquette inner collar separate the inside from the outside by the Wilson action. By the chain rule one can take just this inner collar as $S$ in (1). Thus
+For example, consider **all** links inside a cube of physical side $s$ and all links outside its radius $r$ enlargement. The fine links in a one-plaquette inner collar separate the inside from the outside by the Wilson action. By the chain rule one can take just this inner collar as $S$ in (1). Thus
 
 $$
              \boxed{\quad I(\text{inside};\text{outside})

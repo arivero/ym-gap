@@ -163,7 +163,7 @@ $$
                         =U_P(0)+O_p(P^6 a_P^p).
 $$
 
-Indeed the $p$th derivative bound across zero is at most $C_p\|c_P\|_1$ by (7) of the regularity calculation. The binomial sum is exact on polynomials of degree below $p$. The error vanishes. We obtain
+Indeed the $p$-th derivative bound across zero is at most $C_p\|c_P\|_ 1$ by (7) of the regularity calculation. The binomial sum is exact on polynomials of degree below $p$. The error vanishes. We obtain
 
 $$
             \langle H v_r(\mathbf x), B v_s(\mathbf y)\rangle
