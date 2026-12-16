@@ -21,7 +21,7 @@ The coefficient is the gauge coupling. No soft mass is inserted. The gluon field
 3. **On a Hamiltonian lattice the coefficient is the energy of a gluonic excitation.** On links carrying no flux the electric part of the breaking operator equals $M_E$ times the hopping part of the charge, where $M_E$ is the energy of one unit of fundamental flux. Every normalizable state has a strictly positive order parameter once the links are quantum variables. The splitting between the two species is zero for frozen flat links and reaches the hopping scale at large flux energy, equation (23).
 4. **The direction of causation is decided as follows.** The gauge sector's missing partner is the cause. The gap fixes where the breaking acts. All first-order breaking amplitudes of the charge connect states whose energies add to at least the vacuum threshold $M_d$ of the divergence. Below $M_d/2$ the charge is exactly conserved, and a spontaneously broken exact supersymmetry would instead make its own anomaly channel gapless. A fermion lighter than half a gluonic threshold carries no glue. A partner whose mass comes from glue obeys $m\ge M_G/2$.
 
-Sections 5 and 6 give mass relations and identify which gluonic threshold is available in QCD with light quarks. For the proposed chain baryon → meson → lepton the window result is a quantitative obstruction. The divergence of the single charge must create a meson–lepton pair from the vacuum at or below $m_M+m_\ell$. A purely gluonic or hadronic breaking term cannot drive the second leg.
+Sections 5 and 6 give mass relations and identify which gluonic threshold is available in QCD with light quarks. At fixed spacing an odd gluonic band survives spinors that transport color while a pair of them costs more than its edge, and Proposition 3 proves that the odd plaquette has weight at the pair cost once the pair is far below the band. For the proposed chain baryon → meson → lepton the window result is a quantitative obstruction. The divergence of the single charge must create a meson–lepton pair from the vacuum at or below $m_M+m_\ell$. A purely gluonic or hadronic breaking term cannot drive the second leg.
 
 All statements about (A) concern a specified class of models with elementary fields. QCD contains no elementary scalar diquark. The pure Yang–Mills gap, the QCD spectrum and a microscopic supercurrent of QCD remain open.
 
@@ -329,7 +329,69 @@ $$
 $$
 A color-transporting spinor line may thus lie below the odd gluonic band, provided the pair stays above it. The count uses the conventions of that proof and should be checked against them.
 
-The factor two is the limit. A closed spinor loop that encircles one odd plaquette, runs $n$ steps in time along a line and back, and encircles a second plaquette contributes to the odd plaquette correlation at order $\kappa^{8+2n}$. Integrating the links of the doubled line leaves the product of the two plaquette traces, and the sum over the two orientations contains the product of their imaginary parts with a nonzero coefficient. At leading order in the hopping expansion the odd correlation therefore has a term of rate $2\alpha_f$. When $2\alpha_f<\theta$ a lower continuum opens at the pair cost. This is the lattice counterpart of (15): the protected band survives while every color-transporting spinor costs more than half of it. A full proof of the lower continuum needs the positivity of the leading coefficient after the gauge average, which we have argued only at leading order in $\tau$ and $\kappa_f$.
+### Weight at the pair cost
+
+The factor two is the limit, and this can be proved beyond the leading order of the hopping expansion. Let $G(n)$ be the correlation of $B$ at one spatial position and time separation $n$, and put $E_B=\inf\operatorname{supp}\sigma_B$. Since $G(n)=\int e^{-nE}d\sigma_B(E)$ with a positive measure, $G(n+1)\le e^{-E_B}G(n)$ and
+$$
+   E_B\le\log\frac{G(n)}{G(n+1)}\qquad(n\ge0).
+ \tag{20a}
+$$
+Two correlations at fixed finite separation bound the edge from above. An estimate at large times is unnecessary, and a convergent expansion at fixed separation suffices.
+
+**Proposition 3.** Take the weight (4) of [the fixed-spacing theorem](framed-gluons.md#2-a-massless-matter-experiment-at-fixed-spacing) with one Wilson flavor of hopping parameter $\kappa$, without the restriction $48\kappa\le\tau$ made there. There are $\kappa_1>0$ and $C_0<\infty$ such that for $0<\kappa\le\kappa_1$ and $0<\tau\le\kappa^{12}/20$,
+$$
+  E_B\le2\log\frac1{2\kappa}+C_0\kappa^2+\frac{3\tau}{\kappa^{12}} .
+ \tag{20b}
+$$
+In this range $\theta\ge12\log(1/\kappa)-0.5$. The odd plaquette has weight far below $\theta$, at the cost of a static spinor pair.
+
+**Proof.** *Conditioning.* At fixed scalar field the weight is invariant under complex conjugation of all dressed links, and $B$ is odd. Its conditional mean vanishes for every scalar configuration, as in that proof. Hence $G(n)$ is the scalar average of the conditional expectations of $B_0B_n$.
+
+*Comparison with zero gauge coupling.* Let $\langle\cdot\rangle^0$ be the law of independent Haar links weighted by the determinant alone, on the same periodic box, and $G^0(n)$ its correlation. At fixed scalar the conditional density of one link given the others is that of $\langle\cdot\rangle^0$ tilted by a function of oscillation at most $18\tau+4\tau$, the plaquette and frame terms counted in that proof. The two conditional laws differ by at most $5.5\tau$ in total variation. For $r=16\kappa\le0.16$ the row sum (19) of $\langle\cdot\rangle^0$ at $t=0$ is below $0.01$. Dobrushin's comparison theorem, in the form of [Rebeschini and van Handel, Corollary 2.6](https://arxiv.org/pdf/1308.4117#page=8) with the total variation distance, bounds the difference of the two expectations of a function by the sum over links of its oscillation in that link, times $5.5\tau/(1-0.01)$. Only one of the two laws needs a small row sum. The values of $B$ lie between $\pm\sqrt3/2$, so $B_0B_n$ has oscillation at most $3/2$ in each of its eight links, and
+$$
+     |G(n)-G^0(n)|\le70\tau
+$$
+uniformly in the box, the scalar field and its regulator.
+
+*Expansion at zero gauge coupling.* On a finite box $G^0(n)$ is a ratio of two polynomials in $\kappa$. It is even, because closed paths on an even periodic lattice have even length. For complex $\kappa$ write $\log\det(1-\kappa H_{\rm hop})=\sum_X\Phi_X$, where $X$ runs over sets of links and $\Phi_X$ collects the closed paths whose set of links is $X$. With $r=16|\kappa|$ the count used for (6) gives $\sum_{X\ni e}\lVert\Phi_X\rVert e^{2|X|}\le\sum_{j\ge4}3(re^2)^j$ for every link $e$. Expand the product of the factors $1+\zeta_X$, $\zeta_X=e^{\Phi_X}-1$. A polymer $\gamma$ is a family of sets connected through shared links. Its weight is the Haar integral of the product of its $\zeta_X$, and polymers with disjoint supports factorize. Removing a set through $e$ from a polymer leaves families attached to its links, and by induction on the size the sum of $|w(\gamma)|e^{|{\rm supp} \gamma|}$ over polymers through $e$ is at most $\sum_{X\ni e}(e^{\lVert\Phi_X\rVert}-1)e^{2|X|}$, which is below $0.6$ for $|\kappa|\le1/250$. This is the criterion of Kotecký and Preiss in the form of [Friedli and Velenik, Theorem 5.4](https://www.unige.ch/math/folks/velenik/smbook/Cluster_Expansion.pdf#page=6), for complex weights and with $a(\gamma)$ the number of links of the support. It holds uniformly in the box. Now insert the factor $1+\lambda B_0B_n$ as one more set, of eight links and modulus at most $|\lambda|$. For $|\lambda|\le e^{-16}$ the criterion still holds. The logarithm of the partition function is analytic in $\kappa$ and $\lambda$ by [Theorem 5.8 there](https://www.unige.ch/math/folks/velenik/smbook/Cluster_Expansion.pdf#page=10), its derivative at $\lambda=0$ is $G^0(n)$, and by (5.11) there the clusters containing the source sum to at most $0.75$. Cauchy's estimate in $\lambda$ gives $\kappa_0=1/250$ and $M=e^{16}$, independent of the box, such that $G^0(n)$ is analytic and bounded by $M$ for $|\kappa|<\kappa_0$. Its Taylor coefficients obey $|a_j|\le M\kappa_0^{-j}$.
+
+*The leading coefficient.* Take all sides larger than $2n+10$ and expand the determinant. Each term is $B_0B_n$ times a product of traces along closed paths, integrated over independent Haar links. A link gives zero unless it carries a neutral combination, so every link of the two plaquettes $p_0$ and $p_n$ is traversed, at a cost of at least eight steps. Group the paths into families connected through shared links. If the family attached to $p_0$ contains no link of $p_n$ the integral factorizes. Reversing every path of that family keeps the spin traces and conjugates the color traces. Conjugating the links restores them and changes the sign of $B_0$, so these terms cancel in pairs. A connected family crosses each of the $n$ time layers between the plaquettes, and a closed path that does not wind crosses a layer an even number of times. The order is at least $8+2n$. At that order every plaquette link is used once and each layer is crossed once up and once down. With two different vertical lines each temporal link is used once and the integral vanishes. A path that reverses on a link has the factor $(1-\gamma_\mu)(1+\gamma_\mu)=0$. The surviving terms are single loops: around $p_0$ from one of its four corners with orientation $s_0=\pm1$, up the vertical line at that corner, around $p_n$ with orientation $s_n$, and down.
+
+Let $W_s$ be the product of the four hopping factors around the plaquette. At the first corner $W_s=-2+2s(\gamma_1-\gamma_2)+2s\gamma_1\gamma_2$. The factors $(1\mp\gamma_0)^n$ of the two lines keep the part linear in the spatial matrices, and
+$$
+  \operatorname{tr}\big[W_{s_0}(1-\gamma_0)^nW_{s_n}(1+\gamma_0)^n\big]
+       =16\cdot4^n s_0s_n
+$$
+at each corner. Integrating the vertical links leaves one third of the product of the two plaquette traces. From $\langle|\operatorname{tr}V|^2\rangle=1$ and $\langle(\operatorname{tr}V)^2\rangle=0$ the mean of $B$ times the trace with orientation $s$ is $i s/6$. A loop enters the determinant with a minus sign. The sum over four corners and four pairs of orientations is
+$$
+   a_j=0\quad(j<8+2n),\qquad
+   a_{8+2n}=c_n=\frac{64}{27}4^n>0 .
+ \tag{20c}
+$$
+
+*Conclusion.* For $\kappa\le\kappa_0/\sqrt2$ the rest of the even series is at most $2M(\kappa/\kappa_0)^{10+2n}$. With $b_n=2M/(c_n\kappa_0^{10+2n})$ and the comparison,
+$$
+   G(1)\le c_1\kappa^{10}(1+b_1\kappa^2)+70\tau,\qquad
+   G(2)\ge c_2\kappa^{12}(1-b_2\kappa^2)-70\tau .
+$$
+Here $c_1=256/27$ and $c_2=1024/27$. For $\tau\le\kappa^{12}/20$ the last terms are at most $\kappa^2$ and $2\tau\kappa^{-12}\le0.1$ times the leading ones. Choose $\kappa_1\le\min(\kappa_0/\sqrt2,0.01)$ with $b_2\kappa_1^2\le0.1$. Then (20a) at $n=1$ gives (20b) with $C_0=b_1+1+1.25b_2$. $\square$
+
+The constants are explicit and far from optimal. The values of $\kappa_0$ and $M$ above put $\kappa_1$ near $10^{-20}$, because the convergence radius counts sixteen per step where the leading term has two. The proposition is a statement about the asymptotic range. What it settles is the sign and the persistence of the pair term beyond the leading order.
+
+**The lower side.** For $\tau\le20\kappa^2$ and $r\le0.16$ take $y_f=0.4$ in (19), that is $t=2\log(1/(40\kappa))$. Then $q_t\le27\tau/(1600\kappa^2)+0.64<1$, and the path estimate of the fixed-spacing proof gives decay of the conditional correlations at rate $t$. Together with (20b),
+$$
+   2\log\frac1{40\kappa}\le E_B\le
+   2\log\frac1{2\kappa}+C_0\kappa^2+\frac{3\tau}{\kappa^{12}} .
+ \tag{20d}
+$$
+The left inequality holds for all $\tau\le20\kappa^2$ and rests on (19). The right one holds in the range of Proposition 3. There the edge of the odd plaquette equals $2\log(1/\kappa)$ up to an additive constant of order one, and it is independent of the gauge coupling.
+
+**Reading.**
+
+* **The pair.** The leading term is one closed spinor line. It creates a pair at a corner of the plaquette in a spin one state polarized in the plane, odd under charge conjugation. For a second plaquette displaced by $y$ in its plane the same computation gives $c_n$ times $1$, $0$ and $-1/4$ at zero, edge and diagonal displacement, with Fourier sum $c_n(1-\cos k_1\cos k_2)$. It vanishes at zero momentum, where parity forbids the axial component $B$ from creating a vector pair at rest. The weight at the pair cost is carried by moving pairs.
+* **The rate.** The pair rate is the static one, $2\log(1/(2\kappa))$. It exceeds twice the single-line rate $\alpha_f$ by $-2\log(1-6\kappa)$, about $12\kappa$. The rate $\alpha_f$ bounds one line in an arbitrary gauge field. With $\tau$ far below $\kappa^2$ the two lines of a neutral pair move together.
+* **The counterpart of (15).** Under (20) the pair rate exceeds $\theta$ by more than $8$ and the band is protected. In the range of Proposition 3 the pair lies far below $\theta$ and carries weight. In both proved ranges the band is protected exactly when a pair of color-transporting spinors costs more than its edge.
+* **Between the two ranges.** For $0.051\sqrt\tau<\kappa$ and $\kappa^{12}<20\tau$ the right side of (20d) is unproved. At leading order the corrections to (20c) are powers of $\tau/\kappa^2$. The first is the loop around the bent surface made of $p_0$, one temporal plaquette and $p_1$, of order $\tau\kappa^8$. The same counting gives the purely gluonic transport of this model a cost of order $\tau^3$ per step, one temporal plaquette and two frame terms, so the pair term should set the edge whenever $\kappa^2$ exceeds a multiple of $\tau^3$. A proof needs the joint expansion in both couplings with the minimal orders of all mixed terms.
 
 A physical one-spinor state needs a gauge-invariant dressing. In that model the frame-dressed components propagate with an extra factor of order $\tau$ per step at leading order, which places them above the band. The singlet spinor of the light-spinor note and the color-transporting lines above can be present together.
 
@@ -416,7 +478,7 @@ The statement that the gap generates the breaking holds at fixed spacing in the 
 |---|---|
 | An interacting construction where the generated gap forces breaking | Proposition 2 at fixed spacing: flux energy as coefficient, positive order parameter (11) on every state, and the splitting (23) that saturates at the hopping scale. The threshold and the splitting diverge in physical units under naive refinement. |
 | A theorem for a breaking scale or baryon mass | The window (3)–(4) with $M_d=m_B$, the residue identity and bound (13)–(14), and the half-threshold rule (15). |
-| A gluonic channel that survives light matter | In QCD the strict edges are (17). At fixed spacing the odd band survives color-transporting spinors above half its edge, (19)–(20). The variation of the electric energy is identified as the hybrid spinor. |
+| A gluonic channel that survives light matter | In QCD the strict edges are (17). At fixed spacing the odd band survives color-transporting spinors above half its edge, (19)–(20). Proposition 3 proves weight at the pair cost when the pair is far below the band. The variation of the electric energy is identified as the hybrid spinor. |
 | An obstruction with an alternative | The second leg requires a lepton term with vacuum weight at or below $m_M+m_\ell$. The spontaneous magnetic realization closes the anomaly channel. The class (A) with such a term is the alternative. |
 
 **What must change in the proposal.** The lepton leg and the baryon leg of one charge need different breaking operators. A hard gluonic threshold of hadronic size is unavailable for flavor-singlet probes in QCD with light quarks, where the edge is $2m_\pi$ or $3m_\pi$. With that edge the light leptons are the inert endpoints of (15) and baryons are the heavy ones. The quantitative meaning of mild breaking for the $\overline{uds}$ charge is the table under (16): 0.2 GeV on its best leg, with a spin-dependent part equal to the vector–pseudoscalar splitting.
@@ -424,10 +486,11 @@ The statement that the gap generates the breaking holds at fixed spacing in the 
 **Open steps.**
 
 * Prove (0) for thick cone support. It would turn the selection rule into a statement about invariant masses for smeared words.
-* Check (19)–(20) against the conventions of [the fixed-spacing proof](framed-gluons.md#the-short-part-of-the-correlation). Prove the positivity of the pair term and with it the lower continuum at $2\alpha_f$.
+* Check (19)–(20) against the conventions of [the fixed-spacing proof](framed-gluons.md#the-short-part-of-the-correlation). The left side of (20d) rests on them.
+* Extend Proposition 3 from $\tau\le\kappa^{12}/20$ to the whole range in which the pair is cheaper than the gluonic transport. This needs the joint expansion in $\tau$ and $\kappa$ with the minimal orders of all mixed terms. Locate the edge inside the window (20d).
 * In the lattice class of §3, compute the second-order effective Hamiltonian of the spinor sector, its lightest odd state, and the splitting as a function of $M_E/t$ between the two limits of (23).
 * Measure both residues in (13) for the $\Lambda$ with a three-quark and a hybrid interpolator. Their ratio tests whether the lightest baryon saturates the channel of the charge.
 * Write the lepton term of the second leg and test (4) on the pion and the muon.
 * For [the magnetic proposal](https://github.com/arivero/dualsm/issues/21), compute the Goldstino residue of $\operatorname{tr}W^\alpha W_\alpha$ and the Kähler dependence of $F$.
 
-The [calculation](../controls/gluon_cause.py) checks the four lines of (7) on a Fock space, the positivity (10), the link identity behind (9), the block structure of $P^2$, $\sigma\cdot P$ and $\mathfrak B$ on a lattice with random links behind (22)–(23), the two-level relation (1), the time kernel, the envelope (0), the row sum (19)–(20) and the arithmetic of the mass table.
+The [calculation](../controls/gluon_cause.py) checks the four lines of (7) on a Fock space, the positivity (10), the link identity behind (9), the block structure of $P^2$, $\sigma\cdot P$ and $\mathfrak B$ on a lattice with random links behind (22)–(23), the two-level relation (1), the time kernel, the envelope (0), the row sum (19)–(20), the coefficient (20c) from the determinant itself and the arithmetic of the mass table.

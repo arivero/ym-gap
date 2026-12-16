@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Exact finite identities for gluon-cause.md: a matter supercharge gauged
 without a gaugino, the link identity, the two-band saturation, the frequency
-kernel and the Jost-Lehmann-Dyson envelope. These tests determine no hadron
-mass.
+kernel, the Jost-Lehmann-Dyson envelope and the leading hopping coefficient
+of the charge-odd plaquette pair. These tests determine no hadron mass.
 """
 
 import sys
@@ -676,6 +676,196 @@ def row_sum():
           " q_0 < 28 tau, osc <= 3 tau, alpha < theta < 2 alpha")
 
 
+# ---------------------------------------------------------------- pair coefficient
+
+def gammas():
+    """Euclidean Hermitian chiral gammas, direction 0 is time."""
+    one, zero = np.eye(2), np.zeros((2, 2))
+    g = [np.block([[zero, one], [one, zero]])]
+    g += [np.block([[zero, -1j*s], [1j*s, zero]]) for s in SIG]
+    g = np.array(g, dtype=complex)
+    for m in range(4):
+        close(g[m], g[m].conj().T, 1e-15)
+        for n in range(4):
+            close(g[m]@g[n]+g[n]@g[m], 2*(m == n)*np.eye(4), 1e-15)
+    return g
+
+
+def ring_steps(o, c, s):
+    """(mu, sign) steps of the loop around the unit 1-2 square at o, from corner c."""
+    ring = [(o[0]+u, o[1]+v) for u, v in ((0, 0), (1, 0), (1, 1), (0, 1))]
+    i, steps = ring.index(tuple(c)), []
+    for k in range(4):
+        a, b = ring[(i+s*k) % 4], ring[(i+s*(k+1)) % 4]
+        d = (b[0]-a[0], b[1]-a[1])
+        steps.append((1, d[0]) if d[0] else (2, d[1]))
+    return steps
+
+
+def spin_word(g, steps):
+    out = np.eye(4, dtype=complex)
+    for mu, sign in steps:
+        out = out@(np.eye(4)-sign*g[mu])
+    return out
+
+
+def heisenberg():
+    w = np.exp(2j*pi/3)
+    X, Z = np.roll(np.eye(3), 1, axis=0), np.diag([1, w, w*w])
+    G = np.array([w**a*np.linalg.matrix_power(X, b)@np.linalg.matrix_power(Z, c)
+                  for a in range(3) for b in range(3) for c in range(3)])
+    for h in G:
+        close(h@h.conj().T, np.eye(3), 1e-14)
+        close(np.linalg.det(h), 1, 1e-14)
+    assert len({tuple(np.round(h, 8).ravel()) for h in G}) == 27
+    return G
+
+
+def pair_graph(n, g):
+    """Bottom square, top square at time n, temporal line at corner (0,0).
+    Returns H with the A and C links left empty, their block slices and step matrices."""
+    sites = [(x, y, 0) for x, y in ((0, 0), (1, 0), (1, 1), (0, 1))]
+    sites += [(x, y, n) for x, y in ((0, 0), (1, 0), (1, 1), (0, 1))]
+    sites += [(0, 0, t) for t in range(1, n)]
+    idx = {s: i for i, s in enumerate(sites)}
+    links = []
+    for t in (0, n):
+        links += [((0, 0, t), 1), ((1, 0, t), 2), ((0, 1, t), 1), ((0, 0, t), 2)]
+    links += [((0, 0, t), 0) for t in range(n)]
+    D = 12*len(sites)
+    H = np.zeros((D, D), dtype=complex)
+    blk = lambda s: slice(12*idx[s], 12*idx[s]+12)
+    special = {}
+    for x, mu in links:
+        y = tuple(x[k]+(k == (mu+2) % 3) for k in range(3))
+        if (x, mu) in (((0, 0, 0), 1), ((0, 0, n), 1)):
+            special[x[2]] = (blk(x), blk(y), np.eye(4)-g[mu], np.eye(4)+g[mu])
+            continue
+        H[blk(x), blk(y)] = np.kron(np.eye(4)-g[mu], np.eye(3))
+        H[blk(y), blk(x)] = np.kron(np.eye(4)+g[mu], np.eye(3))
+    return H, special[0], special[n]
+
+
+def det_coefficients(Hs, J):
+    """e_j of det(1 - kappa H), j <= J, from p_m = tr H^m by Newton's identities."""
+    half = (J+1)//2
+    pw = [Hs]
+    for _ in range(half-1):
+        pw.append(pw[-1]@Hs)
+    p = [None]+[np.trace(P, axis1=1, axis2=2) for P in pw]
+    for m in range(half+1, J+1):
+        p.append(np.einsum("kij,kji->k", pw[half-1], pw[m-half-1]))
+    e = [np.ones(len(Hs), dtype=complex)]
+    for j in range(1, J+1):
+        e.append(-sum(p[m]*e[j-m] for m in range(1, j+1))/j)
+    return np.array(e)
+
+
+def pair_coefficient():
+    g = gammas()
+    # (a) spin traces
+    for mu in range(4):
+        close((np.eye(4)-g[mu])@(np.eye(4)+g[mu]), np.zeros((4, 4)), 1e-15)
+    corners = [(0, 0), (1, 0), (1, 1), (0, 1)]
+    W = {(c, s): spin_word(g, ring_steps((0, 0), c, s)) for c in corners for s in (1, -1)}
+    for w in W.values():
+        close(np.trace(w), -8, 1e-13)
+    up = [np.linalg.matrix_power(np.eye(4)-g[0], n) for n in range(5)]
+    dn = [np.linalg.matrix_power(np.eye(4)+g[0], n) for n in range(5)]
+    paths = 0
+    for n in range(1, 5):
+        for c in corners:
+            for s0 in (1, -1):
+                for sn in (1, -1):
+                    tr = np.trace(W[c, s0]@up[n]@W[c, sn]@dn[n])
+                    close(tr, 16*4**n*s0*sn, 1e-12)
+                    paths += 1
+    ratios = {}
+    for n in (1, 2):
+        T = {}
+        for y in [(u, v) for u in (-1, 0, 1) for v in (-1, 0, 1)]:
+            top = {(y[0]+u, y[1]+v) for u, v in corners}
+            T[y] = sum(s0*sn*np.trace(W[c, s0]@up[n]@spin_word(g, ring_steps(y, c, sn))@dn[n])
+                       for c in corners if c in top for s0 in (1, -1) for sn in (1, -1))
+            want = 256*4**n*{0: 1, 1: 0, 2: -.25}[abs(y[0])+abs(y[1])]
+            close(T[y], want, 1e-12)
+            ratios[abs(y[0])+abs(y[1])] = T[y].real/(256*4**n)
+        close(sum(T.values()), 0, 1e-10)
+        for k in np.random.default_rng(7).uniform(-pi, pi, (5, 2)):
+            fourier = sum(t*np.cos(k@np.array(y)) for y, t in T.items())
+            close(fourier, 256*4**n*(1-np.cos(k[0])*np.cos(k[1])), 1e-11)
+    print(f"Pair coefficient   spin trace 16*4^n*s0*sn on {paths} paths; T(y) = 256*4^n*"
+          f"({ratios[0]:g}, {ratios[1]:g}, {ratios[2]:g}) at centre, edge, diagonal;"
+          f" sum_y T = 0, Fourier sum 256*4^n*(1 - cos k1 cos k2)")
+    # (b) SU(3) integrals
+    a, b = np.meshgrid(*2*[np.linspace(0, 2*pi, 30, endpoint=False)], indexing="ij")
+    z = np.exp(1j*np.array([a, b, -a-b]))
+    dens = np.prod([abs(z[j]-z[k])**2 for j, k in ((0, 1), (0, 2), (1, 2))], axis=0)
+    dens /= dens.sum()
+    t = z.sum(axis=0)
+    moments = [np.sum(dens*f) for f in (abs(t)**2, t**2, t.imag**2, t.imag*t.real**2)]
+    for got, want in zip(moments, (1, 0, .5, 0)):
+        close(got, want, 1e-13)
+    G = heisenberg()
+    d = np.eye(3)
+    res11 = abs(np.einsum("gab,gcd->abcd", G, G.conj())/27
+                - np.einsum("ac,bd->abcd", d, d)/3).max()
+    res10 = abs(G.mean(axis=0)).max()
+    res20 = abs(np.einsum("gab,gcd->abcd", G, G)/27).max()
+    rng = np.random.default_rng(11)
+    A, B = (rng.standard_normal((2, 3, 3))+1j*rng.standard_normal((2, 3, 3)))
+    resAB = abs(np.mean([np.trace(A@h@B@h.conj().T) for h in G])-np.trace(A)*np.trace(B)/3)
+    for name, r in (("(1,1)", res11), ("(1,0)", res10), ("(2,0)", res20), ("tr AgBg+", resAB)):
+        below(f"Heisenberg {name}", r, 1e-13)
+    print(f"{'':19s}Haar moments {', '.join(f'{round(m.real, 12)+0:g}' for m in moments)};"
+          f" Heisenberg-27 residuals (1,1) {res11:.1e}, (1,0) {res10:.1e}, (2,0) {res20:.1e},"
+          f" tr(A g B g^+) {resAB:.1e}")
+    # (c) end-to-end coefficient
+    B_im = G.trace(axis1=1, axis2=2).imag/3
+    lead, lower = {}, {}
+    for n in (1, 2):
+        H0, (xa, ya, Pa, Ma), (xc, yc, Pc, Mc) = pair_graph(n, g)
+        J = 8+2*n
+        acc = np.zeros(J+1, dtype=complex)
+        for i, Am in enumerate(G):
+            Hs = np.repeat(H0[None], 27, axis=0)
+            Hs[:, xa, ya] = np.kron(Pa, Am)
+            Hs[:, ya, xa] = np.kron(Ma, Am.conj().T)
+            Hs[:, xc, yc] = np.einsum("st,kab->ksatb", Pc, G).reshape(27, 12, 12)
+            Hs[:, yc, xc] = np.einsum("st,kba->ksatb", Mc, G.conj()).reshape(27, 12, 12)
+            e = det_coefficients(Hs, J)
+            acc += (B_im[i]*B_im[None, :]*e).sum(axis=1)
+        acc /= 729
+        want = 16/27*4**n
+        lead[n], lower[n] = acc[J], abs(acc[:J]).max()/want
+        assert abs(acc[J].imag) < 1e-9*want and acc[J].real > 0
+        close(acc[J].real, want, 1e-9)
+        below(f"lower orders n={n}", lower[n], 1e-9)
+    c1, c2 = 4*lead[1].real, 4*lead[2].real
+    close(c1, 256/27, 1e-9)
+    close(c2, 1024/27, 1e-9)
+    print(f"{'':19s}det coefficient: n=1 {lead[1].real:.7f} (64/27), n=2 {lead[2].real:.7f}"
+          f" (256/27); lower orders < {max(lower.values()):.1e} relative; four corners"
+          f" c_1 = {c1:.7f} (256/27), c_2 = {c2:.7f} (1024/27), c_2/c_1 = {c2/c1:.9f}")
+    # (d) arithmetic used in the note
+    from math import log
+    close(9*.4**4/(1-.4)**2, .64, 1e-12)
+    assert 27/1600*20+.64 < 1
+    r = .16
+    assert 9*r**4/(1-r)**2 < .01
+    assert 8*1.5*5.5/(1-.01) < 70
+    assert 70/(1024/27) < 2 and 70/(20*256/27) < 1
+    assert 5.99 < 2*log(20) < 6.
+    kappa = 1e-3
+    rate = 2*log(1/(2*kappa))-2*log(1/(2*kappa)-3)
+    assert abs(rate-(12*kappa+36*kappa**2)) < 1e-4
+    close(rate, -2*log(1-6*kappa), 1e-12)
+    print(f"{'':19s}arithmetic: 9 r^4/(1-r)^2 = 0.64 at r = 0.4; 0.3375 + 0.64 < 1;"
+          f" {9*r**4/(1-r)**2:.5f} < 0.01 at r = 0.16; {8*1.5*5.5/.99:.3f} < 70;"
+          f" 70/c_2 = {70/(1024/27):.4f} < 2; 2 log 20 = {2*log(20):.5f};"
+          f" pair rate - 2 alpha = {rate:.7f} = -2 log(1 - 6 kappa)")
+
+
 # ---------------------------------------------------------------- Check 7
 
 def masses():
@@ -727,7 +917,7 @@ def masses():
 
 
 CHECKS = [matter_algebra, matter_ground, link_identity, lattice_structure, two_band,
-          frequency_kernel, envelope, envelope_curved, row_sum, masses]
+          frequency_kernel, envelope, envelope_curved, row_sum, pair_coefficient, masses]
 
 
 def main():
