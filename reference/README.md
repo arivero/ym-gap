@@ -4,6 +4,8 @@
 
 The [13 December checkpoint](../NEXT_STEPS.md#what-this-pass-established) separates the remaining physical question from the finite checks. The [planar calculation](../notes/transverse-displacement.md) combines the PionGap charge and displacement arguments below with the transverse polarization. The [temporal-line estimate](../notes/temporal-lines.md) carries the PionGap return-integral calculation through a full period of conditional color predictions. The [Navstokgap calculation of time differences and seams](https://github.com/arivero/navstokgap/blob/3bc80139cb14d0134f68a5f6b8b2da4c12fcbb2e/notes/mass-gap-obligations-lattice.md#time-increments-conditioned-on-the-two-site-seams) supplies earlier context for the two-boundary experiment.
 
+The [charged susceptibility source record](baryon-charge.md) identifies the local gluino draft by hash, the finite-volume assumptions added to Xu's chiral argument, the two independent review reports and the Wilson and current conventions. The 16 December notes are credited to Codex and have separate finite controls.
+
 ## What came from PionGap
 
 The [PionGap research questions][next] separate the problem of **detecting** a low state from that of bounding its energy. In this repository the probability law is pure Wilson $SU(3)$ in four dimensions. Results that require a pion spin measure, a quark Hilbert space or a different vacuum cannot establish its gap. The following table records where an argument or a result from those calculations actually enters.

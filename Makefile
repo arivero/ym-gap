@@ -1,6 +1,6 @@
 PYTHON ?= python3
 
-.PHONY: check wilson gpu piongap two-norm charge-pdfs
+.PHONY: check wilson gpu piongap two-norm charge-pdfs baryon-charge
 check:
 	$(PYTHON) controls/spectrum.py
 	$(PYTHON) controls/pion_frame.py
@@ -68,8 +68,11 @@ gpu:
 two-norm:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/two_norm.py
 
+baryon-charge:
+	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/baryon_charge.py
+
 charge-pdfs:
-	$(PYTHON) controls/render_charge_note.py composite-charge fourth-color
+	$(PYTHON) controls/render_charge_note.py composite-charge fourth-color baryon-charge
 
 PIONGAP ?= ../piongap
 piongap:

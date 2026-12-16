@@ -1,6 +1,6 @@
 # Next steps for the Yang–Mills gap
 
-**14 December 2026 · Research plan** · [13 December checkpoint](#what-this-pass-established)
+**16 December 2026 · Research plan** · [13 December checkpoint](#what-this-pass-established)
 
 **The common physical gap remains open.** Work on pure four-dimensional $SU(3)$ on the [specified November history](notes/matching.md). Start with an analytical bound on the change of free energy when all four sides double. This uses the existing comparison of ordinary cubes. The independent physical test uses the late spin-two signal. Neither requires new gauge ensembles to start.
 
@@ -36,6 +36,16 @@ The original rectangular test is less demanding at the same size. If it succeeds
 **The rectangular test in thermal units.** The [pressure identity](notes/box-thermal.md) gives $d=1-e^{-16\hat p}$, with $\hat p$ the integral-method pressure at temperature $1/T$ and aspect ratio two. Published continuum data and a string model for the flux sectors place $d\le1/20$ at $T\ge2.11/\sqrt\sigma$, about 0.86 fm, and the split test below at about 0.98 fm. These estimates by Fable 5.2 xmax guide a choice of scale. They supply no upper bound for the full cube difference or the rectangular deficit on the returning family.
 
 **An $SU(3)$ version of the table test.** [The 27 electric-flux sectors and the resolved spatial momenta](notes/twisted-purity.md) can be read from that same table. At one common physical size, bound the loss of affinity under one spatial center cut by $0.003$ and the exchange deficit of the orbit table by $0.01$. The resulting deficit is below $0.0492$ before the fixed-stop error. Keep both tests on the same returning family. The orbit test still contains interacting neutral degrees of freedom.
+
+### The graded start and the pure endpoint
+
+**Decision for the supersymmetric route.** Keep the pure endpoint open. The [independent derivation of the starting budget](notes/baryon-charge.md#1-check-of-the-starting-calculation) gives $P_b=0.00987822443\ldots$ at $m=4/(\Sigma V)$. Its normalization, contacts and the two volumes must refer to the same fields. A pure-vacuum gap and the index alone do not control this square.
+
+1. For the [extensive bound (L2)](notes/baryon-charge.md#4a-two-chiral-products-give-the-extensive-bound), establish the local product primitives and their fixed-smear energy bounds on the **spatial torus**. Bound the ordinary reference energy integral (17) and the real one-point function underlying (21) with the strengthened source range. Check the summable difference (L14) with identical local insertions on the two periods. For a weaker start [the odd-parity test and (23)](notes/baryon-charge.md#4-a-uniform-estimate-on-the-square) suffice with the compressed cubic. The normalized spinor matrix in (11) and the lepton comparison (20) distinguish direct and mixed contributions.
+2. Bound the [combined contact in (29)](notes/baryon-charge.md#restoring-the-local-mass) with the matched regulator, including any leakage outside the causal patch. A common scalar density cancels. A field-dependent counterterm needs its own variation.
+3. At fixed target scale bound the **positive** period response through the actual gluino and matter thresholds. Include the gauge derivative (39). [The Wilson comparison (43)](notes/baryon-charge.md#a-different-last-step-with-both-kinds-of-color-matter) gives a positive local gauge law near the unsubtracted bare-mass endpoint. It leaves the cost of switching on its compensating action and reaching that window from the tuned theory. An increase of at most $0.0414$ over the reference on one ordered extraction would suffice if the remaining endpoint cost vanishes. No such extraction is known. See [issue 21](https://github.com/arivero/ym-gap/issues/21).
+
+Run `make baryon-charge` for the rational margins, counterexamples and finite matrix checks. The [inputs and scope](reference/baryon-charge.md) distinguish the local PionGap draft from the additional estimates.
 
 ## Independent planar test
 
