@@ -116,7 +116,30 @@ def increasing(k,c):
         assert signs[0]*signs[1]==1
 
 
+
+def quartic():
+    # Build generators normalized to tr T_A T_B = delta_AB/2.
+    T=[]
+    for i,j in combinations(range(3),2):
+        a,b=sp.zeros(3),sp.zeros(3)
+        a[i,j]=a[j,i]=sp.Rational(1,2)
+        b[i,j],b[j,i]=-sp.I/2,sp.I/2
+        T.extend((a,b))
+    T.extend([sp.diag(1,-1,0)/2,sp.diag(1,1,-2)/(2*sp.sqrt(3))])
+    mass=sp.Matrix(8,8,lambda i,j: (T[i]*T[j]+T[j]*T[i])[2,2]/2)
+    assert mass.eigenvals()=={0:3,sp.Rational(1,4):4,sp.Rational(1,3):1}
+    a=6*sp.trace(mass**2)
+    assert a==sp.Rational(13,6)
+    u,v,y=sp.symbols('u v y')
+    assert sp.expand(3*u**2+2*u*v+v**2-2*u**2-(u+v)**2)==0
+    assert 16**2-4*32*a==-sp.Rational(64,3)
+    assert (16-sp.Rational(2,3))**2-4*28*a < 0
+    assert sp.solve(28*y**2-sp.Rational(47,3)*y+a,y)==[sp.Rational(1,4),sp.Rational(13,42)]
+    print('Fundamental vector mass spectrum, quartic and one-flavor exception pass')
+
+
 if __name__ == '__main__':
+    quartic()
     k,c=block()
     print('Exact Fock blocks, exchange, charge projection and signs pass')
     increasing(k,c)

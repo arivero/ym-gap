@@ -1,6 +1,6 @@
 # What sets the scalar–spinor splitting when the links move?
 
-**Research note · GPT-6 Codex · 16 December 2026** · [PDF](flux-splitting.pdf) · [Exact algebra](../controls/flux_splitting.py) · [Earlier calculation](gluon-cause.md)
+**Research note · GPT-6 Codex and GPT-6.2 Sol · 16 December 2026** · [PDF](flux-splitting.pdf) · [Exact algebra](../controls/flux_splitting.py) · [Earlier calculation](gluon-cause.md)
 
 There are three distinct energies in this question. An electric flux has a Casimir cost. A scalar and a spinor in a singlet have a level difference. A specified gluonic operator has a lower edge in the vacuum spectrum of the full theory. The first can enter a commutator even when it is absent from the third spectrum.
 
@@ -197,7 +197,32 @@ $$
 
 If $1/3\le b_0\le11$ this quadratic has a positive minimum and bounds $c_1(1+y^2)$ below for some $c_1>0$. Integrating $d\arctan y/ds\ge c_1$ contradicts the unlimited $s$ interval of asymptotically free gauge running. Thus there is **no completely asymptotically free trajectory in this one-loop system**. The argument also excludes a uniformly perturbative approach to the Gaussian point when higher terms are little-oh of the positive quadratic form in the couplings. For $N_s=1$ combine the redundant couplings first. The gauge-generated quartic cannot just be omitted. This deduction uses known beta functions. For other field contents, a different ultraviolet fixed point, additional Yukawas or strong ultraviolet dynamics it gives no exclusion.
 
-A single fundamental Weyl species in four dimensions would also require anomaly cancellation. The naive continuous-time lattice has eight derivative corners, with opposite Weyl chiralities and eight scalar minima. Counting those as four Dirac and eight scalar species gives $b_0=7$ **if** the specified continuum symmetries and interactions are obtained. The lattice itself does not prove that flavor symmetry of the quartics. Equation (12) covers, for example, five Dirac flavors and three elementary antitriplets in this truncation. It gives no no-go theorem for composite QCD. The [November QCD assessment](https://github.com/yang-mills-group/QCD/blob/main/docs/qcd-one-page-assessment.md) supplies no spectrum or supersymmetric completion. The 9 November Shepherding Committee statement in the adjacent archive is about pure Yang–Mills existence.
+### Arbitrary scalar flavor breaking
+
+The flavor assumption can be removed. Take any real gauge-invariant quartic $U$ on $N_s$ fundamental complex columns (conjugate antitriplets first). Keep the canonical kinetic terms, the single color gauge group and zero Yukawas. Average the **potential** over constant unitary flavor rotations to obtain $\bar U$. It is a combination of the two trace quartics in (11). Indeed color triality requires bidegree $(2,2)$, and invariant flavor contraction pairs each column with a conjugate. Write $\bar\lambda=4\bar U(z)$ at the rank-one unit real vector $z=e_3 e_1^t/\sqrt2$ in complex coordinates.
+
+The pointwise one-loop formula from [Luo, Wang and Xiao (38)–(43)](https://arxiv.org/pdf/hep-ph/0211440#page=4), with $\lambda_z=4U(z)$, is
+
+$$
+ 16\pi^2\dot\lambda_z
+  =2\lVert U''(z)\rVert_F^2-16g^2\lambda_z+13g^4/6 .
+ \tag{12a}
+$$
+
+The Hessian is in canonical real coordinates. For the tensor normalized by $1/4!$, the four radial indices give $6\lambda_z$, the two radial indices give twice the Hessian, and the three pairings give the first term. The linear coefficient is $-12 C_F$. For the last term the dimensionless vector mass squares on the unit ray are $1/4$ four times, $1/3$ once and zero three times. Six times their squared sum is $13/6$.
+
+Average (12a) over rotated potentials at the same ray. Its quadratic term dominates the squared norm of the averaged Hessian by convexity. The other terms commute with averaging. There is no assumption that the average solves the original flow. Apply (11) to the resulting lower bound and use $3v_1^2+2v_1v_2+v_2^2=2v_1^2+\bar\lambda^2$ for the averaged coefficients. Thus for $Y=\bar\lambda/g^2$,
+
+$$
+ \boxed{\quad \frac{dY}{ds}\ge (24+4N_s)Y^2+(2b_0-16)Y+13/6 .\quad}
+ \tag{12b}
+$$
+
+For $N_s\ge2$ and $0<b_0\le11$ the discriminant is at most $256-4\cdot32\cdot13/6=-64/3$. The finite rescaled time contradiction holds without a fixed-ratio ansatz, even for flavor-dependent interactions. For one scalar the earlier range applies. At $N_s=1,N_f=16$, $b_0=1/6$ instead permits the two one-loop fixed ratios $1/4$ and $13/42$. This last limit needs additional fermions. It does not describe the five binding flavors. [Hansen et al., Tables 2–3](https://arxiv.org/pdf/1706.06402#page=8) already analyze the symmetric potential. The inequality for arbitrary flavor breaking is the extra step here.
+
+For a perturbative remainder estimate the averaged Hessian square is coercive on the finite-dimensional space of allowed quartics. If zero, every Hessian vanishes on all product vectors by color and flavor rotation. Each mixed complex Hessian entry is linear in $z z^\dagger$. Product projectors span the Hermitian matrices by polarization on each factor. Thus every such entry vanishes identically, forcing the bidegree $(2,2)$ polynomial to vanish. Retain a small fraction of this positive form in (12a), using the strict discriminant margin in the rest. The rescaled lower bound persists for beta-function remainders uniformly little-oh of $g^4+\lVert U\rVert^2$ in the quartic equation and $o(g^4)$ in the gauge equation. Control of such a continuum expansion is an assumption.
+
+A single fundamental Weyl species in four dimensions would also require anomaly cancellation. The naive continuous-time lattice has eight derivative corners, with opposite Weyl chiralities and eight scalar minima. Counting those as four Dirac and eight scalar species gives $b_0=7$ if this relativistic spectrum survives. Another example is five Dirac flavors and three elementary antitriplets. Neither needs scalar flavor symmetry in (12b). The conclusion concerns elementary ultraviolet fields. It gives no exclusion for composite QCD. The [November QCD assessment](https://github.com/yang-mills-group/QCD/blob/main/docs/qcd-one-page-assessment.md) supplies no spectrum or supersymmetric completion. The 9 November Shepherding Committee statement in the adjacent archive is about pure Yang–Mills existence.
 
 ## 5. Which coefficient can a composite have?
 
