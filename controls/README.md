@@ -8,6 +8,17 @@ The [Fock-space check](composite_charge.py) implements the quark annihilators wi
 
 Run `make baryon-charge` with NumPy and SciPy for [the graded box](../notes/baryon-charge.md). The [script](baryon_charge.py) encloses the reference margin with rational arithmetic, tests a mixed-action path and resolves the graded mixed derivative in a two-pole matrix model. It checks the real-mass projector derivative, the contact commutator, the ordinary charge-coverage bound and an explicit light pole with unscaled susceptibility of order $T^6$. Noncommuting constant links test the winding cancellation for both Wilson color representations. These finite checks leave the local and thermal hypotheses of the continuum estimates open.
 
+## Creation thresholds and the current
+
+Run `make gluon-threshold` with NumPy and SciPy. The four scripts cover different operations.
+
+* [gluon_threshold.py](gluon_threshold.py) checks free-field support, a two-pole mass derivative, the inverse-time kernel, the Euclidean witness with imperfect overlap and both ordered resolvents. Gamma matrices in a chiral basis test the two mass-split divergences and the full equal-mass charge anticommutator in three frames. [Local theorem and current](../notes/gluon-threshold.md)
+* [gluon_trigger.py](gluon_trigger.py) differentiates the matrix superpotential and scalar potential, compares all 52 real scalar, 34 Weyl and eight vector modes, tests the gauge directions, and inverts the lowest odd mass for the baryon lifting term. The background samples supplement the analytical global proof. [Color model](../notes/gluon-trigger.md)
+* [framed_gluons.py](framed_gluons.py) checks the conditional row sums, the sign of the three-frequency test and its lower constant with rational arithmetic. A small torus with noncommuting links checks the two-column color frame, Wilson spinor and free scaling factors. [Two gluonic thresholds](../notes/framed-gluons.md)
+* [gap_response.py](gap_response.py) tests a moving low eigenspace, a degenerate thermal spectrum, positive variation with two turns, the midpoint filters and the matching projection. It uses rational enclosures for the free eight-vector crossing. [Spectral transport and the box](../notes/gap-response.md)
+
+The programs run without external ensembles. They give no numerical estimate of the gluonic lower edge in physical QCD. Use `make charge-pdfs` with Pandoc and pdfLaTeX to regenerate the reading copies.
+
 ## Two cubes
 
 Run `python3 controls/cube_pressure.py` for the [two-cube argument](../notes/cube-pressure.md). It checks the four doubling weights, encloses the growth constants with the rational logarithm bounds from [box_purity.py](box_purity.py), and checks the tangential wall assignments on cells of sides two and three. It uses no link samples. The interacting log integral is still unknown. The [planar trial comparison](../notes/planar-trials.md) uses an analytic Gaussian integral.

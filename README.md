@@ -1,6 +1,6 @@
 # Can one Wilson measurement certify a Yang–Mills gap?
 
-**Four Euclidean dimensions · pure $SU(3)$ first · open research problem**
+**Four dimensions · $SU(3)$ · the pure Yang–Mills gap remains open**
 
 [Next steps](NEXT_STEPS.md) · [Results inherited from PionGap](reference/README.md#what-came-from-piongap) · [Recent GitHub results](reference/github-2026-12-13.md) · [Checks and CUDA runs](controls/README.md) · [Sources](reference/README.md) · [Resources](RESOURCES.md)
 
@@ -10,7 +10,19 @@ $$
              M_{00}/2\ \le\ \Delta\ \le\ M_{00}.
 $$
 
-This project takes up [PionGap's open Wilson estimate](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/NEXT.md#can-an-energy-density-estimate-give-the-pure-yangmills-gap). The law contains only gauge links. **A positive rate uniform in growing spatial volume remains unproved.** The calculations below are working derivations. External review of the new deductions is still needed.
+This project takes up [PionGap's open Wilson estimate](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/NEXT.md#can-an-energy-density-estimate-give-the-pure-yangmills-gap). The pure Wilson law contains only gauge links. **A positive rate uniform in growing spatial volume remains unproved.** The calculations below are working derivations. External review of the new deductions is still needed.
+
+## What would a gluonic gap do in the theory with matter?
+
+[The local threshold theorem](notes/gluon-threshold.md) ([PDF](notes/gluon-threshold.pdf)) gives the main result of the matter investigation. Suppose a centered local gauge-invariant probe first creates states at energy $M>0$. Locality and the relativistic spectrum force its matrix elements to vanish between states whose energies **add to less than $M$**. In particular a stable particle lighter than $M/2$ has zero forward response to that insertion. If it is the matched strong-coupling derivative, this constrains which masses can be transmitted through glue.
+
+A conserved local charge cannot turn this probe into a lighter spectral signal, even with spontaneous breaking. Equations (A) and (4E) bound the required current nonconservation from two partner readings and local norms. In [a four-dimensional realization](notes/gluon-threshold.md#6-a-current-for-which-the-vector-gap-is-the-breaking-parameter) the current has an anti-$uds$ component and a lepton component. Opening only the vector gap produces a divergence proportional to the vector–fermion mass difference. Giving both spinor legs and the real scalar the vector mass restores the algebra on this block.
+
+* [Two thresholds on the same links](notes/framed-gluons.md) ([PDF](notes/framed-gluons.pdf)) proves at fixed spacing that an odd plaquette channel can be gapped while the real part of that plaquette reaches zero through coupled matter. A separate continuum scaling limit gives eight **free** massive vectors and a gauge-invariant baryon spinor.
+* [The color potential](notes/gluon-trigger.md) ([PDF](notes/gluon-trigger.pdf)) gives a different, spontaneous mechanism. In the stated model a positive classical color mass forces a nonzero auxiliary-field energy. An extra light fermion can still close the physical threshold. Equation (18) tests a proposed lifting term against the actual threshold and the observed spinor overlap.
+* [Spectral transport and period response](notes/gap-response.md) ([PDF](notes/gap-response.pdf)) uses the same energy-sum exclusion to transport the low spectrum along a differentiable perturbation and gives an integrable bound from ordinary midpoint correlations. The finite-box defect and the physical gluino threshold are open.
+
+These are results under stated assumptions and in auxiliary models. No lower bound on the relevant gluonic threshold in physical QCD, or common local baryon–lepton supercharge in that theory, is assumed to be established. See [the decision and next tests](NEXT_STEPS.md#the-role-of-a-gluonic-threshold).
 
 ## Where the proof stands
 
@@ -113,11 +125,13 @@ For the [cube comparison](notes/cube-pressure.md), run `python3 controls/cube_pr
 ```sh
 make check
 make two-norm
+make gluon-threshold
+make baryon-charge
 make wilson
 make gpu PYTHON=.venv-gpu/bin/python
 make piongap PIONGAP=../piongap
 ```
 
-The first target uses Python's standard library. The two-norm target requires NumPy and SciPy. The remaining targets respectively require NumPy, CUDA with CuPy, and the pinned PionGap checkout with its scientific Python dependencies. See [setup, tested values and limits](controls/README.md) and [source checks](reference/README.md#pinned-upstream-checks). The GPU tests include a [negative second variation on a magnetic background](notes/magnetic.md) through side 96. These commands do not start a production gauge simulation or a paid service.
+The first target uses Python's standard library. The two-norm and both charge and threshold targets require NumPy and SciPy. The remaining targets respectively require NumPy, CUDA with CuPy, and the pinned PionGap checkout with its scientific Python dependencies. See [setup, tested values and limits](controls/README.md) and [source checks](reference/README.md#pinned-upstream-checks). The GPU tests include a [negative second variation on a magnetic background](notes/magnetic.md) through side 96. These commands do not start a production gauge simulation or a paid service.
 
 Astra 6.3 · [Verification key and commands](reference/README.md#signature)
