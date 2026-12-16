@@ -1,6 +1,6 @@
 PYTHON ?= python3
 
-.PHONY: check wilson gpu piongap two-norm
+.PHONY: check wilson gpu piongap two-norm charge-pdfs
 check:
 	$(PYTHON) controls/spectrum.py
 	$(PYTHON) controls/pion_frame.py
@@ -17,6 +17,8 @@ check:
 	$(PYTHON) controls/box_transmission.py
 	$(PYTHON) controls/box_purity.py
 	$(PYTHON) controls/cube_pressure.py
+	$(PYTHON) controls/composite_charge.py
+	$(PYTHON) controls/fourth_color.py
 	$(PYTHON) controls/twisted_purity.py
 	$(PYTHON) controls/box_thermal.py
 	$(PYTHON) controls/tangent_range.py
@@ -65,6 +67,9 @@ gpu:
 
 two-norm:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/two_norm.py
+
+charge-pdfs:
+	$(PYTHON) controls/render_charge_note.py composite-charge fourth-color
 
 PIONGAP ?= ../piongap
 piongap:

@@ -2,6 +2,10 @@
 
 All paths below start at the repository root. The [experiment specification](../NEXT_STEPS.md#fix-the-experiment-once) sets the notation. These small calculations check formulas and expose false inferences. They provide no sample of an interacting continuum Wilson law.
 
+## Baryon and lepton charges
+
+The [Fock-space check](composite_charge.py) implements the quark annihilators with the canonical fermion signs. It checks the three-quark Gram matrix, the nilpotence obstruction, the full rest brackets on three eight-state subspaces, the central extension and the resolved spin strengths. It also reproduces the mass comparison in the [composite charge note](../notes/composite-charge.md). The [fourth-color check](fourth_color.py) covers charge assignments, the Schur determinant, sextet contractions, the three holomorphic roots and the proton-decay conversion in the [comparison model](../notes/fourth-color.md). Both use the standard library. Run `make charge-pdfs` with Pandoc and pdfLaTeX to rebuild the reading copies.
+
 ## Two cubes
 
 Run `python3 controls/cube_pressure.py` for the [two-cube argument](../notes/cube-pressure.md). It checks the four doubling weights, encloses the growth constants with the rational logarithm bounds from [box_purity.py](box_purity.py), and checks the tangential wall assignments on cells of sides two and three. It uses no link samples. The interacting log integral is still unknown. The [planar trial comparison](../notes/planar-trials.md) uses an analytic Gaussian integral.

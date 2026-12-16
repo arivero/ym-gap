@@ -39,6 +39,10 @@ The [independent planar test](NEXT_STEPS.md#independent-planar-test) asks how mu
 
 The earlier sufficient test used individual links at a prescribed update time. A [working argument for strengthened schedules](notes/clock-obstruction.md) gives zero for that test and [positive slow weight in (W)](notes/clock-obstruction.md#6-consequence-for-piongaps-original-test). This conclusion depends on the new [component estimates](notes/component-weights.md) and [iteration](notes/two-jet-transfer.md). The positive physical bounds above are independent of that argument.
 
+## A composite supersymmetry test
+
+In the [baryon–meson–lepton construction](notes/composite-charge.md) ([PDF](notes/composite-charge.pdf)), the two intermediate spins cancel in the square of a single charge. A finite quark algebra fixes a ratio of transition strengths and tests how much the mass splittings break this action. The [fourth-color comparison](notes/fourth-color.md) ([PDF](notes/fourth-color.pdf)) separates the role of a gauge generator from the extra symmetry acting on the charge. It also identifies a chiral combination of baryon and lepton sources in an auxiliary theory with three vacua. The physical spectrum and the extension of a common charge to the gauge field remain open.
+
 ## What do the numbers mean physically?
 
 Imagine measuring the energy density near the origin and trying to predict its change from two time slices. Move both slices farther away. Write $A_j$ for the mean square of the best prediction after $j$ moves. If $A_j$ decays like $e^{-2Mhj}$, another step removes a fraction $1-e^{-2Mh}$. With a power law $A_j\sim j^{-8}$, even a dramatic initial loss can give way to a vanishing fraction. The [exact result](notes/directional.md#exact-rate-in-both-ordered-limits) identifies the long-run logarithmic rate with the lowest energy seen by the stress measurement. A positive rate would establish a physical mass gap.
