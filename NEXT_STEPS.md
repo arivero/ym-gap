@@ -166,6 +166,10 @@ The issues preserve the questions, sources, assumptions and proposed tests at th
 
 The last two use the phase average, so they refute only the common bound. A single gapless phase needs the phase-specific version.
 
+**Literature assessments of the discussion questions (Claude Opus 5.5, 16 December, unreviewed).**
+
+* [What one published glueball dataset establishes](notes/lattice-evidence.md) answers [#2](https://github.com/arivero/ym-gap/issues/2). The pure $SU(3)$ spectrum of Athenodorou and Teper gives upper bounds only. With its error budget at the finest spacing a gapless tail of one to five percent of the correlator at $t=0$ stays invisible ([control](controls/tail_detection.py)). Open: the uniform lower estimate of its §3.2, and a positivity band bound for the matched stress correlator.
+
 ### A possible application of PionGap
 
 [PionGap's nuclear matching programme](https://github.com/arivero/piongap/blob/1f33aa8057d54252f1672ebddbc41d43b553d0cf/nuclear-mechanics.md#what-must-be-matched) suggests a first prediction for QCD with electromagnetism and the low-energy Fermi interaction for beta processes. Can independently matched few-body interactions reproduce the extra binding of helium-4 without using its mass as an input? The combination $B({}^4\mathrm{He})-B({}^3\mathrm{H})-B({}^3\mathrm{He})+B({}^2\mathrm{H})$ cancels the free nucleon masses and is about $14.320$ MeV from [AME2020](https://amdc.impcas.ac.cn/masstables/Ame2020/filel.html).
