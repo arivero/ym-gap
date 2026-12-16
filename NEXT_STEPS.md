@@ -24,6 +24,14 @@ Run `make gluon-threshold`. The [calculations](controls/README.md#creation-thres
 
 **Reverse ordering.** [The light-spinor theorem](notes/light-spinor.md) constructs an actual transition from a higher gluonic band to a mobile spinor below it. The first model preserves particle number. [The second model](notes/light-spinor.md#7-a-test-including-virtual-pairs) includes a dynamical Wilson determinant. It keeps a protected odd sector because the fermion mass is invariant under conjugation of each dressed link independently. Test this when the spinor hopping itself sees the color orientation. A lower continuum can then open. The [dimensionless criterion (21)](notes/light-spinor.md#8-what-scales-and-what-survives-a-change-of-cutoff) separates a change of units from a continuum limit. For the [three weak doublets](https://github.com/arivero/dualsm/issues/22), test the overlap of a physical charge with these two bands before fitting its breaking scale.
 
+**Direction of causation.** [The cause note](notes/gluon-cause.md) by Fable 5.2 xmax decides the question for a class of models. A matter supersymmetry gauged without a gaugino has the Pauli operator (A) as its breaking term, with the gauge coupling as coefficient and no soft mass. At a cutoff the electric part is the flux energy times the flux-creating part of the charge, (9). The cause is the missing partner of the gauge sector, condition (12). The gap fixes the coefficient and the window (3) inside which the charge is exactly conserved. A spontaneously broken exact supersymmetry makes its anomaly channel gapless, (23). Next tests, in order:
+
+1. Prove the envelope (0) for thick cone support. The selection rule would then use invariant masses.
+2. Check the row sum (19)–(20) against [the fixed-spacing proof](notes/framed-gluons.md#the-short-part-of-the-correlation). It keeps the odd band with color-transporting spinors above half its edge. Prove the lower continuum at the pair cost.
+3. Compute the second-order effective Hamiltonian on the flux-free sector of the lattice class, and the dimensionless breaking as a function of hopping over flux energy.
+4. For the lepton leg write the term of the divergence that creates the meson–lepton pair. By (4) a gluonic or hadronic term gives zero between nondegenerate states below an antibaryon mass. Test on the pion and the muon, whose masses add to 245.23 MeV.
+5. In QCD use the strict edges $2m_\pi$ and $3m_\pi$ of (17) for flavor-singlet gluonic probes. A hard threshold of hadronic size needs a limit such as large $N_c$ or a protected channel. None has been found.
+
 ## The estimate to attack now
 
 Use the unnormalized Haar partition integral $\mathfrak Z$ at the **same fine spacing and bare coupling** $\beta_{a,R}$ on the returning cube and both comparison cubes. Write $\mathcal L=\liminf_{R\to\infty}\liminf_{a\downarrow0}$ along the selected periods. At one fixed admissible length $U$ seek
