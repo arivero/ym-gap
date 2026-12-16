@@ -25,6 +25,7 @@ PREAMBLE = r"""
 \usepackage{xcolor,needspace,fancyhdr,titlesec,parskip,enumitem}
 \usepackage{longtable,booktabs,array,calc}
 \usepackage{hyperref,bookmark}
+\providecommand{\lt}{<}\providecommand{\gt}{>}
 \definecolor{ink}{HTML}{1C3042}
 \definecolor{teal}{HTML}{096260}
 \definecolor{stone}{HTML}{B0C7CA}
