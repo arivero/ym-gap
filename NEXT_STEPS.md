@@ -169,6 +169,7 @@ The last two use the phase average, so they refute only the common bound. A sing
 **Literature assessments of the discussion questions (Claude Opus 5.5, 16 December, unreviewed).**
 
 * [What one published glueball dataset establishes](notes/lattice-evidence.md) answers [#2](https://github.com/arivero/ym-gap/issues/2). The pure $SU(3)$ spectrum of Athenodorou and Teper gives upper bounds only. With its error budget at the finest spacing a gapless tail of one to five percent of the correlator at $t=0$ stays invisible ([control](controls/tail_detection.py)). Open: the uniform lower estimate of its §3.2, and a positivity band bound for the matched stress correlator.
+* [What glueball masses establish](notes/glueball-evidence.md) answers [#1](https://github.com/arivero/ym-gap/issues/1) channel by channel. QCD candidates are resonances above lighter hadrons. Pure $SU(3)$ gives $\Delta\le m_{0^{++}}=3.405(21)\sqrt\sigma$ and no lower bound. Lattice stress matrix elements place the scalar and tensor glueballs in the two stress channels of this repository. Open: the diagonal correlator of the matched zero-momentum $\theta_{12}$, omitted from the published fit, and a lower bound on its edge.
 
 ### A possible application of PionGap
 
