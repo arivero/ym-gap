@@ -157,6 +157,15 @@ The issues preserve the questions, sources, assumptions and proposed tests at th
 
 **A flowed one-slice source at four lattice spacings (Fable 5.2 xmax, 14 December).** [The slice-flow note](notes/slice-flow.md) measures the source proposed in [navstokgap issue 18](https://github.com/arivero/navstokgap/issues/18), the magnetic energy of one time slice after spatial gradient flow, in a box of $1.37$ fm at $a=0.17$ to $0.057$ fm. At flow radius $0.48$ fm the finite-box continuum fit is $t^{5/2}\chi=0.282(3)$. With the stated three-standard-error intervals for the data, positivity gives estimated lower bounds of $0.76$ to $0.82$ on the fraction of variance at thermal energy differences between $0.58$ and $4.6$ GeV. The free control also retains almost all its weight in this band. At the coarsest spacing the fitted level is stable as the box and flow radius change, with peak overlap around $0.3$ to $0.5$ fm. These results guide trial construction. No common lower spectral edge follows.
 
+**What a negative answer would need ([#3](https://github.com/arivero/ym-gap/issues/3), answered 16 December).** Finite data decide neither direction. Adding arbitrarily small gapless weight to a gapped measure, or deleting the weight of a gapless measure below a small energy, changes any finite set of readings by less than a given tolerance. For the specified history a disproof needs one of the following, and each is open.
+
+* Unit vectors orthogonal to the vacua whose energies tend to zero. This is necessary and sufficient for gaplessness in one phase.
+* One fixed positive reflected correlation with $C(t_n)\ge e^{-o(t_n)}$ on an unbounded sequence.
+* Divergence of the planar displacement variance per unit time, by [transverse displacement (4)](notes/transverse-displacement.md#2-why-removing-these-sectors-still-tests-every-channel) and [the moment identity](notes/transverse-displacement.md#4-a-moment-and-a-directly-measurable-loss).
+* Under the stress and phase assumptions, failure of [the two-window test (3)](notes/ward-windows.md#1-two-windows-avoid-a-false-negative) at every radius, which is equivalent to $M=0$.
+
+The last two use the phase average, so they refute only the common bound. A single gapless phase needs the phase-specific version.
+
 ### A possible application of PionGap
 
 [PionGap's nuclear matching programme](https://github.com/arivero/piongap/blob/1f33aa8057d54252f1672ebddbc41d43b553d0cf/nuclear-mechanics.md#what-must-be-matched) suggests a first prediction for QCD with electromagnetism and the low-energy Fermi interaction for beta processes. Can independently matched few-body interactions reproduce the extra binding of helium-4 without using its mass as an input? The combination $B({}^4\mathrm{He})-B({}^3\mathrm{H})-B({}^3\mathrm{He})+B({}^2\mathrm{H})$ cancels the free nucleon masses and is about $14.320$ MeV from [AME2020](https://amdc.impcas.ac.cn/masstables/Ame2020/filel.html).
