@@ -12,11 +12,13 @@ Run `make lepton-frame` with NumPy for [the lepton candidate](../notes/lepton-fr
 
 ## Creation thresholds and the current
 
-Run `make gluon-threshold` with NumPy and SciPy. The four scripts cover different operations.
+Run `make gluon-threshold` with NumPy and SciPy. The six scripts cover different operations.
 
 * [gluon_threshold.py](gluon_threshold.py) checks free-field support, a two-pole mass derivative, the inverse-time kernel, the Euclidean witness with imperfect overlap and both ordered resolvents. Gamma matrices in a chiral basis test the two mass-split divergences and the full equal-mass charge anticommutator in three frames. [Local theorem and current](../notes/gluon-threshold.md)
 * [gluon_trigger.py](gluon_trigger.py) differentiates the matrix superpotential and scalar potential, compares all 52 real scalar, 34 Weyl and eight vector modes, tests the gauge directions, and inverts the lowest odd mass for the baryon lifting term. The background samples supplement the analytical global proof. [Color model](../notes/gluon-trigger.md)
 * [framed_gluons.py](framed_gluons.py) checks the conditional row sums, the sign of the three-frequency test and its lower constant with rational arithmetic. A small torus with noncommuting links checks the two-column color frame, Wilson spinor and free scaling factors. [Two gluonic thresholds](../notes/framed-gluons.md)
+* [light_spinor.py](light_spinor.py) encloses the interaction, high-energy and spatial propagation errors by rational inequalities. A separate finite rotor checks the inverse moment, the nilpotent bracket and the transfer to a mobile probe. [Light-spinor bound](../notes/light-spinor.md)
+* [wilson_spinor.py](wilson_spinor.py) checks the Wilson sea application of [the local response](../notes/light-spinor.md#7-a-test-including-virtual-pairs). It tests the determinant and compares an antiperiodic sum with the analytic propagator. Optional `.venv-gpu/bin/python -B controls/wilson_spinor.py --compare-gpu` reports CPU and synchronized GPU times for this same sum using NumPy and CuPy. No timing is a premise of the proof.
 * [gap_response.py](gap_response.py) tests a moving low eigenspace, a degenerate thermal spectrum, positive variation with two turns, the midpoint filters and the matching projection. It uses rational enclosures for the free eight-vector crossing. [Spectral transport and the box](../notes/gap-response.md)
 
 The programs run without external ensembles. They give no numerical estimate of the gluonic lower edge in physical QCD. Use `make charge-pdfs` with Pandoc and pdfLaTeX to regenerate the reading copies.

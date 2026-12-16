@@ -22,6 +22,8 @@
 
 Run `make gluon-threshold`. The [calculations](controls/README.md#creation-thresholds-and-the-current) include the massive charge bracket at nonzero momentum, the color Hessian, the lattice constants and a positive-variation test. The gapless scalar example is anisotropic at fixed spacing. The continuum frame example sends the gauge coupling to zero. A common interacting four-dimensional continuum test is the open step.
 
+**Reverse ordering.** [The light-spinor theorem](notes/light-spinor.md) constructs an actual transition from a higher gluonic band to a mobile spinor below it. The first model preserves particle number. [The second model](notes/light-spinor.md#7-a-test-including-virtual-pairs) includes a dynamical Wilson determinant. It keeps a protected odd sector because the fermion mass is invariant under conjugation of each dressed link independently. Test this when the spinor hopping itself sees the color orientation. A lower continuum can then open. The [dimensionless criterion (21)](notes/light-spinor.md#8-what-scales-and-what-survives-a-change-of-cutoff) separates a change of units from a continuum limit. For the [three weak doublets](https://github.com/arivero/dualsm/issues/22), test the overlap of a physical charge with these two bands before fitting its breaking scale.
+
 ## The estimate to attack now
 
 Use the unnormalized Haar partition integral $\mathfrak Z$ at the **same fine spacing and bare coupling** $\beta_{a,R}$ on the returning cube and both comparison cubes. Write $\mathcal L=\liminf_{R\to\infty}\liminf_{a\downarrow0}$ along the selected periods. At one fixed admissible length $U$ seek
