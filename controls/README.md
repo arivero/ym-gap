@@ -32,6 +32,7 @@ Run `make gluon-threshold` with NumPy, SciPy and SymPy. The scripts cover differ
 * [odd_edge.py](odd_edge.py) checks the minimal transfer factors, frame overlap, Wilson traces, mixed coefficient and row bounds in [the joint expansion](../notes/odd-edge.md).
 * [boosted_stress.py](boosted_stress.py) verifies the unequal-mass axes, angular polynomial and constants of [the boosted spin-two estimate](../notes/boosted-stress.md) using SymPy and rational arithmetic.
 * [stress_pair.py](stress_pair.py) computes the free photon polarization tensor, Gaussian overlaps, massive exponential rate and Schwinger subtraction in [the pair calculation](../notes/stress-pair.md).
+* [ward_windows.py](ward_windows.py) checks directional trace reconstruction in the massless control, the moment comparison and the finite-time difference used in [the two-window criterion](../notes/ward-windows.md).
 * [gap_response.py](gap_response.py) tests a moving low eigenspace, a degenerate thermal spectrum, positive variation with two turns, the midpoint filters and the matching projection. It uses rational enclosures for the free eight-vector crossing. [Spectral transport and the box](../notes/gap-response.md)
 
 The programs run without external ensembles. They give no numerical estimate of the gluonic lower edge in physical QCD. Use `make charge-pdfs` with Pandoc and pdfLaTeX to regenerate the reading copies.
