@@ -1,6 +1,6 @@
 PYTHON ?= python3
 
-.PHONY: check wilson gpu piongap two-norm charge-pdfs baryon-charge gluon-threshold lepton-frame
+.PHONY: check wilson gpu piongap two-norm charge-pdfs baryon-charge gluon-threshold boosted-stress lepton-frame
 check:
 	$(PYTHON) controls/spectrum.py
 	$(PYTHON) controls/pion_frame.py
@@ -83,6 +83,9 @@ gluon-threshold:
 	$(PYTHON) -B controls/flux_splitting.py
 	$(PYTHON) -B controls/crossed_threshold.py
 	$(PYTHON) -B controls/odd_edge.py
+	$(MAKE) boosted-stress
+
+boosted-stress:
 	$(PYTHON) -B controls/boosted_stress.py
 	$(PYTHON) -B controls/stress_pair.py
 	$(PYTHON) -B controls/ward_windows.py

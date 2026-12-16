@@ -64,6 +64,15 @@ $$
 
 Equation (4) is at most $N_b/4$ at every $b\le b_R$. Thus $M\ge b_R$ with continuous tests, or $M\ge b_R/2$ on the dyadic grid. Divide by two for the full gap. The source constants have not been evaluated in physical units. A lower estimate $C_b(R)\ge\delta N_b$ for any fixed $\delta>0$ is sufficient, adjusting the last constant. A finite list of positive readings cannot establish (3).
 
+**A version with no division or prior trigger decision.** Let $L_b$ be the inner two-point norm squared, with a smooth filter supported in $s\le b^2$ and strictly positive on $0<s<b^2$. Normalize the inner multiplier to lie in $[0,1]$. For example take the smooth function $\exp[-1/(1-s/b^2)]$ below the upper cutoff and zero beyond, with a smooth continuation outside the spectral cone. Then (3) is exactly the family of inequalities
+
+$$
+                 L_b\,[2 C_b(R)-N_b]\ge0 .
+ \tag{3a}
+$$
+
+The factors may be measured on two independent copies with the same averaged spectral law. In particular selection of the same random phase on both copies would generally compute a different product. All disconnected terms between the copies are intentional. A useful error budget follows from $P L_b\le N_b$. If the left side is bounded below by $-\epsilon P L_b^2$ with a common $0\le\epsilon<1$, then (3) holds with relative constant $(1-\epsilon)/2$. An absolute error independent of $L_b$ would lose control of thin tails. This is a relative target for a Wilson estimate. We have no positivity argument for the indicated signed insertion on that law.
+
 ## 2. A moment recursion and an independent planar reading
 
 Let $I_j=\int_{0<s\le S}s^{-j}d\bar\beta_2(s)$ for fixed finite $S>0$. In the continuous version (3) implies

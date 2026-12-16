@@ -12,6 +12,16 @@ $$
 
 This project takes up [PionGap's open Wilson estimate](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/NEXT.md#can-an-energy-density-estimate-give-the-pure-yangmills-gap). The pure Wilson law contains only gauge links. **A positive rate uniform in growing spatial volume remains unproved.** The calculations below are working derivations. External review of the new deductions is still needed.
 
+## Can arbitrarily light states carry the translation charge?
+
+**A fixed-radius test is equivalent to a gap.** Prepare the spin-two part of the total stress at fixed nonzero spatial momentum resolution. If there is weight below mass $b$, use a smooth packet that retains those states and extends to $2b$. Test whether a single signed spatial average recovers at least half the energy for every such packet in this family. The [two-window criterion](notes/ward-windows.md) ([PDF](notes/ward-windows.pdf)) gives the equivalence, a two-copy inequality without division, and the connection to the planar and cube tests. **The lower estimate on the interacting Wilson law is open.**
+
+* [Boosted spin-two stress](notes/boosted-stress.md) ([PDF](notes/boosted-stress.pdf)) proves the obstruction at small mass. For either extremal spin projection, packets with mass at most $\mu$ require a recovery radius growing at least as $\mu^{-2/5}$ in fixed units. The proof uses rotations and finite-energy stress bounds and permits a continuous mass spectrum. A positive normalized null-energy measurement would give the stronger inverse-mass scale.
+* [Free two-particle controls](notes/stress-pair.md) ([PDF](notes/stress-pair.pdf)) show how a massless continuum carries the full charge while the finite-transfer response vanishes. A packet squeezed onto a positive two-particle threshold also spreads. The two windows prevent this false negative.
+* [The joint support theorem](notes/current-support.md) ([PDF](notes/current-support.pdf)) extends the local threshold theorem to every open hole in the vacuum energy–momentum support. Under the local supersymmetry Ward identities it gives identical positive timelike support for the spin-two stress and spin $3/2$ supercurrent even in a broken vacuum. The weights can differ. This comparison concerns a theory with the specified current.
+
+These are analytical working results by GPT-6 Codex, with GPT-6.2 Sol on the angular, free-field and current calculations. See [the next test](NEXT_STEPS.md#the-translation-charge-at-fixed-radius).
+
 ## What would a gluonic gap do in the theory with matter?
 
 [The local threshold theorem](notes/gluon-threshold.md) ([PDF](notes/gluon-threshold.pdf)) gives the main result of the matter investigation. Suppose a centered local gauge-invariant probe first creates states at energy $M>0$. Locality and the relativistic spectrum force its matrix elements to vanish between states whose energies **add to less than $M$**. In particular a stable particle lighter than $M/2$ has zero forward response to that insertion. If it is the matched strong-coupling derivative, this constrains which masses can be transmitted through glue.
@@ -144,6 +154,7 @@ For the [cube comparison](notes/cube-pressure.md), run `python3 controls/cube_pr
 ```sh
 make check
 make two-norm
+make boosted-stress
 make gluon-threshold
 make baryon-charge
 make lepton-frame
@@ -152,6 +163,6 @@ make gpu PYTHON=.venv-gpu/bin/python
 make piongap PIONGAP=../piongap
 ```
 
-The first target uses Python's standard library. The two-norm and charge calculations use NumPy and SciPy. The exact flux, crossed-current and plaquette calculations also need SymPy. The lepton-frame check uses NumPy. The remaining targets respectively require NumPy, CUDA with CuPy, and the pinned PionGap checkout with its scientific Python dependencies. See [setup, tested values and limits](controls/README.md) and [source checks](reference/README.md#pinned-upstream-checks). The GPU tests include a [negative second variation on a magnetic background](notes/magnetic.md) through side 96. These commands do not start a production gauge simulation or a paid service.
+The first target uses Python's standard library. The two-norm and charge calculations use NumPy and SciPy. The four new analytical controls in `make boosted-stress` use SymPy. They are also included in `make gluon-threshold`. The lepton-frame check uses NumPy. The remaining targets respectively require NumPy, CUDA with CuPy, and the pinned PionGap checkout with its scientific Python dependencies. See [setup, tested values and limits](controls/README.md) and [source checks](reference/README.md#pinned-upstream-checks). The GPU tests include a [negative second variation on a magnetic background](notes/magnetic.md) through side 96. These commands do not start a production gauge simulation or a paid service.
 
 Astra 6.3 · [Verification key and commands](reference/README.md#signature)

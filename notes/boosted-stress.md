@@ -198,7 +198,7 @@ For the probability $d\nu=\langle\psi,D(db)\psi\rangle$ in a normalized packet o
 
 $$
  \boxed{\quad
- \nu\{|b-b_0|>1/(9\mu)\}\ge1/6,\qquad
+ \nu\lbrace |b-b_0|>1/(9\mu)\rbrace\ge1/6,\qquad
  \int |b-b_0|^2\,d\nu\ge 1/(27\mu^2).
  \quad} \tag{13}
 $$

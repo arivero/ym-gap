@@ -12,9 +12,9 @@ Use at least one space dimension, Fourier convention $e^{-iwt+i\mathbf k\cdot\ma
 
 $$
  \boxed{\quad
- \widehat u=0\text{ on }\{N<d\}\setminus V_+
+ \widehat u=0\text{ on }\lbrace N<d\rbrace\setminus V_+
  \quad\Longrightarrow\quad
- \widehat u=0\text{ on }\{N<d/3\}.\quad}
+ \widehat u=0\text{ on }\lbrace N<d/3\rbrace.\quad}
  \tag{1}
 $$
 
@@ -61,7 +61,7 @@ Use the [local theorem's field and domain assumptions](gluon-threshold.md#1-the-
 
 $$
  \begin{aligned}
- \operatorname{supp}\mathcal F_t(E(K) A_G)&\subseteq\{|w|\ge d/3\},\\
+ \operatorname{supp}\mathcal F_t(E(K) A_G)&\subseteq\lbrace |w|\ge d/3\rbrace,\\
  \sup_t\lVert E(K)D_G(t)\rVert&\ge
                \frac{2d}{3\pi}\lVert E(K)V_G\rVert .
  \end{aligned}
