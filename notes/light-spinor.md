@@ -67,7 +67,7 @@ $$
  \sum_{\mathbf n}\frac{a_{\mathbf n}^2}{a_{\mathbf n+\alpha}}(r')^{2\mathbf n}
     = e^{\sum t_j(r'_j)^2}
        \prod_{j:\alpha_j=1}\frac{1+t_j(r'_j)^2}{t_j}
-       \le e^{5\tau}(1+\tau)^3\,3/\tau^3 .
+       \le e^{5\tau}(1+\tau)^3\thinspace 3/\tau^3 .
 $$
 There are two diagonal terms, nine color choices and four real monomials in each imaginary triple product, giving 72 coefficients of magnitude one. By the triangle inequality and $K_I\ge e^{-5\tau}$,
 $$
@@ -81,7 +81,7 @@ $$
  \lambda^2|\langle u,O_e\Omega\rangle|^2
  &\le\langle u,\mathcal T u\rangle
       \langle W\Omega,(\langle l,l'\rangle K_{\rm out}) W\Omega\rangle\\
- &\le C_\tau\langle u,\mathcal T u\rangle\,\lambda .
+ &\le C_\tau\langle u,\mathcal T u\rangle\thinspace \lambda .
  \end{split}
 $$
 Here $K_{\rm out}$ is pointwise nonnegative and $W\Omega>0$. Use $T_g=\mathcal T/\lambda$ on singlets. The resulting bound on the linear functional in the $T_g^{1/2}$ norm is (2). All expansions converge on the compact coordinates, and the scalar convolution can also be factored into two half-time kernels.
@@ -142,7 +142,7 @@ $$
  \begin{split}
       \langle\Omega,p_e O_e\Omega\rangle
           &=\tfrac i2\langle\Omega,[[R_e,O_e],O_e]\Omega\rangle,\\
-      \tfrac12\int f(v) f(v')\big[O_e(v)-O_e(v')\big]^2\,dv\,dv'
+      \tfrac12\int f(v) f(v')\big[O_e(v)-O_e(v')\big]^2\thinspace dv\thinspace dv'
           &\ge e^{-25\tau}/3 .
  \end{split}
  \tag{7}
@@ -169,9 +169,9 @@ In the interaction picture the unbounded diagonal evolution is unitary at each p
 
 For $d>0$ choose a continuous filter $f$ of norm at most one with $f(m)=1$ and support $[m-d,m+d]$. Use the normalized autocorrelation of
 $$
-       h(v)=\cos^4(\pi v)\,\mathbf1_{|v|\le1/2}
+       h(v)=\cos^4(\pi v)\thinspace \mathbf1_{|v|\le1/2}
 $$
-evaluated at $(E-m)/d$. In the Fourier representation $f(E)=\int e^{it(E-m)}\,d\mu_d(t)$ the measure is positive of mass one. Indeed its density is a rescaling of $|\widehat h|^2/(2\pi\|h\|_2^2)$. The first and third absolute moments are at most $(4\pi/d)^j$, $j=1,3$. For example bound the fourth moment by Parseval on $h''$ and use Hölder. The function and its first derivative vanish at the endpoints and its cosine frequencies have magnitude at most $4\pi$. Thus, with $r=4\pi R/d$, (9) gives
+evaluated at $(E-m)/d$. In the Fourier representation $f(E)=\int e^{it(E-m)}\thinspace d\mu_d(t)$ the measure is positive of mass one. Indeed its density is a rescaling of $|\widehat h|^2/(2\pi\|h\|_2^2)$. The first and third absolute moments are at most $(4\pi/d)^j$, $j=1,3$. For example bound the fourth moment by Parseval on $h''$ and use Hölder. The function and its first derivative vanish at the endpoints and its cosine frequencies have magnitude at most $4\pi$. Thus, with $r=4\pi R/d$, (9) gives
 $$
      \sup_x\sum_y\|[f(H_1)-f(H_d)]_{xy}\|
                             \le 2r+5600r^3 .
@@ -202,7 +202,7 @@ $$
 $$
 The unperturbed lower term in (11) exceeds $0.11784$. The propagation correction is below $0.04245$ and the high tail below $0.00167$. Division by $u_0<0.578$ gives the first assertion of (A). For $Y=L[H,Q]P$, both spectral restrictions of $H$ are bounded. The bracket here denotes the compressed form. Integration of the derivative of $e^{sH_L}LQP e^{-sH_P}$ gives
 $$
-      LQP=-\int_0^\infty e^{sH_L}Y e^{-sH_P}\,ds,\qquad
+      LQP=-\int_0^\infty e^{sH_L}Y e^{-sH_P}\thinspace ds,\qquad
       \|Y\|\ge(\theta-m-d)\|LQP\| .
  \tag{12}
 $$
@@ -224,7 +224,7 @@ $$
 
 For $A(t)=L[Q(t),O_e]\Omega$ use $Q(t)=e^{itH}Qe^{-itH}$. In the first ordering the intermediate state is in the odd color sector and the output has energy at most $m+d$. In the second ordering $Q\Omega$ itself is odd under $\mathcal C_g$, hence has energy at least $\theta$. It follows that $A(t)$ has no time frequencies of magnitude below $\delta=\theta-m-d$. This uses the symmetry sector bound (1) on the lattice. The [continuum theorem](gluon-threshold.md#2-two-energies-can-be-excluded-by-one-vacuum-measurement) instead obtains the exclusion by causality from one local probe.
 
-For a finite-time-weight measurement let $w_\delta(t)$ be the positive probability density constructed as in §4 with $h(v)=\cos(\pi v)\mathbf1_{|v|\le1/2}$ and scale $\delta$. Its Fourier transform is supported on $[-\delta,\delta]$, vanishes at the two ends and $\int t^2w_\delta(t)\,dt=\pi^2/\delta^2$. The support gives $\int A(t)w_\delta(t)dt=0$. One may first take scale smaller than $\delta$, then use convergence in $L^1$ and boundedness at fixed volume. Therefore
+For a finite-time-weight measurement let $w_\delta(t)$ be the positive probability density constructed as in §4 with $h(v)=\cos(\pi v)\mathbf1_{|v|\le1/2}$ and scale $\delta$. Its Fourier transform is supported on $[-\delta,\delta]$, vanishes at the two ends and $\int t^2w_\delta(t)\thinspace dt=\pi^2/\delta^2$. The support gives $\int A(t)w_\delta(t)dt=0$. One may first take scale smaller than $\delta$, then use convergence in $L^1$ and boundedness at fixed volume. Therefore
 $$
  \left(\frac{\int w_\delta(t)\|A(t)-A(0)\|^2dt}
                  {\int w_\delta(t)t^2dt}\right)^{1/2}
@@ -289,13 +289,13 @@ For a fixed set of active plaquettes, put a sign on each incidence of a plaquett
 
 A negative cycle requires odd temporal winding. To see it lift the consecutive links and plaquettes to the cover, using their time midpoints. The exceptional incidence is exactly the change of sheet on progressing from a crossing plaquette to its far spatial link, or vice versa. A link-to-link step through a plaquette changes time by at most one. A simple negative cycle therefore visits at least $N_t$ distinct active plaquettes, successive ones sharing a link. There are at most 20 next plaquettes from any one. With $W$ spatial sites, the probability of such a path is at most
 $$
-                   6 W N_t\,20^{N_t-1}(3\tau)^{N_t}.
+                   6 W N_t\thinspace 20^{N_t-1}(3\tau)^{N_t}.
 $$
 By nonnegativity this bounds the exceptional fraction in either integral. Since $0\le Z_{\mathcal C}\le Z$, the same bound holds on $\operatorname{Tr}_{-}e^{-N_t H}/\operatorname{Tr}e^{-N_t H}$ by subtracting and dividing by two. Taking $N_t$-th roots at fixed spatial volume proves (16). In particular all ground states are even under $\mathcal C_g$. A coupling of the spinors to the missing link signs would invalidate the change of variables.
 
 ### A nonzero response below that threshold
 
-Use $O_e$ from §2. Let $L_e$ generate the link rotation $V_e\mapsto\exp(iu\,\operatorname{diag}(1,-1,0))V_e$ at $u=0$. Thus $D_e=L_e O_e=\operatorname{Re}((V_e)_{11}+(V_e)_{22})$, while $L_e S_y=0$ for every $y$. Write $L_e^\epsilon$ for the central difference of these two translations at $\pm\epsilon$. For this test use the bounded one-link generator
+Use $O_e$ from §2. Let $L_e$ generate the link rotation $V_e\mapsto\exp(iu\thinspace \operatorname{diag}(1,-1,0))V_e$ at $u=0$. Thus $D_e=L_e O_e=\operatorname{Re}((V_e)_{11}+(V_e)_{22})$, while $L_e S_y=0$ for every $y$. Write $L_e^\epsilon$ for the central difference of these two translations at $\pm\epsilon$. For this test use the bounded one-link generator
 $$
       p_e^\epsilon=-\tfrac i2\{D_e,L_e^\epsilon\},\qquad
       Q_\alpha^\epsilon=\sum_{y,i,r}(\sigma_i)_{\alpha r}
@@ -306,7 +306,7 @@ Use one link per term here. The $p_e^\epsilon$ commute with one another and with
 For $e=(x,3)$, $Q^\epsilon=Q_\uparrow^\epsilon$, the commutator on the vacuum tends in norm to
 $$
        [Q^\epsilon,O_e]\Omega\ \longrightarrow\
-                    -i\,D_e^2\hat b_{x\uparrow}^\dagger\Omega=-i\,v .
+                    -i\thinspace D_e^2\hat b_{x\uparrow}^\dagger\Omega=-i\thinspace v .
  \tag{17}
 $$
 Indeed the translated differences of $O_e$ tend uniformly to $D_e$ and the group shifts tend strongly to the identity. No differentiability of the vacuum or of a global charge is required. This is a local reading of a baryon component mixed with a lepton through (15).
@@ -328,7 +328,7 @@ $$
 $$
 Integrate $(b_m-e^{ik_0})/[2b_m(\cosh E_k-\cos k_0)]$ against $e^{ink_0}$. The antiperiodic sums converge at fixed spatial volume. Both contributions are positive. At mass one, $2\le b_m\le8$ and $2\cosh E_k\le b_m+4/b_m\le8.5$. Thus the light part before its mixing fraction is at least $9^{-n}/18$. The Haar lower comparison on the two separated links gives
 $$
-           C(n)\ge (9^{-n}/36-\eta)\,e^{-2c}/9
+           C(n)\ge (9^{-n}/36-\eta)\thinspace e^{-2c}/9
  \tag{19}
 $$
 whenever the bracket is positive. At $n=1$, $\tau=10^{-6}$ and $h=8.5$ this implies

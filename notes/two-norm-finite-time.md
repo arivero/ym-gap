@@ -39,13 +39,13 @@ $$
 Consequently the scalar projector vanishes and the spin-two contraction is
 
 $$
- \frac12|\widehat g(q)|^2\,s(s+r^2)r^4\,
-       d\beta_2(s)\,\frac{d^2q\,dk}{2E}.                         \tag{1}
+ \frac12|\widehat g(q)|^2\thinspace s(s+r^2)r^4\thinspace 
+       d\beta_2(s)\thinspace \frac{d^2q\thinspace dk}{2E}.                         \tag{1}
 $$
 
 The null longitudinal contribution also vanishes. The angular integral in
-$d^2q=r\,dr\,d\theta$ leaves **$r^5\,dr$**. In particular, substituting the
-ordinary radial measure $r\,dr$ would change the limiting exponent from
+$d^2q=r\thinspace dr\thinspace d\theta$ leaves **$r^5\thinspace dr$**. In particular, substituting the
+ordinary radial measure $r\thinspace dr$ would change the limiting exponent from
 three to one and give the wrong estimator.
 
 For a real source of integral one put
@@ -70,20 +70,20 @@ $a t I_2$ multiplies its Fourier transform by $e^{-at r^2/2}$ and its
 squared envelope by $e^{-at r^2}$. The axial integral is
 
 $$
- \int_{\mathbb R}\frac{e^{-t\sqrt{\mu^2+k^2}}}{2\sqrt{\mu^2+k^2}}\,dk
+ \int_{\mathbb R}\frac{e^{-t\sqrt{\mu^2+k^2}}}{2\sqrt{\mu^2+k^2}}\thinspace dk
        =K_0(t\mu).                                             \tag{3}
 $$
 
 This follows by $k=\mu\sinh v$; see [DLMF 10.32.9][dlmf-integral].
 Let $db(m)$ be the pushforward of $d\beta_2(s)$ under $m=\sqrt{s}$.
-Thus, if $d\beta_2(s)=f(s)\,ds$, then $db(m)=2m f(m^2)\,dm$.
+Thus, if $d\beta_2(s)=f(s)\thinspace ds$, then $db(m)=2m f(m^2)\thinspace dm$.
 Define
 
 $$
  \begin{split}
  S_a(m,t)&=m^2\int_0^\infty r^5(m^2+r^2)G(r)e^{-at r^2}
-                      K_0(t\sqrt{m^2+r^2})\,dr,\\
- F_a(t)&=C\int_{(0,\infty)} S_a(m,t)\,db(m),\\
+                      K_0(t\sqrt{m^2+r^2})\thinspace dr,\\
+ F_a(t)&=C\int_{(0,\infty)} S_a(m,t)\thinspace db(m),\\
  R_a(t)&=\frac{F_a(t)}{F_0(t)},\qquad
  \widehat M_a(t)=\frac{R_a(t)^{-1/3}-1}{2a}\quad(a>0).            \tag{4}
  \end{split}
@@ -162,7 +162,7 @@ Even at a strictly positive edge, the continuous density
 
 $$
  db(M+\varepsilon)
-   =e^{-c/\varepsilon^p}\chi(\varepsilon)\,d\varepsilon,
+   =e^{-c/\varepsilon^p}\chi(\varepsilon)\thinspace d\varepsilon,
  \qquad c,p>0,                                                 \tag{7}
 $$
 
@@ -182,7 +182,7 @@ First take $d\beta_2(s)=s^\alpha ds$, $\alpha>-1$, and $G=1$.
 Set $U=t\sqrt{s+r^2}$ and $V=r^2/(s+r^2)$. The positive measure factorizes:
 
 $$
- U^{2\alpha+11}K_0(U)\,dU,\qquad
+ U^{2\alpha+11}K_0(U)\thinspace dU,\qquad
  V\sim\operatorname{Beta}(3,\alpha+2).
 $$
 
@@ -196,7 +196,7 @@ $$
 $$
 
 Use the beta integral and
-$\int_0^\infty x^{b-1}K_0(x)\,dx
+$\int_0^\infty x^{b-1}K_0(x)\thinspace dx
 =2^{b-2}\Gamma(b/2)^2$, which also follows directly from (3).
 In these conventions $F_0(t)$ is proportional to $t^{-12-2\alpha}$.
 The smoothing multiplier is $e^{-aX/t}$, not $e^{-aX}$.
@@ -259,7 +259,7 @@ $$
 This integral has a positive Gauss-Laguerre weight and is independent of
 the two-dimensional shell reduction used by the main numerical control.
 For $\alpha=0,\gamma=0$, its absolute normalization is
-$F_0(t)=1228800\,t^{-12}$ when $C=1$.
+$F_0(t)=1228800\thinspace t^{-12}$ when $C=1$.
 
 There are also fully analytic finite-time enclosures. Let
 $T_N(z)=\sum_{n=0}^N(-z)^n\mu_n/n!$.
@@ -297,7 +297,7 @@ For $u=1+2am$ define $w_a(m)=m^{13/2}u^{-3}$.
 Uniformly for $m$ in compact subsets of $(0,\infty)$ and bounded $a\ge0$,
 
 $$
- S_a(m,t)=8\sqrt{\frac{\pi}{2}}\,
+ S_a(m,t)=8\sqrt{\frac{\pi}{2}}\thinspace 
  e^{-mt}t^{-7/2}w_a(m)
  \left[1+\frac{c_{1,a}(m)}t+
            \frac{c_{2,a}(m)}{t^2}+O(t^{-3})\right],            \tag{13}
@@ -374,7 +374,7 @@ $$
 
 The remainder in (16) is locally bounded, and the off-edge part is
 controlled with positive-time padding. The exponent is specified in
-**rest mass**, including the $ds=2m\,dm$ Jacobian.
+**rest mass**, including the $ds=2m\thinspace dm$ Jacobian.
 Put $k=0$ for an isolated atom as a separate convention; it is not an
 integrable density with exponent $-1$.
 
@@ -442,7 +442,7 @@ creates two particles. Its spin-two part has
 $$
  d\beta_2(s)=C_\phi
    \left(1-\frac{M^2}{s}\right)^{5/2}
-       \mathbf1_{s>M^2}\,ds,\qquad M=2m_\phi.                  \tag{21}
+       \mathbf1_{s>M^2}\thinspace ds,\qquad M=2m_\phi.                  \tag{21}
 $$
 
 This follows directly from the Wick two-particle matrix element:
@@ -497,7 +497,7 @@ $$
 $$
 
 Use the exact convex combination with weights $F_0$ and
-$R_{\rm cont}-R_{\rm atom}=-6ak\,u^{-4}/t+O(t^{-2})$.
+$R_{\rm cont}-R_{\rm atom}=-6ak\thinspace u^{-4}/t+O(t^{-2})$.
 If the atomic term on the right is expanded, add its own $O(t^{-3})$
 remainder. For $0<k<1$ a fractional power $t^{-1-k}$ precedes the
 second integer power. At $k=1$ it changes $B_2$; at $k>1$ it leaves
@@ -526,7 +526,7 @@ Within the atomic and regular continuous-edge classes of section 5,
 the first-order width difference satisfies
 
 $$
- t\,[\widehat M_a(t)-\widehat M_b(t)]
+ t\thinspace [\widehat M_a(t)-\widehat M_b(t)]
        \longrightarrow
        2\left[(1+2aM)^{-1}-(1+2bM)^{-1}\right].                \tag{25}
 $$
@@ -617,7 +617,7 @@ More generally, if $M>0$ is known exactly, the shell limit gives
 
 $$
  \lim_{t\to\infty}e^{Mt}t^{7/2}F_a(t)
-   =C\,8\sqrt{\pi/2}\,M^{13/2}(1+2aM)^{-3}\,b(\{M\}).          \tag{29}
+   =C\thinspace 8\sqrt{\pi/2}\thinspace M^{13/2}(1+2aM)^{-3}\thinspace b(\{M\}).          \tag{29}
 $$
 
 This distinguishes an edge atom from any atomless edge, including a
@@ -700,7 +700,7 @@ $$
  \le\left(1+\frac{2am}{1+2\gamma m/t}\right)^{-3}.
 $$
 
-Average with the positive $S_0\,db$ weights and use $m\ge M$ to
+Average with the positive $S_0\thinspace db$ weights and use $m\ge M$ to
 obtain (31). When $1-2\gamma\widehat M_a/t>0$, it gives the explicit
 **upper** bound
 
@@ -731,14 +731,14 @@ in the direction required for an upper bound.
 
 For a fully quantitative comparison, put
 $y=t(\sqrt{m^2+r^2}-m)$ and
-$B(z)=e^z\sqrt{2z/\pi}\,K_0(z)$. Exactly,
+$B(z)=e^z\sqrt{2z/\pi}\thinspace K_0(z)$. Exactly,
 
 $$
  \begin{split}
- S_a(m,t)={}&\sqrt{\pi/2}\,m^2 e^{-mt}t^{-7/2}
+ S_a(m,t)={}&\sqrt{\pi/2}\thinspace m^2 e^{-mt}t^{-7/2}
  \int_0^\infty y^2(2m+y/t)^2(m+y/t)^{5/2}\\
  &\quad\cdot e^{-(1+2am)y-ay^2/t}
- G\!\left(\sqrt{2my/t+y^2/t^2}\right) B(mt+y)\,dy .
+ G\negthinspace \left(\sqrt{2my/t+y^2/t^2}\right) B(mt+y)\thinspace dy .
  \end{split}                                                  \tag{34}
 $$
 
@@ -810,8 +810,8 @@ Positivity and $E\ge M+\delta$ on the tail give, for $t\ge t_0$,
 
 $$
  \begin{split}
- F_a^-(t)&=C\int_M^{M+\delta}S_a^-(m,t)h_-(m)\,dm,\\
- F_a^+(t)&=C\int_M^{M+\delta}S_a^+(m,t)h_+(m)\,dm
+ F_a^-(t)&=C\int_M^{M+\delta}S_a^-(m,t)h_-(m)\thinspace dm,\\
+ F_a^+(t)&=C\int_M^{M+\delta}S_a^+(m,t)h_+(m)\thinspace dm
                   +T e^{-(M+\delta)(t-t_0)},\\
  \frac{F_a^-}{F_0^+}&\le R_a(t)\le
                \min\left(1,\frac{F_a^+}{F_0^-}\right)

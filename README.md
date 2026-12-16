@@ -107,7 +107,7 @@ On a periodic Wilson lattice let $A=d_\omega^*d$ be the nonnegative generator fo
 
 $$
  \limsup_{R\to\infty}\limsup_{a\downarrow0}
- \left\|\mathbf1_{(0,c\beta a^2)}(A)D_k\right\|_{L^2(\omega)}^2=0\,?
+ \left\|\mathbf1_{(0,c\beta a^2)}(A)D_k\right\|_{L^2(\omega)}^2=0\thinspace ?
  \tag{W}
 $$
 

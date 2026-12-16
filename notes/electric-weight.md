@@ -19,8 +19,8 @@ Normalize the expected spectral weight by this gradient's own expected squared n
 $$
  \begin{split}
      \mu_s^{\rm el}((-\infty,x])&\le C y^3(1+|\log y|),\\
-     \lim_{s\downarrow0}\int f\,d\mu_s^{\rm el}
-             &=\int_{[-\pi,\pi]^4} f(\Lambda(k))\,\frac{\Lambda(k)}8
+     \lim_{s\downarrow0}\int f\thinspace d\mu_s^{\rm el}
+             &=\int_{[-\pi,\pi]^4} f(\Lambda(k))\thinspace \frac{\Lambda(k)}8
                                             \frac{d^4k}{(2\pi)^4}
  \end{split}                                                       \tag{2}
 $$
@@ -69,7 +69,7 @@ Use the ordinary cube Poincaré inequality and the connection estimate of [spin 
 In this coordinate variation $d Y_e(u)=s^{-1}\langle E_e,(D_Aw)_e\rangle$. Thus for any coefficients $b_e$, the squared derivative of $\sum b_eY_e$ is bounded by $C\nabla^2\mathcal V(u,u)\sum_e |b_e|^2 |E_e|^2$. The convex-domain variance inequality gives
 $$
                \operatorname{Var}_\nu(\textstyle\sum b_eY_e)
-                   \le C\sum_e |b_e|^2\,\nu |E_e|^2 .
+                   \le C\sum_e |b_e|^2\thinspace \nu |E_e|^2 .
 $$
 Indeed solve the Neumann equation for the centered function, integrate the gradient pairing by parts and apply Cauchy–Schwarz in the Hessian metric. The differentiated equation bounds the integrated Hessian form on the solution gradient by the variance, with the nonnegative boundary term of [spin loss (4)](spin-loss.md#1-removing-the-dependence-on-distant-spin-boundary-values). Approximate the convex sets there as in that proof.
 
@@ -89,10 +89,10 @@ For fixed $j$, include the bonds $e$ within distance $s^{-2}$ in one polynomial 
 $$
        \mathbb E\sum_{e\ {\rm near}\ j}|C_{je}|^2
           \le 2\mathbb E\left[
-             \mathbb E[|\mathcal R_j|^2\mid\mathcal X]\,\|\Sigma\|_{\rm op}\right]
+             \mathbb E[|\mathcal R_j|^2\mid\mathcal X]\thinspace \|\Sigma\|_{\rm op}\right]
           \le C s^2(1+|\log s|).                                  \tag{7}
 $$
-For the remaining entries use [spin screening (1)](spin-screening.md) on the two copies. Their conditional product costs at most twice the single-copy total variation bound on the center-invariant near data and the far spins. Under the product of the two regional marginals the difference $Y'_e-Y_e$ has mean zero. The suprema of both factors are polynomial in $1/s$, so the second moment is bounded by a fixed polynomial times $e^{-c\,d(j,e)/M}$ with $M=\lceil s^{-6/5}\rceil$. The sum past $s^{-2}$ is negligible at every power by the cubic shell count. Thus (7) holds for the full row. Sum all rows in the layer, contract by $Q$, and divide by the number of bonds using translation and spatial permutation symmetry. This gives the squared error in (3) for each fixed $e$. In particular the spatial torus volume cancels.
+For the remaining entries use [spin screening (1)](spin-screening.md) on the two copies. Their conditional product costs at most twice the single-copy total variation bound on the center-invariant near data and the far spins. Under the product of the two regional marginals the difference $Y'_e-Y_e$ has mean zero. The suprema of both factors are polynomial in $1/s$, so the second moment is bounded by a fixed polynomial times $e^{-c\thinspace d(j,e)/M}$ with $M=\lceil s^{-6/5}\rceil$. The sum past $s^{-2}$ is negligible at every power by the cubic shell count. Thus (7) holds for the full row. Sum all rows in the layer, contract by $Q$, and divide by the number of bonds using translation and spatial permutation symmetry. This gives the squared error in (3) for each fixed $e$. In particular the spatial torus volume cancels.
 
 ## 4. The extra momentum factor
 

@@ -40,8 +40,8 @@ $$
 A single endpoint envelope can be enlarged to include all the local powers in the interval estimates. Suppose for some $\sigma<1$, fixed finite $C$ and every such list on the one unconditioned history,
 $$
  \boxed{\qquad
-       \mathbb E X^2\le C_R D_{\rm end}\, B^{\sigma+o(1)},\qquad
-       \mathbb E X^4\le C_R D_{\rm end}\,\exp(C_R z^C\log B).
+       \mathbb E X^2\le C_R D_{\rm end}\thinspace  B^{\sigma+o(1)},\qquad
+       \mathbb E X^4\le C_R D_{\rm end}\thinspace \exp(C_R z^C\log B).
  \qquad}                                                          \tag{3}
 $$
 Use $0\le\sigma<1$ and uniform little-oh terms in these estimates. The second exponent is allowed to be larger than any fixed power of $B$ when exponentiated. This is a more precise demand than the earlier estimate $\exp(C_\epsilon B^\epsilon)$ even though the latter holds for every fixed $\epsilon>0$.
@@ -85,7 +85,7 @@ $$
 The last center derivative costs only $B^{o(1)}$. Summing half the squared changes over the links gives
 $$
       a_n^{-2}\langle F_n,H_n F_n\rangle
-             \le C_{R,j,k}\, a_m^{-6} B^{\sigma-1+o(1)}
+             \le C_{R,j,k}\thinspace  a_m^{-6} B^{\sigma-1+o(1)}
                 \ \longrightarrow\ 0 .                           \tag{5}
 $$
 By conditional contraction $F_n$ approximates $G_{k,j}$ on the fine field. Insert it in the variational formula for the rate-one loss at its prescribed $a_n^2$ shift. Thus the loss of $G_{k,j}$ tends to zero at fixed $R,k,j$. The [fixed-list normalization and matching bounds](directional.md#exact-rate-in-both-ordered-limits) and [full-link comparison](full-link-comparison.md) give the vanishing result. This would concern the **sufficient certificate**. It would not imply a gapless physical spectrum.

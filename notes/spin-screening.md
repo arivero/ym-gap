@@ -11,7 +11,7 @@ $$
  \boxed{\quad
    \mathbb E\big\|\nu([V_S],V_T)
                  -\nu([V_S])\otimes\nu(V_T)\big\|_{\rm TV}
-        \le C (1+N_S)^2 e^{-c\,d(S,T)/M} .\quad}                   \tag{1}
+        \le C (1+N_S)^2 e^{-c\thinspace d(S,T)/M} .\quad}                   \tag{1}
 $$
 Here $N_S$ is the number of large boxes meeting $S$ in the [tiling of the layer](spin-defects.md), total variation is in $[0,1]$, and the expectation is over the actual $\mathcal X$. The constants are independent of the fine period on the admitted high tails. The right side has no size cost for $T$. The proof uses the simultaneous bound (1) of spin defects. All estimates are in the original positive Wilson law. This improves the [one-patch estimate (3)](spin-loss.md#1-removing-the-dependence-on-distant-spin-boundary-values), which has an additive error smaller than any fixed power of $s$ on polynomially many sites.
 
@@ -52,14 +52,14 @@ In particular the sign law is invariant under reversing all signs. For any joint
 For any two distinct frozen groups $A,B$, the maximum mixed finite difference of the log sign weight, over all settings of the other signs, is bounded by
 $$
        \Delta_{AB}\le C s^{-p_0}
-           \sum_{x\in A,\, y\in B}
-            \exp[-c s(M/l)\,d_{\rm grid}(x,y)]                    \tag{3}
+           \sum_{x\in A,\thinspace  y\in B}
+            \exp[-c s(M/l)\thinspace d_{\rm grid}(x,y)]                    \tag{3}
 $$
 for a fixed finite $p_0$. Here each index is a large box and $l=s^{-1/10+o(1)}$ is the small-cube side. Distinct groups have grid distance at least two.
 
 To prove this, in each active integral connect the four potentials for the sign changes by bilinear interpolation in two scalar parameters. At a fixed active point the potential is a sum of the active terms and separate terms from each adjacent frozen group. Thus its direct mixed change is zero. The Hessian bound $\nabla^2\mathcal V\ge\kappa I$ holds throughout the interpolation, since it holds at the four corners by [spin chamber (6)](spin-chamber.md#3-the-hessian-in-these-coordinates). That proof uses the internal magnetic squares in each active small cube and zero tangent on the exterior. It permits a disconnected union, since every crossing derivative is either retained on the actual bond or has exterior tangent zero. The only required exterior spin values are in the logarithm radius $\tau$ on the common branch, verified in §2. The reference bounds include the stencils at all active cubes. Convex combination preserves the lower bound and the $C/s^2$ off-site Hessian bound with bounded incidence.
 
-The mixed derivative of the log integral is now the covariance of the two first differences. Split each difference into terms associated with one frozen box. The derivative of each such term in the active variables is supported at its interface and has counting norm bounded by $C s^{-p}$ for a fixed $p$, since one box and the action coefficients are polynomial in $1/s$. Apply the [weighted Neumann estimate (4)](spin-loss.md#1-removing-the-dependence-on-distant-spin-boundary-values) with weight $\exp(c s\,d_{\rm sub})$ constant on each small cube, based on the first derivative support. In (4) integration by parts against the second difference and Cauchy–Schwarz bound the covariance by $2/\kappa$ times the two gradient norms times the inverse weight on the second support. The distance between the supports in small cubes is at least $c'(M/l)d_{\rm grid}(x,y)$, using $d_{\rm grid}\ge2$ and the intervening full box lengths. Distances can be computed through the frozen sites since this weight still changes by at most one distance step on neighboring active cubes. Sum over the boxes and integrate over the parameters to obtain (3).
+The mixed derivative of the log integral is now the covariance of the two first differences. Split each difference into terms associated with one frozen box. The derivative of each such term in the active variables is supported at its interface and has counting norm bounded by $C s^{-p}$ for a fixed $p$, since one box and the action coefficients are polynomial in $1/s$. Apply the [weighted Neumann estimate (4)](spin-loss.md#1-removing-the-dependence-on-distant-spin-boundary-values) with weight $\exp(c s\thinspace d_{\rm sub})$ constant on each small cube, based on the first derivative support. In (4) integration by parts against the second difference and Cauchy–Schwarz bound the covariance by $2/\kappa$ times the two gradient norms times the inverse weight on the second support. The distance between the supports in small cubes is at least $c'(M/l)d_{\rm grid}(x,y)$, using $d_{\rm grid}\ge2$ and the intervening full box lengths. Distances can be computed through the frozen sites since this weight still changes by at most one distance step on neighboring active cubes. Sum over the boxes and integrate over the parameters to obtain (3).
 
 ## 4. Averaging the paths of signs
 
@@ -86,7 +86,7 @@ The distance from $S_0$ to $T_0$ is at most the initial exit distance, all weak 
 
 For bottom and top spatial connections $A,B$ write the positive time-layer integral
 $$
-     K(A,B)=\int\exp\!\left[
+     K(A,B)=\int\exp\negthinspace \left[
         s^{-2}\sum_{xy}\operatorname{Re}\operatorname{tr}
                     (A_{xy}V_y B_{xy}^{-1}V_x^{-1})\right]\prod_x dV_x
 $$

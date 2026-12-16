@@ -35,7 +35,7 @@ $$
 Cyclicity and reversal of the real trace put every staple in this form. We prove that any two points can be joined with $F$ never below the smaller endpoint value minus $q/6+\eta$, for arbitrary $\eta>0$. A direct comparison with Haar using the full oscillation would cost $3q/2$ in the exponent.
 
 First allow any complex $S$ of operator norm at most $q/3$. Assume its singular values $a_1>a_2>a_3>0$ are distinct. At any local maximum, stationarity under traceless anti-Hermitian left variations gives
-$US=H+i t\,1$ with $H$ Hermitian and $t$ real. Hence $US$ is normal and commutes with $S^*S$. In its fixed right singular basis $US$ is diagonal with entries $a_i e^{i\theta_i}$. The allowed phases sum to $\arg\det S$ modulo $2\pi$. Conversely every such diagonal choice gives an allowed $U$ by right multiplication with $S^{-1}$ in the corresponding basis.
+$US=H+i t\thinspace 1$ with $H$ Hermitian and $t$ real. Hence $US$ is normal and commutes with $S^*S$. In its fixed right singular basis $US$ is diagonal with entries $a_i e^{i\theta_i}$. The allowed phases sum to $\arg\det S$ modulo $2\pi$. Conversely every such diagonal choice gives an allowed $U$ by right multiplication with $S^{-1}$ in the corresponding basis.
 
 Hold $\theta_1=z$ fixed. The last two terms of $F$ on this torus have maximum
 

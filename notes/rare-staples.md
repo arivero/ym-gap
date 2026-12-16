@@ -14,7 +14,7 @@ $$
  \boxed{\quad
  \langle f,H_I f\rangle
  \le (C_\varepsilon/\beta)\|d_I f\|^2+
- C_\varepsilon |I|\,\|f\|_\infty^2 e^{-(c_2-\varepsilon)\beta},
+ C_\varepsilon |I|\thinspace \|f\|_\infty^2 e^{-(c_2-\varepsilon)\beta},
  \qquad c_2=6.46001\ldots .
  \quad} \tag{1}
 $$
@@ -87,8 +87,8 @@ This proves the claim.
 
 Let $\rho$ be the conditional probability above and $\eta>0$. For any smooth real $f$ on the group,
 $$
- \operatorname{Var}_{\rho} f\le C_\eta\beta^{-1}\int|\nabla f|^2\,d\rho
-       +C_\eta\|f\|_\infty^2\,\rho\{n\le1+\eta,\ F\le2+\eta\}
+ \operatorname{Var}_{\rho} f\le C_\eta\beta^{-1}\int|\nabla f|^2\thinspace d\rho
+       +C_\eta\|f\|_\infty^2\thinspace \rho\{n\le1+\eta,\ F\le2+\eta\}
        \qquad(\beta\ge1).                                      \tag{4}
 $$
 When $n>1+\eta$ the second term is absent, with no bound on $f$ required.
@@ -97,8 +97,8 @@ Here are details of the uniformity. At a fixed matrix cover the group by the ope
 
 On each of the last patches and for a supported test $w$, integrate $X((XF)w^2 e^{\beta F})$ against Haar. With $D=\operatorname{div}X$ this gives
 $$
- \int (X^2 F+\beta |XF|^2)w^2\,d\rho
-     =-\int (XF)(2wXw+D w^2)\,d\rho .
+ \int (X^2 F+\beta |XF|^2)w^2\thinspace d\rho
+     =-\int (XF)(2wXw+D w^2)\thinspace d\rho .
 $$
 Absorb half of the $\beta$ term. In either alternative for all sufficiently large $\beta$ this gives $\int w^2\le C\beta^{-1}\int|\nabla w|^2$ with the same weight. On the ball take $m$ the restricted weighted mean of $f$. There $\int |f-m|^2\le C\beta^{-1}\int|\nabla f|^2$ by the convex-domain Bochner argument of [the cell estimate](good-cells.md#3-coercivity-on-that-domain), now on a small geodesically convex ball with nonnegative Ricci curvature. Take $m=0$ if the ball is absent. Apply the patch inequalities to $w=\chi(f-m)$ with smooth cutoffs of a finite subordinate cover. Bound the ball directly and the exception by $4\|f\|_\infty^2$ times its probability. Derivatives of the cutoffs cost at most $C\beta^{-1}\int|f-m|^2$ globally, absorbed for large $\beta$. For bounded $\beta$ use uniform density comparison with Haar. This proves (4), also for form vectors by approximation.
 
@@ -125,7 +125,7 @@ Here $s_p=1-\operatorname{Re}\operatorname{tr} U_p/3$. The first inequality uses
 
 Write
 $$
- L_*=\frac{12}{11}\,48\left[1-\cos\left(\tfrac14\arccos(1/3)\right)\right],
+ L_*=\frac{12}{11}\thinspace 48\left[1-\cos\left(\tfrac14\arccos(1/3)\right)\right],
  \qquad c_1=6-2\sqrt3+L_*,\qquad c_2=4+L_* .                   \tag{6}
 $$
 For $n\le1$ the total cost in this fixed neighborhood is at least $c_1$ by $F\le2\sqrt{3n}$. Under (2) it is at least $c_2$. With the enlarged conditions in (4) the bounds decrease by $O(\eta)$.

@@ -14,7 +14,7 @@ The subsequent [positive-smear argument](pion-smearing.md) improves the point co
 
 1. **A power on any unbounded subsequence suffices.** If $w_k\le\exp[-\delta s_k+o(s_k)]$ along some $k\to\infty$, with $\delta>0$, then
    $$
-     M_*\ \ge\ \gamma\,\frac{\delta}{8+\delta}. \tag{1}
+     M_*\ \ge\ \gamma\thinspace \frac{\delta}{8+\delta}. \tag{1}
    $$
    More generally replace $8$ by any nonnegative $v$ for which $V_k\le\exp[v s_k+o(s_k)]$ there. If $V_k$ is uniformly bounded, mere convergence $w_k\to0$ along that subsequence gives $M_*\ge\gamma$.
 2. **There is a converse obstruction above the physical threshold.** For any $\gamma>M_*$ and every $b$ with $M_*<b<\gamma$, all sufficiently large fixed $k$ obey
@@ -40,7 +40,7 @@ For comparison, take the scheduled discrepancy exponent $0<\zeta<2/5$ in Lemmas 
 
 For each fixed $k$, extract simultaneous limits of all reflected increment pairings $e_{k,n}$ at delays $nu$ in the prescribed order. By the two positive Hankel tests and boundedness at fixed $k$ there are finite positive measures
 $$
- e_{k,n}=\int_{[0,1]} x^n\,d\sigma_k(x).
+ e_{k,n}=\int_{[0,1]} x^n\thinspace d\sigma_k(x).
 $$
 Here $d\sigma_k=(1-x)^2d\rho_k$ in [the propagation calculation](propagation.md#4-removing-c_k-and-matching-the-two-cells). None of this requires small slow weight. The averaged physical pairings $e_n$ have the same representation with $\sigma$ and $x=e^{-uE}$. Its upper support edge is $e^{-uM_*}$, so $e_1/e_0\le e^{-uM_*}$.
 

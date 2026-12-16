@@ -8,7 +8,7 @@ The [two-slice calculation](spatial-kinetic.md#4-both-slices-free) gives two equ
 
 Retain the original $SU(3)$ cube of native side $N$ and the conventions $s^2=3/\beta$ and $-\operatorname{tr}(XY)$ of [the local Wilson calculation](local-wilson-limit.md). Put $V=N^4$. On the spatial marginal let $\mathcal V_{\rm sp}$ be the negative log density relative to product Haar. In the bond tangent space let $Q$ be the direct sum of all the spatial transverse projections of [spatial kinetic §1](spatial-kinetic.md#1-three-consequences), one per time layer. Define
 $$
-      H=Q\,s^2\nabla^2\mathcal V_{\rm sp}\,Q\big|_{\operatorname{ran}Q},
+      H=Q\thinspace s^2\nabla^2\mathcal V_{\rm sp}\thinspace Q\big|_{\operatorname{ran}Q},
        \qquad
       F_s(x)=\frac{\#\{\text{eigenvalues of }H\le x\}}{16V}.
 $$
@@ -117,7 +117,7 @@ Except on boxes with a plaquette chord above $s|\log s|$, put each interior link
 
 The ordinary scalar Neumann frequencies on an interval of size $b$ have squared differences $4\sin^2(\pi j/(2b))$, $0\le j<b$. The Dirichlet ones with the two endpoint values zero use $b-1$ in the denominator in place of $b$ and $1\le j\le b-2$. In four dimensions the eigenvalues add. The singular-value changes just proved permit radii $(1+o(1))\sqrt x$ in both counts. Since $l\sqrt x\to\infty$ the rescaled frequency sums converge uniformly over these boxes to the orthant volume of the four-ball. Equivalently the fraction through $x$ is
 $$
-             \frac{\pi^2/2}{(2\pi)^4}\,x^2(1+o(1)).
+             \frac{\pi^2/2}{(2\pi)^4}\thinspace x^2(1+o(1)).
 $$
 Multiply by the eight colors, bound the discarded counts by their dimensions and sum. This proves (7). For a fixed $x>0$ take $l=\lceil1+|\log s|\rceil$ and use the exact sine symbol in the Riemann sum. Its level sets have Lebesgue measure zero by first fixing all but one frequency. This gives the asserted fixed-$x$ limit for the site operator.
 

@@ -83,20 +83,20 @@ The original rectangular test is less demanding at the same size. If it succeeds
 2. Bound the [combined contact in (29)](notes/baryon-charge.md#restoring-the-local-mass) with the matched regulator, including any leakage outside the causal patch. A common scalar density cancels. A field-dependent counterterm needs its own variation.
 3. At fixed target scale bound the **positive** period response through the actual gluino and matter thresholds. Include the gauge derivative (39). [The Wilson comparison (43)](notes/baryon-charge.md#a-different-last-step-with-both-kinds-of-color-matter) gives a positive local gauge law near the unsubtracted bare-mass endpoint. It leaves the cost of switching on its compensating action and reaching that window from the tuned theory. An increase of at most $0.0414$ over the reference on one ordered extraction would suffice if the remaining endpoint cost vanishes. No such extraction is known. See [issue 21](https://github.com/arivero/ym-gap/issues/21).
 
-**A positive upper bound for the interpolation.** Use the [energy-sum and midpoint tests (5)–(10)](notes/gap-response.md#3-thermal-response-using-only-positive-measurements). Keep the derivative of the returning gauge calibration in the measured insertion. On an ordinary segment the dimensionless integral $T\int \sqrt{v_{T,n}}\,ds\le0.1005$ would suffice with initial error at most $0.010$ including the spin switch and final error $0.0062$. For the graded interval retain the average parity and the ordinary heat factors. The exact free eight-vector example crosses the target at $8.0597<TM_{\min}<8.0598$. This is a scale test for the example only.
+**A positive upper bound for the interpolation.** Use the [energy-sum and midpoint tests (5)–(10)](notes/gap-response.md#3-thermal-response-using-only-positive-measurements). Keep the derivative of the returning gauge calibration in the measured insertion. On an ordinary segment the dimensionless integral $T\int \sqrt{v_{T,n}}\thinspace ds\le0.1005$ would suffice with initial error at most $0.010$ including the spin switch and final error $0.0062$. For the graded interval retain the average parity and the ordinary heat factors. The exact free eight-vector example crosses the target at $8.0597<TM_{\min}<8.0598$. This is a scale test for the example only.
 
 Run `make baryon-charge` for the rational margins, counterexamples and finite matrix checks. The [inputs and scope](reference/baryon-charge.md) distinguish the local PionGap draft from the additional estimates.
 
 ## Independent planar test
 
-Start with [the two-reading test](notes/axial-loss.md) checked in [#17](https://github.com/arivero/ym-gap/issues/17). The bound it needs along unbounded delays is [#4](https://github.com/arivero/ym-gap/issues/4). For the [matched planar source](notes/transverse-displacement.md#1-what-to-measure), let $W(t,x)$ be the physical prediction correlation at delay $t$ and axial shift $x$. Put $F(t)=W(t,0)$, $\chi(t)=\int W(t,x)\,dx$ and let $M$ be the lowest spin-two threshold across the selected phases. Fix $u>0$. In the physical limit an axial shift $x_t=\sqrt{2ut+u^2}$ gives
+Start with [the two-reading test](notes/axial-loss.md) checked in [#17](https://github.com/arivero/ym-gap/issues/17). The bound it needs along unbounded delays is [#4](https://github.com/arivero/ym-gap/issues/4). For the [matched planar source](notes/transverse-displacement.md#1-what-to-measure), let $W(t,x)$ be the physical prediction correlation at delay $t$ and axial shift $x$. Put $F(t)=W(t,0)$, $\chi(t)=\int W(t,x)\thinspace dx$ and let $M$ be the lowest spin-two threshold across the selected phases. Fix $u>0$. In the physical limit an axial shift $x_t=\sqrt{2ut+u^2}$ gives
 $$
       1-\frac{W(t,x_t)}{W(t,0)}
          =1-\frac{F(t+u)}{F(t)}\ \downarrow\ 1-e^{-uM}.
 $$
 A positive lower bound along an unbounded sequence would give the common gap through the spin-two charge comparison. One finite delay bounds the edge $M$ from above. Keep matching errors relative to the surviving norm at each fixed delay.
 
-**If a mixed correlation is easier to bound**, use [the antipodal projection from #19](notes/planar-trials.md#1-three-correlations). For the matched planar insertion $Y$ and one near-slice trial $Z$ odd under reflection about $x_3=d$ with $2d\sim b\sqrt t$ and $b>0$, bound $|\langle Y,Z\rangle|^2$ below by a fixed positive fraction of $\langle\Theta_\tau Y,Y\rangle\,\langle Z,Z\rangle$. This needs only three correlations. It bypasses the displaced far boundary and the auxiliary clock.
+**If a mixed correlation is easier to bound**, use [the antipodal projection from #19](notes/planar-trials.md#1-three-correlations). For the matched planar insertion $Y$ and one near-slice trial $Z$ odd under reflection about $x_3=d$ with $2d\sim b\sqrt t$ and $b>0$, bound $|\langle Y,Z\rangle|^2$ below by a fixed positive fraction of $\langle\Theta_\tau Y,Y\rangle\thinspace \langle Z,Z\rangle$. This needs only three correlations. It bypasses the displaced far boundary and the auxiliary clock.
 
 **Trial choice.** Let the center spread as $\sqrt t$. Try [one local flowed magnetic tensor or a pair with fixed internal width](notes/planar-trials.md#2-keep-the-internal-size-independent) alongside the widening pair. The [Gaussian overlap](notes/planar-trials.md#3-an-analytic-check-of-sensitivity) shows how a widening trial can miss a compact state. Use the same matched source for every comparison.
 
@@ -104,8 +104,8 @@ A positive lower bound along an unbounded sequence would give the common gap thr
 
 Prepare [the planar stress (1)](notes/transverse-displacement.md#1-what-to-measure) with one fixed compact test. At $t=2(j+1)h$ seek a finite $B$ such that
 $$
-       \int_{\mathbb R} x^2 W(t,x)\,dx
-            =\int_t^\infty v\chi(v)\,dv \ \le\ B t\chi(t)
+       \int_{\mathbb R} x^2 W(t,x)\thinspace dx
+            =\int_t^\infty v\chi(v)\thinspace dv \ \le\ B t\chi(t)
 $$
 along an unbounded sequence. The equality is derived in [the moment calculation](notes/transverse-displacement.md#4-a-moment-and-a-directly-measurable-loss). The inequality would give $\Delta_\alpha\ge1/(2B)$ and loss at least $1-e^{-h/B}$ for the original increment at every depth. The [summability estimate (7)](notes/transverse-displacement.md#5-summability-and-a-test-at-successive-doublings) also permits the comparison (8) with a logarithmic loss.
 
@@ -206,7 +206,7 @@ $$
 $$
 **Prove for some $\epsilon>0$**
 $$
-       \inf_{i\ge0}\ \mathcal L\,
+       \inf_{i\ge0}\ \mathcal L\thinspace 
        \frac{\|(1-P)v_i\|^2+\|(1-Q)v_i\|^2}{2\|v_i\|^2}
                        \ \ge\ \epsilon ,
        \qquad \mathcal L=\liminf_R\liminf_{a\downarrow0}.
@@ -228,7 +228,7 @@ Use [the history and normalization](notes/matching.md) from the November constru
 $$
  d\omega=Z^{-1}\exp\left[-\beta\sum_p(1-\operatorname{Re}\operatorname{tr}U_p/N)\right]\prod_e dU_e,
  \qquad A=d_\omega^*d,\quad
- \mathcal E(f)=\int\sum_e|\nabla_e f|^2\,d\omega .
+ \mathcal E(f)=\int\sum_e|\nabla_e f|^2\thinspace d\omega .
 $$
 
 Use Haar probability and the metric $-\operatorname{tr}(XY)$ for diffusion. At $N=3$, $\beta=(33/(4\pi^2)+o(1))\log(1/a)$ in reference units. The physical transfer, the link diffusion and the exact heat baths have distinct spectra.
@@ -273,7 +273,7 @@ The [forward comparison](notes/all-scale-pullback.md) now reaches the fixed phys
 $$
  \sup_{j\ge1}\left|\langle D_k,(1+L)^{-j}D_k\rangle-
                          \langle d_m,B^j d_m\rangle\right|
- \le C C_k^2\,a^2\beta^{o(1)}/\ell^2 .
+ \le C C_k^2\thinspace a^2\beta^{o(1)}/\ell^2 .
 $$
 
 **Earlier target.** A common upper edge below one for the limiting measure of $B$ on $d_m$ would suffice. An equivalent condition is [the signed resolvent test (R)](notes/resolvent.md#the-restricted-inequality) at all depths, with the physical limits first. One sufficiently accurate depth per level can already give a positive physical rate by the weaker power criterion there.
@@ -290,7 +290,7 @@ The original question [W](notes/resolvent.md) is whether one positive $c$ annihi
 
 In a test of a proposed smaller constant one can choose a symmetric band of nonstationary time phases, compute the two adjacent moments in [the normalized trial](notes/band-trial.md), and check the sign with the [full residual](notes/resolvent.md#trials-and-full-residuals). A positive lower bound surviving the limits rejects that constant at that level. Failure of (W) requires arbitrarily small thresholds with witnesses at arbitrarily large fixed levels. A slow mode orthogonal to the increment is irrelevant.
 
-The earlier sufficient condition can also use **one spatial momentum band**. [PionGap's momentum-window argument](https://github.com/arivero/piongap/blob/1f33aa8057d54252f1672ebddbc41d43b553d0cf/papers/sharp-support/paper.md) and [the Wilson shell calculation](notes/momentum-window.md) permit a slowly shrinking annulus. With $s_k=\log(1/a_k)$, a squared slow weight at most $e^{-\delta s_k+o(s_k)}$ there on an unbounded subsequence gives $\Delta_\alpha\ge\sqrt{cN/6}\,\delta/(4+\delta)$. The spatially integrated Hamiltonian at exactly zero momentum cannot serve as this band.
+The earlier sufficient condition can also use **one spatial momentum band**. [PionGap's momentum-window argument](https://github.com/arivero/piongap/blob/1f33aa8057d54252f1672ebddbc41d43b553d0cf/papers/sharp-support/paper.md) and [the Wilson shell calculation](notes/momentum-window.md) permit a slowly shrinking annulus. With $s_k=\log(1/a_k)$, a squared slow weight at most $e^{-\delta s_k+o(s_k)}$ there on an unbounded subsequence gives $\Delta_\alpha\ge\sqrt{cN/6}\thinspace \delta/(4+\delta)$. The spatially integrated Hamiltonian at exactly zero momentum cannot serve as this band.
 
 ## 4. Use a physical test if auxiliary relaxation is too slow
 

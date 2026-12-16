@@ -7,7 +7,7 @@ We prove a uniform positive lower bound for the diffusion and conditional-draw r
 Use the same sufficiently fine fixed grid $h$ and a sufficiently high but fixed stop $m$, chosen as below. Write $X=U_m$ and $f_z(X)=\mathbb E[O_n(z)\mid X]$ for the posterior of the literal $T^E_{44}$ at $z\in h\mathbb Z^4$. At finite cutoff and period write $p$ for the stopped law's density, and
 $$
       A=d_p^*d,\qquad A_e=d_{e,p}^* d_e,\qquad
-      H=\sum_e Q_e,\qquad Q_e=I-\mathbb E[\,\cdot\mid X_{\ne e}].
+      H=\sum_e Q_e,\qquad Q_e=I-\mathbb E[\thinspace \cdot\mid X_{\ne e}].
 $$
 The link metric is $-\operatorname{tr}(XY)$ and $H$ here denotes the rate-one draw generator. For any finitely supported array $(c_z)$ with $\sum c_z=0$ put
 $$
@@ -24,7 +24,7 @@ $$
 In particular for $K=A,H$, any fixed $s>0$ and all nonzero arrays as above,
 $$
      \boxed{\quad
-     \mathcal L\,\frac{\langle F,K(K+s)^{-1}F\rangle}{\|F\|^2}
+     \mathcal L\thinspace \frac{\langle F,K(K+s)^{-1}F\rangle}{\|F\|^2}
                       \ge \frac{a_*^2}{(1+s)C_*^2}>0 .
      \quad}                                                       \tag{2}
 $$
@@ -68,7 +68,7 @@ Write $I_z$ for the links being allowed to vary, taking a fixed cube containing 
 For two configurations just constructed near $z$, the difference of the reading at $y\ne z$ satisfies
 $$
        |f_y(X)-f_y(X')|
-             \le k(y,z):=C \exp(C B-c\,d(y,z)/b) .               \tag{5}
+             \le k(y,z):=C \exp(C B-c\thinspace d(y,z)/b) .               \tag{5}
 $$
 Use the *eventwise* comparison of the two singleton numerators in [screening §§4–6](conditional-screening.md#4-cancellation-between-the-two-copies) with root at $y$. The fields agree on a box of radius at least $d(y,z)/2$ around $y$, and their union of markings is the original one. Decrease the radius by a fixed factor for the periodic geometry. The proof of (2) there needs the bounded-input assumption only on the exceptional event, which is not used in (5). As in (3), the price for this single marked coefficient is at most $e^{CB}$. The sum of $k(y,z)$ in either variable off the diagonal over the $h$ grid is at most $\delta_m/2$ when the fixed stop is sufficiently high. This follows from the exponential growth of $h/a_m$ in $B$, compared with every fixed polynomial in $B$.
 
@@ -87,7 +87,7 @@ In particular the coefficients can have arbitrary signs or phases. Sum over $z$ 
 **Generator norms.** At finite cutoff write $S_e=d_e\log p$ in a fixed orthonormal Lie basis. The last-noise score is uniformly bounded at this stop. Also $d_l S_e$ for distant links decays exponentially in $L^4$ by [stopped interaction (3)](stopped-interaction.md#2-conditional-response-and-the-hessian) and the uniform bound on the same derivatives. The [derivative localization](fixed-stress.md#1-local-norms-of-the-conditional-stress) gives for $p_0=2,4$ and fixed derivative order up to three
 $$
        \|D_{l_1}\cdots D_{l_k} f_z\|_{p_0}
-               \le C_{m,h}e^{-c\,\max_i d(l_i,z)/b}.
+               \le C_{m,h}e^{-c\thinspace \max_i d(l_i,z)/b}.
 $$
 We use $k\ge1$ here. The ordered derivatives include every direction in the fixed Lie basis. By $A_e f=-\Delta_e f-S_e\cdot d_e f$, these bounds first give
 $$

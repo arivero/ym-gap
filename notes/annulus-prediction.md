@@ -11,7 +11,7 @@ $$
 Write $d(X)=\mathbb E[D_\star\mid X]$ for the [literal posterior](fixed-stress.md) and $P_j d=\mathbb E[d(X)\mid X_{\mathcal S_j}]$. In particular $P_j$ here is a **coarse annulus** observation. Let $\lambda=\lceil\widehat\beta_{m+1}^{32}\rceil a_m$ and $A_j=\|G_j\|^2$. With positive $c$ independent of sufficiently high $m$ we obtain
 $$
        \boxed{\quad
-          \mathcal U\,[A_j-\|P_jd\|^2]_+
+          \mathcal U\thinspace [A_j-\|P_jd\|^2]_+
                      \le C_{m,h}\exp(-c jh/\lambda) .
           \quad}                                                  \tag{1}
 $$

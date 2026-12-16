@@ -53,7 +53,7 @@ $$
 
 ## 3. The temporal divergence and the polar factor
 
-For each matrix component in (13) of [temporal spin](temporal-spin.md#5-the-spin-fluctuation-left-by-spatial-averaging) write $Y=d_V^* U_x/s$ and $Z=U_x/s$ in that component. We show $\|Y\|_{2k}\le C_k$. The field $Z_y$ and its first two derivatives on $V_y$ are bounded by $C s\,g(x-y)$ and it has no derivatives on the other temporal links in this layer. In particular
+For each matrix component in (13) of [temporal spin](temporal-spin.md#5-the-spin-fluctuation-left-by-spatial-averaging) write $Y=d_V^* U_x/s$ and $Z=U_x/s$ in that component. We show $\|Y\|_{2k}\le C_k$. The field $Z_y$ and its first two derivatives on $V_y$ are bounded by $C s\thinspace g(x-y)$ and it has no derivatives on the other temporal links in this layer. In particular
 $$
           \mathbb E Y^{2k}=(2k-1)\mathbb E
                             [Y^{2k-2}\langle Z,d_V Y\rangle].

@@ -42,7 +42,7 @@ $$
  \left(\prod_{i=l}^r\lambda_i\right)
  \left[
    \|J_{[l,r]}\|_{1\to1}
-   +\sum_{t=l}^r C d_t^P\Lambda_t\,|v_r|_1
+   +\sum_{t=l}^r C d_t^P\Lambda_t\thinspace |v_r|_1
              \left(\prod_{i=t+1}^r 4\lambda_i\right)
                                      \|J_{[l,t-1]}\|_{1\to1}
  \right].                                                       \tag{3}
@@ -67,7 +67,7 @@ Expand the brackets from (3). For any choice of one summand per interval the pro
 Apply Jensen over internal coupling randomness and Hölder on the resulting probability space. On a good top step the needed inequality is
 $$
      \|\Delta_n X\mathbf1_{\mathcal E}\|_2
-        \le \|\Delta_n\|_8\,\|X\|_4\,\Pr(\mathcal E)^{1/8}.
+        \le \|\Delta_n\|_8\thinspace \|X\|_4\thinspace \Pr(\mathcal E)^{1/8}.
 $$
 The same plaquette tail as in the first calculation gives $\|\Delta_n\|_8\le C\sqrt{\log(2+\beta_n)/\beta_n}$. A bad top step uses one additional polynomial cost to extract this factor. All good steps have supplied $\lambda_i$ and its inverse on a missed step is absorbed by that step's polynomial charge. The triangle inequality and the convergent product
 $$

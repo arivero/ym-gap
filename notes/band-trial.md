@@ -43,7 +43,7 @@ Use the [linear chain convention](../controls/README.md#a-whole-band-can-survive
 
 $$
  \frac1\pi\int_{1/8}^{1/4}
- \frac{4\sin^2(p/2)}{p^2}\frac{1-4p^2}{(1+p^2)^2}\,dp .
+ \frac{4\sin^2(p/2)}{p^2}\frac{1-4p^2}{(1+p^2)^2}\thinspace dp .
 $$
 
 The spectral theorem here uses the normalized restriction of the increment, with its Fourier coefficients divided by $1+x_p$ and then by $\sqrt{G_2}$. The massless zero mode is fixed. For mass one every $x_p\ge1$, so (1) gives zero and the true slow projection vanishes. The [executable comparison](../controls/spectrum.py) also checks the moment estimate against a direct sum over the band. These controls supply no Wilson spectral moments. Establishing their signed bound for the matched interacting field or obtaining a decay estimate for all depths remains open.

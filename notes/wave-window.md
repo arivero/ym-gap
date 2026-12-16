@@ -9,8 +9,8 @@ Let $F,G$ be centered $L^2$ cylinders on the tori with bounded norms on the tail
 $$
  \boxed{\quad
  \mathcal U|\langle F,G\rangle|
- \le h\,\mathcal U(\|F\|\|G\|)
- +(1-h)\,\mathcal U(\|SF\|\|SG\|),\qquad h=\operatorname{sech}(\gamma L).
+ \le h\thinspace \mathcal U(\|F\|\|G\|)
+ +(1-h)\thinspace \mathcal U(\|SF\|\|SG\|),\qquad h=\operatorname{sech}(\gamma L).
  \quad} \tag{1}
 $$
 
@@ -33,9 +33,9 @@ $\mu_{a,R}(I)=\langle F,\mathbf1_I(A/\lambda_a)G\rangle$ on the compactification
 For real $z>1$ take the finite [weighted inverse estimate (3)](propagation.md#2-a-finite-inverse-between-two-supports) at shift $\lambda_a(z^2-1)$. The multiplier is continuous on the compactification, with value one at infinity. Since $\sqrt{2\lambda_a/J}/a=\gamma$, for every $0<\theta<1$ the result is
 
 $$
- \left|\int\frac{x}{x+z^2-1}\,d\mu(x)\right|
+ \left|\int\frac{x}{x+z^2-1}\thinspace d\mu(x)\right|
  \le \frac{\mathcal U(\|F\|\|G\|)}{1-\theta}
-       \exp[-\sqrt\theta\,\gamma L\sqrt{z^2-1}]. \tag{3}
+       \exp[-\sqrt\theta\thinspace \gamma L\sqrt{z^2-1}]. \tag{3}
 $$
 
 Each $z$ is held fixed through both limits. Taking $z\to\infty$ in (3) and using dominated convergence gives $\mu(\{\infty\})=0$. Only the limiting **cross measure** has been tested. There may still be escaping diagonal mass.
@@ -43,21 +43,21 @@ Each $z$ is held fixed through both limits. Taking $z\to\infty$ in (3) and using
 Define the continuous function on $t\ge0$
 
 $$
- H(t)=e\cosh t-\int\cos(t\sqrt{x-1})\,d\mu(x),
+ H(t)=e\cosh t-\int\cos(t\sqrt{x-1})\thinspace d\mu(x),
 $$
 
 where the cosine for $x<1$ is $\cosh(t\sqrt{1-x})$. It has growth at most $O(e^t)$. Its Laplace transform for real $z>1$ is exactly
 $$
- \int_0^\infty e^{-zt}H(t)\,dt
- =\frac{z}{z^2-1}\int\frac{x}{x+z^2-1}\,d\mu(x). \tag{4}
+ \int_0^\infty e^{-zt}H(t)\thinspace dt
+ =\frac{z}{z^2-1}\int\frac{x}{x+z^2-1}\thinspace d\mu(x). \tag{4}
 $$
 This follows by integrating the cosine against the exponential for each $x$, justified by the uniform $\cosh t$ bound.
 
-Here is the support step for a signed or complex transform. Push $e^{-2t}H(t)\,dt$ forward by $y=e^{-t}$ to a finite measure $\sigma$ on $[0,1]$. By (3)–(4) its moments at integers $m\ge0$ have moduli bounded by $C_\theta b^m$, with $b=\exp(-\sqrt\theta\,\gamma L)$, using $z=m+2$. Its Cauchy transform
-$\int(w-y)^{-1}d\sigma(y)$ has a Laurent series with those moments as coefficients at infinity. The series converges for $|w|>b$, continuing the transform through the entire real interval $(b,\infty)$. Indeed it agrees with the transform in the upper and lower parts of this exterior domain by analytic uniqueness. For a smooth compact test there, subtract the values below and above the line at distance $\epsilon$ and divide by $2\pi i$. The result integrated against the test tends to zero by continuation. It also tends to the test integral against $\sigma$ since the difference kernel is $\epsilon/[\pi((w-y)^2+\epsilon^2)]$ for real $w$. Hence $\sigma$ vanishes there. By continuity $H(t)=0$ up to $\sqrt\theta\,\gamma L$. Letting $\theta\uparrow1$ proves
+Here is the support step for a signed or complex transform. Push $e^{-2t}H(t)\thinspace dt$ forward by $y=e^{-t}$ to a finite measure $\sigma$ on $[0,1]$. By (3)–(4) its moments at integers $m\ge0$ have moduli bounded by $C_\theta b^m$, with $b=\exp(-\sqrt\theta\thinspace \gamma L)$, using $z=m+2$. Its Cauchy transform
+$\int(w-y)^{-1}d\sigma(y)$ has a Laurent series with those moments as coefficients at infinity. The series converges for $|w|>b$, continuing the transform through the entire real interval $(b,\infty)$. Indeed it agrees with the transform in the upper and lower parts of this exterior domain by analytic uniqueness. For a smooth compact test there, subtract the values below and above the line at distance $\epsilon$ and divide by $2\pi i$. The result integrated against the test tends to zero by continuation. It also tends to the test integral against $\sigma$ since the difference kernel is $\epsilon/[\pi((w-y)^2+\epsilon^2)]$ for real $w$. Hence $\sigma$ vanishes there. By continuity $H(t)=0$ up to $\sqrt\theta\thinspace \gamma L$. Letting $\theta\uparrow1$ proves
 
 $$
- e=\int\frac{\cos(t\sqrt{x-1})}{\cosh t}\,d\mu(x),
+ e=\int\frac{\cos(t\sqrt{x-1})}{\cosh t}\thinspace d\mu(x),
  \qquad 0\le t\le\gamma L . \tag{5}
 $$
 

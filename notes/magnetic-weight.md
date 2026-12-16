@@ -19,7 +19,7 @@ Write $\Lambda(k)=4\sum_{j=1}^4\sin^2(k_j/2)$ and $dk_0=d^4k/(2\pi)^4$ on $[-\pi
 $$
  \boxed{\quad
       \mu_s((-\infty,x])\le C y^3(1+|\log y|),\qquad
-      \mu_s\ \Longrightarrow\ \Lambda_*\!\left(\frac{\Lambda(k)}8\,dk_0\right).
+      \mu_s\ \Longrightarrow\ \Lambda_*\negthinspace \left(\frac{\Lambda(k)}8\thinspace dk_0\right).
                    \quad}                                        \tag{1}
 $$
 The sharper asymptotic in a shrinking window is
@@ -35,7 +35,7 @@ $$
            \longrightarrow\frac18,\qquad
       \frac{\mathbb E\|H_\delta^{-1}v_p\|^2}{\mathbb E\|v_p\|^2}
            \longrightarrow\frac{c_4}8,\qquad
-                       c_4=\int\Lambda(k)^{-1}\,dk_0 .\quad}        \tag{3}
+                       c_4=\int\Lambda(k)^{-1}\thinspace dk_0 .\quad}        \tag{3}
 $$
 The spectral cutoff in this assertion is essential to the proof. It can be taken below the scale $s^{2/3}$ in (1). The analysis does not assume positivity of the original Hessian.
 
@@ -44,7 +44,7 @@ The spectral cutoff in this assertion is essential to the proof. It can be taken
 Write $F_p=k(U_p)/s$ in the initial frame of the plaquette. Let $\mathcal C$ be the spatial covariant curl from [spatial spectrum §1](spatial-spectrum.md#1-comparing-the-quadratic-forms), with $\mathcal C_p v=(D_i v_j-D_j v_i)(x)$ for a positive $ij$ face at $x$. Then
 $$
                  v_p=\mathcal C_p^* F_p,\qquad
-              \mathbb E\|v_p\|^2=4\,\mathbb E|F_p|^2\to16 .        \tag{4}
+              \mathbb E\|v_p\|^2=4\thinspace \mathbb E|F_p|^2\to16 .        \tag{4}
 $$
 Indeed, the two forward bond insertions in the face use the transports $I,T_i$ and the two inverse ones can be transported back by the other side. The two choices differ by $\operatorname{Ad}_{U_p}$, which fixes $F_p$ exactly. The scaled derivative of the negative real trace is the inner product with $F_p$. There are four different bonds, each with isometric transport. The last limit is [the local variance](local-wilson-limit.md#2-uniform-moments).
 
@@ -84,14 +84,14 @@ $$
        (f(\widetilde H/x)-f(\mathscr L/x))v_p\rangle\right|
                        \le C_f s(1+|\log s|)/x .                  \tag{7}
 $$
-By Fourier inversion, Duhamel's formula for two unitaries and (6), the mean trace norm of the operator difference is at most $C_f s V/x$. Indeed $\int |t\widehat f(t)|\,dt$ is finite. For any self-adjoint difference $B$, use $\operatorname{Tr}(\mathcal C_p |B|\mathcal C_p^*)$ and the cutoff on $|F_p|^2$ as in §1. Summing these traces over the faces costs at most $\|\mathcal C\|^2\operatorname{Tr}|B|$. The large-field remainder uses $\|B\|\le2\|f\|_\infty$. This proves (7) for real tests, which suffice.
+By Fourier inversion, Duhamel's formula for two unitaries and (6), the mean trace norm of the operator difference is at most $C_f s V/x$. Indeed $\int |t\widehat f(t)|\thinspace dt$ is finite. For any self-adjoint difference $B$, use $\operatorname{Tr}(\mathcal C_p |B|\mathcal C_p^*)$ and the cutoff on $|F_p|^2$ as in §1. Summing these traces over the faces costs at most $\|\mathcal C\|^2\operatorname{Tr}|B|$. The large-field remainder uses $\|B\|\le2\|f\|_\infty$. This proves (7) for real tests, which suffice.
 
 For $t\ge1$ a walk expansion of the second operator gives
 $$
  \left|
    \frac{\mathbb E\langle v_p,e^{-t\mathscr L}v_p\rangle}
                    {\mathbb E\|v_p\|^2}
-            -\frac18\int\Lambda(k)e^{-t\Lambda(k)}\,dk_0
+            -\frac18\int\Lambda(k)e^{-t\Lambda(k)}\thinspace dk_0
  \right|\le C s^2(1+t)^4+C\Pr\{\operatorname{Poisson}(8t)\ge N-3\}. \tag{8}
 $$
 To see this condition on the walk length $n$ and a path. Each component of the gradient has two entries of opposite sign along the corresponding direction. Contributions with matching endpoints contract $F_p$ against its adjoint transport around a closed path of at most $n+2$ steps, including the two face transports in (4). For $n<N-3$ that path lifts without winding and can be reduced by at most $C(n+2)^2$ elementary square moves and cancellations. The $L^4$ norm of the distance of its transport from identity is at most $C s(n+2)^2$ by the chord bound. For an orthogonal transport $O$, the change in $\langle F_p,O F_p\rangle$ from identity is exactly $-\|(O-I)F_p\|^2/2$. Apply Hölder with the fourth moment of $F_p$. There are only a fixed number of possible pairs of face entries. For longer paths use the full unitarity bound and the stated Poisson tail. Averaging the length gives (8).
@@ -100,16 +100,16 @@ With the transports removed, the scalar face has Fourier square $|e^{ik_i}-1|^2+
 
 ## 3. Low windows and the inverse moments
 
-For fixed $t>0$ take $f(u)$ equal to $e^{-tu}$ for $u\ge0$ and cut off smoothly below $-1$. Use (7) at $x=1$ and (8) at fixed time, whose proof works also below time one. The contribution at negative eigenvalues tends to zero by §1. The resulting Laplace transforms give the probability limit in (1). More explicitly one may clip the vanishing negative weight to zero energy, push forward by $z=e^{-\lambda}$ and use polynomial approximation on $[0,1]$. The limiting measure has total mass one and no mass at $z=0$, since $\int\Lambda\,dk_0=8$ and the symbol is bounded.
+For fixed $t>0$ take $f(u)$ equal to $e^{-tu}$ for $u\ge0$ and cut off smoothly below $-1$. Use (7) at $x=1$ and (8) at fixed time, whose proof works also below time one. The contribution at negative eigenvalues tends to zero by §1. The resulting Laplace transforms give the probability limit in (1). More explicitly one may clip the vanishing negative weight to zero energy, push forward by $z=e^{-\lambda}$ and use polynomial approximation on $[0,1]$. The limiting measure has total mass one and no mass at $z=0$, since $\int\Lambda\thinspace dk_0=8$ and the symbol is bounded.
 
 For (2) use the same test $f$ with arbitrary fixed $t>0$, now at scale $x$ and walk time $t/x$. In the stated regime (7) is $o(x^3)$. The walk error is also $o(x^3)$ since $s^2/x^7\to0$ and the native side is larger than every power of $1/s$. The nonpositive mass costs $O(s^2(1+|\log s|))$. Rescale $k$ by $\sqrt x$. The sine lower bound gives Gaussian domination, and the limiting transform is
 $$
-     \lim_{s\downarrow0} x^{-3}\int_{\lambda>0} e^{-t\lambda/x}\,d\mu_s
+     \lim_{s\downarrow0} x^{-3}\int_{\lambda>0} e^{-t\lambda/x}\thinspace d\mu_s
              = \frac18\int_{\mathbb R^4}
                     |q|^2 e^{-t|q|^2}\frac{d^4q}{(2\pi)^4}
              =\frac{1}{64\pi^2 t^3}.
 $$
-This is the Laplace transform of $z^2\,dz/(128\pi^2)$ on $z\ge0$. For a direct justification of the count through one, first weight the rescaled positive measures by $e^{-z}$. Their masses converge and the integer-shifted transforms give all moments after mapping by $e^{-z}$ into $[0,1]$. Undo the weighting on $[0,1]$ in the original $z$ variable using the absence of an endpoint atom in the limit. Integration gives (2).
+This is the Laplace transform of $z^2\thinspace dz/(128\pi^2)$ on $z\ge0$. For a direct justification of the count through one, first weight the rescaled positive measures by $e^{-z}$. Their masses converge and the integer-shifted transforms give all moments after mapping by $e^{-z}$ into $[0,1]$. Undo the weighting on $[0,1]$ in the original $z$ variable using the absence of an endpoint atom in the limit. Integration gives (2).
 
 Finally put $a_*=s^{2/3}$. The contribution from $\lambda\le a_*$ to the second inverse moment with floor $\delta_s$ is bounded by $C s^2(1+|\log s|)/\delta_s^2=o(1)$. On $a_*<\lambda\le\epsilon$ split into dyadic bands. Equation (1) bounds their summed contribution by $C\epsilon(1+|\log\epsilon|)$. The first inverse moment is easier by the same comparison. On the remaining interval use the weak limit in (1) and then let $\epsilon$ decrease to zero. This proves (3). The [finite check](../controls/magnetic_weight.py) compares the walk, Fourier normalization, and derivatives on actual noncommuting link arrays.
 

@@ -171,14 +171,14 @@ $$
 Verification for the chosen history follows in §3.
 
 Write $b(\varphi)=B(\varphi)\Omega$ and
-$\widetilde\varphi(p)=\int e^{ip\cdot x}\varphi(x)\,dx$ with Minkowski
+$\widetilde\varphi(p)=\int e^{ip\cdot x}\varphi(x)\thinspace dx$ with Minkowski
 pairing. The positive measure $\mu$ of the centred field satisfies
 $\|b(\varphi)\|^2=\int |\widetilde\varphi|^2 d\mu$.
 Indeed choose a Schwartz $g$ with everywhere positive Gaussian transform.
 For compactly supported smooth $\widetilde\varphi$ use translation
 covariance and convolution to obtain
 $b(\varphi)=(\widetilde\varphi/\widetilde g)(H,\mathbf P)b(g)$.
-Hence $d\mu=|\widetilde g|^{-2}\,d\langle b(g),E b(g)\rangle$.
+Hence $d\mu=|\widetilde g|^{-2}\thinspace d\langle b(g),E b(g)\rangle$.
 Scaling a smooth Fourier cutoff equal to one on the unit ball gives
 polynomial growth of its ball masses by Schwartz continuity of $b$.
 Density now extends the norm identity. Centring removes the atom at
@@ -309,7 +309,7 @@ Use the [same hierarchy and phase data][existence] throughout.
    an absolutely convergent continuous function at positive depth, so
    evaluation at zero spatial separation agrees with the Euclidean
    value. In particular
-   $C(t)=\int e^{-t p^0}\,d\mu(p)$ includes every spatial momentum.
+   $C(t)=\int e^{-t p^0}\thinspace d\mu(p)$ includes every spatial momentum.
    After any positive time tilt this is a finite measure with unchanged
    support. Upper bounding by its full mass and lower bounding by its
    mass within $\epsilon$ of the bottom yield
@@ -327,7 +327,7 @@ Use the [same hierarchy and phase data][existence] throughout.
 **Remaining step.** Neither (1) nor (2) excludes arbitrarily small
 positive energy in $\mu$. Even the [internal low-energy and heat
 estimates][low] for the specified smeared words permit, at the level
-of those inequalities, the measure $\mathbf1_{(0,1)} E\,dE$. Its mass
+of those inequalities, the measure $\mathbf1_{(0,1)} E\thinspace dE$. Its mass
 below $u\le1$ is $u^2/2$ and its Laplace transform is at most $t^{-2}$.
 The [Wilson target](resolvent.md)
 still needs to eliminate an open band for the matched time difference

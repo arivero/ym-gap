@@ -44,7 +44,7 @@ Count each spatial bond once. No other plaquette uses these temporal links, so (
 
 Write $L_a=\operatorname{ad}_{T_a}$ in the orthonormal metric of the local calculation. Then $\sum_a L_a^2=-6I_8$, $\|L_a\|_{\rm F}^2=6$. For a scalar tangent $q_y\in\mathfrak{su}(3)$ at each temporal link, the temporal Hessian of the full negative log weight satisfies
 $$
- s^2\,\nabla_V^2 S(q,q)=
+ s^2\thinspace \nabla_V^2 S(q,q)=
    \sum_{\langle yz\rangle}\left(
      |q_y-\operatorname{Ad}_{A_{yz}}q_z|^2+
        O(r(W_{yz}))(|q_y|^2+|q_z|^2)\right) .                    \tag{3}
@@ -138,10 +138,10 @@ $$
 Here $Z_{y,e,a}$ includes the right multiplication and uses the ordinary left derivatives at the active fine links $e$. For the summable envelope $h$ of the local calculation,
 $$
  \begin{split}
-      \|Z_{y,e,a}\|_p&\le C_p s\,h(e-y),\\
+      \|Z_{y,e,a}\|_p&\le C_p s\thinspace h(e-y),\\
       \|\partial_f Z_{y,e,a}\|_p
                &\le C_p h(e-y)\big(\mathbf1_{f\in J_y}
-                     +s\,\mathbf1_{f\text{ on the path from }y\text{ to }e}\big).
+                     +s\thinspace \mathbf1_{f\text{ on the path from }y\text{ to }e}\big).
  \end{split}                                                     \tag{10}
 $$
 $J_y$ is a fixed translated stencil, enlarged for the multiplication by $R_y$. The indices include native time offsets. The envelope can be summed in all four directions, hence also over the spatial roots $y$ at fixed $e$. The paths in (10) end at the initial site of $e$. The field $E$ has the property required in (8). Indeed the remainder divided by $s$ has the odd local polynomial approximation proved there, and the added product-rule term after division by $s$ is linear to leading order in the upper spatial reading. The moments and tight local approximation hold also under finite translations. Relative changes of the finite frames go to identity in the common tree gauge, with all their nontrivial transformations retained in (10).
@@ -254,8 +254,8 @@ by the fixed-$n$ averaging argument in (8) on the centered polynomials. The $E^n
 
 Finally apply the walk formula for $\mu^2 G$ to $D_y^n R_y$. The transported $D_y^n$ remains symmetric. When taking the skew part at $x$ we may thus subtract $R_x$ from $\mathcal T_\gamma R_y$ in each term. Use Hölder and (16) for every path length, followed by the geometric length average of $\sqrt{\text{length}}$, at most $C/\mu$. The second norm after multiplication by $s^2$ is at most
 $$
-                 C(s^3/\mu^3)\,\|D_y^n\|_4
-                               = C\lambda^{-3}s\,\|D_y^n\|_4 .
+                 C(s^3/\mu^3)\thinspace \|D_y^n\|_4
+                               = C\lambda^{-3}s\thinspace \|D_y^n\|_4 .
 $$
 Keep $\lambda$ fixed, then take $s\downarrow0$ and $n\to\infty$. This proves (15).
 
@@ -308,7 +308,7 @@ $$
 $$
 For the second identity the derivative falls only on $T_z$, giving $\langle L_b T_z,L_a\bar T_z\rangle/6$ in direction $b$, which tends in mean to $\delta_{ab}$ by (1). The first identity also holds for the conditional second moment in $L^1$ since the scaled conditional Hessian tends to the deterministic Dirichlet form there. More generally the same integration by parts against $\exp(iuJ(q))$ gives for its conditional characteristic function $\phi(u)$
 $$
-             \phi'(u)=-u\,\mathbb E\big[
+             \phi'(u)=-u\thinspace \mathbb E\big[
                   e^{iuJ(q)}s^2\nabla_V^2S(q,q)\mid\mathcal X\big].
 $$
 The notation in the Hessian includes the spatial transports. Its difference in $L^1$ from the differential equation with the limiting Dirichlet constant in place of the scaled Hessian tends to zero uniformly on bounded $u$ intervals. Integration from zero proves conditional Gaussian convergence for every $J(q)$.

@@ -37,8 +37,8 @@ at fixed $R$. Matching here uses the fixed-period cell estimate of [Lemma 33.1][
 
 Use normalized Haar products on the level-$m$ links. Let $p_{n,m}$ be the density of $U_m$ and $q_{n,m}$ the signed density with insertion $D_\star$, both divided by the original unmarked partition function. For the latter transfer each single insertion separately, restore the prescribed physical factors and subtract. With $y$ the observed links and $z$ all the other links at that stop, the observation in (2) is
 $$
-            F_{n,m}(y)=\frac{\int q_{n,m}(y,z)\,dz}
-                               {\int p_{n,m}(y,z)\,dz}.           \tag{3}
+            F_{n,m}(y)=\frac{\int q_{n,m}(y,z)\thinspace dz}
+                               {\int p_{n,m}(y,z)\thinspace dz}.           \tag{3}
 $$
 The equality holds on the actual scalar-normalized density, with all retained histories and gas exclusions.
 
@@ -53,7 +53,7 @@ $$
          \|G_j-F_{R,j,m}(Y_m)\|_{\rm joint}=0 .
  \quad}                                                         \tag{4}
 $$
-In particular $\lim_n\|G_j\|^2$ exists at fixed $R$ and equals $\lim_m\int|F_{R,j,m}(y)|^2 p_m(y,z)\,dy\,dz$ with $p_m=\lim_n p_{n,m}$. Indeed the fixed-$m$ norms have limits and their approximation error tends to zero with $m$. This controls both upper and lower mesh limits. The same argument applies to scalar products of any fixed list, using all the indicated bands at one common level. This does not equate $A_j$ with the shifted-antipode norm $e_j$ at positive depth.
+In particular $\lim_n\|G_j\|^2$ exists at fixed $R$ and equals $\lim_m\int|F_{R,j,m}(y)|^2 p_m(y,z)\thinspace dy\thinspace dz$ with $p_m=\lim_n p_{n,m}$. Indeed the fixed-$m$ norms have limits and their approximation error tends to zero with $m$. This controls both upper and lower mesh limits. The same argument applies to scalar products of any fixed list, using all the indicated bands at one common level. This does not equate $A_j$ with the shifted-antipode norm $e_j$ at positive depth.
 
 ## 3. Using it in the loss test
 

@@ -12,7 +12,7 @@ Put $U_e=\exp(A_\mu/L)$ on each positive edge along direction $\mu$, evaluating 
 $$
  A_t=A_z=0,\qquad A_x=-ByT_3/2,\qquad A_y=BxT_3/2 .
 $$
-The only nontrivial plaquettes are $U_{xy}=\exp(BT_3/L^2)$. Their normalized chord is $\sqrt{8/3}\,|\sin(B/(4L^2))|$. Every edge touching an interior site has the full pair of incident plaquettes in each transverse direction. The two first variations cancel pairwise, since the flux is constant and all transports commute with it. Thus the configuration is stationary for fixed boundary links. It can be installed on a larger torus with arbitrary remaining exterior links. The exterior need not be stationary.
+The only nontrivial plaquettes are $U_{xy}=\exp(BT_3/L^2)$. Their normalized chord is $\sqrt{8/3}\thinspace |\sin(B/(4L^2))|$. Every edge touching an interior site has the full pair of incident plaquettes in each transverse direction. The two first variations cancel pairwise, since the flux is constant and all transports commute with it. Thus the configuration is stationary for fixed boundary links. It can be installed on a larger torus with arbitrary remaining exterior links. The exterior need not be stationary.
 
 Vary $U_e$ by left multiplication by $\exp(s w_\mu)$ with
 $$
@@ -25,7 +25,7 @@ at each midpoint. Set $w=0$ on the fixed boundary, as also follows from the form
 
 Let $S$ include $\beta$ and define
 $$
- R_L(B)=\frac{3L^2}{\beta\,\|w\|^2}
+ R_L(B)=\frac{3L^2}{\beta\thinspace \|w\|^2}
              \left.\frac{d^2}{ds^2}S(U(s))\right|_{s=0}.
 $$
 For a plaquette with background angle $\Theta$ about $T_3$, transport the four colour-plane variations to its base in path order, calling their two-component coefficients $v_i$. A forward edge uses the rotation by the angle preceding it. A backward edge uses the negative of its tangent rotated by the angle **after** the inverse edge. Moving all exponentials to the left gives the product of $\exp(s v_i\cdot T)$ times $\exp(\Theta T_3)$. Since $T_iT_j=-\delta_{ij}I_2/4+\epsilon_{ijk}T_k/2$ in the active corner, the exact contribution to $(3/\beta)S''$ is

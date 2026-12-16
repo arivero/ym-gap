@@ -64,19 +64,19 @@ This remains a divergent upper bound. PionGap's uniform smear moment hypothesis 
 
 For reflected pairings of $P_k^g$ at any fixed delay, every pair of individual centers has temporal separation at least $2h-2r>h$. The same midpoint and endpoint argument at fixed side $h$ applies with **different** shapes on the two sides. Telescope the two replacements with the literal field, giving a vanishing error by the last part of (3) and Lemma 23.2. The weights sum to one. At fixed $k$ take the ordered limits for the finite list of literal pairs using [point convergence](propagation.md#4-removing-c_k-and-matching-the-two-cells). Then let $k\to\infty$ to take an ordinary Riemann sum on a compact separated set. Thus the averaged increment measure in [the transfer calculation](transfer.md) picks up just the multiplier
 $$
- \left|\int g(y)\exp[-E y_4+i\mathbf p\cdot\mathbf y]\,d^4 y\right|^2.
+ \left|\int g(y)\exp[-E y_4+i\mathbf p\cdot\mathbf y]\thinspace d^4 y\right|^2.
 $$
-This also follows by applying translations to the padded physical vectors. With $B=-u^{-1}\log(e_1/e_0)$ from [the two point readings](matching-cost.md#results), take $r$ so small that $\sqrt3\,r(B+1/h)<\pi/2$. The transform has strictly positive real part for $E\le B+1/h$, by $|\mathbf p|\le E$. Since $M_*\le B$, the infimum of the measured support is unchanged. This argument uses no positivity of unsmeared spatial stress correlations.
+This also follows by applying translations to the padded physical vectors. With $B=-u^{-1}\log(e_1/e_0)$ from [the two point readings](matching-cost.md#results), take $r$ so small that $\sqrt3\thinspace r(B+1/h)<\pi/2$. The transform has strictly positive real part for $E\le B+1/h$, by $|\mathbf p|\le E$. Since $M_*\le B$, the infimum of the measured support is unchanged. This argument uses no positivity of unsmeared spatial stress correlations.
 
 The fixed-$k$ smeared readings still give the two positive Hankel tests. Their supports have a fixed padding margin. Apply [the positive spectral mass comparison](matching-cost.md#use-positivity-before-comparing-late-times) with the cost (4) and the same edge $M_*$. This proves (1)–(2). For translated block draws, a corresponding result holds with the slow-weight hypothesis on the **smeared** vector itself, if the tiling step divides $u$ and the smear is even in time. Fine translations of the original vector need not commute with that generator.
 
 ## A second use of the pion result
 
-[PionGap (17)–(18)][tilt] now apply directly to the positive limiting smeared increment moments $e_n^g=\int x^n\,d\sigma_g(x)$, $x=e^{-uE}$. In particular the susceptibility
+[PionGap (17)–(18)][tilt] now apply directly to the positive limiting smeared increment moments $e_n^g=\int x^n\thinspace d\sigma_g(x)$, $x=e^{-uE}$. In particular the susceptibility
 $\chi=e_0^g+2\sum_{n\ge1}e_n^g$
 is finite since $(1-x)^2$ is already in the measure and the time support has a positive margin. Define
 $$
- dP=\chi^{-1}\frac{1+x}{1-x}\,d\sigma_g,\qquad
+ dP=\chi^{-1}\frac{1+x}{1-x}\thinspace d\sigma_g,\qquad
  b_j=\int\left(\frac{u^2 x}{(1-x)^2}\right)^j dP .
 $$
 Summing the two geometric series gives the normalized two-sided Fourier transform at angle $\theta$ as the average of $[1+4x\sin^2(\theta/2)/(1-x)^2]^{-1}$ under $P$. The exact identity from the pion test is

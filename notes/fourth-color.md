@@ -95,8 +95,8 @@ The two products of fourth components cancel. This fixes a relative sign. The $h
 
 In the positive orientation of a chiral variation,
 $$
- [Q_\alpha,c_{s,a}]=\sqrt 2\,\psi_{c_s,a\alpha},
- \qquad [Q_\alpha,L_s]=\sqrt 2\,\psi_{L_s,\alpha}.
+ [Q_\alpha,c_{s,a}]=\sqrt 2\thinspace \psi_{c_s,a\alpha},
+ \qquad [Q_\alpha,L_s]=\sqrt 2\thinspace \psi_{L_s,\alpha}.
  \tag{5}
 $$
 The first identity is gauge covariant. In measured singlets include the variation of the spectator, for instance
@@ -137,7 +137,7 @@ $$
  \begin{aligned}
  S_k^3&=D_m\Lambda_3^6,\qquad S_k=\omega^k S_0,\quad
        \omega=e^{2\pi i/3},\\
- M_k&= S_k\,\operatorname{diag}(1/m_i),\qquad
+ M_k&= S_k\thinspace \operatorname{diag}(1/m_i),\qquad
  A_k=-S_k/\Lambda_3^6,\quad W_k=3S_k,\\
  \widetilde{\mathfrak B}_k&=0,\qquad
  \mathfrak B_k=-h\Lambda_3^6/S_k=-h S_k^2/D_m,\qquad
@@ -177,7 +177,7 @@ One massive pair of antisymmetric tensors $A_6,B_6$ of $SU(4)$ suffices for the 
 $$
  W_6=M_6 A_6\cdot B_6
    +a A_6\cdot(C_s\wedge\bar H)
-   +B_6\cdot\big[b(P_s\wedge P_u)+c\,\star(C_u\wedge C_d)\big].
+   +B_6\cdot\big[b(P_s\wedge P_u)+c\thinspace \star(C_u\wedge C_d)\big].
  \tag{12}
 $$
 Use a sum over ordered index pairs $i<j$ for the dot and the epsilon dual on antisymmetric pairs. The two contractions of $C_s\wedge\bar H$ give $(P_s C_s)(P_u\bar H)-(P_s\bar H)(P_u C_s)$ and $\det(C_u,C_d,C_s,\bar H)$. Eliminating the heavy pair gives $y=-abv/M_6$ and $h=-acv/M_6$. The pair cancels in (2). For earlier sextet mechanisms see [King and Leontaris, (8)–(12)](https://arxiv.org/pdf/hep-ph/9704336#page=5). For this test take $\mu_i=m_i$ or hold the independent $\mu_i$ fixed. These sources specify the model, with any additional interactions to be checked separately.
@@ -185,7 +185,7 @@ Use a sum over ordered index pairs $i<j$ for the dot and the epsilon dual on ant
 The sextet has Dynkin index one, so with this one pair the holomorphic beta coefficients above and below $M_6$ are $6,8$. Adopt the convention for supersymmetric decoupling in which $\Lambda_4^8=M_6^2\Lambda_{\rm high}^6$. Then (10) becomes
 $$
           \langle\mathfrak B N_u\rangle_k
-                 =\frac{a^2 b c\,\Lambda_{\rm high}^6}{\mu_u m_s}.
+                 =\frac{a^2 b c\thinspace \Lambda_{\rm high}^6}{\mu_u m_s}.
  \tag{13}
 $$
 Both $M_6$ and $v$ drop out. In this fixed-source scheme varying $v$ gives logarithmic slopes $-1/3,+1/3$ for $\mathfrak B,N_u$ separately. For $M_6$ the slopes are $+1/3,-1/3$. The sources themselves use the $1/v$ normalizations above. These predictions are for the holomorphic decoupling description at fixed high scale and fixed remaining parameters. Holding the final Yang–Mills scale fixed is a different path. Mass-dependent field normalizations, extra superpotential operators and unverified threshold matching must be included before testing physical residues.
@@ -211,12 +211,12 @@ For real $p_s c_s=r^2$ the gauge $D$ terms vanish. The only nonzero superpotenti
 
 **A local effective alternative.** The one-sided $h$ term permits a second triangular shift
 $$
-      p'_d=p_d+(h/m_d)\,(c_s\times c_u),\qquad
+      p'_d=p_d+(h/m_d)\thinspace (c_s\times c_u),\qquad
       (c_s\times c_u)^a=\epsilon^{abc}c_{s,b}c_{u,c}.
 $$
 Together with (8) it changes the microscopic three-color tree potential to the quadratic superpotential $\sum_i m_i p_i' c_i+\mu_i L_i N_i'$ with unchanged other $p_i$. No slot in (8) uses $p_d$. Both changes have unit triangular Jacobian. In these variables take
 $$
- K=K_{\rm new}+\chi(\|\Phi'\|^2/R^2)\,(K_{\rm old}-K_{\rm new}),
+ K=K_{\rm new}+\chi(\|\Phi'\|^2/R^2)\thinspace (K_{\rm old}-K_{\rm new}),
  \tag{14}
 $$
 where $K_{\rm new}$ is the flat Kähler potential in the new variables, $K_{\rm old}$ the old canonical one expressed in those variables, and $\chi$ is smooth, one up to 1 and zero from 4 on. Use invariant norms and their gauge-covariant superspace completion. For
@@ -241,7 +241,7 @@ $$
 $$
 Indeed the matrix element is the squared norm of row two of $D^{-1}$. The direct and induced terms in this channel have the same phase. There is no destructive interference between them in the specified block. Extra mediators, noncanonical kinetic terms, soft masses and further operators need new matching. The parameters in this tree exercise need not be the physical quark masses. The earlier [$LQD^c$ and $U^cD^cD^c$ analysis](https://arxiv.org/pdf/2012.11623#page=2) and the [single-pole calculation](https://github.com/arivero/piongap/blob/6a0c2ac7c560454df82ac63dafb3207bcabb6167/papers/charged-supercurrents/neutron-current.md#two-measurable-coupling-relations) give the closely related low-energy exchange.
 
-The neutral component includes the operator $\epsilon_{abc}(u_R^{a\,t} C d_R^b)(s_L^{c\,t} C\nu_L)$ up to phase and conjugation, where $C$ is spinor charge conjugation. It has a vacuum-to-hyperon test and the crossed proton-to-kaon test. Indeed for any additive flavor weights,
+The neutral component includes the operator $\epsilon_{abc}(u_R^{a\thinspace t} C d_R^b)(s_L^{c\thinspace t} C\nu_L)$ up to phase and conjugation, where $C$ is spinor charge conjugation. It has a vacuum-to-hyperon test and the crossed proton-to-kaon test. Indeed for any additive flavor weights,
 $$
  (uud)-(u\bar s)=(udd)-(d\bar s)=uds .
 $$
@@ -250,7 +250,7 @@ An additive selection rule allowing this neutral $uds$ mixing cannot by itself f
 **Numerical check against an independent observation.** Suppose the ordinary low-energy theory is reached with one dominant chiral operator and an effectively massless accessible neutrino. Use the normalization in [Yoo et al., (2), Table VIII](https://arxiv.org/pdf/2111.01608#page=21),
 $$
  \Gamma(p\to K^+\bar\nu)=
-       \frac{m_p}{32\pi}(1-m_K^2/m_p^2)^2\,|C_2 W_0(0)|^2 .
+       \frac{m_p}{32\pi}(1-m_K^2/m_p^2)^2\thinspace |C_2 W_0(0)|^2 .
 $$
 Here $C_2$ is the matched coefficient in the same scheme at 2 GeV. The parity-related $(ud)_L s_R$ continuum entry has $|W_0(0)|=0.109(10)(8)(14)\ {\rm GeV}^2$. The value $0.080$ in the second block is $W_1$, which drops out for a massless lepton. With $m_p=0.93827208943$ GeV, $m_K=0.493677$ GeV from the [2026 nucleon](https://pdg.lbl.gov/2026/tables/rpp2026-tab-baryons-N.pdf) and [strange meson tables](https://pdg.lbl.gov/2026/tables/rpp2026-tab-mesons-strange.pdf), the [Super-Kamiokande 90% lower limit](https://arxiv.org/abs/1408.1195) of $5.9\times10^{33}$ years implies
 $$
@@ -273,7 +273,7 @@ $$
 $$
 with all other entries zero. The real color moments cancel and every $H_i\tilde H_i$ vanishes separately. The surviving group is $SU(3)$. Set $R_0=2I_3+2F_2$, where $F_2$ is the vector charge $+1,-1$ of the second active hypermultiplet only. In left-chiral variables $2I_3$ assigns both hyper scalars one and the adjoint chiral scalar zero. Thus $H_1,\tilde H_2$ have weights $1,-1$, and the quark directions have weights $1,1$. The compensation (1) now works. The two left-handed supercharges have **opposite** weights, so the two components of a single lowering current in (5) do not by themselves identify those charges.
 
-This is the rank-one nonbaryonic branch of [Argyres, Plesser and Seiberg, (2.4)–(2.6), (2.13) and §2.3.2](https://arxiv.org/pdf/hep-th/9603042#page=10). In the massless spectator limit the light hypermultiplets are three color fundamentals and four singlets. The three spectator fourth components account for three of the singlets. The remaining one includes the modulus $H_1\tilde H_2$. For the active fields the quaternionic dimension left by Higgsing is $2\cdot4-(15-8)=1$. Keeping both expectations nonzero under ordinary $\mathcal N=2$ mass perturbations requires both masses to equal the same fourth eigenvalue of $-\sqrt2\,\Phi_{\rm adj}$. It leaves the radial flat direction. A change of gauging or an explicit deformation can change the conclusion. In particular a separate $\mathcal N=1$ lift is required for our proposed matching. Near this patch the invariant $H_1\tilde H_1$ has weight two. A term proportional to $(H_1\tilde H_1)(H_1\tilde H_2-v^2)$ can lift the remaining local pair of complex coordinates. Its coefficient has dimension $-1$.
+This is the rank-one nonbaryonic branch of [Argyres, Plesser and Seiberg, (2.4)–(2.6), (2.13) and §2.3.2](https://arxiv.org/pdf/hep-th/9603042#page=10). In the massless spectator limit the light hypermultiplets are three color fundamentals and four singlets. The three spectator fourth components account for three of the singlets. The remaining one includes the modulus $H_1\tilde H_2$. For the active fields the quaternionic dimension left by Higgsing is $2\cdot4-(15-8)=1$. Keeping both expectations nonzero under ordinary $\mathcal N=2$ mass perturbations requires both masses to equal the same fourth eigenvalue of $-\sqrt2\thinspace \Phi_{\rm adj}$. It leaves the radial flat direction. A change of gauging or an explicit deformation can change the conclusion. In particular a separate $\mathcal N=1$ lift is required for our proposed matching. Near this patch the invariant $H_1\tilde H_1$ has weight two. A term proportional to $(H_1\tilde H_1)(H_1\tilde H_2-v^2)$ can lift the remaining local pair of complex coordinates. Its coefficient has dimension $-1$.
 
 There is a discriminating threshold test. Both $\mathcal N=2$ beta coefficients $2N_c-N_f$ are three. On the nonbaryonic root the [curve in (5.4)–(5.7)](https://arxiv.org/pdf/hep-th/9603042#page=37) has a factor $x^2$. Removing it leaves the three-color curve with the same scale in matched conventions. If Higgsing precedes the adjoint mass $\mu_A$, then in the separated-threshold regime
 $$
@@ -283,7 +283,7 @@ $$
 Here the two indices denote the supersymmetry and color counts. In (10) vary $v$ at fixed high scale and fixed other thresholds, after dividing out the explicit couplings. The leading prediction is
 $$
  \frac{d}{d\log v}
- \log\!\left[\frac{\mu_u m_s}{hy}\langle\mathfrak B N_u\rangle\right]
+ \log\negthinspace \left[\frac{\mu_u m_s}{hy}\langle\mathfrak B N_u\rangle\right]
  =\begin{cases}
  -2 & \text{one-supersymmetry parent of (3)},\\
   0 & \text{two-supersymmetry Higgsing first}.

@@ -68,7 +68,7 @@ when $v_s\ne0$. All remaining time dependence is explicit in the last ratio. The
 Let $P=\mathbf1_{[0,c\beta a^2)}(A)$ and $Q=\mathbf1_{[0,\eta)}(A_{\rm h})$. Denote the preceding positive coefficient by $b_a$. Inequality (1) gives $\|(1-P)Q\|\le\sqrt{\eta/b_a}$, hence
 
 $$
- \|QD_k\|\le\|PD_k\|+\sqrt{\eta/b_a}\,\|D_k\| .
+ \|QD_k\|\le\|PD_k\|+\sqrt{\eta/b_a}\thinspace \|D_k\| .
 $$
 
 Under (W) the squared bath weight has ordered upper limit at most $4C_k^2\eta/\lim b_a$ at fixed $k$. This excludes surviving weight concentrated at zero as $\eta\downarrow0$. An open interval at a fixed $\eta$ is stronger. In particular one cannot use (W) on $D_k$ as if it also applied to $v_s$. The operators need not commute.

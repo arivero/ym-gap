@@ -38,8 +38,8 @@ The literal field has a potentially divergent ordinary coincidence norm, but (2)
 
 Write $\mathcal L=\liminf_R\liminf_a$ and $\mathcal U=\limsup_R\limsup_a$ on the fixed history. Let
 $$
- e_j=\int e^{-2j h E}\,d\pi_h(E),\qquad
- d\pi_h=e^{-2h E}(1-e^{-2h E})^2\,d\bar\nu(E)
+ e_j=\int e^{-2j h E}\thinspace d\pi_h(E),\qquad
+ d\pi_h=e^{-2h E}(1-e^{-2h E})^2\thinspace d\bar\nu(E)
 $$
 be the physical increment readings from [the two-slice measure](transfer.md#identifying-the-limit-and-the-exact-edge). Each $e_j>0$, and $-\log e_j/(2jh)\to M_*$.
 
@@ -169,6 +169,6 @@ $$
 $$
 For the last equality use the ratio of the integrals of $(p^2+m^2+\pi^2/4)^{-1}$ and $(p^2+m^2)^{-1}$ over the line. Equivalently take the ratio of the corresponding on-site lattice Green functions before passing to the limits.
 
-Now mix independent modes with intensity $(m-m_0)^6\,dm$ for $m>m_0\ge0$. This last control uses the continuum prepared modes directly, or first cuts off the mass integral at both ends and then takes limits of the finite prepared norms. The unsmeared field need not have finite variance. Average the last two fractions above with weights proportional to
+Now mix independent modes with intensity $(m-m_0)^6\thinspace dm$ for $m>m_0\ge0$. This last control uses the continuum prepared modes directly, or first cuts off the mass integral at both ends and then takes limits of the finite prepared norms. The unsmeared field need not have finite variance. Average the last two fractions above with weights proportional to
 $(m-m_0)^6(1-e^{-2m})^2 e^{-2(j+1)m}/m$.
 A positive $m_0$ gives the respective limits at $m_0$. At zero edge, substitution $y=2(j+1)m$ gives a limiting gamma density proportional to $y^7e^{-y}$, with convergence of all fixed moments by exponential domination. The true loss is asymptotic to $8/j$ and the certified loss to $8/(\pi j)$. Both averages in depth therefore tend to zero despite a large first-step loss.

@@ -32,7 +32,7 @@ There is a second bound, also for bounded nonsmooth $g$. Put $h_i=K_{i:m}g$, $h_
 $$
  \boxed{\quad
  (\|dF\|_n-E_n\|g\|_\infty)_+^2
- \le (1+o(1))\,
+ \le (1+o(1))\thinspace 
  \frac{\kappa a_n^2}{N\sum_{i=m+1}^n a_{i-1}^2/\beta_i}
  \left(\|g\|_m^2-\|h_n\|_n^2\right).
  \quad} \tag{2}
@@ -82,7 +82,7 @@ $$
  \dot Q_bQ_b^{-1}=
  \sum_x w(x-Ly)v_{b,x}
  +\psi_y-\operatorname{Ad}_{Q_b}\psi_z+E_b,\qquad
- |E_b|\le C d_i^3 t\,\max_{\rm patch}|u| .             \tag{4}
+ |E_b|\le C d_i^3 t\thinspace \max_{\rm patch}|u| .             \tag{4}
 $$
 The weights for the second frame agree by translation through $L\hat\mu$. The estimate returns to the original frames by fixed gauge covariance, with the velocities rotated at their respective initial vertices. This is a calculation at one field, with no derivative of the choice of local gauge.
 
@@ -107,9 +107,9 @@ In particular $\prod_{i=m+1}^n A_i\le (a_n/a_m)(1+B^{\alpha-q+o(1)})$ by summing
 
 ## 3. The two derivative estimates
 
-For a fixed field on the cutoff support first write the remaining conditional average as $\Phi(Q)=\int f_{i-1}(Y)\,dK_Q(Y)$ over the needed bonds. Here $K_Q$ is exactly the product noise in [§7.1][kernel]. All shared choices affecting these bonds are deterministic on this region. The function $\Phi$ is invariant under gauge rotations of the centers by covariance of the noise. Realize the noise by $Y_b=W_b Q_b$ with independent central-law $W_b$. For a smooth input, each input-center variation is transformed by the isometry $\operatorname{Ad}_{W_b}$. Jensen gives
+For a fixed field on the cutoff support first write the remaining conditional average as $\Phi(Q)=\int f_{i-1}(Y)\thinspace dK_Q(Y)$ over the needed bonds. Here $K_Q$ is exactly the product noise in [§7.1][kernel]. All shared choices affecting these bonds are deterministic on this region. The function $\Phi$ is invariant under gauge rotations of the centers by covariance of the noise. Realize the noise by $Y_b=W_b Q_b$ with independent central-law $W_b$. For a smooth input, each input-center variation is transformed by the isometry $\operatorname{Ad}_{W_b}$. Jensen gives
 $$
-      |d\Phi(Q)|^2\le\int |df_{i-1}(Y)|^2\,dK_Q(Y).
+      |d\Phi(Q)|^2\le\int |df_{i-1}(Y)|^2\thinspace dK_Q(Y).
 $$
 Using (5), integrating on the cutoff support, and accounting for $d\chi_i$ gives
 $$
@@ -124,7 +124,7 @@ $$
 $$
 This uses the full product score in one unit direction. At each possible starting step $i$ the bound in (5) now yields
 $$
- \|df_i\|_i\le A_i\sqrt{\kappa\beta_i/N}\,
+ \|df_i\|_i\le A_i\sqrt{\kappa\beta_i/N}\thinspace 
       \left(\|h_{i-1}\|_{i-1}^2-\|h_i\|_i^2\right)^{1/2}
       +C(1+\sqrt{\beta_i})E_n\|g\|_\infty .
 $$
@@ -162,7 +162,7 @@ $$
 $$
 Use the spectral theorem on the centered approximation and contraction of centering. This expresses the cost of constructing a slow trial from a post-block function. At the **moving** threshold $c\beta_n(a_n/a_m)^2$, (2) bounds the second term with this changed denominator by
 $$
- (1+o(1))\sqrt{\kappa/(Nc)}\,
+ (1+o(1))\sqrt{\kappa/(Nc)}\thinspace 
              \left(\|g\|_m^2-\|h_n\|_n^2\right)^{1/2}
  +\frac{a_m E_n}{a_n\sqrt{c\beta_n}}\|g\|_\infty ,
 $$

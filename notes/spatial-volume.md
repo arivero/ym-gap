@@ -23,7 +23,7 @@ We will prove
 $$
  \boxed{\quad
      \lim_{j\to\infty}\frac{V_h(t)}{t^{3/2}}
-                =\frac{21\pi^{3/2}}{80}\,M^{-3/2},
+                =\frac{21\pi^{3/2}}{80}\thinspace M^{-3/2},
      \qquad 0^{-3/2}=+\infty .
           \quad}                                                 \tag{1}
 $$
@@ -43,7 +43,7 @@ In particular the ordinary limiting loss is at least $1-\exp[-2h(21\pi^{3/2}/(80
 By the stress shell law, $K_t$ is the characteristic function of the momentum probability with density proportional to
 $$
       |\mathbf p|^4 \int \frac{e^{-t E}(1-e^{-uE})^2}{2E}
-                  \,d\sigma(s),\qquad E^2=|\mathbf p|^2+s .
+                  \thinspace d\sigma(s),\qquad E^2=|\mathbf p|^2+s .
 $$
 The order of normalization matters. This is a mixture of normalized shell probabilities at $m=\sqrt{s}$, with the time-tilted mass distribution. Write $\rho_t$ for its density per unit $d^3\mathbf p$, and $\rho_{m,t}$ for a single normalized density. Put
 $$
@@ -76,12 +76,12 @@ $$
 $$
 For instance the lattice sum of $e^{-c|\mathbf p+2\pi\mathbf n/h|/w_m}$ on the cube is at most $C(1+h w_m)^3$ by the product of three geometric sums. Hence the mixture is bounded too. Parseval for its Fourier series gives the exact equality
 $$
-          V_h(t)=(2\pi)^3\int_{\mathcal B}|\rho_t^h|^2\,d^3\mathbf p
+          V_h(t)=(2\pi)^3\int_{\mathcal B}|\rho_t^h|^2\thinspace d^3\mathbf p
                   \le C (t^3+h^3).                               \tag{4}
 $$
 Here we used its total integral one and $w_m\ge 1/t$. Thus at fixed time the spatial sum is finite regardless of how thin the invariant mass weight may be.
 
-Suppose $M>0$. Scale momenta by $\sqrt t$ and extend the rescaled folded density by zero outside $\sqrt t\,\mathcal B$. It is a probability density, bounded uniformly for large $t$ since $t^{-3/2} w_m^{-3}\le M^{-3/2}$. Its limit in both $L^1$ and $L^2$ is
+Suppose $M>0$. Scale momenta by $\sqrt t$ and extend the rescaled folded density by zero outside $\sqrt t\thinspace \mathcal B$. It is a probability density, bounded uniformly for large $t$ since $t^{-3/2} w_m^{-3}\le M^{-3/2}$. Its limit in both $L^1$ and $L^2$ is
 $$
           g_M(\mathbf q)=(2\pi M)^{-3/2}
                 \frac{|\mathbf q|^4}{15M^2}e^{-|\mathbf q|^2/(2M)} .
@@ -92,18 +92,18 @@ To check the limit, first take a single mass tending to $M$. Then $t(E-m)$ at $\
 Change variables in (4). The limiting value of $V_h(t)/t^{3/2}$ is
 $$
           (2\pi)^3\int_{\mathbb R^3} g_M^2
-             =\frac{4\pi}{225}\int_0^\infty y^{10} e^{-y^2}\,dy
+             =\frac{4\pi}{225}\int_0^\infty y^{10} e^{-y^2}\thinspace dy
                                       \ M^{-3/2}
              =\frac{21\pi^{3/2}}{80} M^{-3/2}.
 $$
 
 ## 3. Finite lists suffice in both cases
 
-For $M>0$, $K_t(\sqrt t\,\mathbf y)$ converges uniformly on compact sets to the characteristic function of (5). Use the same argument before folding or [the one-displacement limit (5)](infrared.md#a-spatial-test-insensitive-to-edge-thickness). For $M=0$, this convergence is to the constant one, since $t\mathbb E_t|\mathbf p|^2\to0$ by [infrared (4)](infrared.md#a-spatial-test-insensitive-to-edge-thickness). On each fixed cube in $\mathbf y$ the corresponding sums with mesh $h/\sqrt t$ hence converge to the integrals of the squared limiting functions. Increase that fixed cube after taking the lower limit in $t$. At $M>0$, continuous Parseval gives the entire value on the right of (1). The upper bound follows from the full sum already evaluated. At $M=0$, the lower bound is arbitrarily large. This proves both versions of (1).
+For $M>0$, $K_t(\sqrt t\thinspace \mathbf y)$ converges uniformly on compact sets to the characteristic function of (5). Use the same argument before folding or [the one-displacement limit (5)](infrared.md#a-spatial-test-insensitive-to-edge-thickness). For $M=0$, this convergence is to the constant one, since $t\mathbb E_t|\mathbf p|^2\to0$ by [infrared (4)](infrared.md#a-spatial-test-insensitive-to-edge-thickness). On each fixed cube in $\mathbf y$ the corresponding sums with mesh $h/\sqrt t$ hence converge to the integrals of the squared limiting functions. Increase that fixed cube after taking the lower limit in $t$. At $M>0$, continuous Parseval gives the entire value on the right of (1). The upper bound follows from the full sum already evaluated. At $M=0$, the lower bound is arbitrarily large. This proves both versions of (1).
 
 For an experimental interpretation, take two independent draws of the moving prediction on the same torus, $g,g'$, normalized to unit mean square. At any displacement the summand before taking the limits equals
 $$
-             \mathbb E[g\,g'\,(\tau_{\mathbf x}g)(\tau_{\mathbf x}g')].
+             \mathbb E[g\thinspace g'\thinspace (\tau_{\mathbf x}g)(\tau_{\mathbf x}g')].
 $$
 The spatial volume is the integrated correlation of this product of two independent copies. The expectation is nonnegative at every displacement even when the stress correlation changes sign. Equivalently take a large finite set of spatial translates, form their normalized Gram matrix and sum the squares of its entries per row. Increasing the set through cubes after the physical limits gives $V_h(t)/h^3$ by (4). These descriptions use the same physical time on both copies.
 
@@ -124,7 +124,7 @@ This bound uses the whole spatial sum. The corresponding sharp late-time decisio
 
 Indeed $\mathbb E_t E/\ell(t)$ is the expectation of the increasing function $E/(1-e^{-uE})$ under the same law with one additional factor $1-e^{-uE}$. Its time derivative is minus the covariance with $E$ and is nonpositive. By the shell integration by parts in [infrared (4)](infrared.md#a-spatial-test-insensitive-to-edge-thickness),
 $$
-               t\,\mathbb E_t|\mathbf p|^2
+               t\thinspace \mathbb E_t|\mathbf p|^2
                          \le 9\mathbb E_t E\le 9D_h\ell(t).
 $$
 Rotation invariance and $1-\cos x\le x^2/2$ give

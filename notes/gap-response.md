@@ -34,10 +34,10 @@ $$
 $$
 Thus the entire low Hamiltonian is fixed up to conjugation. No gap at $a$ or between low eigenvalues is required.
 
-**Proof.** Choose $a<a'<M/2$ and $0<d<M-2a'$. Let $\varphi$ be real, even and Schwartz, of integral one, with real-time Fourier support in $(-d,d)$. Define the odd integrable function $k$ with derivative $\delta_0-\varphi$ and rapid tails. Explicitly $k(t)=\int_t^\infty\varphi(v)\,dv$ for $t>0$. Write $\alpha_t B=e^{itH_s}B e^{-itH_s}$ and set
+**Proof.** Choose $a<a'<M/2$ and $0<d<M-2a'$. Let $\varphi$ be real, even and Schwartz, of integral one, with real-time Fourier support in $(-d,d)$. Define the odd integrable function $k$ with derivative $\delta_0-\varphi$ and rapid tails. Explicitly $k(t)=\int_t^\infty\varphi(v)\thinspace dv$ for $t>0$. Write $\alpha_t B=e^{itH_s}B e^{-itH_s}$ and set
 $$
-      D_s=\int k(t)\alpha_t B_s\,dt,\qquad
-      R_s=\int\varphi(t)\alpha_t B_s\,dt.
+      D_s=\int k(t)\alpha_t B_s\thinspace dt,\qquad
+      R_s=\int\varphi(t)\alpha_t B_s\thinspace dt.
 $$
 The integrals are bounded in the strong sense, and $D_s$ is self-adjoint and norm continuous in $s$ by Duhamel and the first absolute moment of $k$. The commutator identity on the common domain is
 $$
@@ -127,11 +127,11 @@ $$
 since $Z_{3T}^+\le(Z_{2T}^+)^{3/2}$ by the positive spectrum. Write
 $$
  \alpha(P)=\arccos e^{-P/4},\qquad
-      L(s_0,s_1)=\tfrac T2\int_{s_0}^{s_1}\sqrt{v_T(s)}\,ds .
+      L(s_0,s_1)=\tfrac T2\int_{s_0}^{s_1}\sqrt{v_T(s)}\thinspace ds .
 $$
 As $\alpha'(P)=1/(4\sqrt{e^{P/2}-1})$, (6) gives $|d\alpha/ds|\le T\sqrt{v_T}/2$. At zero use a limiting regularization $\alpha(P+\epsilon)$ and let $\epsilon$ decrease. With $P_0=P^+(s_0)$ and $\alpha(P_0)+L<\pi/2$, we obtain
 $$
- \boxed{\quad \int_{s_0}^{s_1}[(P^+)']_+\,ds
+ \boxed{\quad \int_{s_0}^{s_1}[(P^+)']_+\thinspace ds
        \le -4\log\frac{\cos(\alpha(P_0)+L)}{\cos\alpha(P_0)} .\quad}
  \tag{8}
 $$
@@ -160,7 +160,7 @@ It is even. For $|u|<\sigma/2$ let
 $$
       K(u)=\frac{\operatorname{Tr}
        e^{-(\sigma/2-u)H_s} B_c e^{-(\sigma/2+u)H_s} B_c}{Z_\sigma^+}
-                         =\int \cosh(u\omega)\,d\nu .
+                         =\int \cosh(u\omega)\thinspace d\nu .
 $$
 Choose $0=u_0<u_1<\cdots<u_n<\sigma/4$. The matrix
 $$
@@ -215,7 +215,7 @@ $$
        P_{\rm vec}(x)=
         3\sum_{(b,n_b)}
            n_b\sum_{\mathbf n\in\mathbb Z^3}
-              f\!\left(\sqrt{b x^2+\pi^2|\mathbf n|^2}\right),
+              f\negthinspace \left(\sqrt{b x^2+\pi^2|\mathbf n|^2}\right),
       \quad (b,n_b)=(1,1),(3/2,4),(3,3).
  \tag{12}
 $$
@@ -231,7 +231,7 @@ The same oscillators give a direct test of the threshold hypothesis in (7). With
 
 For the auxiliary construction $P_b=0.00987822443\ldots$ at the proposed small real mass. Suppose one reaches an **ordinary** interval with $P_0\le P_b+\epsilon_0$ including the starting and spin-switch costs. Reserve $\epsilon_H$ for the final comparison to the returning pure gauge integral. The following single bound suffices for the ordinary interval,
 $$
-  T\int\sqrt{v_{T,n}(s)}\,ds
+  T\int\sqrt{v_{T,n}(s)}\thinspace ds
       \le 2\big[\alpha(\log(20/19)-\epsilon_H)
                              -\alpha(P_b+\epsilon_0)\big] .
  \tag{13}

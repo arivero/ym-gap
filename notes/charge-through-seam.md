@@ -21,7 +21,7 @@ We want to differentiate (1) with respect to the **location of the joining plane
 
 We first prove the needed charge approximation on actual physical vectors. This portion of the argument takes place **after** the ordered Wilson limits. Use reference units and let $P\to\infty$ be a new length independent of the original period. Choose a real smooth compactly supported $c$ on $\mathbb R^3$, equal to one on the unit ball with
 $$
-                            \int c(\mathbf x)\,d^3x=0 .
+                            \int c(\mathbf x)\thinspace d^3x=0 .
 $$
 Obtain this by subtracting an outer annular bump. Define
 $$
@@ -43,10 +43,10 @@ $$
 $$
 $M_b$ can be chosen independently of how many moments of $g$ vanish.
 
-Use the [stress shell formula](infrared.md#what-follows-from-the-stress-identities) on the averaged measure. Away from the apex it is $|\mathbf p|^4 d^3p\,d\sigma(\lambda)/(2E)$ with $E^2=|\mathbf p|^2+\lambda$. The apex gives zero by the choice of $c_P$. The measure $\sigma$ is finite on compact sets and has polynomial growth by temperedness, restricting the spatial momentum to $1\le|\mathbf p|\le2$. At $E\le1$ bound $1/E$ by $1/|\mathbf p|$. For $U\le V$ two of the radii, their absolute cross contribution is bounded by
+Use the [stress shell formula](infrared.md#what-follows-from-the-stress-identities) on the averaged measure. Away from the apex it is $|\mathbf p|^4 d^3p\thinspace d\sigma(\lambda)/(2E)$ with $E^2=|\mathbf p|^2+\lambda$. The apex gives zero by the choice of $c_P$. The measure $\sigma$ is finite on compact sets and has polynomial growth by temperedness, restricting the spatial momentum to $1\le|\mathbf p|\le2$. At $E\le1$ bound $1/E$ by $1/|\mathbf p|$. For $U\le V$ two of the radii, their absolute cross contribution is bounded by
 $$
             C U^3 V^3\int |\mathbf p|^3
-                    |\widehat c(U\mathbf p)\widehat c(V\mathbf p)|\,d^3p
+                    |\widehat c(U\mathbf p)\widehat c(V\mathbf p)|\thinspace d^3p
                          \le C'(U/V)^3 .
 $$
 Thus the factor $J^{-2}$ times the double sum gives $O(J^{-1})$. At $E>1$ the integral in $\lambda$ of $(1+E)^{2b}|\widehat g(\delta E)|^2/(2E)$ is at most $C_{b,g}\delta^{-M_b}$ uniformly in $\mathbf p$, using rapid decrease with a fixed sufficiently high order. At one radius $U$, the spatial integral with $|\mathbf p|^4$ and $U^6|\widehat c(U\mathbf p)|^2$ is $O(1/U)$. Convexity of the squared norm gives the high-energy term. This proves (2). In the low-energy estimate a single sharp choice of scale would give only order one by this calculation.
@@ -84,7 +84,7 @@ on the closed future cone, in the convention of [the local charge calculation](c
 Fix a small $\epsilon>0$ with $2\epsilon M_{b'}<1$, using (2) and (5) at output power zero. Write $a_P=P^{-\epsilon}$, $\delta=a_P^2$. The letter $a_P$ here is a physical distance in the continuum argument. For every fixed positive integer $l$ set $t=l a_P$. We claim that
 $$
      \boxed{\quad
-       \int c_P(\mathbf x)\,\psi_{O(t,\mathbf x)O(s,\mathbf y)}\,d^3x
+       \int c_P(\mathbf x)\thinspace \psi_{O(t,\mathbf x)O(s,\mathbf y)}\thinspace d^3x
                              \ \longrightarrow\ H v_s(\mathbf y)
                       \quad\text{in norm}.\quad}                  \tag{6}
 $$
@@ -145,7 +145,7 @@ Let $D_\star=O_n(\mathbf0,h)-O_n(\mathbf0,3h)$, let $G_j$ condition the literal 
 $$
        \boxed{\quad
           \mathcal U |A_j-e_j|=0,\qquad
-          e_j=\int e^{-2jhE}\,d\pi_h(E)>0 .
+          e_j=\int e^{-2jhE}\thinspace d\pi_h(E)>0 .
           \quad}                                                  \tag{9}
 $$
 In particular the entire difference between the squared predictions with the right slice at $L$ and at $L+2jh$ in the translated placement disappears. By nesting of the corresponding exteriors this is also the squared norm of the **difference of the predictions**. The same holds for any displacement $d=o(R)$ of the right boundary beyond the antipode at fixed positive placements, given the margins in (3) of seam regularity. Neither the bare coefficient nor the literal normalization is changed. There is no ground-state limit on a fixed spatial torus in (9).
@@ -153,7 +153,7 @@ In particular the entire difference between the squared predictions with the rig
 Write $\ell_j=1-A_{j+1}/A_j$ on the nonzero tails. The physical limit at each depth is now $1-e_{j+1}/e_j$. It is strictly positive and nonincreasing with $j$ by the [positive spectral representation](transfer.md#identifying-the-limit-and-the-exact-edge). As $j\to\infty$ the tilt concentrates at $M_*=\inf\operatorname{supp}\pi_h$. This gives
 $$
  \boxed{\quad
-     \lim_{J\to\infty}\mathcal U\,\frac1J\sum_{j=0}^{J-1}
+     \lim_{J\to\infty}\mathcal U\thinspace \frac1J\sum_{j=0}^{J-1}
            \left|\ell_j-(1-e^{-2h M_*})\right|=0 .
         \quad}                                                    \tag{10}
 $$
@@ -168,7 +168,7 @@ $$
                  \mathcal L\ell_j\ \ge\ 1-\frac{b_{j+1}}{b_j}
                                        =\frac{8}{j}+O(j^{-2})      \tag{11}
 $$
-with the asymptotic only as $j\to\infty$. Indeed $b_j=42\int_0^1\int_0^1(j+1+x+y)^{-8}\,dx\,dy$, so $b_{j+1}/b_j$ lies between $((j+1)/(j+2))^8$ and $((j+3)/(j+4))^8$. The exact expression applies also at $j=0$, where it gives $0.98647009\ldots$. Thus the accumulated physical losses through $J$ steps are at least $8\log J-O(1)$ in the ordered lower limit. This rate bound is still short of the linear growth required for a strictly positive average.
+with the asymptotic only as $j\to\infty$. Indeed $b_j=42\int_0^1\int_0^1(j+1+x+y)^{-8}\thinspace dx\thinspace dy$, so $b_{j+1}/b_j$ lies between $((j+1)/(j+2))^8$ and $((j+3)/(j+4))^8$. The exact expression applies also at $j=0$, where it gives $0.98647009\ldots$. Thus the accumulated physical losses through $J$ steps are at least $8\log J-O(1)$ in the ordered lower limit. This rate bound is still short of the linear growth required for a strictly positive average.
 
 [slab]: https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=378
 [words]: https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=387

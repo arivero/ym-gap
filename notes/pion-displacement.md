@@ -16,9 +16,9 @@ from [the actual moving slices](charge-through-seam.md#5-the-exact-moving-loss).
 $$
        \boxed{\quad
        W_t(\mathbf x)=\frac{105}{8}\int_0^1
-                    z^2(1-z^2)^2 K_t(z\mathbf x)\,dz,\qquad
-       \rho_t(d\mathbf x)=\frac{W_t(\mathbf x)\,d^3\mathbf x}
-                                  {\int W_t(\mathbf y)\,d^3\mathbf y}.
+                    z^2(1-z^2)^2 K_t(z\mathbf x)\thinspace dz,\qquad
+       \rho_t(d\mathbf x)=\frac{W_t(\mathbf x)\thinspace d^3\mathbf x}
+                                  {\int W_t(\mathbf y)\thinspace d^3\mathbf y}.
        \quad}                                                     \tag{1}
 $$
 The polynomial weight integrates to one. The average uses only translations of the **same prediction at the same depth**. We obtain the following.
@@ -26,7 +26,7 @@ The polynomial weight integrates to one. The average uses only translations of t
 * $W_t$ is positive, radially decreasing, and a mixture of Gaussians in the spatial displacement. Both its total integral and its second moment are finite, even with a massless shell atom.
 * With $M=M_*$ the bottom energy seen by the stress increment,
 $$
-          \boxed{\quad D(t)=\frac{1}{6t}\int|\mathbf x|^2\,d\rho_t
+          \boxed{\quad D(t)=\frac{1}{6t}\int|\mathbf x|^2\thinspace d\rho_t
                                    \longrightarrow \frac1M .\quad} \tag{2}
 $$
 At $M=0$ the limit is $+\infty$. The factor six is specific to the average in (1). Thus a bounded second moment **per unit of separation** on any unbounded sequence would give the common gap. More precisely $D(t)\le B$ along that sequence implies $\Delta_\alpha\ge1/(2B)$ in every phase.
@@ -43,20 +43,20 @@ The spatial Fourier transform of the probability has no normalization factor. We
 
 ## 1. Why the sign is positive
 
-Use $m=\sqrt s$, $p=|\mathbf p|$, $E=\sqrt{p^2+s}$, the [invariant shell intensity](infrared.md#what-follows-from-the-stress-identities) $d\sigma(s)$ and the factor $w(E)=(1-e^{-uE})^2$. Constants from the Fourier convention are absorbed in $\sigma$. Write $C(t)=F_0(t,0)$ for the unfiltered positive-energy correlation. At one mass the radial measure before filtering is proportional to $p^6\,dp/(2E)$. The four extra powers compared with the three-dimensional volume are supplied by the two $44$ components.
+Use $m=\sqrt s$, $p=|\mathbf p|$, $E=\sqrt{p^2+s}$, the [invariant shell intensity](infrared.md#what-follows-from-the-stress-identities) $d\sigma(s)$ and the factor $w(E)=(1-e^{-uE})^2$. Constants from the Fourier convention are absorbed in $\sigma$. Write $C(t)=F_0(t,0)$ for the unfiltered positive-energy correlation. At one mass the radial measure before filtering is proportional to $p^6\thinspace dp/(2E)$. The four extra powers compared with the three-dimensional volume are supplied by the two $44$ components.
 
 Let $J_d(r)$ denote the average of $e^{ir\theta_1}$ over a uniform unit vector in $d$ dimensions. Thus $J_3(r)=\operatorname{sinc}(r)$. Projecting a uniform unit vector in nine dimensions onto the first three gives a uniform three-dimensional direction times an independent radius with density $\frac{105}{8}z^2(1-z^2)^2$ on $[0,1]$. This follows by splitting a standard Gaussian vector into its first three and remaining six coordinates. Their squared length fraction has beta parameters $3/2,3$. Thus (1) replaces $J_3$ by $J_9$ in the shell integral. The dimensions here concern an angular integral only.
 
 The intermediate angular average $J_7$ has a simple role. For $r=|\mathbf x|$ and one mass put
 $$
-        P_m(v,r)=2\pi\int_0^\infty p^6 e^{-vE}J_7(pr)\,\frac{dp}{E}.
+        P_m(v,r)=2\pi\int_0^\infty p^6 e^{-vE}J_7(pr)\thinspace \frac{dp}{E}.
 $$
 By the Gaussian Fourier integral in seven dimensions,
 $$
           P_m(v,r)=\frac{15\pi}{8}\int_0^\infty
-                    a^{-4}e^{-a m^2-(v^2+r^2)/(4a)}\,da .         \tag{4}
+                    a^{-4}e^{-a m^2-(v^2+r^2)/(4a)}\thinspace da .         \tag{4}
 $$
-Indeed use $e^{-vE}/E=\pi^{-1/2}\int_0^\infty a^{-1/2}e^{-aE^2-v^2/(4a)}\,da$. Also $J_9(x)=7\int_0^1 y^6 J_7(yx)\,dy$ by the same sphere projection, now onto seven coordinates. Define $P_m^+(v,r)=7\int_0^1 y^6 P_m(v,yr)\,dy$.
+Indeed use $e^{-vE}/E=\pi^{-1/2}\int_0^\infty a^{-1/2}e^{-aE^2-v^2/(4a)}\thinspace da$. Also $J_9(x)=7\int_0^1 y^6 J_7(yx)\thinspace dy$ by the same sphere projection, now onto seven coordinates. Define $P_m^+(v,r)=7\int_0^1 y^6 P_m(v,yr)\thinspace dy$.
 
 The original filter corresponds to $P_m^+(t,r)-2P_m^+(t+u,r)+P_m^+(t+2u,r)$. There is an exact sign calculation before summing over masses. In the seven spatial coordinates of (4), for $v>0$,
 $$
@@ -77,9 +77,9 @@ This explains the choice of the weight. The extra radial average converts the sp
 For $a\ge0$ use the integrals
 $$
       I_a(t)=\int d\sigma(s)\int_{\sqrt s}^\infty
-                    p^a e^{-tE}w(E)\,dE,\qquad p=\sqrt{E^2-s}.
+                    p^a e^{-tE}w(E)\thinspace dE,\qquad p=\sqrt{E^2-s}.
 $$
-The ordinary time reading is $F_1(t,0)=2\pi I_5(t)$, since $p\,dp=E\,dE$. Denote the probability with weight $p^a e^{-tE}w(E)\,dE\,d\sigma/I_a(t)$ by $\mathbb P_a$ and its expectation by $\mathbb E_a$. Every one of these integrals is finite and strictly positive for $t>0$. Indeed the invariant intensity has polynomial growth and is finite near zero.
+The ordinary time reading is $F_1(t,0)=2\pi I_5(t)$, since $p\thinspace dp=E\thinspace dE$. Denote the probability with weight $p^a e^{-tE}w(E)\thinspace dE\thinspace d\sigma/I_a(t)$ by $\mathbb P_a$ and its expectation by $\mathbb E_a$. Every one of these integrals is finite and strictly positive for $t>0$. Indeed the invariant intensity has polynomial growth and is finite near zero.
 
 At fixed $p$, the projection of a uniform nine-dimensional direction scaled by $p$ onto three coordinates has density
 $$
@@ -88,7 +88,7 @@ $$
 Thus $W_t$ is the characteristic function of its mixture under $\mathbb P_5$. The mixture density is continuous and bounded at zero by the integral $I_2$. Positivity from §1 and inversion with an increasing Gaussian cutoff in space give
 $$
  \begin{split}
-         \int W_t\,d^3\mathbf x
+         \int W_t\thinspace d^3\mathbf x
              &=(2\pi)^3\frac{105}{32\pi}\frac{I_2(t)}{I_5(t)},\\
          \widehat\rho_t(\mathbf k)
              &=\mathbb E_2(1-|\mathbf k|^2/p^2)_+^2,\\
@@ -140,7 +140,7 @@ This is where [PionGap's cosine comparison][pion] becomes effective for these pr
 
 There is a Wilson version of [PionGap (B9)][tail] for this same displacement. Use the measure on $t=(j+1)u$ and $\mathbf x$ proportional to
 $$
-                         F_1(t,0)W_t(\mathbf x)\,d^3\mathbf x .
+                         F_1(t,0)W_t(\mathbf x)\thinspace d^3\mathbf x .
 $$
 One may reflect time with independent equal signs. Its time masses are proportional to $I_2(t)$ by (6). In particular this is a finite measure with finite second moments in every coordinate. Indeed $w(E)\le u^2 E^2$, $p\le E$ and the polynomial growth of $\sigma$ give $I_2(t)=O(t^{-5})$ and $I_0(t)=O(t^{-3})$ for $t\ge u$. The unnormalized spatial second moment at each $t$ is proportional to $I_0(t)$ by (6). The normalized measure $\mathcal P$ obeys
 $$
@@ -157,23 +157,23 @@ $$
 $$
 Write $v=t+a+b$, $0\le a,b\le u$, $y=vm$. Taking the two derivatives inside these differences gives
 $$
-      D(t)= \frac1t\,\mathbb E\left[
-             v^2\,\frac{2+2y+y^2}{12+12y+5y^2+y^3}\right],         \tag{9}
+      D(t)= \frac1t\thinspace \mathbb E\left[
+             v^2\thinspace \frac{2+2y+y^2}{12+12y+5y^2+y^3}\right],         \tag{9}
 $$
 where the probability uses the weight
-$v^{-5}e^{-y}(12+12y+5y^2+y^3)\,da\,db\,d\sigma(m^2)$.
+$v^{-5}e^{-y}(12+12y+5y^2+y^3)\thinspace da\thinspace db\thinspace d\sigma(m^2)$.
 The rational function lies between $1/(y+6)$ and $1/(y+3)$ by multiplication. In particular $D(t)\le (t+2u)^2/(3t)$ always. All the upper bounds here are on actual Wilson limits. To establish a gap, (9) needs a bound **independent of $t$** for the mean on its right after the displayed division.
 
 ## 5. Using finite spatial radii
 
-At each $t$ one can restrict the integrals in (1)–(2) to $|\mathbf x|\le R_t$ and normalize there. If $R_t/\sqrt t\to\infty$ in fixed units, the resulting second-moment test has the same limit (2). In the case $M=0$, $W_t(\sqrt t\,\mathbf y)\to1$ uniformly on bounded sets by [the single-shift estimate](infrared.md#a-spatial-test-insensitive-to-edge-thickness). For any fixed $K$, the conditional mean of $|\mathbf y|^2$ in $|\mathbf y|\le K$ tends to $3K^2/5$. Enlarging a centered ball cannot decrease this mean. Send $K$ to infinity.
+At each $t$ one can restrict the integrals in (1)–(2) to $|\mathbf x|\le R_t$ and normalize there. If $R_t/\sqrt t\to\infty$ in fixed units, the resulting second-moment test has the same limit (2). In the case $M=0$, $W_t(\sqrt t\thinspace \mathbf y)\to1$ uniformly on bounded sets by [the single-shift estimate](infrared.md#a-spatial-test-insensitive-to-edge-thickness). For any fixed $K$, the conditional mean of $|\mathbf y|^2$ in $|\mathbf y|\le K$ tends to $3K^2/5$. Enlarging a centered ball cannot decrease this mean. Send $K$ to infinity.
 
-For $M>0$ the rescaled unnormalized $W_t(\sqrt t\,\mathbf y)$ tends on bounded sets to
+For $M>0$ the rescaled unnormalized $W_t(\sqrt t\thinspace \mathbf y)$ tends on bounded sets to
 $$
                  W_\infty(\mathbf y)=
-                           7\int_0^1 z^6 e^{-M z^2|\mathbf y|^2/2}\,dz .
+                           7\int_0^1 z^6 e^{-M z^2|\mathbf y|^2/2}\thinspace dz .
 $$
-Indeed the limiting radial momentum is the radius of a seven-dimensional normal of component variance $M$, by [infrared (4)](infrared.md#a-spatial-test-insensitive-to-edge-thickness). Use $J_9$ as the average of $J_7$. Direct integration of the displayed Gaussian mixture gives a normalized mean of $|\mathbf y|^2$ equal to $3\int_0^1 z\,dz/(M\int_0^1 z^3\,dz)=6/M$. The mean inside any fixed smaller ball is a lower bound for the truncated one eventually. Let the smaller ball increase and use the full mean from (2) as upper bound. This proves the assertion. The normalized characteristic function at frequency $c/\sqrt t$ also has the same limit after truncation for $M>0$ by the bounded second moment and Markov's inequality.
+Indeed the limiting radial momentum is the radius of a seven-dimensional normal of component variance $M$, by [infrared (4)](infrared.md#a-spatial-test-insensitive-to-edge-thickness). Use $J_9$ as the average of $J_7$. Direct integration of the displayed Gaussian mixture gives a normalized mean of $|\mathbf y|^2$ equal to $3\int_0^1 z\thinspace dz/(M\int_0^1 z^3\thinspace dz)=6/M$. The mean inside any fixed smaller ball is a lower bound for the truncated one eventually. Let the smaller ball increase and use the full mean from (2) as upper bound. This proves the assertion. The normalized characteristic function at frequency $c/\sqrt t$ also has the same limit after truncation for $M>0$ by the bounded second moment and Markov's inequality.
 
 For $M=0$, the normalized measure on the growing ball gives vanishing mass to every fixed bounded set of $\mathbf y$. Its unnormalized density is at most one, and its total integral in these coordinates diverges by the uniform compact limit. The spherical average $\operatorname{sinc}(c|\mathbf y|)$ vanishes at infinity, so (8) again holds.
 

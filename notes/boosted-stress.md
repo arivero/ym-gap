@@ -14,7 +14,7 @@ Use a selected Lorentz-invariant vacuum phase, metric $(+---)$ and the translati
 
 * The Wightman word domain, covariance, positive spectrum, and local implementation of translations as in [the November construction, §§45–46, especially (46.14)](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=396).
 * Each point insertion has bounded blocks between fixed compact energy bands. This follows by undoing two fixed positive heat factors on those bands in [Lemma 42.1, (42.4)–(42.5)](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=378), with the character version on p. 382. See [the domain check](charge-through-seam.md#2-energy-bounds-used-in-smearing). The proof below also works with a fixed smooth time average throughout.
-* Use the spin-two part of the one-stress cyclic space. In the [tensor spectral measure (3)](transverse-displacement.md#2-why-removing-these-sectors-still-tests-every-channel) its norm, up to convention, is the sum over five orthonormal spin components integrated against $s^2 d\beta_2(s)\,d^3\mathbf p/(2E)$ with $s=m^2>0$. This follows by contracting with a unit traceless polarization orthogonal to $p$. At rest the tensor projector is $s^2$ times the identity on those polarizations. The scalar term and the longitudinal null measure drop out. This is a reducing subspace for Poincaré transformations. We do not restrict the intermediate spectrum of a stress insertion to this subspace.
+* Use the spin-two part of the one-stress cyclic space. In the [tensor spectral measure (3)](transverse-displacement.md#2-why-removing-these-sectors-still-tests-every-channel) its norm, up to convention, is the sum over five orthonormal spin components integrated against $s^2 d\beta_2(s)\thinspace d^3\mathbf p/(2E)$ with $s=m^2>0$. This follows by contracting with a unit traceless polarization orthogonal to $p$. At rest the tensor projector is $s^2$ times the identity on those polarizations. The scalar term and the longitudinal null measure drop out. This is a reducing subspace for Poincaré transformations. We do not restrict the intermediate spectrum of a stress insertion to this subspace.
 
 Fix a momentum $P>0$ and use a narrow spatial cap
 
@@ -27,7 +27,7 @@ Write $n=(1,0,0,-1)$, $p^+=p\cdot n$, and $Z_p=p/m-m n/p^+$. In the rest frame $
 Take a real even Schwartz function $w$ with $w(0)=1$, $|w|\le1$, and smooth Fourier transform supported in the two balls of radius $1/8$ around $\pm\mathbf e_1$ in three dimensions. For instance take the normalized inverse transform of two identical nonnegative radial bumps. Its integral is zero. The observation has positive and negative lobes. Let $g$ be a fixed real compact smooth time test with integral one. For a spatial center $b$, put
 
 $$
- A_R(b)=\int dt\,d^3x\;g(t)w((\mathbf x-b)/R)T_{00}(t,\mathbf x),
+ A_R(b)=\int dt\thinspace d^3x\thickspace g(t)w((\mathbf x-b)/R)T_{00}(t,\mathbf x),
  \qquad W_R(\psi,b)=\frac{\langle\psi,A_R(b)\psi\rangle}
                                  {\langle\psi,H\psi\rangle}.
  \tag{1}
@@ -63,7 +63,7 @@ can give even half the normalized charge. Here $c_0$ is any sufficiently small p
 There is an ordinary spatial consequence. Set $e_\psi(\mathbf x)=\int g(t)\langle\psi,T_{00}(t,\mathbf x)\psi\rangle dt$. If its absolute second moment is finite about $b$, then
 
 $$
- \frac{\int |\mathbf x-b|^2 |e_\psi(\mathbf x)|\,d^3x}
+ \frac{\int |\mathbf x-b|^2 |e_\psi(\mathbf x)|\thinspace d^3x}
       {\langle\psi,H\psi\rangle}
        \ \ge\ c_2 P^{-2}(P/\mu)^{4/5}.
  \tag{5}
@@ -149,7 +149,7 @@ The other ordering is $\langle A^\dagger\psi,A_R(b)\Omega\rangle$. By [the shell
 
 $$
  R^6\int |\widehat w(R\mathbf p)|^2 |\widehat g(E)|^2
-       \frac{|\mathbf p|^4}{2E}\,d^3\mathbf p\,d\sigma(s).
+       \frac{|\mathbf p|^4}{2E}\thinspace d^3\mathbf p\thinspace d\sigma(s).
 $$
 
 For $s\le1$ use $E\ge |\mathbf p|$ and local finiteness of $\sigma$, giving $O(1)$. For $s>1$ rapid decay gives $O(1/R)$. The spatial momentum support lies in a shrinking **punctured** ball, so the vector tends weakly to zero, even with a null-shell atom. This proves (3). No sharp global charge has been applied to the vacuum. $\square$
@@ -157,7 +157,7 @@ For $s\le1$ use $E\ge |\mathbf p|$ and local finiteness of $\sigma$, giving $O(1
 **A stronger alternative with a signed stress.** Suppose on the entire five-spin cap
 
 $$
- \int d^3x\,|\langle v,T_{00}(g,\mathbf x)v\rangle|
+ \int d^3x\thinspace |\langle v,T_{00}(g,\mathbf x)v\rangle|
            \le B P\lVert v\rVert^2
  \tag{11}
 $$
@@ -199,7 +199,7 @@ For the probability $d\nu=\langle\psi,D(db)\psi\rangle$ in a normalized packet o
 $$
  \boxed{\quad
  \nu\lbrace |b-b_0|>1/(9\mu)\rbrace\ge1/6,\qquad
- \int |b-b_0|^2\,d\nu\ge 1/(27\mu^2).
+ \int |b-b_0|^2\thinspace d\nu\ge 1/(27\mu^2).
  \quad} \tag{13}
 $$
 

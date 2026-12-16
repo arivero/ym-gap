@@ -10,8 +10,8 @@ Use the [fixed fundamental history and shared kernels](matching.md), with the [s
 $$
  \boxed{\quad
    \langle h_n,H h_n\rangle
-       \le C_{R,m,\epsilon}\|g\|_\infty^2\,
-            \frac{a_n^2}{\beta_n}\,
+       \le C_{R,m,\epsilon}\|g\|_\infty^2\thinspace 
+            \frac{a_n^2}{\beta_n}\thinspace 
             \exp(C_\epsilon\widehat\beta_n^{1/2+\epsilon})
               \qquad(\epsilon>0).
  \quad}                                                         \tag{1}
@@ -50,7 +50,7 @@ by the residue identity of the actual smoothing weights. This estimate sums abso
 
 For $m\le i<n$ let $P,P'$ be two arrays of centers **at level $i$**, differing only on links in the indicated small box. Their output fields have the product density of [the block kernel](matching.md#constructing-the-common-law), now with parameter $\kappa\beta_{i+1}$. Use $p_P$ for this probability and define
 $$
- \Phi_i(P)=\int h_i(Y)\,dp_P(Y),\qquad
+ \Phi_i(P)=\int h_i(Y)\thinspace dp_P(Y),\qquad
  D_i(P,P')=\frac{|\Phi_i(P)-\Phi_i(P')|}{\Delta(P,P')},
 $$
 taking zero for coincident centers. At the bottom,
@@ -61,7 +61,7 @@ Use two couplings on the changed box. The first takes the same left noise $Y_e=W
 $$
  \begin{split}
  D_i(P,P')\le{}&
-      l_i\,\mathbb E_s D_{i-1}(Q,Q')\\
+      l_i\thinspace \mathbb E_s D_{i-1}(Q,Q')\\
  &+\widehat\beta_i^{C_3}\sum_{\nu=s,p}
          \mathbb E_\nu[\mathbf1_{B_i^\cup}D_{i-1}(Q,Q')] .
  \end{split}                                                     \tag{3}
@@ -77,7 +77,7 @@ $$
 $$
 Their masses agree by the change of variables $S$. Their pointwise difference is supported where the first field $Y$ has a flag, since $\Delta=o(t_i)$ and a plaquette chord changes by at most a constant times $\Delta$. The absolute difference is at most
 $$
-        C\big(\widehat\beta_i+d_i^4/t_i\big)\Delta\,p(Y)
+        C\big(\widehat\beta_i+d_i^4/t_i\big)\Delta\thinspace p(Y)
                                   \mathbf1_{B_i(Y)} .
 $$
 Indeed $|\log p'-\log p|\le C\beta_{i+1}\Delta$ by the exact center potential, $\beta_{i+1}=O(\widehat\beta_i)$, and the two cutoff values differ by the Lipschitz bound. When integrating this signed residual against $h_i(Y)$, subtract $h_i(Y')$ with $Y'$ drawn independently from $p'$ on the changed box. The exterior is held common and the signed mass is zero. Use the crude output diameter on this pair. This proves the product-draw term of (3) without changing either marginal or evaluating the response at an adversarial center.

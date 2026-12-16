@@ -26,7 +26,7 @@ We can omit the case $Z=0$ since then $b_j(z)=0$. If $P_B$ is the spatial spectr
 $$
  \boxed{\quad
    \sqrt{b_j(z)}
-      \le\sqrt{K_l(Z)\,\frac{\#(B\cap\widehat\Lambda)}{|\Lambda|}}
+      \le\sqrt{K_l(Z)\thinspace \frac{\#(B\cap\widehat\Lambda)}{|\Lambda|}}
             +\|(1-P_B)g\| .
  \quad}                                                         \tag{1}
 $$
@@ -40,7 +40,7 @@ Take for $B$ the ball of phase radius $\delta\le\pi$. Its asymptotic fraction of
 $$
  \mathcal U\|(1-P_B)g\|^2
  \le \frac{\displaystyle\int_{|\mathbf p|\ge\delta/l}
-               e^{-2jhE}\,d\Pi}{\mathcal L A_j}.                  \tag{2}
+               e^{-2jhE}\thinspace d\Pi}{\mathcal L A_j}.                  \tag{2}
 $$
 Here $A_j=\|G_j\|^2$ and $\Pi$ is the positive [physical increment measure](interior.md#how-the-spatial-momentum-is-read-on-a-torus). A phase outside the ball has no lift closer to zero. For each fixed finer allowed $l$ the Fourier coefficients are still separated grid readings with the same label and same time placements. One can first match on sufficiently fine levels for that grid at each finite list, or use the literal separated convergence directly. In particular (2) requires no regularity of lattice links under continuously varying translations.
 
@@ -95,7 +95,7 @@ With conjugate linearity in the first entry, the optimal value and a maximizing 
 $$
  \boxed{\quad
   \|P z_*\|_\tau^2=\sum_x u(x)^\dagger C(x)^+ u(x),\qquad
-  Pz_*=\sum_{x,b}[C(x)^+u(x)]_b\,P_x z^b .
+  Pz_*=\sum_{x,b}[C(x)^+u(x)]_b\thinspace P_x z^b .
  \quad}                                                        \tag{5}
 $$
 The Moore–Penrose inverse counts each direction once. The normal equations are consistent since every zero-norm combination is orthogonal to the input. Fourier projections and translates have the same span. For real tests the conjugate phases can be combined back to give real coefficients. For local seeds each entry of $|\Lambda|C(x)$ is a trigonometric polynomial with range bounded by the diameter of the two supports and their separation. This includes the drift and all cross terms. No such locality is assumed for $u$, which uses the [two-copy measurement](resolvent.md#direct-use-on-the-moving-boundaries).

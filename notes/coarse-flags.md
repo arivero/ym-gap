@@ -12,7 +12,7 @@ $$
  \mathbb P(x\in\operatorname{Bad}(U_i))
  \le \exp\left[-b_i\beta_i t_i^2
                  +C(1+\log\widehat\beta_i)L_i^4\right]
- \le \exp[-\varpi_i^{\,2-o(1)}].
+ \le \exp[-\varpi_i^{\thinspace 2-o(1)}].
  \quad} \tag{1}
 $$
 The constant $b_i>0$ here is the **clipped direct plaquette coefficient** at level $i$, unrelated to $b$ in the reference running. The estimate holds for large $i$ on the admitted period tails. It uses no signed component as an event.

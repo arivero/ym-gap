@@ -22,8 +22,8 @@ $$
 $$
 For $1\le L\le N$ form $F_L=R_1 B_1 R_2 B_2\cdots B_{L-1}R_L$, where the $B_j$ are any unitary matrices known given $\mathcal X$. Additional unitary factors at the two ends are immaterial. The fraction of the full squared norm retained in the optimal conditional prediction is
 $$
-          P_L=\frac1d\,\mathbb E\|\mathbb E[F_L\mid\mathcal X]\|_{\rm F}^2
-             =\frac1d\,\mathbb E\| M_1 B_1\cdots B_{L-1}M_L\|_{\rm F}^2 .
+          P_L=\frac1d\thinspace \mathbb E\|\mathbb E[F_L\mid\mathcal X]\|_{\rm F}^2
+             =\frac1d\thinspace \mathbb E\| M_1 B_1\cdots B_{L-1}M_L\|_{\rm F}^2 .
 $$
 The second equality uses conditional independence of distinct temporal layers. The mean depends on only two adjacent spatial slices at each step. The result is
 $$
@@ -60,7 +60,7 @@ Indeed expand $\operatorname{Ad}_{V'_x}-\operatorname{Ad}_{V_x}$ as $\operatorna
 
 For distinct sites first approximate each $H$ by the compact score $J(q)$ in the proof of (17), with the corresponding translated fixed scalar Green approximation and its own transported direction. The squared error can be made arbitrarily small in upper limit. For fixed supports and all sufficiently fine cutoffs the two score supports are separated by more than one bond. Their conditional product has expectation **zero** by integration by parts on the first support. The second score uses no temporal variable there, and both sets of directions depend on spatial links alone. Conditional Cauchy–Schwarz followed by averaging bounds the $L^1$ error by the errors in the two approximations times bounded second norms. Improve the fixed approximations after that limit. This proves (3) even when a common short spatial frame is unavailable.
 
-On the joint good event, $R'R^*=\exp D$ with $D=\sum_{i,a}\Omega_{x_i}^a\,d\rho_i(T_a)$ acting in the corresponding tensor factors. The common center has canceled. The conditional expectation of $R'R^*$ is $MM^*$, a Hermitian matrix. Take the Hermitian part before expanding. The linear term vanishes and the remainder past $I+D^2/2$ is $O(|D|^4)$. On the discarded event use boundedness. Equation (3) now gives (2). All errors are uniform in the time layer by translation invariance. This calculation uses the actual conditional covariance, including its response to the observed slices.
+On the joint good event, $R'R^*=\exp D$ with $D=\sum_{i,a}\Omega_{x_i}^a\thinspace d\rho_i(T_a)$ acting in the corresponding tensor factors. The common center has canceled. The conditional expectation of $R'R^*$ is $MM^*$, a Hermitian matrix. Take the Hermitian part before expanding. The linear term vanishes and the remainder past $I+D^2/2$ is $O(|D|^4)$. On the discarded event use boundedness. Equation (3) now gives (2). All errors are uniform in the time layer by translation invariance. This calculation uses the actual conditional covariance, including its response to the observed slices.
 
 ## 3. Upper bound on the predicted fraction through many layers
 

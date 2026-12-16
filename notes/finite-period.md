@@ -111,7 +111,7 @@ Indeed $a_i^{-4}=e^{4s_i}$ and $\sum e^{4s_i-d_i/2}<\infty$. At the stop the exa
 
 Use the [bounded matched increment](matching.md) at a fixed sufficiently fine matching level $k$ and fixed physical $R,j$ with the required padding. The occupied arc has length $l=R/2+2jh$, and the other arc $R-l$. Denote the inserted kernel on the occupied arc by $V$, with the same Perron normalization as $K_l$. With $B=2C_k$ we have $|V(x,y)|\le B K_l(x,y)$. The squared norm of the predictor is
 $$
-              \frac1{Z(R)}\int\frac{|V|^2}{K_l}\,K_{R-l}\,dx\,dy .           \tag{5}
+              \frac1{Z(R)}\int\frac{|V|^2}{K_l}\thinspace K_{R-l}\thinspace dx\thinspace dy .           \tag{5}
 $$
 Integrals use the endpoint product Haar measures. With both empty end strips enlarged by nonnegative lattice multiples $\epsilon_1,\epsilon_2$, replace $V$ by $K_{\epsilon_1}V K_{\epsilon_2}$ and change the two lengths by $\pm(\epsilon_1+\epsilon_2)$. At zero use the identity. Keep both arc lengths above $R/4$ with fixed room, which holds on the period tails for each fixed depth.
 

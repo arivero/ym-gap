@@ -75,7 +75,7 @@ Finally, the differential of the group exponential in the invariant metric is a 
 $$
  \operatorname{Var}(f\mid\text{exterior, regular})
  \le C_N L^2\beta^{-1}
-      \mathbb E\!\left[\sum_{e\in I}|\nabla_e f|^2
+      \mathbb E\negthinspace \left[\sum_{e\in I}|\nabla_e f|^2
               \mid\text{exterior, regular}\right]. \tag{5}
 $$
 Take the regular conditional mean as an exterior predictor, zero if the regular set has zero conditional probability. The squared error off the regular domain is at most $4\|f\|_\infty^2$ per configuration. Conditional expectation minimizes mean-square error, so (2) and (5) prove (1). The argument initially uses smooth gauge-invariant tests. Approximation by product group heat smoothing preserves gauge invariance and the supremum bound and converges in the form norm by smooth positive density on each finite torus. This extends the estimate as stated.
@@ -114,8 +114,8 @@ At top level $n$ take $H_1=L_n$ and $H_2=L_nL_{n-1}$ in the notation of [the ori
 For nested enlargements the bound at the last admissible volume bounds the **sum** of the successive squared losses by orthogonality. This also applies when retaining the actual successive coarse observations as in [the Markov projection identity](blocking.md#what-changes-in-the-hierarchy). More generally any $H$ with $H^4\log\beta=o(\beta)$ works, including an increasing number of these first hierarchy steps. To see the latter, take the longest prefix with $H\le\beta^{1/5}$. Every fixed number of steps fits eventually. For the full tiling use $L=H$ (so each **open** cell has $H-1$ sites per side). The hierarchy products divide the native side. Use the final product for $L_*$ and keep its exceptions throughout. Only the first term of (7) is needed. The squared losses sum to at most $C_N q_j(L_* a)^2\|D_k\|^2/\ell^2$. With the longest prefix just described, $L_*\to\infty$ and $3/L_*+p_{L_*}\to0$ uniformly on the ordered tails.
 
 For the slow projection $S_c=\mathbf1_{(0,c\beta a^2)}(A)$ and any gauge-invariant unit $f$, (6) gives
-$\|(1-P_L)S_c f\|\le C_N\sqrt c\,La$.
-By duality the change in $\|S_c D_k\|$ on replacing $D_k$ by $P_LD_k$ is at most $C_N\sqrt c\,La\,\|D_k\|$. The change vanishes on the allowed lengths. More generally, for $r$ rounds with arbitrary offsets and side at most $L_*$, the cost is at most $C_N\sqrt{rc}\,L_*a\,\|D_k\|$ by the [orthogonal projection telescope](local-variance.md). Thus even $r=o((L_*a)^{-2})$ such rounds leave the slow projection unchanged in the limit. This conclusion needs no supremum bound on the slow trial.
+$\|(1-P_L)S_c f\|\le C_N\sqrt c\thinspace La$.
+By duality the change in $\|S_c D_k\|$ on replacing $D_k$ by $P_LD_k$ is at most $C_N\sqrt c\thinspace La\thinspace \|D_k\|$. The change vanishes on the allowed lengths. More generally, for $r$ rounds with arbitrary offsets and side at most $L_*$, the cost is at most $C_N\sqrt{rc}\thinspace L_*a\thinspace \|D_k\|$ by the [orthogonal projection telescope](local-variance.md). Thus even $r=o((L_*a)^{-2})$ such rounds leave the slow projection unchanged in the limit. This conclusion needs no supremum bound on the slow trial.
 
 **Remaining step.** The largest cells here still shrink in physical units. The argument gives no $L^2$ approximation by a function of $U_k$ alone. The regular cells in (6) leave an exterior and sparse exceptional information. Resampling or predicting that remaining information at successively larger scales without losing the physical rate is an additional problem. In particular (7) is not exponential decay in the resolvent depth $j$.
 

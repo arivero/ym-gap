@@ -23,7 +23,7 @@ It follows by using $u_n$ in the variational formula for (1). Thus a way to refu
 To see the logarithmic precision required, consider a bound of the form
 $$
    \langle u_n,H_nu_n\rangle
-     \le C_{R,m,f}\,\frac{a_n^2}{B_n}
+     \le C_{R,m,f}\thinspace \frac{a_n^2}{B_n}
        \prod_{i=m+1}^n
         \left(1+\frac{\alpha_i\log L_i}{B_i}\right),
      \qquad 0\le \alpha_i\le C .                                  \tag{3}

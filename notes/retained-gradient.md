@@ -23,7 +23,7 @@ We claim
 $$
  \boxed{\quad
    \mathbb E|d_W v_f|^2
-       \le C\beta^2 b^4\,\mathbb E\operatorname{Var}(f\mid W)
+       \le C\beta^2 b^4\thinspace \mathbb E\operatorname{Var}(f\mid W)
                          +e^{-\beta^2/2}\|f\|_\infty^2 .
  \quad}                                                        \tag{1}
 $$
@@ -33,7 +33,7 @@ For the other entries use [coarse-seams (2)](coarse-seams.md#1-a-conditional-sep
 
 If $f$ is supported on two seams, the same estimate with $f$ in the first position and $S_e$ far away gives
 $$
-        \mathbb E\sum_{e:\,d(e,\text{seams})>10b}
+        \mathbb E\sum_{e:\thinspace d(e,\text{seams})>10b}
                       |d_{W_e}v_f|^2
                    \le e^{-\beta^2/2}\|f\|_\infty^2 .              \tag{2}
 $$
@@ -52,7 +52,7 @@ Take a small physical $s>0$ with $s\ge 100 b a_m$ inside the available margins. 
 $$
  \boxed{\qquad
        \mathbb E|f-v|^2\le C_{R,j,k}s,\qquad
-       \mathbb E|d_W v|^2\le C_{R,j,k}\,\beta^2 b^6 a_m^2/s .
+       \mathbb E|d_W v|^2\le C_{R,j,k}\thinspace \beta^2 b^6 a_m^2/s .
  \qquad}                                                       \tag{4}
 $$
 For the first bound combine (3) and [time continuity of the projections](finite-period.md#5-moving-either-endpoint-by-a-small-distance) with Jensen. In the second, the near parts of the gradients in (2) have pairwise disjoint link indices, so the squared norm of their average costs the maximum in (3) divided by the number of placements. The far parts cost the exponentially small term in (2) by Jensen. The two sides of each original interval stay separated throughout this argument.
@@ -66,7 +66,7 @@ $$
  \boxed{\quad
      \mathbb E|h_m(U_m)-h_n(U_n)|^2
        =\sum_{i=m+1}^n\big(\|h_{i-1}\|^2-\|h_i\|^2\big)
-       \le C_{R,k,\epsilon}\|g\|_\infty^2\,
+       \le C_{R,k,\epsilon}\|g\|_\infty^2\thinspace 
                   a_m^2\exp(C_\epsilon\widehat\beta_m^\epsilon) .
  \quad}                                                        \tag{5}
 $$

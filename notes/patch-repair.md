@@ -34,7 +34,7 @@ $$
 $$
 Here $V$ is the clipped base with the regular and curvature terms in the negative log. The gas covers the true flags, those at threshold $t$, and has no gas labels on a field without such flags, so $S=1$ there. Each label has nonempty flag set $D_\gamma\subset X_\gamma$ in its support and $D_\gamma=\mathrm{Bad}(X)\cap X_\gamma$ in a contributing product. Its final predicate can also read a one-plaquette neighborhood, as in §7.4. The actual exclusions are disjointness of the supports and exact flag coverage. Keep internal exclusions in the label. We use the uniform site-hit bound
 $$
-           \sup_x \sum_{\gamma:\,x\in X_\gamma}
+           \sup_x \sum_{\gamma:\thinspace x\in X_\gamma}
                       e^{A d_r(X_\gamma)}\|K_\gamma\|_\infty\le w    \tag{1}
 $$
 for a fixed $A>0$. All support reads and histories count.

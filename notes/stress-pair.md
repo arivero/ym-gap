@@ -9,8 +9,8 @@ The [boosted stress test](boosted-stress.md) requires the charge of a light spin
 Use $x^\pm=(t\pm x_3)/\sqrt2$ and transverse two-vectors. On positive plus-momentum packets integration of the free stress gives
 
 $$
- \mathcal E(b)=\int dx^-\,:T^{++}(0,x^-,b):
-       =\sum_\lambda\int_0^\infty\frac{dp^+}{2\pi}\,
+ \mathcal E(b)=\int dx^-\thinspace :T^{++}(0,x^-,b):
+       =\sum_\lambda\int_0^\infty\frac{dp^+}{2\pi}\thinspace 
          p^+ a_\lambda^\dagger(p^+,b)a_\lambda(p^+,b).
  \tag{1}
 $$
@@ -28,7 +28,7 @@ $$
 
 This is the light-front stress overlap of [Brodsky and de Téramond (3.7)–(3.17)](https://arxiv.org/pdf/0804.0452#page=5). For a factorized packet the laboratory distribution convolves this with the center distribution. A plane-wave radius uses the internal factor. See also [Freese and Miller (32)](https://arxiv.org/pdf/2102.01683#page=7).
 
-Set $y=k/\sqrt{x(1-x)}$. The two-body measure $dx\,d^2k/[x(1-x)]$ becomes $dx\,d^2y$ up to an overall constant absorbed in the normalized wavefunction $\psi$. Then
+Set $y=k/\sqrt{x(1-x)}$. The two-body measure $dx\thinspace d^2k/[x(1-x)]$ becomes $dx\thinspace d^2y$ up to an overall constant absorbed in the normalized wavefunction $\psi$. Then
 
 $$
  s=|y|^2+\frac{m_0^2}{x(1-x)},\qquad
@@ -37,7 +37,7 @@ $$
  \tag{3}
 $$
 
-For angular harmonic $e^{i l\varphi_y}$, completing the radial square with $\partial_\rho-|l|/\rho+c\rho$ in measure $\rho\,d\rho$ gives
+For angular harmonic $e^{i l\varphi_y}$, completing the radial square with $\partial_\rho-|l|/\rho+c\rho$ in measure $\rho\thinspace d\rho$ gives
 
 $$
  R_\perp^2+c^2\langle |y|^2\rangle\ge 2c(|l|+1).
@@ -72,7 +72,7 @@ $$
  \tag{5}
 $$
 
-in the two polarization indices. Thus the photons have opposite helicities and both terms have $l=2$. This agrees with the crossed tree vertex in [the photon calculation (1.5)–(1.7)](https://arxiv.org/pdf/2108.05896#page=5). The conjugate spin choice gives $l=-2$. In both cases the spin-two stress vacuum intensity is proportional to $s^2\,ds$ in this free theory, also consistent with [Karateev (3.49), (4.13)](https://arxiv.org/pdf/2012.08538#page=26). The norm of the unnormalized packet in $s\le\mu^2$ for a fixed nonsingular envelope is therefore of order $\mu^3$ if the envelope does not vanish at zero. Renormalizing each packet to norm one is essential.
+in the two polarization indices. Thus the photons have opposite helicities and both terms have $l=2$. This agrees with the crossed tree vertex in [the photon calculation (1.5)–(1.7)](https://arxiv.org/pdf/2108.05896#page=5). The conjugate spin choice gives $l=-2$. In both cases the spin-two stress vacuum intensity is proportional to $s^2\thinspace ds$ in this free theory, also consistent with [Karateev (3.49), (4.13)](https://arxiv.org/pdf/2012.08538#page=26). The norm of the unnormalized packet in $s\le\mu^2$ for a fixed nonsingular envelope is therefore of order $\mu^3$ if the envelope does not vanish at zero. Renormalizing each packet to norm one is essential.
 
 For any common invariant profile on these sources the normalized angular probabilities are
 
@@ -90,7 +90,7 @@ Scale $y$ in units of $\mu$ and take a common normalized transverse profile $f$ 
 
 $$
  F(K)=\frac2K\int_0^4 H(u)(1+u/K)^{-3}
-                  w\big((1+u/K)^{-1}\big)\,du .
+                  w\big((1+u/K)^{-1}\big)\thinspace du .
  \tag{7}
 $$
 

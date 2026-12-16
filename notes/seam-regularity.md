@@ -26,7 +26,7 @@ In particular either one-sided marginal on a fixed strip is the original one wit
 With the [Perron normalization](finite-period.md) at the original spatial side, write $\nu_t$ for the **unnormalized** loop law at length $t$, of mass $Z(t)=\operatorname{Tr}K_t$. All $\nu_t$ use the same bare coefficient and same spatial side. The two endpoint weights in $\nu_{R+2d}$ are $K_{L+d}(x,y)^2$, while the desired ones are $K_{L+d}(x,y)K_{L-d}(x,y)/Z(R)$. Consequently
 $$
          dQ_d=\frac{1}{Z(R)}
-                  \frac{K_{L-d}(x,y)}{K_{L+d}(x,y)}\,d\nu_{R+2d}.
+                  \frac{K_{L-d}(x,y)}{K_{L+d}(x,y)}\thinspace d\nu_{R+2d}.
 $$
 The denominator is positive. Its inverse will not be bounded pointwise.
 
@@ -36,14 +36,14 @@ For a real bounded cylinder $H$ supported within the open central half $(-R/4,R/
 $$
  \boxed{\quad
      |Q_d H|\le e^{b_R}
-              \big[\omega(H^2\,\Theta' H^2)\big]^{1/4},
+              \big[\omega(H^2\thinspace \Theta' H^2)\big]^{1/4},
  \qquad
  b_R=\tfrac12\log Z(R-2d)+\tfrac14\log Z(R+4d)-\tfrac34\log Z(R).
  \quad}                                                         \tag{2}
 $$
 We use gauge-invariant tests, including any number of spatial translates inside the same time range. First apply Cauchy–Schwarz against $\nu_{R+2d}$. The square integral of the kernel ratio is exactly $Z(R-2d)$. For the other factor,
 $$
-  \int H^2\,d\nu_{R+2d}
+  \int H^2\thinspace d\nu_{R+2d}
        =\operatorname{Tr}\big(V_{R/2}(H^2) K_{R/2+2d}\big)
        \le \big[Z(R)\omega(H^2\Theta' H^2) Z(R+4d)\big]^{1/2}.
 $$
@@ -51,7 +51,7 @@ Here $V_{R/2}$ is the inserted transfer on the central half with the half spatia
 
 The function $g(t)=\log Z(t)$ is decreasing and convex by positivity and Hölder on the eigenvalue list. Thus $b_R\ge0$. At an admitted fixed comparison length $R_0$, [far information (1)](far-information.md#1-a-fixed-time-trace-in-growing-spatial-volume) gives $g(R_0)\le C R^3$. Slope comparison from $R_0$ to $R-2d$ gives, on the tails,
 $$
-              0\le b_R\le \frac{d\,g(R_0)}{R-2d-R_0}
+              0\le b_R\le \frac{d\thinspace g(R_0)}{R-2d-R_0}
                                        \le C d R^2=o(R^3).        \tag{3}
 $$
 For fixed $R$ this can be very large. Its role is in the logarithm of a test with order $R^3$ disjoint translates. Only the trace estimate on the **original transfer** is needed. In particular (2)–(3) do not require the extension of the blocking argument to [a long time box](long-time-box.md).
@@ -109,7 +109,7 @@ Keep zero, one or several other stress insertions fixed at mutually separated gr
 $$
    \boxed{\quad u(\cdot,\mathbf x)\ \text{extends smoothly through zero},
        \qquad
-       \sup_{\mathbf x,\,|t|\le t_*/2}
+       \sup_{\mathbf x,\thinspace |t|\le t_*/2}
                     |\partial_t^q u(t,\mathbf x)|\le C_{q,t_*,{\rm fixed}}
                            \quad(q=0,1,\ldots).\quad}             \tag{7}
 $$

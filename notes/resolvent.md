@@ -7,7 +7,7 @@
 Fix [the prescription for the two-cell difference](matching.md), including the order of the physical limits. On each Wilson torus use the normalized plaquette cost, $\beta=g_{\rm bare}^{-2}$, Haar probability and diffusion metric $-\operatorname{tr}(XY)$, so
 $$
  A=d_\omega^*d,\qquad
- \mathcal E(f)=\int\sum_e|\nabla_e f|^2\,d\omega .
+ \mathcal E(f)=\int\sum_e|\nabla_e f|^2\thinspace d\omega .
 $$
 Here $A$ acts on functions of the links. The reference length $\ell>0$ sets units for $L=\ell^2 A/(\beta a^2)$ and $b=c\ell^2$. Fix the level $k$ and suppress it in $D=D_k$, $\|D\|\le2C_k$. Write $\mathcal U=\limsup_R\limsup_a$ on the selected history, mesh first. The original sufficient target is
 $$
@@ -51,7 +51,7 @@ $$
 $$
 The last term bounds the discarded negative integral using $x-\delta\le1+x$. This proves (W) for each $t<\delta$ with $(1+t)r<1$. Equivalently, writing $x_j=\mathcal U\|v_j\|$, the resolvent equation and Cauchy–Schwarz imply
 $$
- x_j\le (1+\delta)^{-1}x_{j-1}+\sqrt{K_k/(1+\delta)}\,r^j .
+ x_j\le (1+\delta)^{-1}x_{j-1}+\sqrt{K_k/(1+\delta)}\thinspace r^j .
 $$
 The geometric convolution has root at most $\max(r,(1+\delta)^{-1})$, also for equal rates. The signed-integral proof exhibits directly what a negative tail can conceal.
 
@@ -117,7 +117,7 @@ Here $z$ ranges over the adjoint domain with nonzero denominator. Optimize the s
 
 To express the numerator without evaluating a conditional mean, draw two independent interiors $U,U'$ given the same exterior $\mathcal F_j$, with the exterior itself drawn at equilibrium. Then
 $$
- \langle G_j,d^*z\rangle=\mathbb E[\overline{D_\star(U')}\,(d^*z)(U)],
+ \langle G_j,d^*z\rangle=\mathbb E[\overline{D_\star(U')}\thinspace (d^*z)(U)],
  \qquad
  \|G_j\|^2=\mathbb E[\overline{D_\star(U')}D_\star(U)] .
 $$

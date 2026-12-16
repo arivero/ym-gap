@@ -57,8 +57,8 @@ Let $\mathcal K$ consist of these points with $P\le t^2$, keeping the staples as
 For **any open neighborhood** $\mathcal O$ of $\mathcal K$ in the compact data space of the link and its six staples, [the patch argument for (4)](rare-staples.md#2-a-variance-estimate-with-a-local-exception) gives
 $$
  \operatorname{Var}_{\rho} f
- \le C_{\mathcal O}\beta^{-1}\int|d_e f|^2\,d\rho+
-       C_{\mathcal O}\|f\|_\infty^2\,\rho(\mathcal O).
+ \le C_{\mathcal O}\beta^{-1}\int|d_e f|^2\thinspace d\rho+
+       C_{\mathcal O}\|f\|_\infty^2\thinspace \rho(\mathcal O).
                                                                   \tag{4}
 $$
 Indeed use this open set for the exceptional patches, the possible strict maximum ball and the same gradient or positive-second-derivative patches elsewhere. This use of compactness **does not require paying for the entire set** $n\le1,F\le2$ of the earlier estimate. Here $n=\operatorname{tr}M^\dagger M$.
@@ -81,14 +81,14 @@ We also use the other orientation. Reset the starting site to the other endpoint
 Write $0$ for the starting site of these paths, $\mu$ for the longitudinal step to the other end, $i,j,l$ for signed transverse unit steps. Distinct indices in the path comparisons below are on different axes. A bar denotes a reverse step. Use five families of projected paths
 $$
  \begin{array}{ll}
- x_i=[i\,\mu\,\bar i],&
- r_i=[i\,i\,\mu\,\bar i\,\bar i],\\
- Y_{ij}=[i\,j\,\mu\,\bar j\,\bar i],&
- u_i=[\bar\mu\, i\,\mu\,\mu\,\bar i],\\
- Z_{ij}=[\bar\mu\, i\,\mu\,j\,\mu\,\bar j\,\bar i].&
+ x_i=[i\thinspace \mu\thinspace \bar i],&
+ r_i=[i\thinspace i\thinspace \mu\thinspace \bar i\thinspace \bar i],\\
+ Y_{ij}=[i\thinspace j\thinspace \mu\thinspace \bar j\thinspace \bar i],&
+ u_i=[\bar\mu\thinspace  i\thinspace \mu\thinspace \mu\thinspace \bar i],\\
+ Z_{ij}=[\bar\mu\thinspace  i\thinspace \mu\thinspace j\thinspace \mu\thinspace \bar j\thinspace \bar i].&
  \end{array}                                                     \tag{7}
 $$
-Here square brackets take the unitary product and the unit-vector projection above. There are $6+6+24+6+24=66$ vectors. Replacing the leading $i$ by $\bar\mu\,i\,\mu$ left multiplies all paths starting with that $i$ by the **same unitary**. It follows that
+Here square brackets take the unitary product and the unit-vector projection above. There are $6+6+24+6+24=66$ vectors. Replacing the leading $i$ by $\bar\mu\thinspace i\thinspace \mu$ left multiplies all paths starting with that $i$ by the **same unitary**. It follows that
 $$
  \langle x_i,Y_{ij}\rangle=\langle u_i,Z_{ij}\rangle,\quad
  \langle Y_{ij},Y_{il}\rangle=\langle Z_{ij},Z_{il}\rangle,\quad
@@ -177,8 +177,8 @@ Finally $6-2m\ge4+(1-n)$ by $m\le\sqrt n$. The second term of (10) gives
 $$
  \begin{split}
        6-2m+S
-       &\ge4+\tfrac23\,5.20-
-            \left(\tfrac{8.47}3\,1.29-1\right)(1-n)\\
+       &\ge4+\tfrac23\thinspace 5.20-
+            \left(\tfrac{8.47}3\thinspace 1.29-1\right)(1-n)\\
        &\ge 2160737/300000>7.20 .
  \end{split}
 $$

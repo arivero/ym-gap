@@ -34,11 +34,11 @@ $$
 $$
 For $b\ge R_0$, kernel Cauchy–Schwarz and positivity give $K_b(x,y)\le f(x)f(y)$ with $f(x)^2=K_{R_0}(x,x)$. To see the diagonal comparison, use the spectral sum with eigenvalues in $[0,1]$, or split off fixed equal end strips and use operator contraction on the middle. One can choose $R_0$ even in lattice units. The conditional density of $z$ given $x,y$, relative to the probability $f(z)^2/Z(R_0)$, is therefore bounded by
 $$
-                   Z(R_0)\,f(x)f(y)/K_{R-u}(y,x).
+                   Z(R_0)\thinspace f(x)f(y)/K_{R-u}(y,x).
 $$
 Using a fixed comparison probability in place of the true marginal only increases the mean relative entropy, by the divergence of that marginal from the comparison. Jensen applied to the displayed bound, followed by cancellation against the $(x,y)$ density, gives
 $$
- \log\!\left[\frac{Z(R_0)}{Z(R)}\langle f,K_u f\rangle\right]
+ \log\negthinspace \left[\frac{Z(R_0)}{Z(R)}\langle f,K_u f\rangle\right]
                  \le 2\log Z(R_0)-\log Z(R).
 $$
 This avoids any lower bound on transition densities uniform in the cutoff.
@@ -102,7 +102,7 @@ The necessity of some additional argument can be seen with identically repeated 
 We can put the unknown extra gain in (6) at precisely the **antipodal** geometry, where the original norm has a reflected formula. Translate the left endpoint of the depth-$j$ experiment to zero, write $L=R/2$ and $d=2jh$, and denote the translated reading by $D$. Take $s$ large enough to contain its full matched support. Write $F_-,F_0,F_+$ for its predictions given $X_0$ and respectively $X_{L-d},X_L,X_{L+d}$. Then
 $$
       \|F_+\|^2\le\|F_0\|^2\le\|F_-\|^2,\qquad
-              \|F_0\|^4\le\|F_+\|^2\,\|F_-\|^2 .                 \tag{7}
+              \|F_0\|^4\le\|F_+\|^2\thinspace \|F_-\|^2 .                 \tag{7}
 $$
 The first inequalities use nesting of the exterior sigma algebras. For the last, reflect $D$ about zero. The two insertions lie in different open arcs of lengths $L+d,L-d$ with the common endpoints $0,L+d$. Their product has mean $\|F_0\|^2$ by antipodal reflection. Conditional independence on the unequal arcs gives the pairing of the two conditional means. Reflection identifies the norm of the second with $\|F_-\|$. Apply Cauchy–Schwarz. Thus
 $$

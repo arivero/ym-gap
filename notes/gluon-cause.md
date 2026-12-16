@@ -543,7 +543,7 @@ For the proposed four-doublet sector the consequences are these.
 * With canonical couplings $a_j,b_j$ the constrained minimum is $V=2|a_jb_j||\Lambda_I|^4$ on the selected pair. In the electric variables the meson has dimension two. With constant diagonal kinetic coefficients $Z_{Mj},Z_{Yj}$ for this meson and the corresponding dimension-one singlet, the matching identity gives
 
 $$
- F^2=V=\frac{2|\eta_j h_1h_2\tilde h\,m_t\Lambda_{e6}^3/M_{\ast}|}
+ F^2=V=\frac{2|\eta_j h_1h_2\tilde h\thinspace m_t\Lambda_{e6}^3/M_{\ast}|}
                     {\sqrt{Z_{Mj}Z_{Yj}}},\qquad \langle T\rangle=4V .
 $$
 

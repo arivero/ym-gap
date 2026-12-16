@@ -64,7 +64,7 @@ $$
     \boxed{\quad
       \frac{3m_-^2 m_+^2}{g^4}
        =ab=\|X\times Y\|^2
-       =\det\!\begin{pmatrix}X^\dagger X&X^\dagger Y\\
+       =\det\negthinspace \begin{pmatrix}X^\dagger X&X^\dagger Y\\
                               Y^\dagger X&Y^\dagger Y\end{pmatrix}.
        \quad}
  \tag{4}
@@ -74,7 +74,7 @@ Loss of the second direction makes a color subgroup massless at tree level and r
 There is an exact normalization consequence at a canonical spatial cutoff. Normalize the lattice fermion anticommutator to a site Kronecker delta and use commuting equal-time boson coordinates. Then for fixed spin and flavor
 $$
        \{L_f(x),L_f^\dagger(y)\}
-                       =\delta_{xy}\,\|X(x)\times Y(x)\|^2 .
+                       =\delta_{xy}\thinspace \|X(x)\times Y(x)\|^2 .
  \tag{5}
 $$
 The sum of particle and antiparticle spectral weights at a site is the expectation of the right side. Equivalently it is the average of $3m_-^2(x)m_+^2(x)/g^4$ evaluated pointwise on the instantaneous bosonic coordinates. A nonzero pole requires nonzero weight. Equation (5) does not isolate a pole or equate the local Hessian with an interacting spectral threshold. If the triplets are themselves fermion bilinears their brackets give extra terms. A chosen physical normalization of the composite must be supplied before comparing residues.
@@ -112,7 +112,7 @@ Here a bar labels an antiquark, and $s$ in the flavor slot is strange. Choose ba
 $$
  \begin{split}
   |B_{fr}\rangle
-    &=\frac{1}{\sqrt3\,\rho_f}\sum_c D_c^\dagger
+    &=\frac{1}{\sqrt3\thinspace \rho_f}\sum_c D_c^\dagger
                                           q_{fcr}^\dagger|0\rangle,
      \qquad \rho_f^2=1+\tfrac12\mathbf1_{f=d,s},\\
   |M_{frt}\rangle&=\frac1{\sqrt3}\sum_c
@@ -227,7 +227,7 @@ Here a row of fields means the same color contraction applied separately to each
 
 | Row | Neutral middle | Charged middle | Neutral terminal | Charged terminal |
 |---|---|---|---|---|
-| 1 | $u-\!u$ | $d-u$ | $-u-d-s$ | $-2u-s$ |
+| 1 | $u-\negthinspace u$ | $d-u$ | $-u-d-s$ | $-2u-s$ |
 | 2 | $c-u$ | $s-u$ | $c-2u-d-s$ | $-2u-d$ |
 | 3 | $b-d$ | $b-u$ | $b-u-2d-s$ | $b-2u-d-s$ |
 
@@ -274,7 +274,7 @@ $$
 $$
 This version uses two light lines for the pseudoscalar comparison and keeps a separate exponential for every remaining required line. The proof does not assume a constituent binding energy. Compare [Weingarten's inequalities](https://doi.org/10.1103/PhysRevLett.51.1830), [Detmold's multi-hadron analysis](https://arxiv.org/abs/1408.6919) and the [positive Wilson inverse estimate, (1)–(2)](https://github.com/arivero/piongap/blob/6a0c2ac7c560454df82ac63dafb3207bcabb6167/wilson-charged-sectors.md).
 
-In detail, for each fixed gauge field a Wick term between separated clusters needs at least $|n_f|$ lines of flavor $f$ crossing between them. The Dirac matrix has Hermitian part at least $m_{0f}$. Conjugate it by $e^{\alpha\,\operatorname{dist}(t,0)}$. The temporal shifts have opposite spin projectors, so the operator norm of the change is at most $(e^{a\alpha}-1)/a$. For $\alpha<\alpha_f$ the inverse is bounded after conjugation. Each of the remaining required crossing lines can therefore pay any rate strictly below $\alpha_f$. Other propagators have the ordinary $1/m_{0f}$ bound. Constants can depend on the word and cutoff. The links in any finite paths have unit norm.
+In detail, for each fixed gauge field a Wick term between separated clusters needs at least $|n_f|$ lines of flavor $f$ crossing between them. The Dirac matrix has Hermitian part at least $m_{0f}$. Conjugate it by $e^{\alpha\thinspace \operatorname{dist}(t,0)}$. The temporal shifts have opposite spin projectors, so the operator norm of the change is at most $(e^{a\alpha}-1)/a$. For $\alpha<\alpha_f$ the inverse is bounded after conjugation. Each of the remaining required crossing lines can therefore pay any rate strictly below $\alpha_f$. Other propagators have the ordinary $1/m_{0f}$ bound. Constants can depend on the word and cutoff. The links in any finite paths have unit norm.
 
 For two selected light crossings use $|ab|\le(|a|^2+|b|^2)/2$ on the entries, enlarging each square to a spin-color squared norm. By $\gamma_5$-Hermiticity and degeneracy its gauge average is exactly the separated charged pseudoscalar reading, in the positive adjoint convention. Inputs at different spatial positions are controlled by the same-site spectral edge by transfer Cauchy and translations. The fixed temporal width of the clusters costs only an offset. Thus every Wick term has the asserted exponential upper bound with slightly reduced rates. Positivity of the reflected auto-correlation then excludes any weight below (18). The proof applies also to finite higher words or derivatives preserving the net labels, with their own constants.
 
@@ -300,7 +300,7 @@ for its nonzero centered signal. Indeed each first image has edge at least $M_B$
 
 There is a decisive independent test. Take $G$ instead to be the charged pseudoscalar of flavor $d-u$. Its two image flavors would be $2d+s$ and $-2u-s$. If both have thresholds strictly above $M_\pi$, the same argument contradicts the pion signal. At the positive Wilson cutoff (18) gives $M_\pi+\alpha_s$ in both. On a lattice, an exact global unbroken rest charge with a positive translation bracket would already contradict this spectral separation by level pairing. The relativistic **local** argument, including a possible broken vacuum, requires the continuum hypotheses and surviving strict separation. It is not a deduction of those hypotheses from the lattice.
 
-For a quantitative version, let $G$ be either probe, let $F_i$ be all its compact first variations, and suppose $P_{[0,M_B)}F_i\Omega=0$. Let $j_i$ be the outer currents with matching adjoint orientations. In the normalization $\sum_i\delta_i F_i=4\,\partial_0 G$ up to phase and a vector error of norm $\varepsilon$, the [divergence estimate (14)](gluon-threshold.md#a-divergence-bound-with-a-fixed-coefficient) gives, for $0<E<M_B$,
+For a quantitative version, let $G$ be either probe, let $F_i$ be all its compact first variations, and suppose $P_{[0,M_B)}F_i\Omega=0$. Let $j_i$ be the outer currents with matching adjoint orientations. In the normalization $\sum_i\delta_i F_i=4\thinspace \partial_0 G$ up to phase and a vector error of norm $\varepsilon$, the [divergence estimate (14)](gluon-threshold.md#a-divergence-bound-with-a-fixed-coefficient) gives, for $0<E<M_B$,
 $$
   \sum_i B_{F_i}\ \ge\
     \frac{2(M_B-E)}{\pi}
@@ -317,7 +317,7 @@ Take the gauge-only probe $B=\operatorname{Im}\operatorname{tr}U_{12}/3$ or the 
 
 At the reflection seam, the product of crossing factors on the variables in $B$ contains the degree-one term for each of its four spatial links, as a positive kernel. The coefficient is $(\tau/3)^4$ in the basis of products of entries of the real and imaginary parts. Expanding $B$ in this basis gives $3^4$ color choices and eight imaginary-component choices at each, with coefficients $\pm1/3$. Its coefficient vector has squared norm $72$. Therefore the crossing kernel dominates $(\tau/3)^4 B\otimes B/72$. The removed factors are at most $e^{4\tau}$ pointwise. On the two adjacent slices the squared-operator reading involves eight dressed links. At fixed scalar their joint law dominates $e^{-200\tau}$ times product Haar by the single-link oscillation bound $25\tau$. Each normalized imaginary trace has Haar second moment $1/18$.
 
-For $O$ use the spatial link and the two frame factors at its ends. The multilinear term has coefficient $(\tau/3)\tau^2$. The imaginary difference has $2\cdot3^2\cdot4=72$ real monomials with signs $\pm1$, using just the first two frame columns. The three crossing factors are bounded by $e^{5\tau}$. There are two dressed links in the product of squares, and $\int O^2\,dV=1/3$ by the Haar matrix element integral. Consequently, writing $F=B,O$, we have
+For $O$ use the spatial link and the two frame factors at its ends. The multilinear term has coefficient $(\tau/3)\tau^2$. The imaginary difference has $2\cdot3^2\cdot4=72$ real monomials with signs $\pm1$, using just the first two frame columns. The three crossing factors are bounded by $e^{5\tau}$. There are two dressed links in the product of squares, and $\int O^2\thinspace dV=1/3$ by the Haar matrix element integral. Consequently, writing $F=B,O$, we have
 $$
  \begin{split}
  C_F(1)=\langle F_0 F_1\rangle&\ge c_F,\qquad

@@ -14,9 +14,9 @@ $$
 $$
 Here $d_1$ is the native forward lattice curl. The coefficient is from the quadratic term of $1-\operatorname{Re}\operatorname{tr}e^X/N$. At zero mass quotient the gradients and constant modes, or take the orthogonal representative. At $m>0$ the mass term is just a massive Gaussian control. In particular we do not claim a conserved massive stress for the massless formula below.
 
-Let $\phi_\alpha$ be a vector of $d_G$ colours for each positive two-plane $\alpha$. Take the curl multiplied by $\sqrt{\beta/N}\,a^{-2}$, averaged at the four plaquettes of that orientation around the site and then convolved with a normalized, even physical tent in each coordinate of half-width $\rho<h/4$. The tent is the convolution of two uniform intervals of length $\rho$. Use the centered lattice version with an odd number of sites approaching that length. This gives fixed physical support during both limits. For each fixed $\rho$ the variance $v$ per colour is common to all orientations and uniformly bounded. In Fourier coordinates the curl covariance before smearing has norm at most one times $R^{-4}$ per mode including the normalization above. The squared tent multiplier is bounded by a constant times $\prod_\mu(1+\rho|p_\mu|)^{-4}$ throughout the Brillouin zone, by the finite geometric sum and $|\sin y|\ge2|y|/\pi$ on $|y|\le\pi/2$. This gives the bound and uniform Fourier tails. The four-plaquette average tends to one as a multiplier at fixed momentum in centered coordinates.
+Let $\phi_\alpha$ be a vector of $d_G$ colours for each positive two-plane $\alpha$. Take the curl multiplied by $\sqrt{\beta/N}\thinspace a^{-2}$, averaged at the four plaquettes of that orientation around the site and then convolved with a normalized, even physical tent in each coordinate of half-width $\rho<h/4$. The tent is the convolution of two uniform intervals of length $\rho$. Use the centered lattice version with an odd number of sites approaching that length. This gives fixed physical support during both limits. For each fixed $\rho$ the variance $v$ per colour is common to all orientations and uniformly bounded. In Fourier coordinates the curl covariance before smearing has norm at most one times $R^{-4}$ per mode including the normalization above. The squared tent multiplier is bounded by a constant times $\prod_\mu(1+\rho|p_\mu|)^{-4}$ throughout the Brillouin zone, by the finite geometric sum and $|\sin y|\ge2|y|/\pi$ on $|y|\le\pi/2$. This gives the bound and uniform Fourier tails. The four-plaquette average tends to one as a multiplier at fixed momentum in centered coordinates.
 
-Let $S$ be diagonal on positive two-planes, $+1$ for planes containing time and $-1$ otherwise. The quadratic stress is $\frac12\sum_\alpha S_{\alpha\alpha}:\!|\phi_\alpha|^2\!:$, using each unoriented plane once. To keep the actual reading bounded set $\xi=\rho^4$ and use
+Let $S$ be diagonal on positive two-planes, $+1$ for planes containing time and $-1$ otherwise. The quadratic stress is $\frac12\sum_\alpha S_{\alpha\alpha}:\negthinspace |\phi_\alpha|^2\negthinspace :$, using each unoriented plane once. To keep the actual reading bounded set $\xi=\rho^4$ and use
 $$
  Y_\rho=\frac12\sum_\alpha S_{\alpha\alpha} B_\xi(\phi_\alpha),
  \qquad B_\xi(z)=-\frac{(1+2\xi v)^{d_G/2+1}}{\xi}
@@ -24,7 +24,7 @@ $$
  \qquad D=Y_\rho(h)-Y_\rho(3h).
 $$
 The label $Y_\rho$ at its center is even under time reflection, invariant under linearized gauge changes of the massless field and under global colour rotations. For a centered Gaussian vector $Z$ of covariance $vI$, the mean of $B_\xi(Z+t)$ is
-$(1+2\xi v)(1-e^{-\xi|t|^2/(1+2\xi v)})/\xi$. The order-two Taylor term is $|t|^2$. By the Gaussian exponential identity this gives exactly $:\!|Z|^2\!:$ as the second Hermite component. The other components have even orders at least four. Thus suppressing the high-field values preserves the whole quadratic signal.
+$(1+2\xi v)(1-e^{-\xi|t|^2/(1+2\xi v)})/\xi$. The order-two Taylor term is $|t|^2$. By the Gaussian exponential identity this gives exactly $:\negthinspace |Z|^2\negthinspace :$ as the second Hermite component. The other components have even orders at least four. Thus suppressing the high-field values preserves the whole quadratic signal.
 
 For two such vectors of equal variance with cross covariance $b I$, the covariance of the bounded readings $B_\xi$ is exactly
 $$
@@ -66,11 +66,11 @@ At fixed $\rho,R$ first truncate the reading to bounded momentum and degree. The
 Put $\Lambda=Nc$ or $6c_{\rm h}$ as appropriate and let $W(p)=\prod_\mu\operatorname{sinc}^2(\rho p_\mu/2)$, with $\operatorname{sinc}x=\sin(x)/x$ continued at zero. In the two physical limits, the squared projection of the order-two part is
 $$
  \frac{d_G}{2}\int_{p^2+q^2+2m^2<\Lambda}
- \frac{d^4p\,d^4q}{(2\pi)^8}\,
+ \frac{d^4p\thinspace d^4q}{(2\pi)^8}\thinspace 
  |W(p)W(q)|^2
  \frac{p^2q^2}{(p^2+m^2)(q^2+m^2)}
  \left[1+2\frac{(\theta p\cdot q)^2}{p^2q^2}\right]
- 4\sin^2\!\left(\frac{(p_4+q_4)u}{2}\right), \tag{1}
+ 4\sin^2\negthinspace \left(\frac{(p_4+q_4)u}{2}\right), \tag{1}
 $$
 where $\theta$ reverses the fourth coordinate. Indeed the free massless curl covariance is the projector $\Pi(p)$ onto two-forms with a leg along $p$. Reflection on two-forms equals $-S$, giving the trace $\operatorname{tr}(\Pi(\theta p)\Pi(q))$. In a basis with the first two axes spanning $\theta p,q$ there is one common plane and two further squared cosines. The two Wick contractions give the coefficient $d_G/2$.
 

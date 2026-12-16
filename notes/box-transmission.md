@@ -14,9 +14,9 @@ Fix a physical length $b>0$. Use cells of side $b_a$ in lattice multiples with $
 
 Use a center cell $C$, its 80 neighboring cells $N$ and the box $B=C\cup N$ of side $3b_a$. For any subset $M\subseteq N$, pin the links in these cells to their observed values $z_M$. Let $w$ be the exterior links entering plaquettes of the box. Write $k_M(u\mid z_M,w)$ for the conditional density of the center links at $u$ relative to their product Haar probability. Integrate every unpinned neighbor link. Thus, with $y$ the free neighbor variables and $S$ the sum of the incident plaquette actions including $\beta_{n,R}$, use
 $$
-      D_M(u,z_M,w)=\int e^{-S(u,y,z_M,w)}\,dy,\qquad
+      D_M(u,z_M,w)=\int e^{-S(u,y,z_M,w)}\thinspace dy,\qquad
       k_M(u\mid z_M,w)=
-       \frac{D_M(u,z_M,w)}{\int D_M(v,z_M,w)\,dv}.
+       \frac{D_M(u,z_M,w)}{\int D_M(v,z_M,w)\thinspace dv}.
 $$
 Terms constant in the integrated box with the given pins can be dropped. Use the same physical cell and the same cutoff and coupling throughout. The finite-cutoff densities are continuous and strictly positive on compact spaces.
 
@@ -80,11 +80,11 @@ $$
      \mathcal S=\{v\in\mathbb Z^4:3\le |v|_\infty\le4\},\qquad
        M_{vw}=\mathbf1_{\{|v+w|_\infty\ge3\}}\quad(v,w\in\mathcal S).
 $$
-The path count with $k\ge2$ sites is at most $81\,\mathbf1^\top M^{k-2}\mathbf1$. Reduce by the orbits of signed permutations to the sorted nonnegative absolute coordinates. Write $T_{ab}$ for the sum in a row of class $a$ over columns of class $b$. With $h_0=T^2\mathbf1$ on the 55 classes, the integer test
+The path count with $k\ge2$ sites is at most $81\thinspace \mathbf1^\top M^{k-2}\mathbf1$. Reduce by the orbits of signed permutations to the sorted nonnegative absolute coordinates. Write $T_{ab}$ for the sum in a row of class $a$ over columns of class $b$. With $h_0=T^2\mathbf1$ on the 55 classes, the integer test
 $$
-                    h_0>0,\qquad T h_0\le5658\,h_0
+                    h_0>0,\qquad T h_0\le5658\thinspace h_0
 $$
-holds by [the exact count](../controls/box_transmission.py). Hence the number of paths is at most $C\,5658^k$. This finite bound uses no estimated spectral radius.
+holds by [the exact count](../controls/box_transmission.py). Hence the number of paths is at most $C\thinspace 5658^k$. This finite bound uses no estimated spectral radius.
 
 Multiply by (4) and sum at $k\ge(D-1)/4$. When $5658p<1$ and $p_{a,R}(b)\le p$, the failure probability is at most
 $$

@@ -76,9 +76,9 @@ $$
 Let $W=V_b K_{S/2-b}$. Its Hilbert–Schmidt norm satisfies
 $$
                 \|W\|_{\rm HS}^2
-                         =Z(S)\,\omega_{S^4}((\Theta D)D)
+                         =Z(S)\thinspace \omega_{S^4}((\Theta D)D)
 $$
-by reflection at the original antipodes. It is uniformly bounded for $D=D_\star,D_k$, and for $D_\star-D_k$ its norm is at most $2\sqrt{Z(S)}\,\eta_k$ on the fine tails by [the original cell estimates](slices.md#a-bounded-preparation-at-the-antipodes). In each application use the very same cylinder on the three geometries.
+by reflection at the original antipodes. It is uniformly bounded for $D=D_\star,D_k$, and for $D_\star-D_k$ its norm is at most $2\sqrt{Z(S)}\thinspace \eta_k$ on the fine tails by [the original cell estimates](slices.md#a-bounded-preparation-at-the-antipodes). In each application use the very same cylinder on the three geometries.
 
 For an upper estimate, replace the occupied interval by the half-circle starting at $-jh$. This leaves a larger exterior and can only increase the squared prediction. Reflection and insertion of $\Pi+(I-\Pi)$ on the far end give
 $$

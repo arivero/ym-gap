@@ -19,7 +19,7 @@ $$
       \boxed{\quad
        \mathbb E|\operatorname{Cov}(F,G\mid\mathcal A)|
         \le C\|F\|_\infty\|G\|_\infty
-                      \sum_{i\in S} e^{-c\,d(i,\Omega^c)} .
+                      \sum_{i\in S} e^{-c\thinspace d(i,\Omega^c)} .
        \quad}                                                     \tag{1}
 $$
 In particular there is **no factor for the size of the exterior**. All probabilities of exceptional events below use the original marginals. The constants are uniform on the large-period tails with this block choice. Use the same tiling for both members of every pair.
@@ -53,7 +53,7 @@ Join adjacent or intersecting balls into groups as in [exchange signs §2](excha
 For two ordinary signs in different groups, (4) of the stopped interaction applies at the native separation $D$ of the two cores. Otherwise a dense witness of size at least $D/(C_*b)$ from the first would have joined the two groups. Apply the same reasoning from a nonterminal sign to the last sign using the outside tile set. Each estimate uses the smaller input $U$ consisting of a **single core**, of at most $4(2L)^4$ links, for the four assignments of the two signs at any fixed values of all the other signs. Each log difference for (2) consists of two such terms. Thus for index distance $d\ge1$ in the ordinary or terminal estimate,
 $$
          \Delta\le C_m' L^4 e^{-c_1 g d/b}
-                         \le a\,e^{-d}.
+                         \le a\thinspace e^{-d}.
 $$
 By the choice of $C_m^*$ and a sufficiently large $L$, the number $a$ can be taken below the fixed small constant in the path estimate with $\lambda=1$. This also meets the smallness condition in (4) of the stopped interaction. The condition concerns off-group changes only.
 
@@ -75,7 +75,7 @@ For a function $F$ as in (1), the mean given $\Sigma$ is itself local up to an e
 $$
     \|\mathbb E[F\mid\Sigma]-\mathbb E[F\mid\Sigma_\Omega]\|^2
        =\mathbb E\operatorname{Cov}(F,G\mid\Sigma_\Omega)
-       \le C\|F\|_\infty^2\sum_{i\in S}e^{-c\,d(i,\Omega^c)}
+       \le C\|F\|_\infty^2\sum_{i\in S}e^{-c\thinspace d(i,\Omega^c)}
                                                                     \tag{3}
 $$
 for real $F$. Thus the result applies also to the exponentially localized functions of [coarse rate (1)](coarse-rate.md#1-fixed-stop-arbitrary-matching-level-above-it). First truncate each to a quarter of the distance being tested. The polynomial number of occupied tiles in this truncation is absorbed by reducing the exponent. The truncation errors are bounded in $L^2$, which suffices by conditional contraction and Cauchy–Schwarz. This proves (3) with the resulting exponential decay for the full single-cell posterior. The same truncation in (1) with $\mathcal A=\Sigma$ estimates the covariance of two such posteriors given the corridors. One can take $\Omega$ out to half the separation of their centers, leaving the other test in the exterior.
@@ -84,7 +84,7 @@ For the bounded source on the joint chain, use $d^\Sigma=\mathbb E[d_k\mid\Sigma
 $$
  \boxed{\quad
     |\omega((\Theta\tau_{ju}D_k)D_k)-\mathbb E[d^\Sigma_{\rm ref}d^\Sigma]|
-                  \le C_{k,m,L}\exp[-c\,j u/(L a_m)] .
+                  \le C_{k,m,L}\exp[-c\thinspace j u/(L a_m)] .
        \quad}                                                     \tag{4}
 $$
 We used $L\gg b$ and decreased $c>0$ to include all geometry and norm costs. The two projections are bounded by $2C_k$. They are exponentially localized in the observed data about the corresponding two placements by (3). All comparisons are on the cutoff and period tails at each fixed $j$, with $R$ large enough to have no short periodic return. No projection is taken after selecting a vacuum phase.
@@ -97,9 +97,9 @@ The constants can be kept explicit in the two length ratios. On the high tail ta
 $$
                    C_*' b\log(2L)\le g\le L/11
 $$
-with a sufficiently large fixed $C_*'$. In (1) the exponent can be taken $c\,g/b$ per tile and in (4) the rate can be taken
+with a sufficiently large fixed $C_*'$. In (1) the exponent can be taken $c\thinspace g/b$ per tile and in (4) the rate can be taken
 $$
-                        \gamma_{m,L,g}=\frac{c\,g}{b L a_m}.       \tag{5}
+                        \gamma_{m,L,g}=\frac{c\thinspace g}{b L a_m}.       \tag{5}
 $$
 In (4) the prefactor may still depend on $k,m,L,g$. We give the uniformity details.
 

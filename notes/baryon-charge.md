@@ -55,7 +55,7 @@ A common exponential of a local scalar times $V_t$ is immaterial in $P$. The con
 For a nonvanishing family with differentiable logarithms,
 $$
  E(h,h)=E(h,0)+E(0,h)-E(0,0)+
-                  \int_0^h\!\!\int_0^h E_{uv}(u,v)\,du\,dv .
+                  \int_0^h\negthinspace \negthinspace \int_0^h E_{uv}(u,v)\thinspace du\thinspace dv .
  \tag{2}
 $$
 Integrate the mixed derivative twice. The signed axis sum vanishes under (1) and the index normalization. Retain it when using approximate Ward identities at cutoff. Since $B_x=B_y=0$ and $B_{xy}=B=3$ at the origin,
@@ -78,7 +78,7 @@ The reference passes the box target for $1-76z-36z^2\ge0$, equivalently $3h\Sigm
 
 For a nonvanishing path of actions with parameter $s$, use the real log of the modulus if needed. Put $r_t=V_t^{-1}\partial_s\log |Z_t|$. The increase costs at most
 $$
- E_{\rm path}=2V\int [r_T-r_{2T}]_+\,ds,\qquad P'=2V(r_T-r_{2T}).
+ E_{\rm path}=2V\int [r_T-r_{2T}]_+\thinspace ds,\qquad P'=2V(r_T-r_{2T}).
  \tag{4}
 $$
 The prefactor follows from $V_{2T}=2V$. This derivative includes the gauge action, all masses and the matching coefficients. A zero of the partition function obstructs this log interpolation.
@@ -164,16 +164,16 @@ $$
 Two Duhamel derivatives in (8) give $t^{-1}\int_0^t \operatorname{Tr}\Gamma e^{-(t-s)H}A e^{-sH}A^\dagger ds$. The linear traces vanish by symmetry. Divide by $F_t(0,0)=3$, resolve $P_0,U$ on the two arcs and use (9). The result for the smeared trace is
 $$
  (\log F_t)_{xy}(0,0)=\frac{p_C}{3}
-   +\frac1{12t} J\!\left(\frac{1-e^{-tH}}{H^2}\right)
+   +\frac1{12t} J\negthinspace \left(\frac{1-e^{-tH}}{H^2}\right)
    +X_t ,
  \tag{10}
 $$
 where $X_t$ is the same normalized integral with **both** arcs in $U$. The two excursions touching the vacuum have positive sign because $A$ is even and the vacua are even. No sign has been assigned to $X_t$. Using the same spatial Hilbert space for both periods gives
 $$
  \boxed{\quad
- \frac{E_{uv}^{\,\rm sm}(0,0)}{(\Sigma V)^2}
+ \frac{E_{uv}^{\thinspace \rm sm}(0,0)}{(\Sigma V)^2}
  =-2(p_C/3-1)-\frac1{6T}
-     J\!\left(\frac{e^{-TH}-e^{-2TH}}{H^2}\right)
+     J\negthinspace \left(\frac{e^{-TH}-e^{-2TH}}{H^2}\right)
         +2X_T-4X_{2T} .
  \quad}
  \tag{11}
@@ -182,7 +182,7 @@ The time-independent part of the positive inverse moment cancels. In particular 
 
 ### Direct pole, mixing and explicit breaking
 
-For a fixed ground vector and polarization let $d=H^{-1}\mathcal D a$. A candidate column $v_i$ is $H^{-1}O_i a$ for a matched odd interpolator. Use separate charge and flavor sectors. With $G_{ij}=\langle v_i,v_j\rangle$ and $b_i=\langle v_i,d\rangle$ the explained squared norm is $b^\dagger G^+ b$, where $G^+$ is the Moore–Penrose inverse. The remainder is the squared projection error. This follows by minimizing over linear combinations and permits dependent probes. Use $H^{-1}(e^{-TH}-e^{-2TH})^{1/2}$ in place of $H^{-1}$ for the exact kernel in (11). The inverse-square integral can be read from the Euclidean correlator with time weight $s$ since $\int_0^\infty s\exp(-s\nu)\,ds=1/\nu^2$ for energy $\nu>0$. Contact and smearing conventions must agree. The **matrix** of correlators retains interference. Separate positive pole weights do not determine off-diagonal entries.
+For a fixed ground vector and polarization let $d=H^{-1}\mathcal D a$. A candidate column $v_i$ is $H^{-1}O_i a$ for a matched odd interpolator. Use separate charge and flavor sectors. With $G_{ij}=\langle v_i,v_j\rangle$ and $b_i=\langle v_i,d\rangle$ the explained squared norm is $b^\dagger G^+ b$, where $G^+$ is the Moore–Penrose inverse. The remainder is the squared projection error. This follows by minimizing over linear combinations and permits dependent probes. Use $H^{-1}(e^{-TH}-e^{-2TH})^{1/2}$ in place of $H^{-1}$ for the exact kernel in (11). The inverse-square integral can be read from the Euclidean correlator with time weight $s$ since $\int_0^\infty s\exp(-s\nu)\thinspace ds=1/\nu^2$ for energy $\nu>0$. Contact and smearing conventions must agree. The **matrix** of correlators retains interference. Separate positive pole weights do not determine off-diagonal entries.
 
 There is a second way to measure the same quantity. For the linear real perturbation
 $$
@@ -199,7 +199,7 @@ This defines a test of the proposed link between breaking and the baryon mass. T
 $$
  \frac1W\sum_{\mathcal Q=Q_\alpha,Q_\alpha^\dagger}
          \|\mathcal Q P'(0)\|_{\rm HS}^2
-             =\frac{\Sigma^2}{4}\,I_2 .
+             =\frac{\Sigma^2}{4}\thinspace I_2 .
  \tag{13}
 $$
 Indeed $U P'(0)P_0=(\Sigma W/2)H^{-1}U(A+A^\dagger)P_0$. The opposite block has ground output and drops out under every charge. Equations (12)–(13) apply to the stated mass perturbation, with the dimensionful factors shown. A varying gauge coupling, a changed current or an extra breaking operator requires its own term.
@@ -236,7 +236,7 @@ There is an alternative local measurement if the zero multiplicity $g_L$ is cont
 $$
  \log Z_{s_0}^+=\log g_L+
           W\int_{s_0}^{\infty}
-                  \langle T_{00}(\mathbf0)\rangle^+_\beta\,d\beta .
+                  \langle T_{00}(\mathbf0)\rangle^+_\beta\thinspace d\beta .
  \tag{17}
 $$
 This is obtained by integrating the thermal energy. For $g_L=3$ a bound strictly below $\log(5/3)$ on the integral **including** $W$ suffices for (15). A sufficiently small fixed coefficient in a $\beta^{-4}$ bound would do, and any extra inverse power suffices asymptotically. The vacuum subtraction must use this spatial box. The index cannot supply $g_L$ by itself.
@@ -257,7 +257,7 @@ $$
 The powers follow by locality from fixed smears with uniform energy bounds. For the last estimate write $\mathcal D=W^{-1}\int D(\mathbf x)d^3x$ with odd local $D$. On the unit energy band
 $$
  \|\mathcal D v\|^2
-  \le W^{-2}\int d^3x\,d^3y\,
+  \le W^{-2}\int d^3x\thinspace d^3y\thinspace 
        \langle v,\{D(\mathbf x)^\dagger,D(\mathbf y)\}v\rangle .
 $$
 For each first point the anticommutator has bounded relative spatial support. Both orders there are bounded by the fixed-smeared energy estimates on the input. This proves the claim without clustering. The even commutator is bounded by the same support count. Compare [Buchholz–Ojima (17)](https://arxiv.org/pdf/hep-th/9701005#page=10) and [Xu, Appendix C](https://arxiv.org/pdf/2612.20720v1#page=17). Polynomial bounds between two energy cutoffs suffice for each compact time smear. Between unit energy windows $j,k$ multiply the time Fourier transform by a cutoff to the allowed difference interval. The inverse transform costs $C_N(1+|j-k|)^{-N}$ in $L^1$ by integration by parts. Summing the polynomial losses gives the one-sided smoothed bounds. These inputs are required on the spatial torus.
@@ -265,7 +265,7 @@ For each first point the anticommutator has bounded relative spatial support. Bo
 In particular $I_2\le C/d^2$ by (16) and (18). There is a sharper local comparison with the lepton. Let $A_\ell$ be the normalized and identically smeared $-\mu_u m_s N_u/(y_\ell\Sigma)$. Suppose the Konishi and singlet identities give
 $$
  A-A_\ell=\delta_{\bar1}\delta_{\bar2} K,
- \qquad \delta_{\bar i}=[Q_i^\dagger,\,\cdot\,]_{\rm gr}
+ \qquad \delta_{\bar i}=[Q_i^\dagger,\thinspace \cdot\thinspace ]_{\rm gr}
  \tag{19}
 $$
 with $K$ a spatial average of a smooth local field, absorbing constants into $K$. This is a local operator hypothesis. For instance in canonical three-color superspace conventions $\bar D^2 K_s/4=(m_s+y_\ell L_u)M_{ss}-S$ for the $p_s$ Konishi current. Using $\bar D^2 L_u^\dagger/4=\mu_u N_u+y_\ell M_{ss}$ and $\bar D^2 N_u^\dagger/4=\mu_u L_u$, a primitive of $S+\mu_u m_s N_u/y_\ell$ is
@@ -311,12 +311,12 @@ $$
  \begin{split}
  |F_t(x,y)-B(x,y)|\ \le C\bigg[&
      \frac{(1+d^{-1})^2}{W^2}+\frac{I_2}{tW}\\
- &+\min\left\{p\, e^{-T d/4},\
+ &+\min\left\{p\thinspace  e^{-T d/4},\
                   (W d)^{-1/2}+t^{-1}+e^{-t/4}\right\}\bigg].
  \end{split}
  \tag{23}
 $$
-A term involving an empty positive subspace is set to zero. Consequently (A) holds for the smeared sources. If $I_2$ remains bounded and $p\,e^{-Td/4}=O(1/V)$, the bound is extensive. A sufficient condition for the latter conclusion is a common positive lower bound on **every odd energy** together with the other tests. Another sufficient combination is bounded $I_2$ and $p(T/8)=O(1/T)$ for the ordinary odd probability at that shorter time. Indeed (14) at $T/8$ bounds the sum of odd weights there by $O(1/T)$, hence their fourth powers sum to $O(T^{-4})$ at $T/2$. This allows a closing spectral edge. A single measured baryon mass could not be substituted for an all-odd bound.
+A term involving an empty positive subspace is set to zero. Consequently (A) holds for the smeared sources. If $I_2$ remains bounded and $p\thinspace e^{-Td/4}=O(1/V)$, the bound is extensive. A sufficient condition for the latter conclusion is a common positive lower bound on **every odd energy** together with the other tests. Another sufficient combination is bounded $I_2$ and $p(T/8)=O(1/T)$ for the ordinary odd probability at that shorter time. Indeed (14) at $T/8$ bounds the sum of odd weights there by $O(1/T)$, hence their fourth powers sum to $O(T^{-4})$ at $T/2$. This allows a closing spectral edge. A single measured baryon mass could not be substituted for an all-odd bound.
 
 **Proof.** We give the estimates for finite matrices. The same proof applies to energy cutoffs on a trace-class theory by taking full multiplets, and to limiting traces when the stated uniform tests and the identification of their limit hold. We spell out the limiting step below.
 
@@ -329,7 +329,7 @@ $$
 $$
 Thus the differences of successive $|a_i|^2$ are $O((1+d^{-1})/W)$. The product of the three numbers is one, so each differs from one by this order. Expanding their product gives the quadratic improvement
 $$
-                 0\le p_C-3\le C'\,(1+d^{-1})^2/W^2.
+                 0\le p_C-3\le C'\thinspace (1+d^{-1})^2/W^2.
  \tag{24}
 $$
 Here and below the letter $C$ in inequalities also denotes constants independent of the two box sizes in reference units.
@@ -358,7 +358,7 @@ Split the exponential by the product formula into Hermitian factors and unitarie
 
 ### The excited trace is graded
 
-On $U$ equation (22) gives $\operatorname{Re}K_U\ge3t H_U/4-C$. Its entire trace norm is bounded by $C p\, e^{-T d/4}$, using (14), (16). To allow $p$ bounded strictly below $1/5$ without decay, we use the grading.
+On $U$ equation (22) gives $\operatorname{Re}K_U\ge3t H_U/4-C$. Its entire trace norm is bounded by $C p\thinspace  e^{-T d/4}$, using (14), (16). To allow $p$ bounded strictly below $1/5$ without decay, we use the grading.
 
 Split $U$ at energy one, with lower space $D=\mathbf1_{0<H\le1}$ and upper space $J=\mathbf1_{H>1}$. These projections commute with the charges. The crossing blocks have bounded norm by (18). Apply the same even-parameter argument, now on $|w|\le c\sqrt t$, using $H_J\ge1$. The error is $O(1/t)$ and the heat trace on $J$ at zero crossing is at most $C e^{-t/4}$. It remains to estimate the full trace on $D$.
 
@@ -442,7 +442,7 @@ $$
 $$
 Here $h_b$ is the antibaryon coupling, and $\mathfrak B$ is the scalar baryonic field of [the three-branch calculation, (9)–(11)](fourth-color.md). Both choices for the first field have the same chiral class. In pure SYM use the normalized chiral square for the second field. Its use there is algebraic, without a physical baryon-number label.
 
-Assume exact unbroken (7), the index three, graded locality and the smooth energy estimates of (27a). Allow finite sums of variations $\delta_i=[Q_i^\dagger,\,\cdot\,]_{\rm gr}$ by the two conjugate charges. Write $\delta Y=\sum_i\delta_i Y_i$. Assume descent of both fields for all real spacetime translations and the two local identities on the smooth common domain
+Assume exact unbroken (7), the index three, graded locality and the smooth energy estimates of (27a). Allow finite sums of variations $\delta_i=[Q_i^\dagger,\thinspace \cdot\thinspace ]_{\rm gr}$ by the two conjugate charges. Write $\delta Y=\sum_i\delta_i Y_i$. Assume descent of both fields for all real spacetime translations and the two local identities on the smooth common domain
 $$
                \Phi_1^2-\Psi_1=\delta Y_1,\qquad
                \Phi_1\Psi_1-I=\delta Z_1 .
@@ -520,7 +520,7 @@ For the second assertion in (L7) take the adjoint and use chirality of $\Psi_r$.
 **A spectral consequence.** Put $A_r=W^{-1}\int\Phi_r(\mathbf x)d^3x$, $A=A_1$. Spatial averaging the odd variation in (L7) gains another factor $O((r/L)^{3/2})$ on the ground space. The temporal Fourier multiplier between $A$ and $A_r$ is bounded below in modulus by $1/2$ for energy transfer up to $c/r$, since the convolution is normalized and supported in $[-C r,C r]$. Thus on any unit ground vector $a$,
 $$
  \sum_{\mathcal D}\|\mathbf1_{(0,e]}(H)\mathcal D a\|^2
-       \le \frac{C}{W}\,(e+1/L)^2,\qquad 0<e\le1 .
+       \le \frac{C}{W}\thinspace (e+1/L)^2,\qquad 0<e\le1 .
  \tag{L8}
 $$
 Choose $r$ comparable to $\min(1/e,r_*)$ up to the fixed Fourier margin and use (18) at order-one energies. At (15), dyadic integration from the lower bound (16) gives $I_2=O(1+\log L)$. A point mass in a charged spinor probe with residue violating (L8) would falsify these assumptions if it had the stated overlap with the actual descendant. The raw spectrum of a baryon interpolator need not obey (L8).
@@ -595,7 +595,7 @@ Returning to unit smearing a scale at a time costs a logarithm in a single trace
 $$
  \begin{split}
  Z_\theta&=(1-\theta)X_r+\theta X_{2r},\qquad
- Y'=\int f_r(u')\,du'\int_0^{u'}X_r(v')\,dv',\\
+ Y'=\int f_r(u')\thinspace du'\int_0^{u'}X_r(v')\thinspace dv',\\
  O_{r,\theta}&=iW[Z_\theta,Y']
           =x^2 D^{++}+xy D^{+-}+y^2 D^{--}.
  \end{split}
@@ -604,7 +604,7 @@ Here $f_r$ is the temporal kernel of $P_r$, the argument $v'$ denotes real-time 
 $$
  F_{t,2r}-F_{t,r}
        =\frac1{V_t}\int_0^1
-             \operatorname{Tr}\Gamma e^{-tH+Z_\theta}O_{r,\theta}\,d\theta .
+             \operatorname{Tr}\Gamma e^{-tH+Z_\theta}O_{r,\theta}\thinspace d\theta .
  \tag{L12}
 $$
 Each coefficient $D^{ij}$ is a spatial mean of a local field $O_r(1)$. The commutator is $O_r(r^{-4})$ by the auxiliary spacelike translates in (L7), the relative spatial volume is $O(r^3)$ and the time integration costs $O(r)$. These coefficients are **identical for both periods**.
@@ -620,7 +620,7 @@ Write $\tau_t(D')=\operatorname{Tr}\Gamma e^{-tH}D'$. For $D'=D^{+-}$ the initia
 $$
  \begin{split}
  F_{t,1}&=B(x,y)\left(1+\frac{xy}{V_t}c_{t,L}\right)+O(1/V_t),\\
- c_{t,L}&=-\frac13\sum_{r<r_*}\int_0^1\tau_t(D^{+-}_{r,\theta})\,d\theta ,
+ c_{t,L}&=-\frac13\sum_{r<r_*}\int_0^1\tau_t(D^{+-}_{r,\theta})\thinspace d\theta ,
                        \qquad |c_{t,L}|\le C(1+\log L).
  \end{split}
  \tag{L13}
@@ -636,7 +636,7 @@ $$
 The odd local commutator has bound $O_r(r^{-1/2})$. Its spatial mean gains $(r/L)^{3/2}$ by the proof of (L3), with time derivatives on the already smooth field. The remaining charge costs $O(T^{-1/2})$ on the ordinary heat for $T\le\beta\le2T$. For example take a trace in an energy basis, pay the fixed input powers of $1+rH$ out of $e^{-TH/2}$ along with $\sqrt H$, and use the bounded ordinary trace at $T/2$. Integrating gives
 $$
        |\tau_{2T}(D')-\tau_T(D')|
-                \le C\sqrt T\,r^{-1/2}(r/L)^{3/2}
+                \le C\sqrt T\thinspace r^{-1/2}(r/L)^{3/2}
                 \le C' r/T .
  \tag{L14}
 $$
@@ -663,7 +663,7 @@ This gives a use for the extra lepton operator even when it is a poor interpolat
 At fixed spatial volume a compact real-time average at first order has the same expectation as the original field. At second order the change is local because of a commutator. For smooth even $A,B$ let
 $$
  J_t(A,B)=\int_0^t
-     \operatorname{Tr}\Gamma e^{-(t-\tau)H}A e^{-\tau H}B\,d\tau.
+     \operatorname{Tr}\Gamma e^{-(t-\tau)H}A e^{-\tau H}B\thinspace d\tau.
 $$
 With $A(u')=e^{iu'H} A e^{-iu'H}$ we have
 $$
@@ -676,7 +676,7 @@ Integrate the imaginary-time derivative of the integrand and use even cyclicity 
 For the whole square the following local test suffices. At a cutoff let $X_0$ be the sharp spatial source $x A+y A^\dagger$, and $X_1$ its normalized compact average under real-time translations generated by $H$ before the source is added. In this paragraph the subscript labels the time resolution of a single representative. Put
 $$
  X_\theta=(1-\theta)X_0+\theta X_1,\qquad
- Y=\int f(a')\,da'\int_0^{a'} X_0(s)\,ds .
+ Y=\int f(a')\thinspace da'\int_0^{a'} X_0(s)\thinspace ds .
 $$
 Then $\partial_\theta X_\theta=i[H,Y]$. Write
 $F_\theta=e^{V_t c_\theta(u,v)}\operatorname{Tr}\Gamma e^{-tH+X_\theta}$, with the normalization common to both periods. Cyclicity of the commutator with $tH-X_\theta$ gives the exact formula
@@ -688,7 +688,7 @@ $$
 $$
 The expectation is normalized. In position space the first term is the integral of a commutator of two **local densities** over the relative spatial coordinate and the displayed real-time intervals. For example, with $X_\theta=W^{-1}\int X_\theta(\mathbf x)d^3x$, it is
 $$
- i\int f(a')\,da'\int_0^{a'}ds\int d^3x\,
+ i\int f(a')\thinspace da'\int_0^{a'}ds\int d^3x\thinspace 
        \langle[X_\theta(\mathbf x),X_0(\mathbf0,s)]\rangle^g_\theta .
 $$
 Use the unperturbed real-time evolution there. The integration extends only over fixed physical separations by causality. A lattice regulator without strict causal support needs a bound on the integrated leakage. A nonlinear source or a transfer Hamiltonian differing from this additive implementation requires its additional derivative times $V_t$ in (29).
@@ -711,7 +711,7 @@ In a chiral convention with mass factors $2u,2v$ a nonzero paired mode contribut
 
 ## 6. A pole that is light on the scale of the box
 
-Here is a test of the distinction between the extensive and little-oh assertions. Give each of the three branches a vacuum $\Omega$ and a massive chiral multiplet with common excitation energy $d$. Use two fermionic oscillators with $Q_\alpha=\sqrt{2d}\,c_\alpha^\dagger$ on that multiplet and zero charge action on $\Omega$. Denote the two scalar states at levels zero and two by $b_0,b_2$. Assign weights $2,1,0$ to levels zero, one and two. Let the discrete rotation also cycle the branches so that the diagonal matrix $U_b$ with entries $\omega^k$ has weight two. Put
+Here is a test of the distinction between the extensive and little-oh assertions. Give each of the three branches a vacuum $\Omega$ and a massive chiral multiplet with common excitation energy $d$. Use two fermionic oscillators with $Q_\alpha=\sqrt{2d}\thinspace c_\alpha^\dagger$ on that multiplet and zero charge action on $\Omega$. Denote the two scalar states at levels zero and two by $b_0,b_2$. Assign weights $2,1,0$ to levels zero, one and two. Let the discrete rotation also cycle the branches so that the diagonal matrix $U_b$ with entries $\omega^k$ has weight two. Put
 $$
  A=U_b\otimes I+
        \frac{I\otimes|b_0\rangle\langle\Omega|
@@ -810,7 +810,7 @@ $$
    =\frac{2T}{\mathcal P}\operatorname{Cov}_{\pi}(w_i,\pi_i),
  \qquad
  \left[\frac{dP^+}{ds}\right]_+
-       \le 2T\,\frac{\sqrt{\eta\mathcal V}}{1-\eta} .
+       \le 2T\thinspace \frac{\sqrt{\eta\mathcal V}}{1-\eta} .
  \tag{36}
 $$
 Indeed the $2T$ probabilities are $\pi_i^2/\mathcal P$. The variance of $\pi_i$ under $\pi$ is bounded by the squared deviation from $\pi_*$, at most $\pi_*^2(1-\pi_*)$. Apply Cauchy and (35). The bound on variance can use any larger quantity, for example a controlled ordinary second moment of the centered matched insertion. A divergent equal-time variance must not be used in the continuum. For continuous paths require absolute continuity of the logs and integrability of this majorant.
@@ -890,8 +890,8 @@ Use the same $J$ on both periods. All loop lengths are at most $2J<n$ eventually
 **Wilson comparison.** There is a $\delta>0$ such that throughout $0\le \rho_i\le1+\delta/(16B_0)$ and $0\le\lambda\le1$,
 $$
  \begin{aligned}
- Z_f&=\int e^{-\beta S_{\rm plaq}-\lambda C_J} W_f\,dU,\quad
- Z_c=\int e^{-\beta S_{\rm plaq}+(1-\lambda)C_J}\,dU ,\\
+ Z_f&=\int e^{-\beta S_{\rm plaq}-\lambda C_J} W_f\thinspace dU,\quad
+ Z_c=\int e^{-\beta S_{\rm plaq}+(1-\lambda)C_J}\thinspace dU ,\\
  \left|\log\frac{Z_f}{Z_c}\right|
        +\sum_z\left|\partial_z\log\frac{Z_f}{Z_c}\right|
        &\le C_A n^{-A}\qquad\text{for every fixed }A>0 .
@@ -902,7 +902,7 @@ Here $z$ ranges over the real $\rho_i,\beta,\lambda$. Both integrals are positiv
 
 **A one-link estimate.** In the law of $Z_c$, conditional on all other links, let $U$ denote the selected link. For either unitary color representation $R_i$ and a vector $v$ of norm at least $1/3$,
 $$
-       \Pr\{\|R_i(U)v-w\|\le h\mid\text{others}\}\le C\sqrt{B_0}\,h .
+       \Pr\{\|R_i(U)v-w\|\le h\mid\text{others}\}\le C\sqrt{B_0}\thinspace h .
  \tag{44}
 $$
 To verify this under the long polynomial in (42), note $\|D_i\|\le1+\rho_i<3$ and
@@ -954,7 +954,7 @@ $$
 On $[0,3]$ this lies between zero and one for $q_J$, and $|q'_J|\le C\sqrt J$. On the good set the derivative improves by $e^{-cJ/B_0^2}$. Integrate from $q_J(3)=1$ and use the singular-value Lipschitz bound $\|\partial_{\rho_i}D_i\|\le1$. This gives
 $$
  |1-R_f|+\sum_i|\partial_{\rho_i}R_f|
-       \le C n^4\sqrt J\, e^{-cJ/B_0^2}
+       \le C n^4\sqrt J\thinspace  e^{-cJ/B_0^2}
 $$
 on good fields. Everywhere $|R_f|\le1$ and $|\partial_{\rho_i}R_f|\le C n^4\sqrt J$. The signed factor is smooth so the Lipschitz bound for the product of singular values away from zeros extends across zeros. This uses the real orientation of the Majorana Pfaffian and the reality of the vectorlike Dirac determinant by $\gamma_5$-Hermiticity.
 

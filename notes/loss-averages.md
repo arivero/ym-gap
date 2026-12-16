@@ -103,7 +103,7 @@ $$
 In particular all fixed neighborhoods of zero asymptotically carry the entire norm. This holds even with a strictly positive gap.
 
 Indeed restrict [the physical increment measure](interior.md#how-the-spatial-momentum-is-read-on-a-torus)
-$d\Pi=e^{-2hE}(1-e^{-2hE})^2|\mathbf p|^4\,d^3\mathbf p\,d\bar\sigma(s)/(2E)$,
+$d\Pi=e^{-2hE}(1-e^{-2hE})^2|\mathbf p|^4\thinspace d^3\mathbf p\thinspace d\bar\sigma(s)/(2E)$,
 $E=\sqrt{s+|\mathbf p|^2}$, to phases in $B$. Its moments
 $e_j^B=\int_B e^{-2jhE}d\Pi$ are positive and have rate $E_B=\sqrt{M_*^2+p_B^2}$. Every neighborhood of the mass edge has positive shell weight and the boundary of $B$ has zero weight. At each fixed delay convergence on these bands follows from convergence of the spatial Fourier coefficients of the positive antipodal pairing measures and compactness of the phase torus. This accounts for all aliases.
 
@@ -143,7 +143,7 @@ In particular letting $v\uparrow1$ **after** the depth limit gives zero if $M_*=
 For the temporal test take $\theta_{nj}$ with the new $a_j$, and put $\ell_j(v)=1-\|\mathbb E[V_j\mid\mathcal F_{j+1}]\|^2$. Exactly
 $$
  \frac{a_{j+1}}{a_j}
-   =(1-\ell_j(v))\,
+   =(1-\ell_j(v))\thinspace 
      \frac{\|W_v^{j+1}G_{j+1}\|^2}{\|W_v^jG_{j+1}\|^2}.
 $$
 The last ratio tends to $e^{2v(x_v-\pi)}$ by concentration. Since $q=e^{-2D_v+2v(x_v-\pi)}$, (4) and concentration of the depths give

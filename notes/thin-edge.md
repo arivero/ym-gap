@@ -11,16 +11,16 @@ This is a calculation on a stress **two-point measure and projections**. There i
 Use $h=1$. Fix $M>0$ and $\alpha>1$ and put $\gamma=\alpha/(1+\alpha)>1/2$. In [the stress shell formula](infrared.md#what-follows-from-the-stress-identities) take
 $$
        d\sigma(s)=\mathbf1_{0<s-M^2<1}
-                  \exp[-(2M/(s-M^2))^\alpha]\,ds .
+                  \exp[-(2M/(s-M^2))^\alpha]\thinspace ds .
 $$
-Use the filtered energy measure with $E=M+y=\sqrt{s+|\mathbf p|^2}$. Since $ds=2E\,dy$, after normalization it is
+Use the filtered energy measure with $E=M+y=\sqrt{s+|\mathbf p|^2}$. Since $ds=2E\thinspace dy$, after normalization it is
 $$
-        d\pi=C |\mathbf p|^4\,d^3\mathbf p\ m_{\mathbf p}(y)\,dy,
+        d\pi=C |\mathbf p|^4\thinspace d^3\mathbf p\ m_{\mathbf p}(y)\thinspace dy,
  \quad  m_{\mathbf p}(y)= e^{-2E}(1-e^{-2E})^2
        \mathbf1_{0<z<1}\exp[-(2M/z)^\alpha],
  \quad  z=2My+y^2-|\mathbf p|^2 .
 $$
-The last exponential is used only on the indicated interval. Work on $L^2(\pi)$ as the direct integral of the spaces with measure $m_{\mathbf p}(y)\,dy$, $y\ge0$. Use $T$ for multiplication by $e^{-E}$, $f_j=T^j1$ and $e_j=\|f_j\|^2$. The scalar $C$ gives $e_0=1$. Spatial translations multiply by $e^{i\mathbf p\cdot x}$.
+The last exponential is used only on the indicated interval. Work on $L^2(\pi)$ as the direct integral of the spaces with measure $m_{\mathbf p}(y)\thinspace dy$, $y\ge0$. Use $T$ for multiplication by $e^{-E}$, $f_j=T^j1$ and $e_j=\|f_j\|^2$. The scalar $C$ gives $e_0=1$. Spatial translations multiply by $e^{i\mathbf p\cdot x}$.
 
 Use the constants
 $$
@@ -30,8 +30,8 @@ $$
 $$
 Then
 $$
- \log e_j=-2Mj-2b\,j^\gamma+o(j^\gamma),\qquad
- \int C|\mathbf p|^4 e^{|\mathbf p|}\,d^3\mathbf p\,
+ \log e_j=-2Mj-2b\thinspace j^\gamma+o(j^\gamma),\qquad
+ \int C|\mathbf p|^4 e^{|\mathbf p|}\thinspace d^3\mathbf p\thinspace 
        |\langle1,f_j\rangle_{\mathbf p}|^2
                     \le \exp[-2Mj-2b' j^\gamma+o(j^\gamma)] .     \tag{1}
 $$
@@ -47,12 +47,12 @@ $$
 Use a sparse sequence of integers starting at a sufficiently large $i_0$ and continuing from $i$ to $i+\lfloor i^\delta\rfloor$. For each of these integers set
 $$
  \begin{split}
-       y_i&=c\,i^{\gamma-1},\qquad k_i=\lfloor i^r\rfloor,\qquad
+       y_i&=c\thinspace i^{\gamma-1},\qquad k_i=\lfloor i^r\rfloor,\qquad
                           \lambda_i=M+y_i ,\\
        w_i&=i\log\left(1+\frac{k_i^2}{i^2(e-1)\lambda_i^2}\right),
                 \qquad t_i=i-w_i,\\
        s_i(t)&=\frac{2(1-e^{-t/i})}{1-e^{-t_i/i}}-1,\qquad
-       g_i(t)=\int_0^1 e^{-tv/i^2}\,dv .
+       g_i(t)=\int_0^1 e^{-tv/i^2}\thinspace dv .
  \end{split}
 $$
 Here $e$ inside $e-1$ is the base of natural logarithms. Let $T_k^{\rm Ch}$ be the Chebyshev polynomial of the first kind. Define, with the normalization fixed by its value at $i$,
@@ -87,7 +87,7 @@ Expand $T_{k_i}^{\rm Ch}(s_i(t))=\sum_{l=0}^{k_i} c_{il} e^{-lt/i}$. Its absolut
 $$
         \phi_i(\mathbf p,y)
           =\frac{a_i i^2}{m_{\mathbf p}(y)}
-              \sum_{l=0}^{k_i} c_{il}\,
+              \sum_{l=0}^{k_i} c_{il}\thinspace 
                   \mathbf1_{[y_i+l/i,\ y_i+l/i+i^{-2}]}(y).
 $$
 Set it to zero off these intervals and off these fibres. Every interval is inside the support of $m_{\mathbf p}$ on the specified fibres for large $i$. Direct integration gives
@@ -108,10 +108,10 @@ The use of an interval, in place of a single spectral atom in a continuous measu
 For a vector $u$ in a fibre let $[u]$ denote the positive rank-one form with value $|\langle u,v\rangle|^2$ on $v$. All integrals below act in **each fibre**. Write $T^l$ for multiplication by $e^{-lE}$ at any real $l\ge0$. Take $\epsilon>0$ small, then increase $i_0$ if necessary. Set
 $$
  \begin{split}
-          B_\infty &=\epsilon e^{|\mathbf p|}\int_0^\infty[T^l1]\,dl,\\
+          B_\infty &=\epsilon e^{|\mathbf p|}\int_0^\infty[T^l1]\thinspace dl,\\
           D_s &= B_\infty+
              \sum_{i\ {\rm in\ the\ sequence}}
-                  \int_0^{(2i+1-s)_+}[T^l\phi_i]\,dl,\\
+                  \int_0^{(2i+1-s)_+}[T^l\phi_i]\thinspace dl,\\
           B_s &= D_s+(1-s)_+(I-D_0),\qquad s\ge0 .
  \end{split}                                                     \tag{5}
 $$
@@ -127,7 +127,7 @@ $$
        C_s=\mathbf1_{0<s<1}(I-D_0)
                +\sum_{2i+1>s}[T^{2i+1-s}\phi_i]
 $$
-where the sum uses just the selected integers. Then $B_m=B_\infty+\int_m^\infty C_s\,ds$ at every real displacement $m\ge0$. Embed a vector $v$ isometrically by
+where the sum uses just the selected integers. Then $B_m=B_\infty+\int_m^\infty C_s\thinspace ds$ at every real displacement $m\ge0$. Embed a vector $v$ isometrically by
 $$
                v\longmapsto
           \left((C_s^{1/2}v)_{s>0},B_\infty^{1/2}v\right)
@@ -142,7 +142,7 @@ one has $A_0=e_0=1$, $A_{j+1}\le A_j\le e_j$. The background gives $A_{2n}\ge c_
 
 Take $j$ strictly after one selected integer and up to and including the next selected integer $i$. Uniformly for these $j$,
 $$
-             A_j=(1+o(1))\,\frac{4\pi C}{7}i^{-7}
+             A_j=(1+o(1))\thinspace \frac{4\pi C}{7}i^{-7}
                      (2(i-j)+1)e^{-2Mi-2\rho i^\gamma}.           \tag{6}
 $$
 Indeed the $i$ summand in (5) uses $F_i(j+l)$ for $0\le l\le 2(i-j)+1$ and only $|\mathbf p|\le1/i$. The first line of (3), with the harmless extra unit, and integration give the displayed term. The background is bounded by the second estimate of (1) times a fixed constant since $T\le e^{-M}$ pointwise. It is negligible by $\rho<b'$ and $i-j=O(i^\delta)$.

@@ -7,7 +7,7 @@ The mass question can be moved to an **interior** spectral interval away from bo
 Use the [same fundamental $SU(3)$ history, matched label and physical grid](matching.md), $u=2h$, $d=h$. Write $d\bar\mu$ for the phase average of the centered $T_{00}$ two-point measures, with all spatial momenta retained. By [the shell identity and its averaging argument](infrared.md#what-follows-from-the-stress-identities),
 
 $$
- d\bar\mu=|\mathbf p|^4\frac{d^3\mathbf p}{2E}\,d\bar\sigma(s),
+ d\bar\mu=|\mathbf p|^4\frac{d^3\mathbf p}{2E}\thinspace d\bar\sigma(s),
  \qquad E^2=|\mathbf p|^2+s,\qquad
  M_*=\inf_{\operatorname{supp}\bar\sigma}\sqrt{s}.
 $$
@@ -22,7 +22,7 @@ $\mathsf E(j)=h^{-1}\operatorname{arcosh}(1/j)$, with $\mathsf E(0)=\infty$.
 The limiting joint spectral measure on $W(D_k)$ is the pushforward of
 
 $$
- d\Pi=e^{-2hE}(1-e^{-2hE})^2\,d\bar\mu
+ d\Pi=e^{-2hE}(1-e^{-2hE})^2\thinspace d\bar\mu
  \tag{1}
 $$
 
@@ -36,18 +36,18 @@ Fix any squared energy $c$ with $0<c<(\pi/h)^2$ and choose $0<b<\min(c,(\pi/h)^2
 
 $$
  L_{c,b}(t,v)=
- \frac{\sqrt t}{\pi v^{5/2} e^{-2h\sqrt t}(1-e^{-2h\sqrt t})^2}\,
+ \frac{\sqrt t}{\pi v^{5/2} e^{-2h\sqrt t}(1-e^{-2h\sqrt t})^2}\thinspace 
  \mathbf1_{\{|v-c|<b,\ |t-c|<b\}},
 $$
 
 defined to be zero outside that square. It is bounded for these fixed parameters. In particular its $J$ support lies strictly between zero and one. Denote the ordered limiting value of $\langle W(D_k), L_{c,b} W(D_k)\rangle_{\rm HS}$ by $I(b)$. Then
 
 $$
- \boxed{\quad I(b)=\int_{[0,\infty)} (2b-s)_+\,d\bar\sigma(s) .\quad}
+ \boxed{\quad I(b)=\int_{[0,\infty)} (2b-s)_+\thinspace d\bar\sigma(s) .\quad}
  \tag{2}
 $$
 
-The result is independent of the chosen center. No omission of high-momentum copies is needed at finite cutoff. In the limit any contributing physical energy is below $\pi/h$, hence $|\mathbf p|\le E<\pi/h$ and no spatial alias can occur. The square's boundaries have zero measure in (1). Indeed on each shell $v=|\mathbf p|^2$ varies with density, $t=v+s$, and angles integrate out to give $d\bar\mu=\pi v^{5/2}\,dv\,d\bar\sigma(s)/\sqrt{v+s}$. This justifies using the discontinuous multiplier by continuous approximation. Its weight cancels the density and the filter in (1). At fixed $s$ the remaining interval of $v$ has length $(2b-s)_+$.
+The result is independent of the chosen center. No omission of high-momentum copies is needed at finite cutoff. In the limit any contributing physical energy is below $\pi/h$, hence $|\mathbf p|\le E<\pi/h$ and no spatial alias can occur. The square's boundaries have zero measure in (1). Indeed on each shell $v=|\mathbf p|^2$ varies with density, $t=v+s$, and angles integrate out to give $d\bar\mu=\pi v^{5/2}\thinspace dv\thinspace d\bar\sigma(s)/\sqrt{v+s}$. This justifies using the discontinuous multiplier by continuous approximation. Its weight cancels the density and the filter in (1). At fixed $s$ the remaining interval of $v$ has length $(2b-s)_+$.
 
 The right and left derivatives of the convex function $I$ are respectively $2\bar\sigma([0,2b])$ and $2\bar\sigma([0,2b))$. In particular
 $$
@@ -74,8 +74,8 @@ The total absolute coefficient weight is at most one.
 By reflection and (1),
 
 $$
- C_n=\int Z^n\,d\Pi,\qquad
- Z=e^{-2hE}\cos^8\!\left(\frac{hp_1-\pi/2}{2}\right).
+ C_n=\int Z^n\thinspace d\Pi,\qquad
+ Z=e^{-2hE}\cos^8\negthinspace \left(\frac{hp_1-\pi/2}{2}\right).
  \tag{4}
 $$
 
@@ -83,7 +83,7 @@ Indeed $|1-i e^{iy}|^2/4=(1+\sin y)/2$. The extra padding on each side supplies 
 
 $$
  \Phi(s)=\min_{0\le p\le\pi/2}
- \left[2\sqrt{p^2+s^2}-8\log\cos\!\left(\frac{\pi/2-p}{2}\right)\right].
+ \left[2\sqrt{p^2+s^2}-8\log\cos\negthinspace \left(\frac{\pi/2-p}{2}\right)\right].
 $$
 
 Then the exact ratio and its massless endpoint are

@@ -15,14 +15,14 @@ $$
 Here and below the notation $f_i$ includes evaluation at its own field. The differences telescope in squared norm by the Markov property. At a step $i\to i-1$ write $X=U_i$, $Y=U_{i-1}$, $Q$ for the **sampled** predictor array including all shared choices before the final noise, and $z_i=\kappa\beta_i$. Conditional on $(X,Q)$, $Y$ has the product law
 $$
  K_Q(dY)=\prod_b Z_{z_i}^{-1}
-  \exp[-z_i s(Y_b Q_b^{-1})]\,dY_b,\qquad
+  \exp[-z_i s(Y_b Q_b^{-1})]\thinspace dY_b,\qquad
  s(W)=1-\operatorname{Re}\operatorname{tr}W/N .
 $$
 See [§7.1, pp. 36–38][kernel] and the permanent choice of $\kappa>0$ in [§48][schedule]. Do not replace the marginal of $Y$ by a Wilson action.
 
 ## The full gradient at the predictor
 
-Put $g=f_{i-1}$ and $m_i(Q)=\int g\,dK_Q$. With $a_i^{\rm err}=\mathbb E|f_i-m_i(Q)|^2$ the exact one-step loss is
+Put $g=f_{i-1}$ and $m_i(Q)=\int g\thinspace dK_Q$. With $a_i^{\rm err}=\mathbb E|f_i-m_i(Q)|^2$ the exact one-step loss is
 $$
  L_i^{\rm loss}=a_i^{\rm err}+\mathbb E\operatorname{Var}_{K_Q}g .
 $$
@@ -85,7 +85,7 @@ $$
 $$
 The first derivative formula for $g$ gives $dg=\operatorname{Cov}(f_i,s_Q^{\rm out}\mid Y)$. At each $Y$, project $f_i-g$ on the linear span of the centered score coordinates in the conditional Hilbert space. Its squared projection norm is $\langle dg,\Sigma^+ dg\rangle$ with the Moore–Penrose inverse, since $dg$ is orthogonal to the null space. Consequently
 $$
- \int\langle dg,\Sigma^+dg\rangle\,d\mu\le L_i^{\rm loss}.
+ \int\langle dg,\Sigma^+dg\rangle\thinspace d\mu\le L_i^{\rm loss}.
 $$
 On any event where the **actual** marginal action has Hessian bounded below by $-K I$, $K\ge0$, it follows that the integral of $|dg|^2$ there is at most $(K+z_i/N)L_i^{\rm loss}$. This version has no frequency projection. A bound on the Hessian of a single term in the effective density would not certify the required event.
 
@@ -101,7 +101,7 @@ $$
 For a different schedule only these growth bounds are needed for the following consequence. Choose $m=m(n)$ as the last index with $\widehat\beta_m\le\sqrt{\widehat\beta_n}$. Then $m\to\infty$ and
 $$
  H_n=\sum_{i=m+1}^n\frac1{\beta_i}
- \ \ge\ c\,\frac{\log\widehat\beta_n}{1+(\log\log\widehat\beta_n)^2}
+ \ \ge\ c\thinspace \frac{\log\widehat\beta_n}{1+(\log\log\widehat\beta_n)^2}
  \ \longrightarrow\infty . \tag{5}
 $$
 Indeed consecutive reference couplings have bounded ratio. Bound $\log(\widehat\beta_i/\widehat\beta_{i-1})$ above by $C(\log L_i)/\beta_i$ and sum. All constants are uniform on the admitted period tails. The schedule statement concerns the reference couplings. It does not require the actual couplings to have a limit at a varying level.

@@ -19,7 +19,7 @@ Write $W=U_m$. There is information $\mathcal B$ consisting of $W$, locations of
 $$
  \boxed{\quad
  \mathbb E\operatorname{Var}(f(U_n)\mid\mathcal B)
-       \le \frac{C D^{30}}{\beta}\,\mathcal E(f) .\quad} \tag{1}
+       \le \frac{C D^{30}}{\beta}\thinspace \mathcal E(f) .\quad} \tag{1}
 $$
 This holds for every gauge-invariant form vector. No supremum norm of $f$ occurs. At any coordinate in the intervening fields the probability of being recorded in the buffer is at most
 $$
@@ -34,7 +34,7 @@ Include the actual sampled frame and bond choices in each step and use the norma
 $$
  \beta_n\sum_p s((U_n)_p)
  +\kappa\sum_{i=m+1}^n\beta_i\sum_b
-       s\!\left((U_{i-1})_b Q_{i,b}(U_i)^{-1}\right),
+       s\negthinspace \left((U_{i-1})_b Q_{i,b}(U_i)^{-1}\right),
  \qquad s(V)=\frac{\|V-I\|_{\rm HS}^2}{2N}. \tag{3}
 $$
 The first sum counts bare plaquettes once. Only rows involving moving variables will be needed. No extra Wilson action is placed on any $U_i$ with $i<n$.
@@ -121,11 +121,11 @@ At two steps the displayed cost changes from $d_n^{30}$ to $d_n^{30}d_{n-1}^{30}
 
 Write $P$ for conditioning on $\mathcal B$ in the joint space, and $\iota$ for embedding a scalar fine function there. For $S_c=\mathbf1_{(0,c\beta a^2)}(A)$ on gauge-invariant functions,
 $$
- \|(1-P)\iota S_c\|\le C\sqrt c\, D^{15}a .
+ \|(1-P)\iota S_c\|\le C\sqrt c\thinspace  D^{15}a .
 $$
-By duality replacing $D_k$ with $\iota^*P\iota D_k$ costs at most $C\sqrt c\,D^{15}a\|D_k\|$ on this projection. The adjoint averages given the fine field. A gauge average may be taken on return to fine functions. Thus this result is about the specific overlap as well as forced resolvents.
+By duality replacing $D_k$ with $\iota^*P\iota D_k$ costs at most $C\sqrt c\thinspace D^{15}a\|D_k\|$ on this projection. The adjoint averages given the fine field. A gauge average may be taken on return to fine functions. Thus this result is about the specific overlap as well as forced resolvents.
 
-**Remaining limitation.** Keeping the record and $W$ is stronger conditioning than keeping $W$ alone. The density in (2) is small but the number of exceptions can grow with the torus. Also $a_m=a\prod L_i=a\,\beta^{o(1)}$ on this prefix, still microscopic. The pointwise convex calculation does not justify restarting it with the marginal of $W$ treated as a Wilson action. One needs an estimate on how the remaining mean changes under further blocking, including the contribution carried by the exceptional information.
+**Remaining limitation.** Keeping the record and $W$ is stronger conditioning than keeping $W$ alone. The density in (2) is small but the number of exceptions can grow with the torus. Also $a_m=a\prod L_i=a\thinspace \beta^{o(1)}$ on this prefix, still microscopic. The pointwise convex calculation does not justify restarting it with the marginal of $W$ treated as a Wilson action. One needs an estimate on how the remaining mean changes under further blocking, including the contribution carried by the exceptional information.
 
 [kernel]: https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=37
 [frame]: https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=71

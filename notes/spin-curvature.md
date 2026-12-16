@@ -47,7 +47,7 @@ Indeed the second derivative of $\operatorname{Re}\operatorname{tr}(e^{tu}W e^{-
 $$
   s^2\nabla_V^2 S\big|_{yz}
        = |D_C w|^2-\tfrac14|[k(W),v]|^2
-               +O\!\left(r^2 |D_C w| (|u|+|v|)
+               +O\negthinspace \left(r^2 |D_C w| (|u|+|v|)
                                     +r^3(|u|^2+|v|^2)\right).
 $$
 Here and below $r=r(W)$. For instance the term linear in $d$ and $[k(W),d]$ in the squared norm vanishes by skew symmetry. Apply Young's inequality with coefficient $s^{1/2}$ to the mixed error. The remaining costs after division by $s^2$ are bounded in expectation by $C_\delta(s^{3/2}+s)$ summed over all bonds. This uses (1) and the uniform moments of $r/s$ from [local Wilson (4)](local-wilson-limit.md#2-uniform-moments). Thus

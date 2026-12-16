@@ -16,8 +16,8 @@ The bound is uniform over the functions. The graphs can even have **vanishing ph
 
 On one link, all other links fixed, write the conditional density as $\rho=Z^{-1}\exp(\beta F_0)$ relative to probability Haar, with $F_0(U)=\operatorname{Re}\operatorname{tr}(US)$, $S$ a sum of six staples divided by $N$. The bound in this section holds at fixed $SU(N)$. The Hessian of $F_0$ has norm at most $6/N$ by taking two derivatives along a unit tangent and using the trace norm of its square. Thus for $\beta\ge1$ and $d_G=N^2-1$,
 $$
- \int|\nabla\log\rho|^2\rho\,dU
- =-\int(\Delta\log\rho)\rho\,dU\le 6d_G\beta/N,\qquad
+ \int|\nabla\log\rho|^2\rho\thinspace dU
+ =-\int(\Delta\log\rho)\rho\thinspace dU\le 6d_G\beta/N,\qquad
  \|\rho\|_\infty\le C_N\beta^{d_G/2}. \tag{2}
 $$
 The second bound follows by integration on a radius $c/\sqrt\beta$ ball about a maximum. By Cauchy–Schwarz, $\|\nabla\rho\|_1\le C_N\sqrt\beta$. Integrating along short translations implies that $\rho$ and its left translate by any element within $c_N/\sqrt\beta$ have common mass at least $1/2$.
@@ -38,7 +38,7 @@ Choose a deterministic set $I$ of fine links with no plaquette meeting two and w
 
 Condition on all links outside $I$. The selected links then have a product law. Different coarse products use disjoint selected variables. With $m_G$ coarse links the conditional joint density relative to product Haar lies between $1-\epsilon$ and $1+\epsilon$, where we may take
 $$
- \epsilon=\exp\!\left[C_N m_G\beta^{d_G/2}
+ \epsilon=\exp\negthinspace \left[C_N m_G\beta^{d_G/2}
                          e^{-c_N M/\beta}\right]-1 .
 $$
 Here $m_G\le4(R/a)^4$ and $\log(1/a)=O(\beta)$ on the history. Thus $\epsilon\to0$ faster than any power of $a$ at each fixed $R$. Compare conditional means with the common Haar mean and subtract the unconditional mean. For any centered $F$ on the graph this proves

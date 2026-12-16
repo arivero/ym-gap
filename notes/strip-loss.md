@@ -12,7 +12,7 @@ $$
 Here $A_I$ uses only derivatives or single-link draws in $I$. Compute its resolvent conditionally with **the other links fixed**, then integrate over their actual law. Let $I$ contain all links at midpoint time distance strictly less than $d$ native steps from either slice. Spatial links on the boundary of the strip can stay fixed. For all finite tori where the [midpoint count](propagation.md#2-a-finite-inverse-between-two-supports) applies,
 $$
  \boxed{\qquad
-       \tanh^2(\alpha d)\,r(g;s)\le r_I(g;s)\le r(g;s),
+       \tanh^2(\alpha d)\thinspace r(g;s)\le r_I(g;s)\le r(g;s),
              \qquad \cosh\alpha=1+\frac{s}{3b}.
  \qquad}                                                          \tag{1}
 $$
@@ -23,7 +23,7 @@ There is **no additive error** even for a very small signal. In particular with 
 Write $A=d_0^*d_0$ and use the [positive one-form operator](propagation.md#2-a-finite-inverse-between-two-supports) $\mathcal B=d_0d_0^*+C^* C$ with $Cd_0=0$. For diffusion $C$ is exterior differentiation of one-forms. For the draws it takes differences on commuting pairs. Set $M=\mathcal B+s$. For any two vectors $f,k$ on the link-indexed Hilbert space supported at time distance at least $d$ in their **indices**, we have
 $$
  |\langle f,M^{-1}k\rangle|
- \le\operatorname{sech}(\alpha d)\,
+ \le\operatorname{sech}(\alpha d)\thinspace 
       \langle f,M^{-1}f\rangle^{1/2}
       \langle k,M^{-1}k\rangle^{1/2}.                             \tag{2}
 $$
@@ -70,7 +70,7 @@ There is also a comparison with the actual loss. At $d=h/a$ the exterior of the 
 $$
        1-\frac{\|G_{j+1}\|^2}{\|G_j\|^2}
        \ \ge\ r_I(\widehat G_j;s)\
-       \ge\ \tanh^2(\alpha h/a)\,r(\widehat G_j;s).
+       \ge\ \tanh^2(\alpha h/a)\thinspace r(\widehat G_j;s).
 $$
 For the prescribed $\tau$ the [cosine taper](directional.md#turning-1-into-a-single-resolvent-estimate) already gives the stronger coefficient one on $r$. The new result is control of the restricted solve itself, and the freedom to choose other widths or shifts.
 

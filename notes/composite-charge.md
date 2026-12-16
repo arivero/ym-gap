@@ -47,7 +47,7 @@ $$
 Their vacuum Gram matrix for either spin is
 $$
  \langle0|W_{ri,s} W_{r'i',s'}^\dagger|0\rangle
-  =\frac32\,\delta_{ss'}
+  =\frac32\thinspace \delta_{ss'}
         \left(\delta_{rr'}\delta_{ii'}-\tfrac13\delta_{ri}\delta_{r'i'}\right).
  \tag{2}
 $$
@@ -203,7 +203,7 @@ A single state cannot exhaust both legs of a nilpotent charge. Both fractions ar
 There is also a lower bound independent of a common energy subtraction. For the charge weights used here and an energy eigenstate $b$, nilpotence gives
 $$
  |\langle l|qHq|b\rangle|\le
-        \|q^\dagger l\|\,\|[H-\mu R,q] b\|
+        \|q^\dagger l\|\thinspace \|[H-\mu R,q] b\|
 $$
 for every $\mu$. In (10) the ratio of the left side to $\|q^\dagger l\|\|q b\|$ is $|V-P|/2$. This gives a second way to detect a large commutator without first knowing the baryon admixture in the vacuum channel.
 

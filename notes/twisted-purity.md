@@ -10,14 +10,14 @@ The [two-band table](stopped-purity.md) can retain the spatial momentum seen by 
 
 Keep the geometry, $T,\ell=T/2$, and the two slice and band laws $P,Q_m$ of [stopped purity §1](stopped-purity.md#1-observation-and-result). For a symmetry $g$ of the second observation and its reference measure, use the integral (1) there with the last identification changed to $y_{k+1}=g y_1$. Call the result $H_{k,g}$. For $k=1$ this gives
 $$
-          H_{1,g}(P)=\int\sqrt{p(x,y)p(x,g y)}\,dx\,dy .
+          H_{1,g}(P)=\int\sqrt{p(x,y)p(x,g y)}\thinspace dx\thinspace dy .
 $$
 No signed reweighting is needed. With $V_P$ the entrywise square root, this integral at general $k$ is the trace of $(V_P^*V_P)^k U_g$, where we take $U_g f(y)=f(g^{-1}y)$. It is an affinity and is nonnegative. For a fine slice symmetry commuting with the transfer, (2) there becomes
 $$
             H_{k,g}(P)=\frac{Z_g(kT)}{Z(T)^k},\qquad
             Z_g(t)=\operatorname{Tr}(K_t U_g).                     \tag{1}
 $$
-In kernel notation $Z_g(t)=\int K_t(x,gx)\,dx>0$.
+In kernel notation $Z_g(t)=\int K_t(x,gx)\thinspace dx>0$.
 
 Use any spatial translation by a multiple of $a_m$ and any combination of the following three operations. In spatial direction $i$ multiply the links crossing the cut at coordinate zero in the positive direction by $\omega=e^{2\pi i/3}$, reversing the multiplier on reversed links. On a time band do this at every time. Each plaquette is unchanged under a common transformation on the full lattice. Moving a cut through an interval changes it by a periodic site gauge transformation with values in the center. In particular these operations and translations commute on the physical slice space. A time closure with one such twist multiplies the corresponding wrapping time-space plaquettes by a center phase or its inverse, according to orientation.
 

@@ -28,7 +28,7 @@ This bound is uniform on the cutoff and period tails, including all such separat
 In the notation $b=\lceil\widehat\beta_m^{12}\rceil$ and native stop distances, we obtain
 $$
  \begin{split}
- \mathbb E|f_{zy}-f_z f_y|&\le C_{m,h} e^{-c\,d(z,y)/b},\\
+ \mathbb E|f_{zy}-f_z f_y|&\le C_{m,h} e^{-c\thinspace d(z,y)/b},\\
  \|f_z-\mathbb E[O_n(z)\mid X_{z,l}]\|_2
                     &\le C_{m,h}e^{-c l/b}.
  \end{split}                                                     \tag{2}
@@ -88,7 +88,7 @@ $$
 $$
 Apply the [canonical extraction (21.21)][jet] at horizon $D$ to its singletons. We explain why the full norm after this operation costs at most
 $$
-                    H_k^{\,|T|},\qquad
+                    H_k^{\thinspace |T|},\qquad
                     H_k=\exp[-(D-4)s_k+o(s_k)] .                  \tag{6}
 $$
 For a regular term on its mask, take its full readout through $D$ at identity. On a wrapping support take only the value. The projection and representative bounds (21.2)–(21.3) at these orders apply to the larger input derivative and direction norms, with the reserved cover exponent absorbing the fixed polynomial losses. Old canonical terms are regular terms on their own masks and use the same procedure. Change to the prescribed stencil, keep the exact two failed-mask terms and the unit correction in (21.21), and merge those into the selected forced labels with their old predicates. The mixed regular terms need no canonical projection. All merges of marked coefficients multiply disjoint marker sets, hence preserve exactly the displayed power of $a_k^{D-4}$. The strong hit estimate for a covering vacuum label pays the forced divisor in every new attachment, or a previous forced marker already has that divisor gain. The [source tree and indicator estimates of §§21.4–21.5][jet] apply with two marks and the extra finite support reserves. Equivalently first divide out $a_k^{D-4}$ per marker, shrink the two marker radii by subexponential factors to meet the rooted bounds and restore them at the end. At fixed $D$ all stencil, threshold, conversion and fixed-order costs are $e^{o(s_k)}$ as in [§48][choice]. This proves (6). No assertion that a weight-four polynomial is itself a canonical polynomial at the larger horizon is needed.

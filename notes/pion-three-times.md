@@ -14,8 +14,8 @@ Neither result establishes that the detected band is the lowest one.
 Suppose $C(t)/C(0)=\int e^{-tk}d\nu(k)$ on the sampled times, with $\nu$ a probability on signed energy differences. For a one-slice Hermitian insertion this is the thermal representation in PionGap, including an outgoing null-transfer contribution at $+\infty$ when necessary. We will also use a positive measure without assuming a specific relation between opposite frequencies. Define
 $$
  b_a(k)=\frac{1-e^{-ak}}a,\quad
- D_a=\frac{C(0)-C(a)}{aC(0)}=\int b_a\,d\nu,\qquad
- S_a=\frac{C(0)-2C(a)+C(2a)}{a^2C(0)}=\int b_a^2\,d\nu .
+ D_a=\frac{C(0)-C(a)}{aC(0)}=\int b_a\thinspace d\nu,\qquad
+ S_a=\frac{C(0)-2C(a)+C(2a)}{a^2C(0)}=\int b_a^2\thinspace d\nu .
 $$
 If $D_a\ge d>0$, $S_a\le s<\infty$ and $a(8s/d)\le1$, then
 $$

@@ -106,7 +106,7 @@ The analogous implication holds when the sigma terms alone do not exhaust the se
 **A baryon–lepton example.** Suppose a neutral stable light fermion has positive mass $m_-$ given locally by the smaller eigenvalue of a Hermitian two-state mass matrix with diagonal entries $m_\ell,m_B(g)$ and fixed off-diagonal mixing $\epsilon\ne0$. Let only $m_B$ respond to the coupling of (5) and let $m_+$ be the larger eigenvalue. Differentiating gives
 $$
          \partial_g m_- =
-       \frac{m_\ell-m_-}{m_+-m_-}\,\partial_g m_B .
+       \frac{m_\ell-m_-}{m_+-m_-}\thinspace \partial_g m_B .
  \tag{7}
 $$
 If the second state gets a nonzero mass response from glue, then *any* nonzero mixing transfers a response. The same theory must have $M_{\mathcal G}\le2m_-$, however small the baryon admixture. Thus a claim that a light lepton acquires mass through a baryon and a claim that the coupled gluonic probe has a much higher hard threshold are jointly testable. Additional coupling dependence can cancel (7). With $m_\ell$ or $\epsilon$ varying, test the full derivative $\langle-|\partial_g\mathsf M|-\rangle$ instead. For nonsymmetric Dirac matrices use the singular-value derivative, and for broad states use spectral packets. This calculation assumes a stable particle and the same normalized insertion throughout. An elementary pole model cannot establish the premise about QCD.
@@ -125,9 +125,9 @@ Apply (2) to $G_i^\dagger G_j$ after subtracting its mean. Thus $(G\Omega)\otime
 Fix a local current $j^\mu$ and its actual divergence $d=\partial_\mu j^\mu$. Both can be odd. Use Wightman commutators, with separately renormalized local variations. For a fixed $f\in C_c^\infty(\mathbb R)$ with integral one define vector functions
 $$
  \begin{split}
- A(s)&=\int dt\, f(t-s)\int d^3x\,
+ A(s)&=\int dt\thinspace  f(t-s)\int d^3x\thinspace 
                  [j^0(t,\mathbf x),G]_{\rm gr}\Omega,\qquad V=A(0),\\
- D(s)&=\int dt\, f(t-s)\int d^3x\,
+ D(s)&=\int dt\thinspace  f(t-s)\int d^3x\thinspace 
                  [d(t,\mathbf x),G]_{\rm gr}\Omega .
  \end{split}
  \tag{9}
@@ -153,7 +153,7 @@ Use infinite threshold for a zero vector. This is a result about a local variati
 Suppose now that local odd derivations $\delta_i,\bar\delta_i$ close on time translations, including all contacts, with
 $$
        \sum_i(\delta_i\bar\delta_i+\bar\delta_i\delta_i)G
-                     =c\,\partial_0 G,\qquad c\ne0 .
+                     =c\thinspace \partial_0 G,\qquad c\ne0 .
 $$
 Each first variation is local in a bounded patch for fixed compact time test. Apply (11) a second time. Since a time derivative on the vacuum multiplies the spectral vector by $iH$ and does not change its positive edge, we obtain
 $$
@@ -169,7 +169,7 @@ In particular, spontaneous breaking can split pole masses without violating (11)
 
 Here is a real-line estimate with an explicit time weight. If a polynomially bounded smooth Hilbert vector $a(s)$ has no time frequencies in $(-\delta,\delta)$, for $0<b_1<b_2<\delta$ there is an integrable real odd kernel $K$ with rapid tails such that
 $$
- a(0)=\int K(-s)a'(s)\,ds,\qquad
+ a(0)=\int K(-s)a'(s)\thinspace ds,\qquad
                    \|K\|_1\le\frac{\pi}{2b_1}.
  \tag{13}
 $$
@@ -178,7 +178,7 @@ We record the derivation to specify the support margins for a distributional spe
 Use Fourier transform $e^{-i\nu s}$. Start with
 $$
         k(t)=\tfrac12\sin t\int_0^\infty
-                  e^{-u|t|}\tanh(\pi u/2)\,du .
+                  e^{-u|t|}\tanh(\pi u/2)\thinspace du .
 $$
 The identity $\int_0^\infty e^{-ut}|\sin t|dt=\coth(\pi u/2)/(1+u^2)$ follows by summing periods. Hence $\|k\|_1=\int_0^\infty du/(1+u^2)=\pi/2$. For $\nu>1$,
 $$
@@ -196,7 +196,7 @@ Oddness gives the other half. Average $k(bt)$ over $b$ with a nonnegative smooth
 Setting $a=A_E$ and $\delta=M-E$ in (13) gives
 $$
  \begin{split}
- \|P_{\le E}V\|&\le \int |K(-s)|\,\|P_{\le E}D(s)\|\,ds ,\\
+ \|P_{\le E}V\|&\le \int |K(-s)|\thinspace \|P_{\le E}D(s)\|\thinspace ds ,\\
  \frac{2(M-E)}{\pi}\|P_{\le E}V\|
              &\le \sup_s\|P_{\le E}D(s)\|\le B_G .
  \end{split}
@@ -222,7 +222,7 @@ $$
 $$
 If the current is a uniformly rotating charge with one energy shift, the shift must pay the entire difference $M-E$. The same condition applies to every actual line with nonzero amplitude, however small, in a multi-pole interpretation. This is a statement about frequencies of the **commutator**, which in general include energy differences. A baryon in a vacuum two-point function alone does not give a line in (9). A fixed rest frequency here is an ansatz on the measured matrix elements. It gives no new covariant superalgebra.
 
-As a sharp free-field illustration let $\phi$ be a real scalar of mass $M$, $\chi$ an independent free Majorana field of mass $m<M$, and use $j^0=\pi_\phi\chi$ with $\pi_\phi=\partial_t\phi$. It can be completed into a local vector-spinor $\partial^\mu\phi\,\chi$ with nonzero divergence. Take $G=\phi$ and project the spatial integral of the commutator onto a one-fermion momentum $\mathbf p$, understood distributionally or using packets. The scalar canonical commutator contributes $-i\cos(\omega_M t)$ in spatial Fourier space, and the spinor on the vacuum contributes $e^{i\omega_m t}$ times its polarization. Here $\omega_\mu=\sqrt{\mu^2+|\mathbf p|^2}$. The two frequencies are $\omega_m\pm\omega_M$. At rest the lower absolute value approaches $M-m$. Compact smearing with nonzero transforms near those frequencies preserves the support. The strict boundary in (3) cannot be moved above $M-E$ in general.
+As a sharp free-field illustration let $\phi$ be a real scalar of mass $M$, $\chi$ an independent free Majorana field of mass $m<M$, and use $j^0=\pi_\phi\chi$ with $\pi_\phi=\partial_t\phi$. It can be completed into a local vector-spinor $\partial^\mu\phi\thinspace \chi$ with nonzero divergence. Take $G=\phi$ and project the spatial integral of the commutator onto a one-fermion momentum $\mathbf p$, understood distributionally or using packets. The scalar canonical commutator contributes $-i\cos(\omega_M t)$ in spatial Fourier space, and the spinor on the vacuum contributes $e^{i\omega_m t}$ times its polarization. Here $\omega_\mu=\sqrt{\mu^2+|\mathbf p|^2}$. The two frequencies are $\omega_m\pm\omega_M$. At rest the lower absolute value approaches $M-m$. Compact smearing with nonzero transforms near those frequencies preserves the support. The strict boundary in (3) cannot be moved above $M-E$ in general.
 
 There is a useful version when several frequency shifts have already been proposed. Assemble the responses into a column with a common normalization and let $K_0$ be a Hermitian candidate for their rest-frequency matrix. If $\|K_0\|<M-E$, applying (14) to $e^{-is K_0}A_E(s)$ gives
 $$
@@ -272,22 +272,22 @@ Multiply the joined function by $\exp(\delta\sqrt{r^2-z^2})$ with positive squar
 Use the ordered expressions in (4A) with $J=d_f$ and **add** them with the indicated grading. The result is
 $$
  \begin{split}
- PV=i\int_0^\infty ds\int d^3x\,
+ PV=i\int_0^\infty ds\int d^3x\thinspace 
  \big(& e^{sH}P d_f(0,\mathbf x)e^{-sH}G\Omega\\
       &+\epsilon_{JG} P G e^{-sH}d_f(0,\mathbf x)\Omega\big).
  \end{split}
  \tag{4B}
 $$
-Both integrals converge in norm. For the proof let $Q_L=\int g_L(\mathbf x)j_f^0(0,\mathbf x)\,d^3x$ with $g_L$ one on the ball of radius $L$ and zero beyond $2L$, obtained by smooth rescaling. Then
+Both integrals converge in norm. For the proof let $Q_L=\int g_L(\mathbf x)j_f^0(0,\mathbf x)\thinspace d^3x$ with $g_L$ one on the ball of radius $L$ and zero beyond $2L$, obtained by smooth rescaling. Then
 $$
- i[H,Q_L]=\int(g_L d_f+\nabla g_L\cdot\mathbf j_f)\,d^3x .
+ i[H,Q_L]=\int(g_L d_f+\nabla g_L\cdot\mathbf j_f)\thinspace d^3x .
 $$
 For large $L$, $[Q_L,G]_{\rm gr}\Omega=V$ by the local support. For each ordering continue the insertion of $Q_L$ towards the corresponding imaginary infinity. Both vanish there. Differentiating with respect to $s$ gives $-i$ times the insertion of $i[H,Q_L]$ in the first ordering and $+i$ times it in the second. Integrate and subtract the two orderings with the graded sign. Estimate (4A) kills the boundary term with $\nabla g_L$ and justifies removal of $g_L$ in the other terms. This proves (4B). In particular all inverse-energy denominators in this use of the divergence are separated from zero even when there are soft excitations in other channels.
 
 Radial integration gives a completely local norm bound. With $J=d_f$,
 $$
  \begin{split}
-       \|P V\|&\le b_G b_{d_f}\,\mathcal V_\delta(R),\\
+       \|P V\|&\le b_G b_{d_f}\thinspace \mathcal V_\delta(R),\\
        \mathcal V_\delta(R)&=8\pi\left(
        \frac{R^3}{3\delta}+\frac{\pi R^2}{2\delta^2}
                       +\frac{4R}{\delta^3}+\frac{3\pi}{2\delta^4}\right).
@@ -306,7 +306,7 @@ $$
 $$
 Indeed square the norm and enlarge to the anticommutator. Its integrand vanishes beyond distance $2R_J$ and each ordering costs at most $b_J^2$. The same proof applies to weights bounded by one on $S$. Use the slit argument on the **whole spatial integral** with the minimum separation from $G$. Choose the first ball of radius $R+1/\delta$, followed by shells of thickness $1/\delta$, numbered $n=0,1,\ldots$ starting with the ball. The spacelike radius in (4A) is at least $n/\delta$, and the square root of the volume is at most $\sqrt{4\pi/3}(R+1/\delta)^{3/2}(n+1)^{3/2}$. Since $\sqrt{s^2+r^2}\ge(s+r)/\sqrt2$, (4B) gives
 $$
- \|P V\|\le b_G b_{d_f}\,
+ \|P V\|\le b_G b_{d_f}\thinspace 
   \frac{4\sqrt{4\pi v_{d_f}/3}}{\delta}
        (R+\delta^{-1})^{3/2}
            \sum_{n\ge0}(n+1)^{3/2}e^{-n/\sqrt2}.
@@ -316,7 +316,7 @@ At fixed supports the small-margin cost is $O(\delta^{-5/2})$ in place of $O(\de
 
 For instance if $d=m_{\rm soft}\mathcal D$, let $K$ be the smaller of the two geometric coefficients in (4C) and (4D), using the support of $\mathcal D_f$. An independent lower reading $a_*>0$ of $\|PV\|$, for example the square root in (A), requires
 $$
-           |m_{\rm soft}|\ \ge\ \frac{a_*}{K\,b_G b_{\mathcal D_f}}
+           |m_{\rm soft}|\ \ge\ \frac{a_*}{K\thinspace b_G b_{\mathcal D_f}}
  \tag{4E}
 $$
 when the denominator is positive and finite. For several breaking terms use the sum of their individual upper costs. Each $b$ requires control on the full low-energy band. Vacuum matrix elements alone cannot be substituted for an operator norm there.
@@ -348,7 +348,7 @@ The vector mass parameter $M$ is now the **exact** lower edge of the vacuum fiel
 $$
   -\tfrac14 F_{\mu\nu}F^{\mu\nu}+\tfrac12 K_\mu K^\mu
      +\tfrac12(\partial s)^2-\tfrac12 m^2s^2
-     +\bar\chi(i\!\not\!\partial-m)\chi .
+     +\bar\chi(i\negthinspace \not\negthinspace \partial-m)\chi .
  \tag{18}
 $$
 Under $B\mapsto B+\partial\alpha$, $\pi\mapsto\pi+M\alpha$ the fields $K,F$ are invariant. At $M>0$, $A=K/M$ is the physical Proca field. At $M=0$ the longitudinal mode becomes a second real scalar.
@@ -357,9 +357,9 @@ Give the spinor operator weight $-1$ and the bosons weight zero. In Weyl compone
 
 In these conventions take the normal-ordered current
 $$
-       J^\mu=P_L:\!\left[
-         \mathcal F-i\!\not\! K+\!\not\!\partial s+i m s
-                              \right]\gamma^\mu\chi\!: ,
+       J^\mu=P_L:\negthinspace \left[
+         \mathcal F-i\negthinspace \not\negthinspace  K+\negthinspace \not\negthinspace \partial s+i m s
+                              \right]\gamma^\mu\chi\negthinspace : ,
  \qquad P_L=(1-\gamma_5)/2 .
  \tag{19}
 $$
@@ -369,19 +369,19 @@ The equations of motion give
 $$
  \partial^\rho F_{\rho\nu}=-M K_\nu,\quad
  \partial\cdot K=0,\quad dK=M F,\quad
- \not\!\partial\chi=-i m\chi .
+ \not\negthinspace \partial\chi=-i m\chi .
 $$
-The Bianchi identity gives $(\partial_\mu\mathcal F)\gamma^\mu=M\!\not\! K$. Also $(\partial_\mu\!\not\! K)\gamma^\mu=-M\mathcal F$. The scalar terms contribute $(\Box s+m^2s)\chi=0$. Consequently
+The Bianchi identity gives $(\partial_\mu\mathcal F)\gamma^\mu=M\negthinspace \not\negthinspace  K$. Also $(\partial_\mu\negthinspace \not\negthinspace  K)\gamma^\mu=-M\mathcal F$. The scalar terms contribute $(\Box s+m^2s)\chi=0$. Consequently
 $$
        \boxed{\quad \partial_\mu J^\mu=
-       (M-m)P_L:\!(\not\!K+i\mathcal F)\chi\!: \quad}
+       (M-m)P_L:\negthinspace (\not\negthinspace K+i\mathcal F)\chi\negthinspace : \quad}
  \tag{20}
 $$
 as an operator distribution. At $m=0$ the only deformation from the supersymmetric massless point is turning on $M$. The coefficient in (20) is **the opening of the gap**. At a fixed positive $M$, giving $s$ and $\chi$ that common mass restores the symmetry. It is also possible to raise the whole multiplet together and keep exact supersymmetry. The order of deformations is physically significant.
 
 The free massive vector supercurrent is classical material. See [Ferrara and Zumino, Appendix A](https://doi.org/10.1016/0550-3213(75)90063-2) for the superfield construction and [Körs and Nath, (5), (6), (9)](https://arxiv.org/pdf/hep-ph/0406167#page=3) for the Stückelberg field content with the second vector and extra couplings removed. Here the calculation specifies the interpolation, the local baryon operator and the unequal-mass test. It makes no claim to a new massive supermultiplet.
 
-**Holding the original current fixed.** For positive masses, a second convention keeps the current of the symmetric point $m$ in physical Proca coordinates. Replace $-i\!\not\! K$ in (19) by $-i m\!\not\! A$. The resulting divergence is exactly $(M^2-m^2)P_L:\!\not\! A\chi\!:$, the variation due to the Proca mass-squared insertion. The difference of currents is $-i(M-m)P_L:\!\not\! A\gamma^\mu\chi\!:$, with its own nonzero divergence. Equation (19) has the advantage that it stays local in $K$ when approaching $M=0$. Both choices give the same equal-time spatial curl variation below. A comparison of numerical divergence strengths must specify the convention.
+**Holding the original current fixed.** For positive masses, a second convention keeps the current of the symmetric point $m$ in physical Proca coordinates. Replace $-i\negthinspace \not\negthinspace  K$ in (19) by $-i m\negthinspace \not\negthinspace  A$. The resulting divergence is exactly $(M^2-m^2)P_L:\negthinspace \not\negthinspace  A\chi\negthinspace :$, the variation due to the Proca mass-squared insertion. The difference of currents is $-i(M-m)P_L:\negthinspace \not\negthinspace  A\gamma^\mu\chi\negthinspace :$, with its own nonzero divergence. Equation (19) has the advantage that it stays local in $K$ when approaching $M=0$. Both choices give the same equal-time spatial curl variation below. A comparison of numerical divergence strengths must specify the convention.
 
 ### Closure
 

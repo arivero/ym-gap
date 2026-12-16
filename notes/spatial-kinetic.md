@@ -24,7 +24,7 @@ Use the Riemannian Hessian in the product metric, evaluating directions at that 
 * On the entire spatial slice,
 $$
   Q_A(I-H_{AA})Q_A\ge0,\qquad
-       \frac1{V_s}\mathbb E\operatorname{Tr}\,[Q_A(I-H_{AA})Q_A]
+       \frac1{V_s}\mathbb E\operatorname{Tr}\thinspace [Q_A(I-H_{AA})Q_A]
                                 \le C s^2 .                       \tag{1}
 $$
 The same holds on $B$. This controls the total deficit in curvature summed over **all** transverse directions.
@@ -89,7 +89,7 @@ where $H_{\rm dir}$ is the negative second derivative of $\sum_e\operatorname{Re
 
 For support $S$ the $p$th norm of the supremum of the direct deficit over unit vectors is bounded by $C_p b s^2$ by summing the local bounds. The same holds for the covariance by (5). Use this on both neighboring temporal integrals. At $b\le\beta^{1-\delta}$ their combined deficit has norm $O_p(\beta^{-\delta})$ for each fixed $p$. Markov at tolerance $\beta^{-\delta/2}$ gives negligible exceptional probability.
 
-Include the spatial magnetic plaquettes of the slice. On a face, cycle and transport the four tangent factors to one base so the word is $\prod_{i=1}^4\exp(tu_i)\,U_p$ with $\|u_i\|$ equal to the corresponding bond length of the variation, including inverse links. At $U_p=I$ the negative real trace Hessian is $|\sum_i u_i|^2$. Replacing $I$ in the second derivative by $U_p$ costs at most $C r(U_p)\sum_i|u_i|^2$. This uses the fixed transports at the evaluation point. For all faces meeting $S$ the chord is at most $s|\log s|$ outside a negligible event. Each bond belongs to a bounded number of faces. The scaled magnetic term therefore loses only $o(1)$ in the lower bound. This proves (2). The spatial marginal and the conditional density of that slice given all other spatial slices have the same Hessian in its own variables.
+Include the spatial magnetic plaquettes of the slice. On a face, cycle and transport the four tangent factors to one base so the word is $\prod_{i=1}^4\exp(tu_i)\thinspace U_p$ with $\|u_i\|$ equal to the corresponding bond length of the variation, including inverse links. At $U_p=I$ the negative real trace Hessian is $|\sum_i u_i|^2$. Replacing $I$ in the second derivative by $U_p$ costs at most $C r(U_p)\sum_i|u_i|^2$. This uses the fixed transports at the evaluation point. For all faces meeting $S$ the chord is at most $s|\log s|$ outside a negligible event. Each bond belongs to a bounded number of faces. The scaled magnetic term therefore loses only $o(1)$ in the lower bound. This proves (2). The spatial marginal and the conditional density of that slice given all other spatial slices have the same Hessian in its own variables.
 
 ## 4. Both slices free
 
@@ -152,7 +152,7 @@ $$
 Outside a negligible event, the Hessian of the full negative log spatial marginal $\mathcal V_{\rm sp}$ satisfies, simultaneously for those directions,
 $$
      s^2\nabla^2\mathcal V_{\rm sp}(v,v)
-          \ge (1-o(1))\,4\sin^2\frac{\pi}{2(m+1)}
+          \ge (1-o(1))\thinspace 4\sin^2\frac{\pi}{2(m+1)}
                                       \sum_{j=1}^m\|v_j\|^2 .     \tag{10}
 $$
 This includes motions chosen after observing the spatial links. For each of the $m+1$ interfaces the expectation of the direct square in §4 is at least $(\|v_{j+1}\|-\|v_j\|)^2$ by orthogonality of $O$. Its error and the conditional covariance on the two supports cost at most $\beta^{-\delta/2}m^{-2}$ times their summed squared norm except with negligible probability. Indeed their $p$th norms as worst unit errors are bounded by $C_p b s^2$ by (4)–(5) and the chord bound. The stated threshold is larger by order $\beta^{\delta/2}$ or more. Apply Markov with any sufficiently high fixed power and sum the failure probabilities over the polynomial list of interfaces. The magnetic lower error per layer from §3 costs at most $C s|\log s|=o(m^{-2})$. Finally the ordinary Dirichlet difference form on the scalar sequence $\|v_j\|$ with zero endpoints has first eigenvalue $4\sin^2(\pi/(2(m+1)))$ by the sine basis. This proves (10).

@@ -56,7 +56,7 @@ Here $A_p=\operatorname{Re}\operatorname{tr}V_p/3$ for all positive plaquettes. 
 
 Each determinant is positive by $\gamma_5$-Hermiticity and $\|H_{\rm hop}\|\le8$. Each opposite pair of spin-projected shifts divided by two is unitary. Charge conjugation preserves the determinant by spin conjugation and transposition. The [Wilson conventions and seam argument, Lemma 97.1](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=768) give the related six-flavor formulas.
 
-Use any translation-invariant subsequential limit of periodic boxes with all sides tending to infinity first, then $\varepsilon\downarrow0$. All uniform bounds below pass along the same subsequence. For a real spatial-slice observable $O$, take the connected two-point function. Denote by $\sigma_O$ its positive transfer spectral measure in energy, so the correlation at time $n$ and the same spatial location is $\int e^{-|n|E}\,d\sigma_O(E)$. A zero transfer eigenvalue may be put at $E=+\infty$ with contribution only at time zero. We give the positivity and nonvanishing details below.
+Use any translation-invariant subsequential limit of periodic boxes with all sides tending to infinity first, then $\varepsilon\downarrow0$. All uniform bounds below pass along the same subsequence. For a real spatial-slice observable $O$, take the connected two-point function. Denote by $\sigma_O$ its positive transfer spectral measure in energy, so the correlation at time $n$ and the same spatial location is $\int e^{-|n|E}\thinspace d\sigma_O(E)$. A zero transfer eigenvalue may be put at $E=+\infty$ with contribution only at time zero. We give the positivity and nonvanishing details below.
 
 **Theorem 1.** Put $\theta=\log(1/(32\tau))$. For (4),
 $$
@@ -107,7 +107,7 @@ Let $\nu$ be the true scalar marginal with negative log density $S$. Integrate t
 $$
  \begin{split}
  S''&=L_\varepsilon-D_1^\dagger
-       [\,\tau^4 D_c C(z)D_c-\tau^3 D_s D_F\,]D_1 ,\\
+       [\thinspace \tau^4 D_c C(z)D_c-\tau^3 D_s D_F\thinspace ]D_1 ,\\
  \partial_z F&=\tau^2 C(z)D_c ,
  \end{split}
 $$
@@ -159,13 +159,13 @@ Here $S_0$ is the transform of the averaged short kernel. Its exponential tail b
 
 ### Transfer, and why the positive edge is nonempty
 
-In temporal gauge across a seam, each spatial link has crossing kernel $\exp(\tau\,\operatorname{Re}\operatorname{tr} U^\dagger U'/3)$, and each frame has $\exp(\tau\,\operatorname{Re}\operatorname{tr} H_2 X^\dagger X')$. These are positive kernels by expansion in real coordinates. The scalar time kernel is the positive Gaussian convolution. All remaining bosonic factors lie in one slice, including the bounded sine interaction. Split them in halves on the two sides of the transfer, and project onto gauge invariants. This gives a positive transfer operator. With Wilson fermions the [positive Wilson transfer construction](https://bib-pubdb1.desy.de/record/396349) applies at $1-6\kappa_f>0$. The additional time kernels tensor with this construction before projection, the real slice weights multiply it on both sides, and the same gauge projection acts on the frames. Temporal fermions use the ordinary antiperiodic trace. See also [Osterwalder–Seiler](https://doi.org/10.1016/0003-4916(78)90039-8).
+In temporal gauge across a seam, each spatial link has crossing kernel $\exp(\tau\thinspace \operatorname{Re}\operatorname{tr} U^\dagger U'/3)$, and each frame has $\exp(\tau\thinspace \operatorname{Re}\operatorname{tr} H_2 X^\dagger X')$. These are positive kernels by expansion in real coordinates. The scalar time kernel is the positive Gaussian convolution. All remaining bosonic factors lie in one slice, including the bounded sine interaction. Split them in halves on the two sides of the transfer, and project onto gauge invariants. This gives a positive transfer operator. With Wilson fermions the [positive Wilson transfer construction](https://bib-pubdb1.desy.de/record/396349) applies at $1-6\kappa_f>0$. The additional time kernels tensor with this construction before projection, the real slice weights multiply it on both sides, and the same gauge projection acts on the frames. Temporal fermions use the ordinary antiperiodic trace. See also [Osterwalder–Seiler](https://doi.org/10.1016/0003-4916(78)90039-8).
 
 At finite periodic time one must distinguish the thermal trace from a vacuum matrix element. With time period $N_t$, a slice autocorrelation is a positive sum of terms proportional to $\lambda_i^{N_t-n}\lambda_j^n$ for transfer eigenvalues $\lambda_i,\lambda_j\ge0$. Use the centered observable and subtract no further term. Pair the two orderings and set $s=\lambda_j/\lambda_i\le1$ in the larger-first ordering. One obtains $s^n+s^{N_t-n}$ with nonnegative weights of bounded total mass, counting equal eigenvalues with the half weight. Zero eigenvalues can be included by continuity. In the limit at fixed $n$, replace the return term by its value at $n=0$, since $\sup_{0\le s\le1}s^{N_t-n}(1-s^n)\to0$. This term can only add to the atom at $s=1$. The argument works for each spatial test and jointly with the commuting spatial translations. Equivalently take a subsequential limit of the weighted measures, recording the spatial momentum difference, with time reversal or a real symmetric spatial packet. The reflection-invariant scalar autocorrelations are even in spatial separation at fixed delay. Thus we get the claimed positive energy representation, with $s=e^{-E}$. The summable odd correlations and the bounded density (11) in the even case exclude a time-constant term.
 
 For the gapped probes we must still rule out an observable of zero norm or one with support only at infinite energy. Here is a uniform one-step check. Let $O$ be any one of the real, centered-by-symmetry $B$ or the real components in (3) and their plaquettes. It is a nonzero polynomial in finitely many spatial links and the first two columns of the frames, including their conjugates. Choose the corresponding finite set of crossing kernels $K_I$ at the near seam reflecting time zero into time one. There is a $c_O>0$ independent of volume with
 $$
-                    K_I\succeq c_O\,O\otimes O
+                    K_I\succeq c_O\thinspace O\otimes O
  \tag{12}
 $$
 as positive kernels. Indeed every real monomial of these coordinates occurs with positive coefficient in the kernel expansion, and Cauchy applied to the finitely many used in $O$ proves (12).
@@ -179,7 +179,7 @@ After replacement, the ratio to the original partition function is $c_O\langle O
 We give a quantitative check of the second line of (5). By (11) the spacetime covariance is a bounded convolution on $\ell^2$. The measure at equal time therefore has bounded spatial density, and the joint transfer measure disintegrates as $d^3k/(2\pi)^3$ times positive measures $\sigma_{\mathbf k}(dE)$. For almost every $\mathbf k$ there is no atom at zero energy. Fourier transforming $e^{-E|n|}$ gives
 $$
        \widehat C_A(\omega,\mathbf k)=
-       \int \frac{2\sinh E}{u_E+x}\,d\sigma_{\mathbf k}(E),
+       \int \frac{2\sinh E}{u_E+x}\thinspace d\sigma_{\mathbf k}(E),
            \qquad u_E=2(\cosh E-1) .
  \tag{13}
 $$
@@ -234,7 +234,7 @@ Use a fundamental Wilson spinor and a singlet of the same vector flavor weight a
 $$
  \begin{split}
  \mathcal D_a(V)&=4I-\tfrac12 H_{\rm hop}(\operatorname{diag}(V,1))
-                                      +a\,\mathbb M,\\
+                                      +a\thinspace \mathbb M,\\
  \mathbb M&=m_D I_2\ \oplus\
                 \begin{pmatrix}0&m\\m&0\end{pmatrix},
                 \qquad m_D>0,\quad m\ge0 .
@@ -258,12 +258,12 @@ $$
                  2G^2,\qquad G^2,\qquad 2G^2/3 .
  \tag{17}
 $$
-In particular the physical field-strength family has exact positive threshold $\sqrt{2/3}\,G$ after infinite volume. The limit includes a gauge-invariant spinor of mass $m$, which can be zero. The explicit current in the companion note uses the eighth field and the chiral combination
+In particular the physical field-strength family has exact positive threshold $\sqrt{2/3}\thinspace G$ after infinite volume. The limit includes a gauge-invariant spinor of mass $m$, which can be zero. The explicit current in the companion note uses the eighth field and the chiral combination
 $$
                 \chi=P_L N_s^c+P_R\Psi_3^c .
  \tag{18}
 $$
-Here $c$ means spinor charge conjugation. The continuum off-diagonal Dirac equations give $(i\!\not\!\partial-m)\chi=0$. The left component can be assigned neutral lepton quantum numbers and the right one comes from the conjugate of (2). A separate neutral real scalar of mass $m$ completes the current. Include its free Gaussian action if desired, with a temporary infrared regulator at $m=0$ removed after infinite volume. This construction selects one vector and one spinor combination. No common microscopic supersymmetry of the regulated degrees of freedom is imposed.
+Here $c$ means spinor charge conjugation. The continuum off-diagonal Dirac equations give $(i\negthinspace \not\negthinspace \partial-m)\chi=0$. The left component can be assigned neutral lepton quantum numbers and the right one comes from the conjugate of (2). A separate neutral real scalar of mass $m$ completes the current. Include its free Gaussian action if desired, with a temporary infrared regulator at $m=0$ removed after infinite volume. This construction selects one vector and one spinor combination. No common microscopic supersymmetry of the regulated degrees of freedom is imposed.
 
 ### Proof of localization
 
@@ -286,7 +286,7 @@ $$
     \mathcal B=\{\max_e g|Z_e|\le\alpha a,\quad
                        \max_p g|dZ_p|\le\alpha a^2\}.
 $$
-Each violation in the original variables costs at least $c_\alpha a^4/g^2$ in $S_a$. Indeed the two-column potential has unique zero at $I$ since the determinant fixes the last column. Its Hessian is positive there, so compactness gives a global lower bound $c\|V-I\|_F^2$. This handles links outside the angle bound or coordinate chart. With all links inside, $-i\log V_p=g\,dZ_p+O(\alpha^2a^2)$. Thus a curl violation has the stated plaquette cost for small enough $\alpha$. The total Haar volume is one and both determinants are bounded in magnitude by $\exp(CN)$, since the matrix norms are bounded.
+Each violation in the original variables costs at least $c_\alpha a^4/g^2$ in $S_a$. Indeed the two-column potential has unique zero at $I$ since the determinant fixes the last column. Its Hessian is positive there, so compactness gives a global lower bound $c\|V-I\|_F^2$. This handles links outside the angle bound or coordinate chart. With all links inside, $-i\log V_p=g\thinspace dZ_p+O(\alpha^2a^2)$. Thus a curl violation has the stated plaquette cost for small enough $\alpha$. The total Haar volume is one and both determinants are bounded in magnitude by $\exp(CN)$, since the matrix norms are bounded.
 
 At the identity the fermion symbol in a mass eigenbasis with eigenvalue $m_i$ is
 $$

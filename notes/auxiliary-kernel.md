@@ -31,7 +31,7 @@ $\log((\Phi_s U)_e U_e^{-1})$ at $s=0$, evaluate it at one, exponentiate and mul
 At each positive output bond, let $\chi_b$ be a smooth product of radial plaquette cutoffs on a box containing every required stencil for that bond. Use one up to $4t$ and zero from $6t$, with $t=t_i$. Use the actual predictor rules and shared choices of [§7.1][original]. On the support of the new cutoff the frame and bond predictors involved are deterministic on the minimizing branch. In fact in a local axial gauge all the required fields are $O(C_L M_i^C t)$ from identity. The change of each fine link is at most $g^{2-o(1)}$ there and keeps the needed predictors inside their charts. Set
 $$
    Q_b^\sharp(U)=
-     \exp\left[\chi_b\log\big(Q_b(\mathcal T U)\,Q_b(U)^{-1}\big)\right] Q_b(U)
+     \exp\left[\chi_b\log\big(Q_b(\mathcal T U)\thinspace Q_b(U)^{-1}\big)\right] Q_b(U)
                                                                   \tag{1}
 $$
 where the correction is defined to be zero off the cutoff support. Take the inverse on reversal and symmetric stencil tests. Apply the **same normalized product noise** at the shifted centers. This is a positive, unit-mass step. On the plateau it uses the one common transformed field. Outside, every original random choice is still shared, and there is no applied change of variables on the original Wilson measure.

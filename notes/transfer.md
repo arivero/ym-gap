@@ -13,10 +13,10 @@ Use the [fixed pure fundamental $SU(3)$ history and normalized stress](matching.
 On gauge-invariant functions of a spatial slice with the product Haar inner product, let $T$ be transfer across **$h$**, the $(h/a)$th power of the positive one-mesh transfer of [§23.3, pp. 265–266][transfer]. Keep half of each spatial endpoint plaquette weight at each end of a slab. The temporal Haar integrals implement gauge averaging and $Z=\operatorname{Tr}T^{2M}$. On the half-circle from $0$ to $Mh$ the unmarked kernel is $K_M=T^M$. For a gauge-invariant cylinder $F$ strictly inside that half put
 
 $$
- W(F)(x,y)=Z^{-1/2}K_M(x,y)\,\mathbb E[F\mid X_0=x,X_M=y].
+ W(F)(x,y)=Z^{-1/2}K_M(x,y)\thinspace \mathbb E[F\mid X_0=x,X_M=y].
 $$
 
-The end variables $x,y$ denote spatial link configurations. The other half has the reflected kernel, so the two-slice law is $|K_M(x,y)|^2\,dx\,dy/Z$. Gauge invariance acts separately at each end by changes of variables in the interior. This gives a Hilbert–Schmidt operator, with the initial coordinate as row. With $\Theta$ including complex conjugation for complex tests, two such readings satisfy
+The end variables $x,y$ denote spatial link configurations. The other half has the reflected kernel, so the two-slice law is $|K_M(x,y)|^2\thinspace dx\thinspace dy/Z$. Gauge invariance acts separately at each end by changes of variables in the interior. This gives a Hilbert–Schmidt operator, with the initial coordinate as row. With $\Theta$ including complex conjugation for complex tests, two such readings satisfy
 
 $$
  \langle W(F),W(G)\rangle_{\rm HS}=\omega((\Theta F)G).
@@ -26,7 +26,7 @@ $$
 In particular $W(D_k)$ is the [bounded preparation at the antipodes](slices.md#a-bounded-preparation-at-the-antipodes) in a different inner product convention. The fixed-$h$ cell estimates there imply
 
 $$
- \|W(D_\star)\|_{\rm HS},\,\|W(D_k)\|_{\rm HS}\le K_h,\qquad
+ \|W(D_\star)\|_{\rm HS},\thinspace \|W(D_k)\|_{\rm HS}\le K_h,\qquad
  \|W(D_k)-W(D_\star)\|_{\rm HS}\le 2\eta_k,\qquad \eta_k\to0 .
  \tag{2}
 $$
@@ -50,7 +50,7 @@ $$
 Translation by $u=2h$ adds two $T$ factors before the insertion and removes two after it. Factoring the same occupied strip between the two empty transfers gives
 
 $$
- W(\tau_{nu}Y)_{ij}=x_{ij}^{\,n} W(Y)_{ij},\qquad
+ W(\tau_{nu}Y)_{ij}=x_{ij}^{\thinspace n} W(Y)_{ij},\qquad
  W(D)_{ij}=(1-x_{ij})W(Y)_{ij},\qquad J_{ij}^{\rm multiplier}=\psi(x_{ij}).
  \tag{4}
 $$
@@ -58,8 +58,8 @@ $$
 These are scalar identities on the nonzero entries. No inverse transfer is applied to an arbitrary vector. Put $\mu=\sum_{i,j}|W(Y)_{ij}|^2\delta_{x_{ij}}$, summing only positive eigenvalues. By (1) and (4),
 
 $$
- b_n=\omega((\Theta Y)\tau_{nu}Y)=\int x^n\,d\mu(x),\qquad
- e_n=\omega((\Theta D)\tau_{nu}D)=\int x^n(1-x)^2\,d\mu(x).
+ b_n=\omega((\Theta Y)\tau_{nu}Y)=\int x^n\thinspace d\mu(x),\qquad
+ e_n=\omega((\Theta D)\tau_{nu}D)=\int x^n(1-x)^2\thinspace d\mu(x).
  \tag{5}
 $$
 
@@ -69,7 +69,7 @@ For $0<q<1$, the quantity of interest is
 
 $$
  w_q(D)=\|\mathbf1_{(q,1]}(J)W(D)\|_{\rm HS}^2
-       =\int_{\psi(x)>q}(1-x)^2\,d\mu(x).
+       =\int_{\psi(x)>q}(1-x)^2\thinspace d\mu(x).
 $$
 
 Since $(1-x)^2=4x(\psi(x)^{-2}-1)$, one obtains the finite Wilson estimate
@@ -86,7 +86,7 @@ Both equal-eigenvalue directions and directions with large thermal transfer rati
 Let $d\bar\nu(E)$ be the positive phase-averaged energy measure for the local energy density, centered within each character and including **all** spatial momenta. It is finite after every positive time tilt. Set
 
 $$
- d\pi_h(E)=e^{-2hE}(1-e^{-2hE})^2\,d\bar\nu(E),\qquad
+ d\pi_h(E)=e^{-2hE}(1-e^{-2hE})^2\thinspace d\bar\nu(E),\qquad
  M_*=\inf\operatorname{supp}\pi_h .
 $$
 
@@ -95,7 +95,7 @@ Write $\mathcal U=\limsup_R\limsup_a$ on the chosen history. For every continuou
 $$
  \boxed{\quad
  \mathcal U\left|\langle W(D_\star),\varphi(J)W(D_\star)\rangle_{\rm HS}
- -\int\varphi(\operatorname{sech}(hE))\,d\pi_h(E)\right|=0 .
+ -\int\varphi(\operatorname{sech}(hE))\thinspace d\pi_h(E)\right|=0 .
  \quad}
  \tag{7}
 $$
@@ -133,7 +133,7 @@ $$
  \boxed{\qquad
  \frac{\lim_{k\to\infty}\mathcal U w_q(D_k)}{\pi_h((0,\infty))}
  \le
- \frac{\int_0^{z_0} b(z)\,dz}{120(1-2/2^6+1/3^6)}
+ \frac{\int_0^{z_0} b(z)\thinspace dz}{120(1-2/2^6+1/3^6)}
  \le
  \frac{z_0^8}{960(1-2/2^6+1/3^6)} .
  \qquad} \tag{9}
@@ -143,10 +143,10 @@ Indeed by [the shell law](infrared.md#what-follows-from-the-stress-identities) a
 
 $$
  2\pi E^5 f(E^2),\qquad
- f(y)=\int_{[0,\infty)}(1-s/y)_+^{5/2}\,d\sigma(s)\quad(y>0).
+ f(y)=\int_{[0,\infty)}(1-s/y)_+^{5/2}\thinspace d\sigma(s)\quad(y>0).
 $$
 
-This $f$ is nonnegative and nondecreasing. After tilting and filtering, the density in $z$ is proportional to $b(z)f(z^2/(4h^2))$. Under the probability proportional to $b(z)\,dz$, the covariance of this increasing factor with the decreasing indicator of $z<z_0$ is nonpositive. This follows by taking two independent copies and multiplying the two signed differences. Integrability follows from the positive-depth pairing. Multiply the resulting bound by the mass of each character's filtered measure and average. The denominator comes from integrating three gamma densities, and $b(z)\le z^7$ gives the last bound. The first inequality is sharp in the shell class at a pure null shell, for which $f$ is constant. Thus a polynomial bound of this order still admits a gapless reading.
+This $f$ is nonnegative and nondecreasing. After tilting and filtering, the density in $z$ is proportional to $b(z)f(z^2/(4h^2))$. Under the probability proportional to $b(z)\thinspace dz$, the covariance of this increasing factor with the decreasing indicator of $z<z_0$ is nonpositive. This follows by taking two independent copies and multiplying the two signed differences. Integrability follows from the positive-depth pairing. Multiply the resulting bound by the mass of each character's filtered measure and average. The denominator comes from integrating three gamma densities, and $b(z)\le z^7$ gives the last bound. The first inequality is sharp in the shell class at a pure null shell, for which $f$ is constant. Thus a polynomial bound of this order still admits a gapless reading.
 
 ## A test without taking a transfer inverse
 
@@ -156,8 +156,8 @@ $$
  \frac{\|T A_p-A_p T\|_{\rm HS}^2}
       {\|T A_p\|_{\rm HS}^2+\|A_p T\|_{\rm HS}^2}
  =
- \frac{\int (1-\sqrt x)^2 |p(x)|^2(1-x)^2\,d\mu(x)}
-      {\int (1+x)|p(x)|^2(1-x)^2\,d\mu(x)} .
+ \frac{\int (1-\sqrt x)^2 |p(x)|^2(1-x)^2\thinspace d\mu(x)}
+      {\int (1+x)|p(x)|^2(1-x)^2\thinspace d\mu(x)} .
  \tag{10}
 $$
 

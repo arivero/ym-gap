@@ -61,7 +61,7 @@ candidate chains of length $s$. Apply (3) to alternate members and sum. The star
 
 On the noncrossing event put the inner frozen component on side one and all remaining frozen data on side two. They are at mutual distance greater than $L$. This partition depends only on the **paired** flag pattern and the fixed geometry. For one copy let $u,v$ be the two sets of frozen data. The conditional active partition integral is
 $$
-              Z(u,v)=\int_{\text{active balls}} e^{-\mathcal V(x;u,v)}\,dx ,
+              Z(u,v)=\int_{\text{active balls}} e^{-\mathcal V(x;u,v)}\thinspace dx ,
 $$
 where the potential includes only the factors involving active coordinates and their negative log Haar densities. It has a Hessian in $x$ bounded below by
 $\lambda=c\beta D^{-30}$ by [joint (5)](joint-blocks.md#3-coercivity-from-the-fine-curls-and-the-measured-discrepancies), since freezing additional sites restricts the quadratic form. The Hessian couples only bottom distances $O(D)$ and has absolute block row and column sums at most $C\beta D^{20}$ by the same derivative and overlap counts. The active variables are small in both copies. Every frozen log appearing in this integral also lies in its small ball in both copies, since it is next to an active coordinate and well away from every failed test. Any $W$ it uses is conditioned and common. Interpolating these frozen log values between the two choices stays in the chart. The constraints for frozen-only factors do not enter these interpolations.
@@ -82,7 +82,7 @@ Indeed the differentiated drift has Hessian $\mathcal V''$. The change in its sy
 Testing the Poisson equation against a second function $g$ proves
 $$
        |\operatorname{Cov}(f,g)|\le(2/\lambda)
-                   e^{-\alpha\,\operatorname{dist}(df,dg)}\|df\|\,\|dg\|.
+                   e^{-\alpha\thinspace \operatorname{dist}(df,dg)}\|df\|\thinspace \|dg\|.
 $$
 Apply this uniformly along the interpolation square and integrate. The exponent is at least $c\beta^{4-60/250}$, enough to absorb both extensive factors and prove (4).
 
@@ -96,7 +96,7 @@ Finally take $F=G_{k,j}$ and $G$ its predictor with both ends another $4b a_m$ o
 $$
        \mathbb E\operatorname{Var}(F\mid\mathcal W_j)
        \le\|F-G\|^2+
-                2\,\mathbb E|\operatorname{Cov}(F,G\mid\mathcal W_j)|.
+                2\thinspace \mathbb E|\operatorname{Cov}(F,G\mid\mathcal W_j)|.
 $$
 This proves (1). The [bounded prediction error and fixed-depth lower bound](directional.md#exact-rate-in-both-ordered-limits) pass the result to the normalized literal means, first removing the cutoff at fixed period, then taking the period subsequence and finally removing the matching error at each fixed list.
 

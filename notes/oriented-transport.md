@@ -69,7 +69,7 @@ $$
 The lower-left block is $-Y$. The matrix $B$ is real symmetric, $1+M\le B\le 1+M+6\kappa$, and $Y=Y^\dagger$. Write $S=B^{-1/2}$ and use the particle and antiparticle annihilators $c,d$. With $\Gamma$ denoting fermionic second quantization, a slice factor is
 
 $$
- F=W_0\,\det B\,\exp(-d^t Y c)\,\Gamma(S\oplus S),\qquad
+ F=W_0\thinspace \det B\thinspace \exp(-d^t Y c)\thinspace \Gamma(S\oplus S),\qquad
  \mathcal T= F^\dagger K F .
  \tag{4}
 $$
@@ -89,13 +89,13 @@ Normalize $\mathcal T$ by its largest eigenvalue $\lambda$ and put $e^{-H}=\math
 
 ## 2. A test that the determinant sees orientation
 
-Start at all spatial links equal to $I$. On each of two slices $0,n$, $n>0$, set every link in direction $i$ to $\exp(i\alpha_t\,\operatorname{diag}(1,0,-1))$. Under independent conjugations the determinant would be even in each $\alpha_t$ separately. Its mixed log derivative at zero is instead strictly positive in the unlimited-time limit at fixed spatial volume.
+Start at all spatial links equal to $I$. On each of two slices $0,n$, $n>0$, set every link in direction $i$ to $\exp(i\alpha_t\thinspace \operatorname{diag}(1,0,-1))$. Under independent conjugations the determinant would be even in each $\alpha_t$ separately. Its mixed log derivative at zero is instead strictly positive in the unlimited-time limit at fixed spatial volume.
 
 For each spatial momentum $p$ and mass $m$, write $b_p=1+m+\kappa\sum_i(1-\cos p_i)$, $s_i=\kappa\sin p_i$ and $2b_p\cosh E=b_p^2+1+|s|^2$. The free inverse at delay $\pm n$ is
 
 $$
  S_p(\pm n)=\frac{b_p-\cosh E-i\boldsymbol\gamma\cdot s
-                      \ \pm\gamma_0\sinh E}{2b_p\sinh E}\,e^{-nE}.
+                      \ \pm\gamma_0\sinh E}{2b_p\sinh E}\thinspace e^{-nE}.
 $$
 
 This follows by integrating the temporal Fourier mode. The antiperiodic sums converge for positive input masses. Both $S_p(n)\gamma_0$ and $-S_p(-n)\gamma_0$ are positive semidefinite: the Hermitian matrix $(b_p-\cosh E-i\boldsymbol\gamma\cdot s)\gamma_0$ squares to $\sinh^2 E$. For the real antisymmetric generator $J_0=\partial_\alpha R|_0$ the derivative is $D'=\kappa(\gamma_i\cos p_i-i\sin p_i)J_0$ and $A'=\gamma_0D'$ is Hermitian. Thus each momentum contributes
@@ -166,7 +166,7 @@ where $e,f$ are the preceding and following spatial hops. No condition is impose
 
 If these equations are consistent, the changes of variables match the integrated active terms of $Z$ and $Z_{\mathcal C}/c_N$. All remaining one-link frame factors are invariant. If inconsistent there is a simple negative cycle in the incidence graph, allowing parallel edges and self-loops. Lift link and plaquette midpoints to the time cover. Its sign is the parity of the sheet displacement, so its total absolute time length is at least $N$. A traversal through a plaquette costs at most one time step. A traversal through an odd interval costs $|n_j|$.
 
-A negative cycle consisting entirely of plaquettes is possible and requires no odd fermion. Its probability is bounded by $6WN\,20^{N-1}(3\tau)^N$: there are at most 20 next plaquettes sharing a link and the cycle uses at least $N$ distinct plaquettes. This is the pure gauge contribution of [light-spinor, §7](light-spinor.md#7-a-test-including-virtual-pairs). The following estimate includes it as well as mixed cycles.
+A negative cycle consisting entirely of plaquettes is possible and requires no odd fermion. Its probability is bounded by $6WN\thinspace 20^{N-1}(3\tau)^N$: there are at most 20 next plaquettes sharing a link and the cycle uses at least $N$ distinct plaquettes. This is the pure gauge contribution of [light-spinor, §7](light-spinor.md#7-a-test-including-virtual-pairs). The following estimate includes it as well as mixed cycles.
 
 ### Uniform bound on the winding probability
 
@@ -181,7 +181,7 @@ $$
 This sums the two parities and all signed lengths of one interval with weight $x^{d}$, where $d=0$ on an even interval. At any one link
 
 $$
- \sum_{\alpha\ni e}p_\alpha\, x^{d_\alpha}2^{r_\alpha}
+ \sum_{\alpha\ni e}p_\alpha\thinspace  x^{d_\alpha}2^{r_\alpha}
  \le 288\tau x+\frac{224\kappa S_\theta}{1-12\kappa S_\theta}
  <0.019<\log 2 .
  \tag{10}
@@ -212,7 +212,7 @@ $$
 There is a direct analogue of the continuum compression test. For any odd operator $G$ defined on the windows,
 
 $$
-        \mathbf1_{[0,M_-)}(H)\,G\,\mathbf1_{[0,M_-)}(H)=0
+        \mathbf1_{[0,M_-)}(H)\thinspace G\thinspace \mathbf1_{[0,M_-)}(H)=0
 $$
 
 because both windows are entirely even. This excludes a square of pairs of energies, not just a triangle. It uses the independent sector edge $M_-$, not the threshold of one probe. In [gluon-threshold, Theorem 1](gluon-threshold.md#2-two-energies-can-be-excluded-by-one-vacuum-measurement), the triangle $a+b<M_G$ instead requires the relativistic spectrum condition, compact localization, relatively local tempered fields and, for bounded compressions, finite-energy bounds. The momentum patch with energy center $e$ and radius $\eta$ excludes input energies below $M_G-e-5\eta$ by the thick-cone slab. The strict margin permits an energy filter equal to one on $[0,b]$ before using density. We do not assume the relativistic slab for a lattice transfer or infer that the square extends to $M_G$.
@@ -273,14 +273,14 @@ $$
 
 This is [light-spinor, §2](light-spinor.md#2-a-local-inverse-transfer-estimate) with a change in its last step. We give the argument because that step used positivity of a scalar vacuum wavefunction.
 
-Before the singlet restriction, factor $K=K_I K_{\rm out}$ into the link and its two endpoint frame kernels and the rest. In their real coordinates $r$, $K_I=\sum_{\mathbf n} a_{\mathbf n}r^{\mathbf n}(r')^{\mathbf n}$, $a_{\mathbf n}=\prod_j t_j^{n_j}/n_j!$, with $t_j=\tau/3$ on link and $\tau$ on frame entries. Use only the first two frame columns. For $k_{\mathbf n}(r)=\sqrt{a_{\mathbf n}}r^{\mathbf n}$ one has $O(r)K_I(r,r')=\langle k(r),l(r')\rangle$: for each monomial $r^\alpha$ of $O$ insert its signed coefficient times $a_{\mathbf n}(r')^{\mathbf n}/\sqrt{a_{\mathbf n+\alpha}}$ at index $\mathbf n+\alpha$ of $l$. There are at most 72 signed monomials, each with one entry per variable. Their individual squared norms are bounded by $e^{5\tau}(1+\tau)^3\,3/\tau^3$ by summing the exponential series. Since $K_I\ge e^{-5\tau}$,
+Before the singlet restriction, factor $K=K_I K_{\rm out}$ into the link and its two endpoint frame kernels and the rest. In their real coordinates $r$, $K_I=\sum_{\mathbf n} a_{\mathbf n}r^{\mathbf n}(r')^{\mathbf n}$, $a_{\mathbf n}=\prod_j t_j^{n_j}/n_j!$, with $t_j=\tau/3$ on link and $\tau$ on frame entries. Use only the first two frame columns. For $k_{\mathbf n}(r)=\sqrt{a_{\mathbf n}}r^{\mathbf n}$ one has $O(r)K_I(r,r')=\langle k(r),l(r')\rangle$: for each monomial $r^\alpha$ of $O$ insert its signed coefficient times $a_{\mathbf n}(r')^{\mathbf n}/\sqrt{a_{\mathbf n+\alpha}}$ at index $\mathbf n+\alpha$ of $l$. There are at most 72 signed monomials, each with one entry per variable. Their individual squared norms are bounded by $e^{5\tau}(1+\tau)^3\thinspace 3/\tau^3$ by summing the exponential series. Since $K_I\ge e^{-5\tau}$,
 $|\langle l(r),l(r')\rangle|\le C_\tau K_I(r,r')$ pointwise.
 
 Insert $\mathcal T\Omega=\lambda\Omega$ to the right of $O$, which commutes with $F$. Cauchy in the kernel feature spaces, with the Fock inner product, gives
 
 $$
  \lambda^2|\langle u,O\Omega\rangle|^2
- \le\langle u,\mathcal T u\rangle\,
+ \le\langle u,\mathcal T u\rangle\thinspace 
  \langle\Omega,F^\dagger(\langle l,l'\rangle K_{\rm out})F\Omega\rangle .
 $$
 
@@ -337,7 +337,7 @@ Here $L=\mathbf1_{[0,h]}(H)$ and $h=\log16$. This proves the claimed low variati
 For the other choice $f=O^2$ let $P=\mathbf1_{[M_G,U]}(H)\mathbf1_{\mathcal C=-1}$. Since $PG\Omega=\mathbf1_{[0,U]}(H)G\Omega$, (13)–(15) give $\lVert PG\Omega-iO\Omega/2\rVert \le2a+5\cdot10^{-5}$. Hence
 
 $$
- \lVert LqP G\Omega\rVert \ge0.09/2-2\sqrt z\,(2a+5\cdot10^{-5})>0.044 .
+ \lVert LqP G\Omega\rVert \ge0.09/2-2\sqrt z\thinspace (2a+5\cdot10^{-5})>0.044 .
 $$
 
 Divide by $\lVert G\Omega\rVert <0.289$. For $X=LqP$ the equation $H_L X-XH_P=L[H,q]P$ can be inverted by integrating $-e^{tH_L}L[H,q]P e^{-tH_P}$ over $t\ge0$. This gives the last bound of (1). In particular $\lVert L[H,q]P\rVert /(M_G\lVert q\rVert )>0.045$. The matrix elements can equivalently be defined by the two projected Hamiltonians, without an unbounded commutator on the whole Hilbert space.
@@ -363,7 +363,7 @@ $$
 
 In the second ordering interpret $LG$ by $(GL)^\dagger$, bounded at fixed volume. The first ordering has frequencies at most $h-M_G$, the second at least $M_-$. Indeed $G\Omega$ and $Q_\uparrow\Omega$ are both odd; neither ordering uses a one-particle truncation. Put $\delta=M_--h>0$.
 
-For an elementary time filter take $g(\omega)=\sqrt{2/\delta}\cos(\pi\omega/\delta)$ on $[-\delta/2,\delta/2]$, zero elsewhere. With the unitary Fourier convention $w(t)=|\widehat g(t)|^2$ has integral one and second moment $\pi^2/\delta^2$ by Plancherel. Its Fourier transform is proportional to the autocorrelation of $g$, zero at and beyond $\pm\delta$. Hence $\int w(t) A_L(t)\,dt=0$ by the two spectral decompositions. Subtract $A_L(0)$ and apply Cauchy:
+For an elementary time filter take $g(\omega)=\sqrt{2/\delta}\cos(\pi\omega/\delta)$ on $[-\delta/2,\delta/2]$, zero elsewhere. With the unitary Fourier convention $w(t)=|\widehat g(t)|^2$ has integral one and second moment $\pi^2/\delta^2$ by Plancherel. Its Fourier transform is proportional to the autocorrelation of $g$, zero at and beyond $\pm\delta$. Hence $\int w(t) A_L(t)\thinspace dt=0$ by the two spectral decompositions. Subtract $A_L(0)$ and apply Cauchy:
 
 $$
  B_{\rm rate}\ge\frac{M_--h}{\pi}\lVert Lv_{D_e^2}\rVert ,\qquad

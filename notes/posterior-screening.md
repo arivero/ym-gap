@@ -94,7 +94,7 @@ The direct mixed change is small by [the large-set inequality](stopped-interacti
 
 Use the [weighted Neumann estimate](coarse-seams.md#3-integrating-out-the-active-variables) for the covariance with exponent $\theta=B^{-16}$ in bottom distance. The conjugated Hessian error on the near part has row sums at most $B^{1+o(1)} O(B^{-2})$, using range at most $B^{14}$, or $B^{1+o(1)} O(B^{-1})$ even if kept up to $B^{15}$. On the far part use (4) with the weight, still summable and exponentially small beyond $B^{15}$. The finite density of active sites per bottom position is $B^{o(1)}$. Thus the weighted change is absorbed by the Hessian lower bound. The product-ball boundary terms have the same nonnegative sign as in the Neumann proof.
 
-Specifically let $U,V$ now denote the first and second changed spatial regions in bottom coordinates, enlarging by the fixed stencils. Their distance $d'$ is at least $c D l$. If $F_1,F_2$ are the two interpolated first changes, their active derivatives have polynomial bounds and decay as $C B^C e^{-c\,{\rm dist}/b}$ beyond $B^{15}$ from their respective regions by (5) and the local likelihood terms. Take the weight $W_e=\exp(\theta\,{\rm dist}(e,U))$. Then
+Specifically let $U,V$ now denote the first and second changed spatial regions in bottom coordinates, enlarging by the fixed stencils. Their distance $d'$ is at least $c D l$. If $F_1,F_2$ are the two interpolated first changes, their active derivatives have polynomial bounds and decay as $C B^C e^{-c\thinspace {\rm dist}/b}$ beyond $B^{15}$ from their respective regions by (5) and the local likelihood terms. Take the weight $W_e=\exp(\theta\thinspace {\rm dist}(e,U))$. Then
 $$
     \|W d F_1\|_2\le C B^C,\qquad
     \|W^{-1}d F_2\|_2\le C B^C e^{-\theta d'/2}.

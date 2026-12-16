@@ -80,7 +80,7 @@ $$
  \tag{4}
 $$
 
-Indeed $\int U\operatorname{Re}\operatorname{tr}(H_2 U)\,dU=H_2/6$, and the other $1/3$ is the plaquette normalization. Two edges and one marked vertex cannot neutralize distinct ends, and three edges require a triangle or triple use of the same edge. There is no triangle. The latter integral uses two epsilon tensors and gives a determinant constant. Formula (4) on the single-entry real and imaginary upper two-by-two coordinates is $1/648$ times the orthogonal projection, since each Haar variance is $1/6$.
+Indeed $\int U\operatorname{Re}\operatorname{tr}(H_2 U)\thinspace dU=H_2/6$, and the other $1/3$ is the plaquette normalization. Two edges and one marked vertex cannot neutralize distinct ends, and three edges require a triangle or triple use of the same edge. There is no triangle. The latter integral uses two epsilon tensors and gives a determinant constant. Formula (4) on the single-entry real and imaginary upper two-by-two coordinates is $1/648$ times the orthogonal projection, since each Haar variance is $1/6$.
 * **Fermion cut.** One hop each way must use the same temporal link by Haar integration. There is a color singlet pair with complementary Wilson spin projectors. If the two steps belong to the same loop, Haar integration of the common link uses $\int U X U^\dagger=I\operatorname{tr} X/3$. With just one hop each way there is only one loop crossing the cut.
 
 These arguments apply to the unnormalized numerator for each choice of orders on the other cuts. They pass to the normalized coefficient by multiplying by the series of the reciprocal partition function. Every lowest-order separating cut must be paid entirely by the numerator. In the denominator all such cuts are absent.
@@ -88,7 +88,7 @@ These arguments apply to the unnormalized numerator for each choice of orders on
 For clarity, let $N$ and $Z$ be the finite numerator and partition function, and $I$ any set of designated minimal cuts. Write $[I]$ for taking exactly the indicated power on each such cut, leaving the other variables formal. In the coefficient product for $N/Z$ every splitting with a smaller numerator power at a cut of $I$ vanishes by the preceding argument. Thus
 
 $$
- [I]\,(N/Z)=([I]N)/Z|_{I=0}.
+ [I]\thinspace (N/Z)=([I]N)/Z|_{I=0}.
 $$
 
 The zero-cut denominator factors over the resulting strips. This also justifies estimating an end of a path before summing the remaining strips. With an open spinor index on a strip one applies this identity to the original numerator and leaves the spin contraction across the cut until last.

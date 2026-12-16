@@ -14,7 +14,7 @@ $$
  K_x(y)&=\frac{\sin(2x)}{\pi(\cosh(2y)+\cos(2x))},\\
  \kappa(\lambda)
  &=\sup_{s>1}\int_{\mathbb R}
- K_{\arcsin(1/s)}(y)\,a\!\left(\lambda(s^2\cosh^2 y-1)\right)\,dy .
+ K_{\arcsin(1/s)}(y)\thinspace a\negthinspace \left(\lambda(s^2\cosh^2 y-1)\right)\thinspace dy .
  \end{split} \tag{1}
 $$
 This is a one-variable optimization. For **any** $0<\kappa'<\kappa(\lambda)$, centered cylinders $F,G$ with distance $r$ in the block time labels of [the finite inverse](propagation.md#2-a-finite-inverse-between-two-supports) satisfy
@@ -43,8 +43,8 @@ The last inequality uses $P(\alpha)\le J(\cosh\alpha-1)$.
 
 Give the update at anchor $z$ time label $z_4/2$ in cell units. For a common plaquette its two relevant initial sites differ by at most one positive and one negative coordinate step. A difference of block offsets in $\{0,1\}^4$ can add at most one per coordinate, so at most one coordinate of an interacting pair of anchors can equal $+2$, and at most one can equal $-2$. Intersecting updates obey the same restriction. At time offsets $\pm2$ there are at most 54 spatial choices per sign, at $\pm1$ at most 99. The remaining matrix terms after the projection cancellation have norm at most $1/16$. Keeping both hyperbolic costs in the [weighted inverse proof](propagation.md#2-a-finite-inverse-between-two-supports) gives the Hermitian perturbation bound $P(\alpha)$, hence for $0<\theta<1$ and real $w>1$,
 $$
- \left|\int\frac{x}{x+w^2-1}\,d\mu(x)\right|
- \le\frac{V}{1-\theta}\exp[-r\,a(\theta\lambda(w^2-1))],
+ \left|\int\frac{x}{x+w^2-1}\thinspace d\mu(x)\right|
+ \le\frac{V}{1-\theta}\exp[-r\thinspace a(\theta\lambda(w^2-1))],
  \qquad
  \mu(I)=\langle F,\mathbf1_I(A/\lambda)G\rangle .
  \tag{4}
@@ -62,9 +62,9 @@ $$
 and take
 $$
  g_s(\zeta)=\frac1\pi\int_0^\infty U_s(y)
-          [\tan(\zeta+iy)+\tan(\zeta-iy)]\,dy .
+          [\tan(\zeta+iy)+\tan(\zeta-iy)]\thinspace dy .
 $$
-The paired integrand decays exponentially on compact subsets of $|\operatorname{Re}\zeta|<\pi/2$. This gives an analytic function, real and odd on the real axis. At $\zeta=x+it$ in the right strip its real part is $\int_{\mathbb R}K_x(t-y)U_s(y)\,dy$. The kernel has mass $2x/\pi$ by the substitution $\tanh y$. Its mass away from any neighborhood of zero tends to zero as $x\uparrow\pi/2$. Thus the real part is between zero and $B$, tends to zero on the left and to $U_s(t)$ on the right, locally uniformly along the edges.
+The paired integrand decays exponentially on compact subsets of $|\operatorname{Re}\zeta|<\pi/2$. This gives an analytic function, real and odd on the real axis. At $\zeta=x+it$ in the right strip its real part is $\int_{\mathbb R}K_x(t-y)U_s(y)\thinspace dy$. The kernel has mass $2x/\pi$ by the substitution $\tanh y$. Its mass away from any neighborhood of zero tends to zero as $x\uparrow\pi/2$. Thus the real part is between zero and $B$, tends to zero on the left and to $U_s(t)$ on the right, locally uniformly along the edges.
 
 Maximize $g_s(x_s)$ over $s>1-\epsilon$, holding $\epsilon,\theta,B$ fixed. The continuous positive objective tends to zero at both ends. At infinity use the kernel mass. At $s\downarrow1-\epsilon$ use concentration of the kernel and $U_{1-\epsilon}(0)=0$. Fix a maximizer, denote its value by $K>0$, and put $W(w)=\exp(rg_s(\zeta))$ on the image of the strip. The sine is injective there, and the same formula extends $W$ through the left edge locally.
 
@@ -80,8 +80,8 @@ For each $0\le x<1$ put $p=\sqrt{1-x}$. Consider the analytic function of $\zeta
 $$
  H(\zeta)=\frac1{(1+w)^2}
  \left[
- W(w)\int_{[1,\infty)}\frac{x}{x+w^2-1}\,d\mu(x)
- +\int_{[0,1)} x\,\frac{W(w)-W(p)}{(w-p)(w+p)}\,d\mu(x)
+ W(w)\int_{[1,\infty)}\frac{x}{x+w^2-1}\thinspace d\mu(x)
+ +\int_{[0,1)} x\thinspace \frac{W(w)-W(p)}{(w-p)(w+p)}\thinspace d\mu(x)
  \right]. \tag{6}
 $$
 The divided difference uses the derivative at $w=p$. The possible $x=0$ term is identically zero. Local analyticity under the integral follows from these removable singularities, $\operatorname{Re}w\ge\epsilon$ and finite variation. The high part is bounded before multiplication by $W/(1+w)^2$ by $V(1+|w^2-1|/\epsilon^2)$, from the two imaginary roots of the denominator. For fixed $r$ the whole function is bounded throughout the strip. Indeed the only possible small factor $w-p$ occurs near the compact segment $[\epsilon,1]$ in the analytic domain or its left extension, where the divided difference is bounded.
@@ -98,10 +98,10 @@ The exponent in (1) has the small-threshold limit
 $$
  \lim_{\lambda\downarrow0}\frac{\kappa(\lambda)}{\sqrt{2\lambda/J}}=1 .
 $$
-Indeed $P(\alpha)\ge J\alpha^2/2$, with equality to leading order at zero. For $x=\arcsin(1/s)$, $\int_{\mathbb R} K_x(y)s\cosh y\,dy=1$ by substituting $\sinh y$. Thus the quotient is at most one. At fixed $s$ dominated convergence gives a lower limit at least $\sqrt{1-s^{-2}}$, using $\sqrt{s^2\cosh^2 y-1}\ge\sqrt{1-s^{-2}}s\cosh y$. Let $s$ grow. This check also gives finiteness of (1). For direct quadrature one may use
+Indeed $P(\alpha)\ge J\alpha^2/2$, with equality to leading order at zero. For $x=\arcsin(1/s)$, $\int_{\mathbb R} K_x(y)s\cosh y\thinspace dy=1$ by substituting $\sinh y$. Thus the quotient is at most one. At fixed $s$ dominated convergence gives a lower limit at least $\sqrt{1-s^{-2}}$, using $\sqrt{s^2\cosh^2 y-1}\ge\sqrt{1-s^{-2}}s\cosh y$. Let $s$ grow. This check also gives finiteness of (1). For direct quadrature one may use
 $$
  \frac2\pi\int_0^{\arctan(1/b)}
- a\!\left(\frac{\lambda b^2}{\cos^2 t-b^2\sin^2 t}\right)dt,
+ a\negthinspace \left(\frac{\lambda b^2}{\cos^2 t-b^2\sin^2 t}\right)dt,
  \qquad b=\sqrt{s^2-1},
 $$
 for the integral in (1), by $\tanh y=b\tan t$. The logarithmic endpoint singularity is integrable. The supremum states the best rate obtained by this strip construction. Optimality for the Wilson law is open.

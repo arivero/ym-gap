@@ -22,12 +22,12 @@ Here $h$ is the fixed physical spacing of the original stress test. The derivati
 
 Fix a regulator. For a joint probability $P$ with density $p(x,y)$ in product coordinates, put
 $$
-  H(P)=\int\sqrt{p(x,y)p(x',y')p(x,y')p(x',y)}\,
-                   dx\,dx'\,dy\,dy',\qquad d(P)=1-H(P).
+  H(P)=\int\sqrt{p(x,y)p(x',y')p(x,y')p(x',y)}\thinspace 
+                   dx\thinspace dx'\thinspace dy\thinspace dy',\qquad d(P)=1-H(P).
 $$
 Here $H$ denotes an affinity, with value one at independence. For a probability table this is a finite sum. Equivalently
 $$
-        d(P)=2\sum_{x<x',\,y<y'}
+        d(P)=2\sum_{x<x',\thinspace y<y'}
           \big(\sqrt{p_{xy}p_{x'y'}}-\sqrt{p_{xy'}p_{x'y}}\big)^2 . \tag{3}
 $$
 Expand the square and sum over ordered quadruples first. The expression is invariant under either exchange of row or column labels.
@@ -83,7 +83,7 @@ An empty remainder gives equality at zero. No spectral multiplicity bound enters
 
 **Growing a transverse side.** At short length $l$ increase one of the transverse sides from $2l$ to $2l+2$. Write $\eta=1/l$ and $v=1+\eta$. If the old short cost is $p=\phi(w)$, the new one is at most
 $$
-                   p+\eta\,[p+w^2(1-2\log w)].                    \tag{7}
+                   p+\eta\thinspace [p+w^2(1-2\log w)].                    \tag{7}
 $$
 To verify this, for the axis being enlarged let $e_u$ be $v$ times the old log partition minus the new log partition when the short side has length $u$. The new short cost is $vp-2e_l+e_{2l}$. Both $e$'s are nonnegative by the power-sum inequality. At $u=2l$ the short axis and the one being enlarged have identical lengths. Permutation symmetry identifies the latter spectrum for this calculation with that defining $p$ above. More precisely, shortening the enlarged axis to $l$ in the old doubled box gives the old short box with those axes exchanged. Hence
 $$
@@ -96,11 +96,11 @@ Use convexity for the first bound, then $s_1\le w$ and monotonicity of $x\log(1/
 **Iteration.** Both $\phi$ and $B$ increase on $(0,1/10)$. Indeed $\phi'(w)=2(1-w)/[(1+w)(1+w^2)]$ is positive decreasing. For the first part of $B$ use
 $$
      \frac{\phi(w)}{w\phi'(w)}
-                =\int_0^1\frac{\phi'(zw)}{\phi'(w)}\,dz .
+                =\int_0^1\frac{\phi'(zw)}{\phi'(w)}\thinspace dz .
 $$
 Each integrand increases since $-w\phi''(w)/\phi'(w)=w/(1-w)+w/(1+w)+2w^2/(1+w^2)$ increases. The second part is increasing directly. Choose $w_0<w_1<1/10$ and $C>3 B(w_1)$ with $C<-\log w_0$. For all sufficiently large $l$, starting with $w_l=\phi^{-1}(P_l)\le w_0$, the three enlargements in (7) stay below $\phi(w_1)$. Their total increase in $\log w$ is at most $3\eta B(w_1)$, by integrating $1/(w\phi'(w))$ with respect to $p$, or equivalently bounding
 $$
-  \int_p^{p'}\frac{B(\phi^{-1}(y))\,dy}
+  \int_p^{p'}\frac{B(\phi^{-1}(y))\thinspace dy}
       {y+\phi^{-1}(y)^2(1-2\log\phi^{-1}(y))}\le\eta B(w_1)
 $$
 on each increasing step. A decreasing step only helps. A zero cost stays zero by (6)–(7). Now increase the short length from $l$ to $l+1$ by (6). For sufficiently large $l$, $3(1+\eta) B(w_1)\le C$, so

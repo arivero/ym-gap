@@ -15,7 +15,7 @@ For an exterior-based predictor $p_i$ the cost $\|v-p_i\|^2$ exceeds this by $\|
 Let $\nu$ be the spectral measure of $D_k$ for $H_{\rm b}/\lambda_a$. Then
 $$
  \epsilon=\sup_{s\ge0}\left(\|v_s\|^2-\mathcal V(v_s)/\lambda_a\right)_+
- =\sup_{s\ge0}\left(\int (1-x)e^{-2sx}\,d\nu(x)\right)_+
+ =\sup_{s\ge0}\left(\int (1-x)e^{-2sx}\thinspace d\nu(x)\right)_+
  \ \le\ \nu([0,1)).
 $$
 The supremum is taken on each finite torus. Conversely for $0<q<1$ and any $s\ge0$,
@@ -42,12 +42,12 @@ on the gauge-invariant subspace. Here $R$ denotes the residual of an orthogonal 
 
 For the rate-one link generator $H_{\rm link}$ we obtain the **finite** bound for arbitrary invariant $L^2$ functions
 $$
- \boxed{\quad \|R f\|^2\le (1+18K/N)\,\langle f,H_{\rm link} f\rangle .\quad} \tag{2}
+ \boxed{\quad \|R f\|^2\le (1+18K/N)\thinspace \langle f,H_{\rm link} f\rangle .\quad} \tag{2}
 $$
 Indeed the disjoint estimate of [the divergence proof](divergence.md#the-two-geometries) holds also for individual links, with one indicator per link and squared jump two. Thus $H_{\rm link}\ge A/(A+\tau)$ with $\tau=18\beta/N$. For any invariant form vector $w$,
 $$
  \|Rf\|\le\|f-w\|+\sqrt{K/\beta}\|dw\|
- \le\sqrt{1+\tau K/\beta}\,
+ \le\sqrt{1+\tau K/\beta}\thinspace 
          \sqrt{\|f-w\|^2+\|dw\|^2/\tau}.
 $$
 Minimizing at $w=\tau(A+\tau)^{-1}f$ proves (2). This uses a bounded multiplier, so the input need not have finite diffusion energy.
@@ -55,9 +55,9 @@ Minimizing at $w=\tau(A+\tau)^{-1}f$ proves (2). This uses a bounded multiplier,
 For the same residual and a unit vector in the link bath window $[0,c_{\rm h}a^2)$ the squared loss is at most $(1+18K/N)c_{\rm h}a^2$. This gives the same projection replacement by duality as for diffusion. At arbitrary $s>0$ the heat flow itself obeys
 $$
  \|R v_s\|^2
- \le (1+18K/N)\frac{c_{\rm h}a^2}{2e\,s}\|D_k\|^2 ,
+ \le (1+18K/N)\frac{c_{\rm h}a^2}{2e\thinspace s}\|D_k\|^2 ,
 $$
-since $\sup_{x\ge0}x e^{-2sx}=1/(2e\,s)$. On the specified growing prefix $K=\beta^{o(1)}$, so the bound vanishes for each fixed $k$ uniformly over $s\ge s_0>0$. This is an upper bound on the part lost to integrating the unrecorded variables. It leaves the entire recorded mean to estimate.
+since $\sup_{x\ge0}x e^{-2sx}=1/(2e\thinspace s)$. On the specified growing prefix $K=\beta^{o(1)}$, so the bound vanishes for each fixed $k$ uniformly over $s\ge s_0>0$. This is an upper bound on the part lost to integrating the unrecorded variables. It leaves the entire recorded mean to estimate.
 
 A parallel comparison for the rate-$1/16$ physical blocks follows by replacing $\tau$ by $18\beta/(NM^2)$ and multiplying the right side of (2) by 32, with $M$ sites per cell. At a fixed positive block threshold it only gives a constant bound, since $32(1+18K/(NM^2))\ge32$. It cannot transfer the vanishing conclusion at that scale.
 
@@ -65,7 +65,7 @@ A parallel comparison for the rate-$1/16$ physical blocks follows by replacing $
 
 In the [massive Gaussian ring](../controls/README.md#conditional-update-controls), take cells of $M$ sites with $Ma=1$ and $W=\tanh(\phi_0+\phi_1)$ across a seam. The conditional variance of the interior endpoint of one adjacent cell is at most $a$. Indeed the Dirichlet precision quadratic form contains the crossing spring $|x_{\rm end}|^2/a$, so the inverse endpoint entry is at most $a$ by the variational formula. The two-copy identity and the unit Lipschitz bound give $\mathcal V(W)\le2a$. Thus $D=W-\tau_1 W$ has $\mathcal V(D)\le8a$ by the form triangle inequality.
 
-One can bound the denominator without simulating the nonlinear reading. Let $F=\phi_0+\phi_1$, $v=\mathbb E F^2$ and $w=\mathbb E[F\tau_1 F]$. Projection on the linear Gaussian space sends $\tanh F$ to $F\,\mathbb E\operatorname{sech}^2 F$ by integration by parts. Bounding the Gaussian density below on $[-1,1]$ gives
+One can bound the denominator without simulating the nonlinear reading. Let $F=\phi_0+\phi_1$, $v=\mathbb E F^2$ and $w=\mathbb E[F\tau_1 F]$. Projection on the linear Gaussian space sends $\tanh F$ to $F\thinspace \mathbb E\operatorname{sech}^2 F$ by integration by parts. Bounding the Gaussian density below on $[-1,1]$ gives
 $$
  \|D\|^2\ge 2(v-w)\left(\frac{2\tanh(1)e^{-1/(2v)}}{\sqrt{2\pi v}}\right)^2 .
 $$

@@ -83,7 +83,7 @@ Take a summand $f(B,X_j)$ and project it onto the closed sum of the two spaces o
 Starting with $g_k$, each additive projection now expands the window around $0$ by at most one slice and keeps $B$. Until $2n$ projections the left reading lies strictly to the left of the window and to the right of the cut. Its pairing with each residual is zero by the preceding argument. Thus
 
 $$
- e_{lk,n}=\langle F_{l,n},\widehat S^{\,j}g_k\rangle
+ e_{lk,n}=\langle F_{l,n},\widehat S^{\thinspace j}g_k\rangle
           \quad (0\le j\le n).
  \tag{5}
 $$

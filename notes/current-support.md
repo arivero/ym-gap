@@ -183,7 +183,7 @@ Use the three null momenta $(3,3,0,0),(4,0,4,0),(5,-3,-4,0)$ and $p\cdot\sigma=p
 
 Use [the explicitly broken two-leg current (6)](crossed-threshold.md#2-a-local-current-and-the-missing-intermediate-state) with masses $0<l<P<V$ and $B>P$, and no other fields. Here $P$ denotes the spin-zero meson mass. The full free stress creates a lepton pair in the spin-two channel at $2l$. The Dirac vertex has the same momentum difference times vector current as above. It is nonzero arbitrarily close above threshold. There is no lighter pair.
 
-The lepton part of the trial supercurrent creates a scalar and a lepton. At pair rest the spin $3/2$ projection of its spatial part has a particularly simple form. Anticommute $\not\! k$ through $\gamma^j$ for the scalar momentum $k$. The terms with $\gamma^j$ on the left disappear, including the term proportional to $V$. Up to phase and the usual state normalizations the result is $2 R_{ij}k^j u_L$. Its squared norm summed on $i$ is
+The lepton part of the trial supercurrent creates a scalar and a lepton. At pair rest the spin $3/2$ projection of its spatial part has a particularly simple form. Anticommute $\not\negthinspace  k$ through $\gamma^j$ for the scalar momentum $k$. The terms with $\gamma^j$ on the left disappear, including the term proportional to $V$. Up to phase and the usual state normalizations the result is $2 R_{ij}k^j u_L$. Its squared norm summed on $i$ is
 
 $$
                    \tfrac83 |\mathbf k|^2\lVert u_L\rVert^2 .

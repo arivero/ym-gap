@@ -12,7 +12,7 @@ It is possible to study this question without removing the quarks. The observabl
 
 We construct a four-dimensional $SU(3)$ model with a concrete trigger. The same two color directions that give all eight vectors mass force an uncancelled variation of the strange fermion through the $uds$ determinants. For every scalar background in the stated regime we find
 $$
-        \sqrt{V_{\rm susy}}\ \ge\ \frac{h}{29g^2}\,m_{\rm col}^2 .
+        \sqrt{V_{\rm susy}}\ \ge\ \frac{h}{29g^2}\thinspace m_{\rm col}^2 .
  \tag{A}
 $$
 Here $m_{\rm col}$ is the least vector mass from the **classical** covariant kinetic energy. We find the global minimum and an exact mass relation there. The massless Goldstino is a mixture of two baryonic spinors and a neutral lepton candidate. A single baryon orientation allows a runaway that defeats (A). The opposite orientation is an independent interaction.
@@ -44,7 +44,7 @@ A supersymmetric Higgs vacuum can have massive vectors. For instance put $h=\zet
 Take three triplet columns $P=(p_u,p_d,a)$ and three antitriplet rows $C=(c_u,c_d,b)^t$, where $a=p_s$, $b=c_s$ and the notation for $C$ means stacking the rows. Use chiral multiplets, canonical color kinetic terms, and gauge-singlet chiral fields $X_{ij}$ for $i,j=u,d,s$ **except** $ss$. Write $P_2,C_2$ for the active first two columns and rows, $X_2$ for the two by two active block, $M=C_2P_2$, $B=\det P$, $\widetilde B=\det C$. Let
 $$
  \begin{split}
- \mathcal W={}&\lambda\!\sum_{i,j=u,d}X_{ij}(M_{ij}-v^2\delta_{ij})
+ \mathcal W={}&\lambda\negthinspace \sum_{i,j=u,d}X_{ij}(M_{ij}-v^2\delta_{ij})
       + y\sum_{i=u,d}\big[X_{is}(C_2a)_i+X_{si}(bP_2)_i\big]\\
     &+h(B+\widetilde B)+\tfrac12\zeta(B-\widetilde B)^2 .
  \end{split}
@@ -100,9 +100,9 @@ $$
 $$
 At $z=0$ a singlet metric below picks one stable representative. Its three, four and one vector masses squared, respectively, and the order parameter are
 $$
-   m^2=g^2 d\, (2,1,2/3),\qquad
+   m^2=g^2 d\thinspace  (2,1,2/3),\qquad
    \boxed{\quad \sqrt{V_{\min}}
-      =\frac{3h}{\sqrt2 g^2}\sqrt{1+h^2/\lambda^2}\,m_{\rm col}^2 .\quad}
+      =\frac{3h}{\sqrt2 g^2}\sqrt{1+h^2/\lambda^2}\thinspace m_{\rm col}^2 .\quad}
  \tag{6}
 $$
 More generally (A) holds at **every** field value. In particular a finite vector kinetic gap under (4) forbids vanishing auxiliary fields, even along a sequence in field space. The statement concerns the specified model and its classical potential. It would be invalid to insert a measured gauge propagator mass in (A).
@@ -157,7 +157,7 @@ $q(t)=(t+\sqrt{t^2+4a_0^2})/2$. The two largest eigenvalues are bounded by $q(\p
 
 Let $N_P,N_C$ project onto the unit normals along $p^\dagger,c$. Then $\|N_C-N_P\|_F^2=2(1-\xi^2)$. In the pairing of $R$ with $N_C-N_P$, the active fields contribute at least $(s_P^2+s_C^2)(1-\xi^2)$. For the $a$ term use $N_P\le I$ to bound its negative contribution by $\|(I-N_C)a\|^2\le\|C_2a\|^2/s_C^2$. Similarly use $\|bP_2\|^2/s_P^2$ for $b$. The scalar part of $R$ drops out. With $A=s_P^2+s_C^2\ge1$ this gives
 $$
- A(1-\xi^2)\le\sqrt2\,e\sqrt{1-\xi^2}
+ A(1-\xi^2)\le\sqrt2\thinspace e\sqrt{1-\xi^2}
                    +\|C_2a\|^2/s_C^2+\|bP_2\|^2/s_P^2 .
 $$
 Absorb half of the left side in the first term and use $s_P^2 s_C^2>1/4$ to prove (9).
@@ -167,7 +167,7 @@ If $\zeta=0$, arithmetic–geometric mean in (8) now gives at least $2h^2|m|\xi$
 We use the following determinant estimate for arbitrary three by three frames. If $\gamma>e$ and $\Delta=\gamma-e$, the ordered eigenvalues of $PP^\dagger$ dominate those of $C^\dagger C$ shifted by $\Delta$. For nonnegative eigenvalues $\nu_1\ge\nu_2\ge\nu_3$ of the latter,
 $$
  |B|-|\widetilde B|\ \ge\
-   \int_0^\Delta\sqrt{\nu_1+t}\,dt
+   \int_0^\Delta\sqrt{\nu_1+t}\thinspace dt
         \ \ge\ \tfrac23\Delta\sqrt{\nu_1+\Delta}.
  \tag{11}
 $$
@@ -234,7 +234,7 @@ $$
        \psi_G=\frac{\lambda\psi_L-h\psi_x}{\sqrt{\lambda^2+h^2}} .
  \tag{13}
 $$
-This follows by applying the supersymmetry variation to the constant background, or from the zero of the full mass matrix below. Its shift has magnitude fixed by $\sqrt{V_{\min}}$ in the usual convention $\delta\psi_i=\sqrt2\,\epsilon_Q F_i+\cdots$. The orthogonal combination mixes with an active scalar's fermion to give mass $\sqrt{2(\lambda^2+h^2)}w$. The singlet fraction of the Goldstino in (13) is $h^2/(\lambda^2+h^2)$. It is small under (4).
+This follows by applying the supersymmetry variation to the constant background, or from the zero of the full mass matrix below. Its shift has magnitude fixed by $\sqrt{V_{\min}}$ in the usual convention $\delta\psi_i=\sqrt2\thinspace \epsilon_Q F_i+\cdots$. The orthogonal combination mixes with an active scalar's fermion to give mass $\sqrt{2(\lambda^2+h^2)}w$. The singlet fraction of the Goldstino in (13) is $h^2/(\lambda^2+h^2)$. It is small under (4).
 
 The same baryonic direction therefore appears in both a massless pole and a massive one. $\psi_B$ contains one quark spinor and two scalar fields. An interpolator made of three ordinary quark spinors requires its own cross correlator with the current. A nonzero pole in the latter correlator still would not make a local baryon field the charge. The charge is a current integral, and exact spontaneous rigid breaking requires a zero-mass pole in the supercurrent Ward identity. See [the Goldstino coupling, §7.5](https://arxiv.org/pdf/hep-ph/9709356#page=80). A nonzero mass for that very pole requires additional physics such as explicit breaking.
 
@@ -264,7 +264,7 @@ $$
 $$
 It acts linearly on chiral fields. The square in (2) preserves $\mathcal C$. In particular $L,x$ are even and $N$ is odd.
 
-For the next displays use $w$ as mass unit, $u_\zeta=\mu/w$ with $\mu=2\zeta w^4$, $e_x=d_x/w^2$ and $b_8=\sqrt{2/3}\,g$. The color masses in these units follow by using $S_c=2w^2\operatorname{diag}(1,1,0)$ in (3). They are $\sqrt2g$ on the triplet, $g$ on two doublets and $b_8$ on the singlet.
+For the next displays use $w$ as mass unit, $u_\zeta=\mu/w$ with $\mu=2\zeta w^4$, $e_x=d_x/w^2$ and $b_8=\sqrt{2/3}\thinspace g$. The color masses in these units follow by using $S_c=2w^2\operatorname{diag}(1,1,0)$ in (3). They are $\sqrt2g$ on the triplet, $g$ on two doublets and $b_8$ on the singlet.
 
 Here are derivation details for the other modes. In each active two by two matrix use $I,\sigma^j$ divided by $\sqrt2$ as an orthonormal basis. Use the transposed basis on the dual $X_2$. Write $p_i',c_i'$ for the fluctuations of the active blocks, with $i=0$ denoting trace, and set $T_i=(p_i'+c_i')/\sqrt2$, $S_i=(p_i'-c_i')/\sqrt2$. In the active triplet the quadratic superpotential pairs $T_j$ with the corresponding singlet-field component with coefficient $\sqrt2\lambda$. In the trace sector it is
 $$
@@ -337,7 +337,7 @@ $$
 The projected coefficient for $\psi_G,\eta$ is nonzero,
 $$
         \frac{g}{\sqrt3}
-     \frac{\lambda}{\sqrt{\lambda^2+h^2}}\,
+     \frac{\lambda}{\sqrt{\lambda^2+h^2}}\thinspace 
      \frac{b_8}{\sqrt{b_8^2+2h^2}} .
  \tag{16}
 $$
@@ -376,7 +376,7 @@ $$
 $$
 Keep $f_K/w$ fixed. The conditions (4) hold eventually. After shifting to (5) at zero, each vertex of degree at least three in the canonical fluctuation Lagrangian tends to zero at fixed fields. In particular the derivative of a determinant is of order $w^2$ in the strange direction, and the extra derivative for a cubic term from the square costs a factor $1/w$. The two nonzero strange auxiliary constants tend to $f$, while the active singlet constants go to zero. The limiting free theory contains a chiral singlet with a linear superpotential, ordinary massive matter, and eight massive vector multiplets. Its vacuum energy in the rigid algebra normalization is $2f^2$. The singlet includes the Goldstino and an even flat scalar. Choose a vacuum of that free scalar in infinite space.
 
-The limiting operators (15) are exactly the free electric fields. Their positive spectral measures are supported on the three mass shells in (6) with $g w=G$. Each has nonzero overlap, so the common creation threshold is $\sqrt{2/3}\,G$. The full gap is zero. This is a construction of the limiting Lagrangian and its free field theory. It is not a proof of convergence of the interacting supersymmetric functional integrals. In this contraction the Goldstino and the vectors decouple, the odd mixing $a_h$ tends to zero, and $f$ is independent of $G$. No inference from the free gap alone to the free vacuum energy is possible. The specific relation requires the interactions or a choice of $h/g^2$. The [lattice comparison](framed-gluons.md#3-a-scaling-limit-with-a-baryon-spinor) constructs the same vector spectrum from a two-triplet gauge law with an optional baryon–lepton mass matrix. It fixes the radial modes and has its own field content.
+The limiting operators (15) are exactly the free electric fields. Their positive spectral measures are supported on the three mass shells in (6) with $g w=G$. Each has nonzero overlap, so the common creation threshold is $\sqrt{2/3}\thinspace G$. The full gap is zero. This is a construction of the limiting Lagrangian and its free field theory. It is not a proof of convergence of the interacting supersymmetric functional integrals. In this contraction the Goldstino and the vectors decouple, the odd mixing $a_h$ tends to zero, and $f$ is independent of $G$. No inference from the free gap alone to the free vacuum energy is possible. The specific relation requires the interactions or a choice of $h/g^2$. The [lattice comparison](framed-gluons.md#3-a-scaling-limit-with-a-baryon-spinor) constructs the same vector spectrum from a two-triplet gauge law with an optional baryon–lepton mass matrix. It fixes the radial modes and has its own field content.
 
 ## 8. Decision for the color mechanism
 

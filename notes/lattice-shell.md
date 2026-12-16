@@ -26,7 +26,7 @@ We evaluate at coarse field one in the flat conditional Gaussian. Use the auxili
 $$
               \mathcal R_x(gA,gC)=I+g R_{1,x}+g^2 R_{2,x}+\cdots .
 $$
-Use brackets $[\,\cdot\,]$ for expectation in the unit conditional Gaussian of §2 and the uniform average over the $L^4$ residues of $x$. All estimates below are for fixed coefficients of series. They do not replace the exact joint law by a Gaussian.
+Use brackets $[\thinspace \cdot\thinspace ]$ for expectation in the unit conditional Gaussian of §2 and the uniform average over the $L^4$ residues of $x$. All estimates below are for fixed coefficients of series. They do not replace the exact joint law by a Gaussian.
 
 The two contributions below are calculated separately in the transverse representative of §2. Input rotations can move terms between them. The application to the gauge quotient uses their invariant contraction in §6. For a real unit color-valued four-vector $h$ we will prove
 $$
@@ -45,7 +45,7 @@ The second line is sensitive to the **cubic** coefficient of the measurement. Th
 Use link-midpoint Fourier phases and put $p\in[-\pi,\pi]^4$ for a coarse momentum. In a fibre use the unitary discrete Fourier transform on the $L^4$ residues. Trace per fine site is
 $$
                   \operatorname{tr}_f D
-          =L^{-4}\int\operatorname{Tr}D(p)\,\frac{d^4p}{(2\pi)^4}.
+          =L^{-4}\int\operatorname{Tr}D(p)\thinspace \frac{d^4p}{(2\pi)^4}.
 $$
 For diagonal fine symbols this is the usual integral over the full fine Brillouin zone. Let $k$ be a fine momentum, $\widehat k_\mu=2\sin(k_\mu/2)$ and $\pi_k$ the projection perpendicular to $\widehat k$. Let $G$ be $K^{-1}$ on that space, zero on its complement. The positive analytic metric with value one at zero from [Theorem 8.1][linear] gives
 $$
@@ -101,7 +101,7 @@ For the high fine momenta $|k|\ge1/L$ define
 $$
  (D_h(k)A)_\mu =
      \frac{\widehat k_\mu}{|\widehat k|^2}
-       \sum_\nu \cos(k_\nu/2)\,K_\nu\,(\pi_k A)_\nu,
+       \sum_\nu \cos(k_\nu/2)\thinspace K_\nu\thinspace (\pi_k A)_\nu,
                 \qquad K_\nu=-i\operatorname{ad}_{h_\nu} .
                                                                     \tag{5}
 $$
@@ -156,13 +156,13 @@ For the other terms of the actual velocity (1) at second order the change from t
 
 Finally evaluate the trace in (7). The longitudinal-longitudinal block of $\dot G$ vanishes by differentiating $G=\pi G\pi$. Thus only $H_h\pi$ and its transpose enter. Bounded-rank errors here cost $O(C_J)$ by the estimate
 $$
-       L^{-4}\int C_J L\,\frac{L^3}{|p|^3}\,
+       L^{-4}\int C_J L\thinspace \frac{L^3}{|p|^3}\thinspace 
                        \frac{d^4p}{(2\pi)^4}\le C_J .
 $$
 Use (5) on the other block, replacing by homogeneous symbols at another bounded cost. The derivative of the transverse projector gives
 $$
        (1-\pi)\dot G\pi
-               =-|k|^{-3}\,n K_h\pi + O(C_J |k|^{-2}),
+               =-|k|^{-3}\thinspace n K_h\pi + O(C_J |k|^{-2}),
           \qquad n=k/|k|,\quad K_h=(K_1,\ldots,K_4).
 $$
 Here the leading $\pi$ is the homogeneous transverse projection. Thus $-\operatorname{tr}_f H_h\dot G$ has log coefficient **twice** the first-variation square. This gives the second line of (2). In these trace expressions one transposes the off-diagonal block as well. Dropping that transpose would lose the factor two.
@@ -171,11 +171,11 @@ Here the leading $\pi$ is the homogeneous transverse projection. Thus $-\operato
 
 The result will be used with two possibly different incoming links. Given their initial-site offsets $d_1,d_2$ from a common fine anchor, average over the residue of that anchor. Sum the output responses over all positions in each direction and contract the two output colors and directions. At $V=1$ the transports on the output field are identity. Use the actual fixed coordinate paths in the input field to express the colors at the common anchor. For an invariant pair of incoming colors, write the resulting scalar pairing per unit color, with incoming orientations $\mu,\nu$. Its quadratic coefficient is
 $$
-    \frac{27}{44} b_0\log L\,\delta_{\mu\nu}
-              +O\!\left(C_J(1+|d_1|+|d_2|)^2
+    \frac{27}{44} b_0\log L\thinspace \delta_{\mu\nu}
+              +O\negthinspace \left(C_J(1+|d_1|+|d_2|)^2
                                          \sqrt{1+\log L}\right).    \tag{8}
 $$
-For equal offsets and without transport this is polarization of (2) in the two input orientations, using color invariance. To compare other offsets, the mean second variations are each unchanged by shifting the uniform residue. In the first-variation products the leading term changes by a factor $e^{ik\cdot(d_1-d_2)}-1$ bounded by $|k|\,|d_1-d_2|$, hence has a bounded radial integral. The error uses Cauchy–Schwarz in the residue and Gaussian variables as in §4. In the transverse representative each input path has first variation of root mean square bounded by $C_J$ times its length and second variation of mean norm bounded by $C_J$ times the squared length, by the local variance and product rule. A common rotation at the old anchor drops out on the invariant input. This proves (8). It also gives an $O(C_J(1+|d|)\sqrt{1+\log L})$ root mean square bound for the summed first variation from a link at offset $d$.
+For equal offsets and without transport this is polarization of (2) in the two input orientations, using color invariance. To compare other offsets, the mean second variations are each unchanged by shifting the uniform residue. In the first-variation products the leading term changes by a factor $e^{ik\cdot(d_1-d_2)}-1$ bounded by $|k|\thinspace |d_1-d_2|$, hence has a bounded radial integral. The error uses Cauchy–Schwarz in the residue and Gaussian variables as in §4. In the transverse representative each input path has first variation of root mean square bounded by $C_J$ times its length and second variation of mean norm bounded by $C_J$ times the squared length, by the local variance and product rule. A common rotation at the old anchor drops out on the invariant input. This proves (8). It also gives an $O(C_J(1+|d|)\sqrt{1+\log L})$ root mean square bound for the summed first variation from a link at offset $d$.
 
 The formula is for the covering quadratic coefficient including all the Gaussian terms relevant on an invariant constant input. In the projected scalar part the linear term in the fields vanishes by constant gauge symmetry. Hence there is no product of that term with the first-order change of density. A constant at flat order is transported exactly by the conditional normalization. The quadratic term then uses just the flat conditional Gaussian. It is an invariant quadratic form on the linearized gauge quotient. This is the reason for using transverse integration above. For a finite period one first computes on the gapped tree slice and takes the covering coefficient with the [local comparison of §63.3][local]. The transverse integrals are a way of calculating that coefficient after periodization errors have been removed.
 

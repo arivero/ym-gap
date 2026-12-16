@@ -45,7 +45,7 @@ For a fixed good reference compare $\nu f$ at any two allowed spin boundaries. T
 
 We supply the variance comparison for this covariance. Use the positive weighted Neumann operator $L$ on the log coordinates, solving $Lg=H-\nu H$. Its potential $\mathcal V$ has Hessian at least $\kappa I$ and the intersite Hessian blocks have bounded incidence and norm at most $C/s^2$. For sites in each subcube take one common weight
 $$
-                 W=\exp(c s\,d_{\rm sub}),
+                 W=\exp(c s\thinspace d_{\rm sub}),
 $$
 where $d_{\rm sub}$ is subcube graph distance to the support of $dH$. The constant $c$ is small and fixed. As in [the weighted Neumann argument](coarse-seams.md#3-integrating-out-the-active-variables), differentiating the equation and testing against $W^2 dg$ gives
 $$
@@ -57,10 +57,10 @@ In the Hessian of $g$ weight its differentiated-gradient index. Indeed the symme
 To use (4) for a bounded test, take $I$ the union of subcubes meeting its support. Integration in the other subcubes gives
 $$
                  \operatorname{Cov}_\nu(f,H)
-                   =\nu\!\left[f\left(-\Delta_I g+
+                   =\nu\negthinspace \left[f\left(-\Delta_I g+
                          \langle d_I\mathcal V,d_I g\rangle\right)\right].
 $$
-The partial Neumann boundary terms vanish, and $f$ need not be differentiated. The trace cost of $\Delta_I$ is at most the square root of the number of real coordinates in $I$. Bound both terms by (4). On $I$ the weight is at least $\exp(c' s\,s^{-2}/l)$ after rounding. This dominates every fixed power of $1/s$. Thus the boundary variation in $\nu f$ is negligible. The weight had to be constant over each convex factor, a reason for using the disjoint subcube constraints in (4) of spin chamber.
+The partial Neumann boundary terms vanish, and $f$ need not be differentiated. The trace cost of $\Delta_I$ is at most the square root of the number of real coordinates in $I$. Bound both terms by (4). On $I$ the weight is at least $\exp(c' s\thinspace s^{-2}/l)$ after rounding. This dominates every fixed power of $1/s$. Thus the boundary variation in $\nu f$ is negligible. The weight had to be constant over each convex factor, a reason for using the disjoint subcube constraints in (4) of spin chamber.
 
 In particular $\nu f$ differs negligibly from its value at exterior logs zero for this reference. Returning to the original conditional mean costs at most twice the missing mass. The expected square of this cost is negligible as well by boundedness. Finally $\mathbb E[f\mid\mathcal X,V^0]=\mathbb E[f\mid\mathcal X]$ by independence. Conditional projection onto those data minimizes squared error among functions of them. The zero-log comparison value just used is one such function. This proves (3). The proof gives the same estimate with the supremum over all unit-bounded tests of the indicated center-invariant data in the boundary comparison, since neither the missing mass nor the weighted estimate depends on that test.
 
@@ -74,9 +74,9 @@ $$
 $$
 This includes functions which are not invariant under the center. Only $f$ needs that invariance.
 
-Indeed subtract the conditional mean of $f$ on $\mathcal E$ using (3). The remaining pairing is the expectation of the conditional covariance on the active cube. For each good exterior of conditional domain mass $p$, its difference from $p\,\operatorname{Cov}_\nu(f,g)$ is at most $C(1-p)\|g\|_\infty$, by the covariance of a mixture. The same estimate holds for discarded exteriors with $p=0$. On $\nu$ use Cauchy–Schwarz and the [convex Poincaré estimate](spin-chamber.md#5-the-common-magnetic-lower-bound), bounding the variance of $f$ by one. The derivative of the exponential in the fixed frames is contractive, so after averaging
+Indeed subtract the conditional mean of $f$ on $\mathcal E$ using (3). The remaining pairing is the expectation of the conditional covariance on the active cube. For each good exterior of conditional domain mass $p$, its difference from $p\thinspace \operatorname{Cov}_\nu(f,g)$ is at most $C(1-p)\|g\|_\infty$, by the covariance of a mixture. The same estimate holds for discarded exteriors with $p=0$. On $\nu$ use Cauchy–Schwarz and the [convex Poincaré estimate](spin-chamber.md#5-the-common-magnetic-lower-bound), bounding the variance of $f$ by one. The derivative of the exponential in the fixed frames is contractive, so after averaging
 $$
-                 \mathbb E[p\,\nu |d_Q g|^2]
+                 \mathbb E[p\thinspace \nu |d_Q g|^2]
                                       \le \mathbb E |d_Vg|^2
 $$
 with the left derivative on the coordinate domain. This proves (5) with no division by the mass of a conditional branch. Approximation by smooth functions on the compact group gives the form-domain assertion.

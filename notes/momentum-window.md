@@ -39,7 +39,7 @@ $$
           \frac{d^3\mathbf p}{2E}d\bar\sigma(s),
  \qquad E^2=s+|\mathbf p|^2 ,
 $$
-where $\widetilde g$ is the Fourier–Laplace transform of $g$. Take its compact support so small that $\sqrt3\,r p_1<\pi/2$ with $r<h/8$. The real part is positive in the band. The lowest energy in this measure is precisely $\sqrt{M_*^2+p_0^2}$ since every open shell segment has positive angular volume and every neighborhood of $M_*^2$ has positive $\bar\sigma$ mass. The measure may vanish on the boundary itself. Apply [the positive-mass comparison](matching-cost.md#use-positivity-before-comparing-late-times) with this edge and variance exponent four. This proves (1).
+where $\widetilde g$ is the Fourier–Laplace transform of $g$. Take its compact support so small that $\sqrt3\thinspace r p_1<\pi/2$ with $r<h/8$. The real part is positive in the band. The lowest energy in this measure is precisely $\sqrt{M_*^2+p_0^2}$ since every open shell segment has positive angular volume and every neighborhood of $M_*^2$ has positive $\bar\sigma$ mass. The measure may vanish on the boundary itself. Apply [the positive-mass comparison](matching-cost.md#use-positivity-before-comparing-late-times) with this edge and variance exponent four. This proves (1).
 
 ## Shrinking annuli
 
@@ -63,7 +63,7 @@ The error estimate is uniform over delays on their large-period tails, and $\eta
 
 There is a stronger comparison if the window decreases as a power of the spatial resolution. For $\Lambda_k=\exp[-\eta s_k+o(s_k)]$ in reference units, $0\le4\eta<\zeta$ and $\delta>8\eta$, one obtains
 $$
- \boxed{\quad M_*\ge\gamma\,\frac{\delta-8\eta}{4-3\eta+\delta}.\quad} \tag{2}
+ \boxed{\quad M_*\ge\gamma\thinspace \frac{\delta-8\eta}{4-3\eta+\delta}.\quad} \tag{2}
 $$
 
 To see this, at fixed $k$ use the same spatial multiplier and the same discrete positive compact weights on **both** the matched and literal increments. The two vectors lie in a common reflected space in each ordered limiting extraction. Indeed their finite matrix Hankel forms are positive by the two site reflections, and their translated reflected norms stay bounded by the fixed-cell estimate and the spatial $\ell^1$ bound. This gives one positive contraction $X$ on the two cyclic families as in [the mixed slice argument](slices.md#a-one-placement-condition-with-no-level-dependent-rate). The norm of the difference at zero delay is $O(\eta_k)$ by triangle inequality. For an individual summand this is the two-antipode estimate using the translated discrepancy in both halves. Its norm square costs at most $C\eta_k^2$ by the fixed-side midpoint argument. The common spectral projection of $X$ on $(e^{-ub},1]$ is a contraction. Therefore

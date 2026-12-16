@@ -21,7 +21,7 @@ The spacing between tubes permits a separation of two different issues. We pay t
 
 Take two conditional samples at common exterior. Use time distance from the center of the inner box and fold the native time circle there. Divide the line of distances into intervals of lengths between $L$ and $2L$, where $L$ is a sufficiently large fixed integer depending on $m,w,q$. Let $H$ be a large integer to be chosen **after** $L$, and require $S_0\ge100 L H$, $w<L/10$. The period can be taken above a fixed multiple of these lengths. Each exchange sign $i$ has a tube center $x_i$ and a folded interval index $n_i$. As in [tube §1](tube-rate.md#1-making-the-sign-problem-one-dimensional), the simultaneous sign weight is $W(\xi)=p(X^\xi)p((X')^\xi)$ on each orbit, and is invariant under global reversal. For two distinct signs put
 $$
-    R(i,j)=\max\left(|n_i-n_j|,\,
+    R(i,j)=\max\left(|n_i-n_j|,\thinspace 
                            \lfloor d_{\rm sp}(x_i,x_j)/L\rfloor\right).
 $$
 If $R=1$ the signs are adjacent on one tube. There are at most $C(1+t)^4$ signs with $R(i,j)\le t$, by packing. For $R\ge2$ the native separation of the two active sets is at least $c L R$, including in the folded direction. The log mixed differences obey $\Delta_{ij}\le C_m qL$ for every pair by changing just one sign.

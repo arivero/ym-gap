@@ -107,8 +107,8 @@ Indeed $G-H=H^{1/2} Z G^{1/2}$ with $\|Z\|\le\epsilon^2$ by (5), Cauchy–Schwar
 
 To apply this to the actual vector, $C^*d_m=R^{1/2}D_k$ and $C^*$ intertwines $B$ with $K$. Write $p_H(d)=\|\mathbf1_{[0,d]}(H)D_k\|$ and $p_B(d)=\|\mathbf1_{[0,d]}(I-B)d_m\|$. With $a_{de}=\epsilon^2\sqrt{de}/(e-d)$,
 $$
- \sqrt{1-d}\,p_H(d)\le p_B(e)+a_{de}\|D_k\|,\qquad
- \sqrt{1-d}\,p_B(d)\le p_H(e)+a_{de}\|D_k\|.
+ \sqrt{1-d}\thinspace p_H(d)\le p_B(e)+a_{de}\|D_k\|,\qquad
+ \sqrt{1-d}\thinspace p_B(d)\le p_H(e)+a_{de}\|D_k\|.
 $$
 For the first inequality test $R^{1/2}D_k$ on the low $H$ subspace and split at $G=e$ using (6). For the second, on the low $I-B$ subspace $C^*$ is bounded below by $\sqrt{1-d}$, so test the same vector on the low $G$ subspace and split at $H=e$. The deficit corresponding to $L=b$ is $b/(1+b)$. Thus the two measured slow-band tests are equivalent with arbitrarily small open-edge margins.
 

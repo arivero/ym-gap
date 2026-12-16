@@ -26,7 +26,7 @@ Include bonds crossing the rim in the Hessian. One may use different cubes in di
 
 Let $Q$ have $l^3$ spatial sites. For positive electric plaquettes with lower anchors there at a fixed time, the following upper bound fails with negligible probability:
 $$
-           \frac1{l^3}\sum_{x\in Q,\,j=1,2,3}
+           \frac1{l^3}\sum_{x\in Q,\thinspace j=1,2,3}
                      \beta(1-\operatorname{Re}\operatorname{tr}W_{x,j}/3)
                                                \le 6+\epsilon .    \tag{2}
 $$
@@ -128,7 +128,7 @@ Thus any event of negligible probability contributes a negligible gradient squar
 
 For completeness the gradient is confined to a larger polynomial patch up to negligible error in norm. Use the one-form Laplacian $\mathcal B=d_V d_V^*+d_V^*d_V$ with the appropriate form degrees. It is nonnegative, intertwines $d_V$ with the scalar semigroup, and its off-diagonal link blocks are nearest spatial neighbors of size $O(s^{-2})$. A resolvent contour avoids any cost for the derivatives of the initial test.
 
-Take $W_e=\exp(\eta\,{\rm dist}(e,\operatorname{supp}_V f))$ on form components, with $\eta=c s^2/(1+r)$ and a sufficiently small fixed $c$. Distances within a time layer count spatial steps. Unused layers may be ignored. On the rays $\arg z=\pm\pi/4$, $|z|\ge1/r$, joined by the arc on the left of radius $1/r$, the distance to the nonnegative spectrum is at least $|z|/\sqrt2$. The norm of $W\mathcal B W^{-1}-\mathcal B$ is at most $C s^{-2}\eta$ by bounded incidence. Thus the resolvent identity and $W d_V f=d_V f$ for smooth local inputs give
+Take $W_e=\exp(\eta\thinspace {\rm dist}(e,\operatorname{supp}_V f))$ on form components, with $\eta=c s^2/(1+r)$ and a sufficiently small fixed $c$. Distances within a time layer count spatial steps. Unused layers may be ignored. On the rays $\arg z=\pm\pi/4$, $|z|\ge1/r$, joined by the arc on the left of radius $1/r$, the distance to the nonnegative spectrum is at least $|z|/\sqrt2$. The norm of $W\mathcal B W^{-1}-\mathcal B$ is at most $C s^{-2}\eta$ by bounded incidence. Thus the resolvent identity and $W d_V f=d_V f$ for smooth local inputs give
 $$
       \|W d_V(z-A_V)^{-1} f\|
             \le 2\|d_V(z-A_V)^{-1} f\|\le C |z|^{-1/2}\|f\|.

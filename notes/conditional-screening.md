@@ -47,8 +47,8 @@ The identities at partially repaired fields may use full-measure representatives
 
 We detail the algebra allowing (3) to be used on **signed** terms. Omit the unmarked exponential $e^V$ at each field, so the four resulting expressions on the original field have coefficients
 $$
-   Z,\qquad Z\,\mathbb E[F\mid X],\qquad
-   Z\,\mathbb E[G\mid X],\qquad Z\,\mathbb E[FG\mid X].
+   Z,\qquad Z\thinspace \mathbb E[F\mid X],\qquad
+   Z\thinspace \mathbb E[G\mid X],\qquad Z\thinspace \mathbb E[FG\mid X].
 $$
 Write $Z_X(S;u,v)$ for the marked expression evaluated at $X^S$, with $u^2=v^2=0$. Its constant is $Z(X^S)$. The indices of the field arguments of all factors and their choices are unchanged. Keep all the old predicates.
 
@@ -100,7 +100,7 @@ For (2) use the difference of the two singleton numerators times the opposite un
 
 The following probabilities are for the observed field at the chosen fixed high level, with constants uniform in the torus size. For every prescribed list of $s$ distinct small cells the probability that they are all marked in the union is at most
 $$
-                             e^{-s\varpi^{\,2-o(1)}} .             \tag{6}
+                             e^{-s\varpi^{\thinspace 2-o(1)}} .             \tag{6}
 $$
 Here the little-oh refers to increasing the fixed stop. Use the [simultaneous plaquette estimate in iterated seams](iterated-seams.md#the-two-copies-have-small-separated-groups-of-failures) at $1/l^2\asymp t$. In detail take a separated subfamily losing a fixed factor by the bounded aspect ratio. Assign witnesses among at most $C l^4$ plaquettes per cell, allocate each to one copy and use Cauchy–Schwarz on the two marginal events. On a given line take the most frequent residue of the plaquette origins modulo $L_m$ in every coordinate. The distinct chosen positions fit disjoint replication cells with this common residue. For each reflected orientation [the replication estimate](coarse-flags.md#replicate-in-the-fine-law) costs $\exp[-\varpi^{2-o(1)}]$. The loss $L_m^4=\varpi^{o(1)}$ and the witness counts fit in the exponent. On the bare level one can use the bare plaquette estimate. The use of $s$ here is arbitrary up to the number of small cells.
 

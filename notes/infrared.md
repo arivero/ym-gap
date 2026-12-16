@@ -62,8 +62,8 @@ momentum by $r$ scales the $00$ amplitude by $r^2$. The measure thus
 has the form
 
 $$
- d\mu= r^4\,\frac{d^3\mathbf p}{2E}\,d\sigma(s),
- \qquad M=M_{00}=\inf\{\,\sqrt{s}:s\in\operatorname{supp}\sigma\,\}.
+ d\mu= r^4\thinspace \frac{d^3\mathbf p}{2E}\thinspace d\sigma(s),
+ \qquad M=M_{00}=\inf\{\thinspace \sqrt{s}:s\in\operatorname{supp}\sigma\thinspace \}.
  \tag{1}
 $$
 
@@ -77,7 +77,7 @@ atom in $\sigma$ is quite different from an atom of $\mu$ at the apex.
 Write $w_j(E)=(1-e^{-uE})^{2j}$ for integer $j\ge0$, with $w_0=1$, and
 
 $$
- F_j(t,x)=\int e^{-tE+i\mathbf p\cdot x} w_j(E)\,d\mu,\qquad
+ F_j(t,x)=\int e^{-tE+i\mathbf p\cdot x} w_j(E)\thinspace d\mu,\qquad
  F_j(t)=F_j(t,0),\qquad C(t)=F_0(t).
 $$
 
@@ -105,12 +105,12 @@ $\Delta>0$.
 
 ## The dyadic comparison and its limits
 
-Changing variables $r\,dr=E\,dE$ in (1), then setting $z=tE$, gives
+Changing variables $r\thinspace dr=E\thinspace dE$ in (1), then setting $z=tE$, gives
 
 $$
  t^{6+2j} F_j(t)=
  2\pi\int_0^\infty e^{-z}
- [t(1-e^{-uz/t})]^{2j}\int_{[0,z^2/t^2]}(z^2-t^2s)^{5/2}\,d\sigma(s)\,dz .
+ [t(1-e^{-uz/t})]^{2j}\int_{[0,z^2/t^2]}(z^2-t^2s)^{5/2}\thinspace d\sigma(s)\thinspace dz .
 $$
 
 For $j=0$ the right side is nonincreasing. For all $j$ bound the
@@ -120,7 +120,7 @@ $z^{2j}$ into the exponential. Dominated convergence gives
 
 $$
  t^{6+2j} F_j(t)\ \longrightarrow\
- 2\pi (5+2j)!\,u^{2j}\sigma(\{0\}).
+ 2\pi (5+2j)!\thinspace u^{2j}\sigma(\{0\}).
  \tag{2}
 $$
 
@@ -172,7 +172,7 @@ history and its particular stress normalization.
   $a_8=3/(2\pi^4)$. The inequality with $j=0,p=6,A=1/(64a_6)$ holds
   for every $t>0$ but no seed in (3) is positive. The critical power
   cannot be included from charge implementation alone.
-* At $m>0$ take $X=-:\!\phi^2\!:/4$. Put $P=p+q$ for two on-shell
+* At $m>0$ take $X=-:\negthinspace \phi^2\negthinspace :/4$. Put $P=p+q$ for two on-shell
   momenta. The canonical pair coefficient
   $-p_\mu q_\nu-p_\nu q_\mu+\eta_{\mu\nu}P^2/2$ plus the improvement
   $(P_\mu P_\nu-\eta_{\mu\nu}P^2)/2$ is
@@ -186,7 +186,7 @@ history and its particular stress normalization.
   gapped example, while $j=1,p=7$ certifies it.
 
 Even all fixed orders can miss a thin massive edge. At the level of
-(1), take the pushforward of $e^{-1/(m-M)}\,dm$ from $M<m<M+1$ to
+(1), take the pushforward of $e^{-1/(m-M)}\thinspace dm$ from $M<m<M+1$ to
 $s=m^2$, $M>0$. At fixed $m$ the radial integral is bounded above
 and below by constant multiples of $t^{-7/2}e^{-tm}$ uniformly there
 for $t\ge1$, by the same excess-energy substitution. For $b=m-M$,
@@ -216,7 +216,7 @@ terms vanish. After integrating in $s$ this gives
 
 $$
  \mathbb E_t Z=7\mathbb E_t E+
- \mathbb E_t\!\left[r^2\,\frac{w'_j(E)}{w_j(E)}\right].
+ \mathbb E_t\negthinspace \left[r^2\thinspace \frac{w'_j(E)}{w_j(E)}\right].
 $$
 
 The logarithmic derivative is $2ju/(e^{uE}-1)\le 2j/E$. The last
@@ -243,9 +243,9 @@ $$
  e^{-z/2}(1-2z/3+z^2/15). \tag{5}
 $$
 
-Indeed for positive $M$ the limiting momentum $\sqrt t\,\mathbf p$
+Indeed for positive $M$ the limiting momentum $\sqrt t\thinspace \mathbf p$
 is an isotropic three-dimensional Gaussian of covariance $M I$
-reweighted by $|\sqrt t\,\mathbf p|^4/(15M^2)$. Apply two spatial
+reweighted by $|\sqrt t\thinspace \mathbf p|^4/(15M^2)$. Apply two spatial
 Laplacians to its unweighted characteristic function. The right
 side of (5) equals one only at $M=0$, since the nondegenerate law
 has a continuous density. The inequality $1-\cos y\le y^2/2$
@@ -338,7 +338,7 @@ $n$ in one unbounded sequence seek a nonnegative ordered **lower**
 limit of
 
 $$
- \tfrac12\mathbb E_X\!\left[
+ \tfrac12\mathbb E_X\negthinspace \left[
    \mathbf1_{|X_t|\le K\sqrt{\theta t}}\|V-\tau_{X_t} V\|^2\right]
  -\epsilon\|V\|^2 . \tag{7}
 $$

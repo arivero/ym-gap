@@ -74,14 +74,14 @@ $$
 $$
 where $p,q$ count the empty steps and $U,V$ are the two inserted slab kernels, with all conjugations included in the labels. For each of the additional shifts $t$ in either direction one has
 $$
-                   \sum_{ij}|a_{ij}|\,e^{t k_{ij}}\le \|F\|\|G\|.
+                   \sum_{ij}|a_{ij}|\thinspace e^{t k_{ij}}\le \|F\|\|G\|.
                                                                     \tag{3}
 $$
 Indeed use Cauchy–Schwarz with the same **positive gap weights**. In the first square sum the two kernels are $U,U^*$, in the second $V,V^*$. Choose equal lengths of the occupied slabs so each resulting trace has the original total period. Each is the expectation of the label and its translated reflected conjugate in disjoint slabs, bounded by the ordinary squared norm by probability Cauchy–Schwarz. This is valid for unequal empty gaps. It does not evaluate the norm of either label at a different temperature. Approximate boundedly for any $L^2$ inputs. All statements before taking limits are on the finite torus.
 
 Differencing both readings in the chosen direction multiplies each summand in absolute value by
 $$
-            |1-e^{l k_{ij}}|^3\,|1-e^{-l k_{ij}}|^3
+            |1-e^{l k_{ij}}|^3\thinspace |1-e^{-l k_{ij}}|^3
                        \le (l |k_{ij}|)^6 e^{3l|k_{ij}|}.
 $$
 With $t$ between $d/5$ and $d/3$ and $C_1$ sufficiently large, $|k|^6e^{3l|k|}\le C d^{-6}(e^{tk}+e^{-tk})$. Apply (3) at both signs. The full correlation is bounded by $C(l/d)^6\|F\|\|G\|$. At smaller distances use the triangle inequality for the stencil and ordinary Cauchy–Schwarz. Summing the resulting bounds on the four-dimensional cell grid, using $\sum_{j\ge1}j^3 j^{-6}<\infty$, proves the upper inequality of (1). In this argument reflection positivity is used only in the **original** Wilson law. It is not assumed for the effective measure on arbitrary stop-level sets.
@@ -102,7 +102,7 @@ The [literal posterior at a fixed stop](fixed-stress.md) is exponentially locali
 There is a second family with no size limit at all on the other arguments. In this case isolate one fixed set $J$ of at most $N$ links. Suppose $V(X_J,X_{J^c})$ has zero mean under product Haar on $J$ for each fixed exterior. No restriction is needed on how the exterior enters. Then
 $$
      \mathbb E\operatorname{Var}(V\mid Y,X_{J^c})
-                                  \ge e^{-2 z_* N}\,\|V\|^2 .
+                                  \ge e^{-2 z_* N}\thinspace \|V\|^2 .
 $$
 Indeed at fixed $Y,X_{J^c}$ the ratio of the maximum to minimum of the density on $J$ is at most $e^{2z_*N}$. The conditional variance is bounded below by the minimum density times the Haar second moment. The conditional second moment is at most the maximum density times that same Haar second moment. This proves the assertion. Consequently (1)'s fractional lower bound and (2) hold with $I=J$ and $c_{m,N}/C$ replaced by $e^{-2z_*N}$.
 

@@ -11,7 +11,7 @@ $$
 Each pair is purely spatial. On the November history with the full operator product expansion (OPE) and matching hypotheses specified below, we obtain
 $$
  \boxed{\quad
- \frac{\pi^2}{2}\, r^4\log^2(1/r)
+ \frac{\pi^2}{2}\thinspace  r^4\log^2(1/r)
                    [B_1(r;z)-B_2(r;z)]
  \ \longrightarrow\ [T^E_{11}(z)-T^E_{22}(z)] .
  \quad} \tag{1}
@@ -39,14 +39,14 @@ The [released matched run][run] and [matching interface][lean] distinguish the s
 
 In the orthonormal colour convention of the free frame write $A$ for a positive two-plane and set
 $$
- S^0=\tfrac12\sum_{A,c}:\!(F_A^c)^2\!:,\qquad
- T^0_{ii}=S^0-\sum_{A\ni i,c}:\!(F_A^c)^2\!: .
+ S^0=\tfrac12\sum_{A,c}:\negthinspace (F_A^c)^2\negthinspace :,\qquad
+ T^0_{ii}=S^0-\sum_{A\ni i,c}:\negthinspace (F_A^c)^2\negthinspace : .
 $$
 The minus sign uses the translation flux in (65.10). At unit separation along $e_i$, the Maxwell two-form covariance in this basis is diagonal with entries
 $(1-2\mathbf1_{i\in A})/\pi^2$
 and the colour identity, by [the double curl in (51.2)][curl]. In the OPE of $S^0$ with itself, one cross contraction therefore gives at weight four
 $$
-       \frac1{\pi^2}\sum_{A,c}(1-2\mathbf1_{i\in A}):\!(F_A^c)^2\!:
+       \frac1{\pi^2}\sum_{A,c}(1-2\mathbf1_{i\in A}):\negthinspace (F_A^c)^2\negthinspace :
                =\frac{2}{\pi^2}T^0_{ii}. \tag{3}
 $$
 There are four choices of the two contracted legs cancelling the two factors $1/2$. Double contraction gives the common unit coefficient $3\dim\mathfrak g/\pi^4$. The uncontracted Wick product starts at weight eight.
@@ -57,7 +57,7 @@ Explicitly write
 $$
  \begin{split}
  r^4 J_r^{-1}(T^E_{11}-T^E_{22})&=a_r(T^0_{11}-T^0_{22}),\\
- r^4 J_r^{-1}\Theta&=4d_r S^0+4e_r\,1.
+ r^4 J_r^{-1}\Theta&=4d_r S^0+4e_r\thinspace 1.
  \end{split}
 $$
 The stress formula gives $a_r\to1$, $e_r$ smaller than every fixed power of the running coupling and
@@ -77,7 +77,7 @@ for some $\eta>0$. Allowing an arbitrarily small loss $0<\epsilon<\eta$, the est
 $$
  \left|S_\alpha\big(
        \mathscr R(1-Q_4)B_i\ (1-Q_4)B_j\big)\right|
- \le C_{d,\epsilon}\, r^{-8+2\eta-2\epsilon} .
+ \le C_{d,\epsilon}\thinspace  r^{-8+2\eta-2\epsilon} .
 $$
 The root factor is fixed. The same holds in the unselected hierarchy. Thus the normalized remainder norm is $O_{d,\epsilon}(r^{\eta-\epsilon}\log^2(1/r))=o(1)$. Equation (1) follows. Moving a pair from a smaller positive depth to any larger fixed $d$ applies the same contraction $e^{-(d-d_0)H}$ to every term and its limit. There is no contact insertion at $r=0$.
 
@@ -93,7 +93,7 @@ Define $\Psi_i(r)=[B_i(r;z)]$. A time difference $(1-e^{-uH})\Psi_i(r)$ kills th
 
 For completeness the exceptional positive lengths for a fixed band are isolated. The Gram kernel $\langle\Psi_1(r),\Psi_1(s)\rangle$ is real analytic locally for any $r,s>0$. Its four Euclidean insertions are separated. A fixed Euclidean rotation gives strictly ordered time projections throughout a small neighborhood. The [full relative tube after (45.4)][tube] is holomorphic there, so all the displacements can be varied analytically, including those originally at tied times. This applies also to the unselected reconstruction.
 
-For a Hilbert-space proof, expand the Gram kernel about $(r_0,r_0)$ with coefficients $k_{ab}$ bounded by $C\rho^{-a-b}$. The normalized differences $\Delta_t^a\Psi_1(r_0)/(a!\,t^a)$ form a Cauchy family, since each mixed inner product tends to $k_{aa}$. Their limits $v_a$ satisfy $\|v_a\|\le\sqrt C\,\rho^{-a}$. Pairings with $\Psi_1(r)$ and the norm square of the convergent vector series show $\Psi_1(r)=\sum_a v_a(r-r_0)^a$ for $|r-r_0|<\rho$. The squared norm after any bounded spectral projection is real analytic too.
+For a Hilbert-space proof, expand the Gram kernel about $(r_0,r_0)$ with coefficients $k_{ab}$ bounded by $C\rho^{-a-b}$. The normalized differences $\Delta_t^a\Psi_1(r_0)/(a!\thinspace t^a)$ form a Cauchy family, since each mixed inner product tends to $k_{aa}$. Their limits $v_a$ satisfy $\|v_a\|\le\sqrt C\thinspace \rho^{-a}$. Pairings with $\Psi_1(r)$ and the norm square of the convergent vector series show $\Psi_1(r)=\sum_a v_a(r-r_0)^a$ for $|r-r_0|<\rho$. The squared norm after any bounded spectral projection is real analytic too.
 
 Use all rational positive open intervals in the positive axis with nonzero stress weight. For each, the analytic squared norm is not identically zero by short-pair recovery. The union of the zero sets is at most countable. Outside it the pair sees every open interval carrying stress weight. This proves (2) by [the charge comparison](charge.md). The pair may also see lighter fields which drop out of its normalized short-distance limit. We have not proved equality of the two thresholds. The exceptional set is for a **fixed phase** or for the phase average. We do not take a union over an uncountable set of phases.
 
@@ -102,7 +102,7 @@ Use all rational positive open intervals in the positive axis with nonzero stres
 Fix $h$ as in [matching](matching.md) and $u=2h$. Choose $r_j=2(h+a_{m_0+j})$ for $j\ge1$. They accumulate at $2h>0$. At each fixed $j$, the center $z$ at $d=h$, both spatial offsets and all time translates are on a common allowed grid. For the unselected hierarchy put
 $$
  D_j=(1-\tau_u)B_1(r_j;z),\qquad
- C_n=\sum_{j\ge1}2^{-j}S(\mathscr R D_j\,\tau_{nu}D_j).
+ C_n=\sum_{j\ge1}2^{-j}S(\mathscr R D_j\thinspace \tau_{nu}D_j).
 $$
 All readings are nonnegative and their zeroth moments are bounded on this compact range of separations. Each is a four-point reading with its **whole-pair** time subtraction. Removing all Wick-disconnected terms instead would change the spectral test. By analyticity, a band missed at every $r_j$ would be missed at all positive $r$. The positive sum therefore has threshold $M_C$ satisfying
 $$

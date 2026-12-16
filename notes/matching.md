@@ -25,8 +25,8 @@ Start with $U_n=U\sim\omega$. At step $m\to m-1$ use the actual incoming couplin
 
 $$
 \prod_b Z_{\beta_m\kappa}^{-1}
- \exp[-\beta_m\kappa\,s(V_bQ_b^{-1})]\,dV_b,\qquad
- Z_z=\int e^{-z s(W)}\,dW,\qquad s(W)=1-\operatorname{Re}\operatorname{tr}W/3 .
+ \exp[-\beta_m\kappa\thinspace s(V_bQ_b^{-1})]\thinspace dV_b,\qquad
+ Z_z=\int e^{-z s(W)}\thinspace dW,\qquad s(W)=1-\operatorname{Re}\operatorname{tr}W/3 .
 $$
 
 Haar invariance normalizes each factor. Average over the choices with their actual probabilities to get $K_m$. The joint law is $\omega(dU_n)K_n\cdots K_{k+1}$. Marginals below $n$ need not be Wilson actions. Because $h/a_{m-1}$ is integral at every step here, translation by $u$ preserves the root offset. The path, shared tag and inverse-bond rules in §7.1 give covariance of this whole chain under that translation and the indicated reflection.
@@ -74,7 +74,7 @@ For the **exterior alone**, with $E_{\mathcal B}$ the projection, the exact cost
 
 $$
  |F_j-\langle E_{\mathcal B}D_k,E_{\mathcal B}v_j\rangle|
- \le\|D_k\|\,\|(1-E_{\mathcal B})v_j\|.
+ \le\|D_k\|\thinspace \|(1-E_{\mathcal B})v_j\|.
 $$
 
 These finite identities allow control of part of the variance using the bare Wilson conditional law. The unresolved quantity is the norm and spectral behavior of the surviving mean as the exterior is removed. Conditioning on the full coarse field alone gives a different conditional law. All ordered limits here and below refine at fixed $R,k$ first, then increase $R$ along the chosen subsequence, with $k$ fixed.

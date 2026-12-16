@@ -58,7 +58,7 @@ The factor two between the inner and outer mass widths is convenient. Any fixed 
 
 $$
  b_R=\min\left(b_0,\frac{c}{2R},
-                        \frac{1}{4\sqrt{C}\,R(PR)^{3/2}}\right).
+                        \frac{1}{4\sqrt{C}\thinspace R(PR)^{3/2}}\right).
  \tag{5}
 $$
 
@@ -67,7 +67,7 @@ Equation (4) is at most $N_b/4$ at every $b\le b_R$. Thus $M\ge b_R$ with contin
 **A version with no division or prior trigger decision.** Let $L_b$ be the inner two-point norm squared, with a smooth filter supported in $s\le b^2$ and strictly positive on $0<s<b^2$. Normalize the inner multiplier to lie in $[0,1]$. For example take the smooth function $\exp[-1/(1-s/b^2)]$ below the upper cutoff and zero beyond, with a smooth continuation outside the spectral cone. Then (3) is exactly the family of inequalities
 
 $$
-                 L_b\,[2 C_b(R)-N_b]\ge0 .
+                 L_b\thinspace [2 C_b(R)-N_b]\ge0 .
  \tag{3a}
 $$
 
@@ -88,7 +88,7 @@ There is also a direct finite-order inequality for a packet $v$ supported on the
 
 $$
  |\langle v,A_R v\rangle|
-      \le C'P (PR)^3 R^2\lVert s v\rVert\,\lVert v\rVert .
+      \le C'P (PR)^3 R^2\lVert s v\rVert\thinspace \lVert v\rVert .
  \tag{7}
 $$
 
@@ -164,7 +164,7 @@ Take the mesh and period limits at each fixed $k$ first. At a fixed $r$, $I$ is 
 Compress to external energies at most $3P$. Removing both heat factors costs at most $e^{6dP}$. Translate the entire slab by spatial translations and conjugate the resulting compressed operator by real time evolution for the time test. These are bounded operations. In particular the error in the ratio (2) from the central replacement is bounded by
 
 $$
-           C_{d,P,g,w}\,R^3 r^\eta\log^2(1/r),
+           C_{d,P,g,w}\thinspace R^3 r^\eta\log^2(1/r),
  \tag{13}
 $$
 

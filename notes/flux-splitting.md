@@ -230,11 +230,11 @@ For a constant elementary scalar background the trace of the gauge mass-squared 
 
 $$
  \delta m_{\rm gauge}^2(\mu)=\frac{3C_F}{16\pi^2}
-       \int_{\mu^2}^{\Lambda_c^2} g^2(\sqrt s)\,ds .
+       \int_{\mu^2}^{\Lambda_c^2} g^2(\sqrt s)\thinspace ds .
  \tag{13}
 $$
 
-Take $g$ constant at this order. Running it inside the integral is an improvement prescription. This is the positive gauge contribution for this regulator, with scalar self couplings omitted. By $[\int\delta m^2\phi^\dagger\phi,\Pi]=i\delta m^2\phi^\dagger$ the added divergence in the convention of the earlier (6)–(8) is $-\sqrt2\,\delta m^2\phi^\dagger\psi$. A spinor with a matched supersymmetric mass requires subtracting the corresponding supersymmetric scalar mass. A local matching counterterm is independent of the shell. Dimensional subtraction of a scaleless integral gives zero instead. Even imposing a sharp scale by hand cannot turn (13) into a QCD mass prediction.
+Take $g$ constant at this order. Running it inside the integral is an improvement prescription. This is the positive gauge contribution for this regulator, with scalar self couplings omitted. By $[\int\delta m^2\phi^\dagger\phi,\Pi]=i\delta m^2\phi^\dagger$ the added divergence in the convention of the earlier (6)–(8) is $-\sqrt2\thinspace \delta m^2\phi^\dagger\psi$. A spinor with a matched supersymmetric mass requires subtracting the corresponding supersymmetric scalar mass. A local matching counterterm is independent of the shell. Dimensional subtraction of a scaleless integral gives zero instead. Even imposing a sharp scale by hand cannot turn (13) into a QCD mass prediction.
 
 In QCD use $D_{ka}=\epsilon_{abc}\epsilon_{kij}(q_i^{bT}C\gamma_5 q_j^c)/2$ with a common parallel transport for separated fields. The local scalar has dimension three and is colored. Normalize a low-energy field by matching *singlet* correlators, for instance with one common static fundamental spectator as in [the endpoint calculation](https://github.com/arivero/qcdstring/blob/f5c0adef06193ad2da4107d32cffdfc3a6d0ba8b/outputs/2025-where-the-flux-lives/endpoint-partner-test.md). There is no isolated physical diquark propagator in this prescription. In the static two-channel effective Hamiltonian with canonical first time derivative, its **residual mass difference** is fixed by
 

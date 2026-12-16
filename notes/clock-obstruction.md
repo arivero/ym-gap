@@ -89,7 +89,7 @@ The same coefficient comparison, taking $D'$ large first, gives increase at most
 For a fixed matrix product $J_I$ the sum norm on link arrays gives
 $$
           \|J_I\|_{1\to1}^q
-            \le C_q\,(\#\text{output slots})^{q-1}
+            \le C_q\thinspace (\#\text{output slots})^{q-1}
                            \sum_{b,e}\|(J_I)_{be}\|_{\rm HS}^q .
 $$
 For $q=2$ place an identity color tensor on the repeated input edge, and sum the diagonal color contraction at the chosen output edge. This gives the squared Hilbert–Schmidt norm. For $q=4$ take two copies of that pairing. In both cases each endpoint contraction produces a **nonnegative scalar** on the remaining field, and discards the complementary channel. These assertions are for the actual integrand or its conditional expectation, even though its representation includes signed entries.

@@ -15,7 +15,7 @@ $$
 $$
 This is [the two-copy construction](far-information.md#5-a-pressure-test-in-the-original-law) followed by restriction. Every finite strip in this family has the same marginal in a larger one. Both laws are invariant under all spatial translations. For a real reading,
 $$
-  (Q-P)(D\,\Theta D)=\|F_-\|^2-\|F_0\|^2
+  (Q-P)(D\thinspace \Theta D)=\|F_-\|^2-\|F_0\|^2
                        \ \ge\ \|F_0\|^2-\|F_+\|^2\ge0 .          \tag{2}
 $$
 Here and below a probability applied to a function denotes its expectation. The two norms at the right of (2) are the antipodal and moving-boundary norms in the original problem.
@@ -40,7 +40,7 @@ Use a packing of the larger testing boxes so that every other active set is disj
 
 ## 3. A recovery test with a fixed physical support
 
-Let $O=D\,\Theta D$ and approximate it by a function on just the nonnegative-time part of the strip plus a finite sum of conditional differences. More precisely write
+Let $O=D\thinspace \Theta D$ and approximate it by a function on just the nonnegative-time part of the strip plus a finite sum of conditional differences. More precisely write
 $$
        O=V+\sum_{\alpha=1}^l (I-\mathcal R_{I_\alpha})U_\alpha +e .
                                                                     \tag{4}
@@ -64,18 +64,18 @@ Fix temporal gauge in the strip by transports from time zero along the time line
 Suppose the earliest occupied layer is $t-1<0$. Let $v$ be the finite list of spatial links read there, let $u$ be the same link positions at $t$, and let $y$ include every other needed argument at times $\ge t$. Add to $y$ the spatial neighbors of $u$ and the time-$t+1$ matching links. Redraw only $u$. Its conditional density relative to product Haar is proportional to
 $$
        k(v,u)H(u;y),\qquad
-       k(v,u)=\prod_i\exp\!\left[\frac{\beta}{3}
+       k(v,u)=\prod_i\exp\negthinspace \left[\frac{\beta}{3}
                                \operatorname{Re}\operatorname{tr}(v_i u_i^{-1})\right].
 $$
 The positive continuous $H$ contains the incident spatial plaquettes at $t$ and the other temporal plaquettes through $u$. No other earlier link appears in these terms. The formula holds also for $t=0$, since the time transports are fixed during this redraw. It is an ordinary conditional identity for $P$ used as a test of $Q$.
 
 For a continuous $A(v,u,y)$ form
 $$
-       B(v,y)=\int k(v,u)H(u;y)A(v,u,y)\,du .
+       B(v,y)=\int k(v,u)H(u;y)A(v,u,y)\thinspace du .
 $$
-We can uniformly approximate $B$ by functions $\int k(v,u)C(u,y)\,du$ with $C$ continuous. To see density, on one $SU(3)$ factor expand the exponential in the characters of the fundamental and its conjugate, with positive coefficients at all powers for $\beta>0$. Each product is the character of a tensor product and decomposes with nonnegative multiplicities. Every coefficient of a polynomial in matrix entries and their conjugates belongs to a sum of such representations. The exponential series converges absolutely and uniformly by the trace bound. By orthogonality the convolution acts on each irreducible matrix coefficient by a strictly positive scalar, its character coefficient divided by its dimension. In particular every finite polynomial is in its range. Tensoring gives the assertion on any finite list. Polynomial approximation on the joint compact product, using the entries in $v$ and continuous coefficients in $y$, proves the claim. Only a **finite** inverse is used at any tolerance.
+We can uniformly approximate $B$ by functions $\int k(v,u)C(u,y)\thinspace du$ with $C$ continuous. To see density, on one $SU(3)$ factor expand the exponential in the characters of the fundamental and its conjugate, with positive coefficients at all powers for $\beta>0$. Each product is the character of a tensor product and decomposes with nonnegative multiplicities. Every coefficient of a polynomial in matrix entries and their conjugates belongs to a sum of such representations. The exponential series converges absolutely and uniformly by the trace bound. By orthogonality the convolution acts on each irreducible matrix coefficient by a strictly positive scalar, its character coefficient divided by its dimension. In particular every finite polynomial is in its range. Tensoring gives the assertion on any finite list. Polynomial approximation on the joint compact product, using the entries in $v$ and continuous coefficients in $y$, proves the claim. Only a **finite** inverse is used at any tolerance.
 
-Put $A'=C(u,y)/H(u;y)$. This is a bounded function with no earlier layer. By choosing the approximation error smaller than the desired tolerance times $\min_{v,y}\int k(v,u)H(u;y)\,du>0$ we have $\|\mathcal R_I(A-A')\|_\infty$ below the tolerance. Use
+Put $A'=C(u,y)/H(u;y)$. This is a bounded function with no earlier layer. By choosing the approximation error smaller than the desired tolerance times $\min_{v,y}\int k(v,u)H(u;y)\thinspace du>0$ we have $\|\mathcal R_I(A-A')\|_\infty$ below the tolerance. Use
 $$
        A=A'+(I-\mathcal R_I)(A-A')+\mathcal R_I(A-A')
 $$

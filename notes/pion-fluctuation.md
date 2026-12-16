@@ -8,7 +8,7 @@ Here we perform both tests for the [Wilson geometry](matching.md). A plaquette r
 
 ## A conditional Wilson version of (M5)
 
-Use the metric $-\operatorname{tr}(XY)$ on $SU(N)$ and $\beta\ge1$. Fix a plaquette $p$ and a link $e$ in it. Condition on all other links, using $W=U_p$ as the remaining variable. This change is an isometry and preserves Haar. For the conditional law $\rho\,dW$ the negative log density has Hessian bounded above by $6\beta/N$ times the metric, from the six staples. Write $c_A=2N$ for the adjoint Casimir in the diffusion metric and $K=6(N^2-1)/N$. For any adjoint-valued form-domain function $f$ of the field we claim
+Use the metric $-\operatorname{tr}(XY)$ on $SU(N)$ and $\beta\ge1$. Fix a plaquette $p$ and a link $e$ in it. Condition on all other links, using $W=U_p$ as the remaining variable. This change is an isometry and preserves Haar. For the conditional law $\rho\thinspace dW$ the negative log density has Hessian bounded above by $6\beta/N$ times the metric, from the six staples. Write $c_A=2N$ for the adjoint Casimir in the diffusion metric and $K=6(N^2-1)/N$. For any adjoint-valued form-domain function $f$ of the field we claim
 $$
  \boxed{\quad
    \|\nabla_e f\|_\rho^2+\beta\|(\operatorname{Ad}W-I)f\|_\rho^2
@@ -18,9 +18,9 @@ $$
 $$
 This is a nonnegative multiplication matrix depending only on the plaquette. At a fixed $W$ it always has null directions. The assertion includes $f$ that depend on the very link being averaged. It refers to the ordinary derivative of the Lie algebra coordinates in a fixed frame.
 
-Write $X_i$ for derivatives along $W\mapsto e^{tT_i}W$ in an orthonormal basis, and $s_i=X_i\log\rho$. Put $F=\|f\|_\rho$, $D=\|\nabla_e f\|_\rho$, and $Z=\||s|\,|f|\|_\rho$. Haar integration by parts gives
+Write $X_i$ for derivatives along $W\mapsto e^{tT_i}W$ in an orthonormal basis, and $s_i=X_i\log\rho$. Put $F=\|f\|_\rho$, $D=\|\nabla_e f\|_\rho$, and $Z=\||s|\thinspace |f|\|_\rho$. Haar integration by parts gives
 $$
- Z^2\le K\beta F^2+2ZD,\qquad Z\le \sqrt{K\beta}\,F+2D.
+ Z^2\le K\beta F^2+2ZD,\qquad Z\le \sqrt{K\beta}\thinspace F+2D.
 $$
 Indeed $-\sum X_i^2\log\rho\le K\beta$. Let $P=\operatorname{Ad} W$, $J_i=\operatorname{ad} T_i$, $u=(P-I)f$ and $U=\|u\|_\rho$. Since $\sum_i J_i^*J_i=c_A I$ and $X_iP=J_iP$,
 $$

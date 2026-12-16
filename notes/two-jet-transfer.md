@@ -112,13 +112,13 @@ $$
 $$
 The aggregated four by four matrix is positive semidefinite, so the sum of the absolute values of its entries is at most $4T$. The leading flat step preserves $T$. For the change in trace in (2) we have
 $$
- \left|\mathfrak t\,\mathcal B_i(c,F,G)-
-             \frac{27}{44} b_0\log L\,T\right|
-       \le C_J\sqrt{1+\log L}\,Y,                                \tag{6}
+ \left|\mathfrak t\thinspace \mathcal B_i(c,F,G)-
+             \frac{27}{44} b_0\log L\thinspace T\right|
+       \le C_J\sqrt{1+\log L}\thinspace Y,                                \tag{6}
 $$
 where $\mathfrak t$ takes the same sum and trace.
 
-For $c$ this is precisely [lattice shell (8)](lattice-shell.md#6-offsets-and-input-frames). The uniform residue is important because $e$ is fixed relative to the old anchor while its residue within the next block varies. The mixed first-order input costs at most $C_J\sqrt{1+\log L}\,F_*$ by the first-variation estimate there, Cauchy–Schwarz and the bounded single-link variance on the transverse representative. Indeed the linear input kills gradients, so gauge changes of the fine field at this order give the same coefficient. Any additional rotation of the input tensor differentiates the complementary part within the complementary space and is killed by the invariant projection on a flat transport. The $G$ term costs at most $C_J G_*$ by two bounded field variances on the same transverse representative. This proves (6).
+For $c$ this is precisely [lattice shell (8)](lattice-shell.md#6-offsets-and-input-frames). The uniform residue is important because $e$ is fixed relative to the old anchor while its residue within the next block varies. The mixed first-order input costs at most $C_J\sqrt{1+\log L}\thinspace F_*$ by the first-variation estimate there, Cauchy–Schwarz and the bounded single-link variance on the transverse representative. Indeed the linear input kills gradients, so gauge changes of the fine field at this order give the same coefficient. Any additional rotation of the input tensor differentiates the complementary part within the complementary space and is killed by the invariant projection on a flat transport. The $G$ term costs at most $C_J G_*$ by two bounded field variances on the same transverse representative. This proves (6).
 
 To see why the absolute sizes will not replace $T$ by a larger log coefficient, use two more bounds for the flat step. For each input orientation the probability vector $p_{\cdot e}$ changes by at most $C_J/L$ in sum norm when shifting the fine site one step. The first difference of a $J$-fold box convolution has supremum at most $C_J L^{-5}$, by taking a difference on one box and convolving with another. Sum over the $L$ connector positions, normalize by $L^3$ and count the $C_J$ overlapping patches. Replacing both columns by their values at the old anchor therefore costs at most $(C_J/L)C_*$. In the replacement use positivity of the aggregated matrix. For the twelfth moment use the offset bound above and $(x+y)^{12}\le2^{11}(x^{12}+y^{12})$. We obtain
 $$

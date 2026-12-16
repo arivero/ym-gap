@@ -8,7 +8,7 @@ The [strip theorem](strip-loss.md) allows one short slab at a time for the diffu
 
 Work at finite cutoff. One can use the full torus with $x$ the two conditioning slices, or a single strip with $x$ its middle slice, conditioning throughout on the exterior, including the other seam. Write the normalized law as
 $$
-      \mu(dx)\,\nu_-(dy_-\mid x)\,\nu_+(dy_+\mid x).
+      \mu(dx)\thinspace \nu_-(dy_-\mid x)\thinspace \nu_+(dy_+\mid x).
 $$
 Here $y_\pm$ include every temporal link of their open slabs. The scalar reading $g=g(x)$ can depend on the frozen parameters. Use $g=\widehat G_j$ with its **original** normalization in each of the single-strip calculations. Compute the quadratic forms below first at fixed exterior and then average, with no division by a conditional norm.
 
@@ -26,7 +26,7 @@ $$
    \left\langle g,\frac{L_s}{L_s+s}g\right\rangle_\mu
    \le \left\langle g,\frac{A}{A+s}g\right\rangle
    \le \left\langle g,\frac{L_s}{L_s+s}g\right\rangle_\mu
-        +s\,\mathbb E\operatorname{Var}(d_x q\mid x).
+        +s\thinspace \mathbb E\operatorname{Var}(d_x q\mid x).
  \quad}                                                         \tag{2}
 $$
 The correction uses
@@ -103,7 +103,7 @@ These are normalized by the original variance. If only links strictly between th
 Take a seam angle $x$ uniform on the circle. Given $x$, draw two independent angles $y_\pm$ with densities proportional to $\exp(c\cos(y_\pm-x))$. Use the unit input $e^{ix}$. In $v=y-x$ coordinates the conditional equation is
 $$
  (-\partial_v^2+c\sin(v)\partial_v+s)Q=c\sin v,\qquad
- M_s=1+2\mathbb E[c\sin v\, Q(v)] .
+ M_s=1+2\mathbb E[c\sin v\thinspace  Q(v)] .
 $$
 Now $w=i e^{ix}/(1+sM_s)$ and $q=w(Q(v_-)+Q(v_+))$. In (2) the lower bound is $1/(1+sM_s)$ and the correction is
 $2s(\mathbb E Q^2+\operatorname{Var}Q')/(1+sM_s)^2$.

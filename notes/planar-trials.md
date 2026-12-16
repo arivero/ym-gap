@@ -58,7 +58,7 @@ Use a smooth envelope in $X/\sqrt t$ and an even envelope in $r/s$. A fixed phys
 
 ## 3. An analytic check of sensitivity
 
-In a flat two-body $L^2(d^3X\,d^3r)$ model use the polynomial above times
+In a flat two-body $L^2(d^3X\thinspace d^3r)$ model use the polynomial above times
 $$
                     e^{-2\nu|X|^2/t} e^{-|r|^2/(2s^2)},\qquad \nu>0 .
 $$
@@ -66,7 +66,7 @@ Take the target at width $s_0$ with the identical center profile. This model omi
 $$
                 \left(\frac{2ss_0}{s^2+s_0^2}\right)^7 .           \tag{3}
 $$
-Indeed the polynomial is quadratic in $r$, so the common angular factors leave $\int_0^\infty u^6 e^{-A u^2}\,du$ proportional to $A^{-7/2}$. Normalize the cross integral by the two self integrals. The reflection changes only the axial center profile in these functions. At $2d=b\sqrt t$, the odd trial has squared overlap with the normalized unprojected target equal to (3) times $(1-e^{-\nu b^2})/2$.
+Indeed the polynomial is quadratic in $r$, so the common angular factors leave $\int_0^\infty u^6 e^{-A u^2}\thinspace du$ proportional to $A^{-7/2}$. Normalize the cross integral by the two self integrals. The reflection changes only the axial center profile in these functions. At $2d=b\sqrt t$, the odd trial has squared overlap with the normalized unprojected target equal to (3) times $(1-e^{-\nu b^2})/2$.
 
 The original product of Gaussians $e^{-\nu(|x|^2+|y|^2)/t}$ has $s=\sqrt{t/\nu}$. For a fixed $s_0$ the factor in (3) then falls as $t^{-7/2}$. At $s/s_0=4$ the factor is exactly $(8/17)^7$. Loss of this trial can therefore reflect a poor choice of internal size. The calculation does not determine the Wilson overlap.
 

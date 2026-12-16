@@ -26,14 +26,14 @@ This is a physical bound on **every** $j$ at one chosen $h$. The right side can 
 
 Use the [stress shell law](infrared.md#what-follows-from-the-stress-identities) in the unselected hierarchy, with $p=|\mathbf p|$ and $E=\sqrt{p^2+s}$. Write $\sigma$ for the phase average. With the Fourier constants absorbed in $\sigma$,
 $$
-     d\mu=p^4\,d^3\mathbf p\,d\sigma(s)/(2E),\qquad
+     d\mu=p^4\thinspace d^3\mathbf p\thinspace d\sigma(s)/(2E),\qquad
            v_b(E)=e^{-bE}(1-e^{-2bE})
 $$
 in the cyclic representation $L^2(\mu)$. The ground vectors have been removed by the time difference. The Wilson normalization fixes a positive asymptotic intensity,
 $$
        \boxed{\qquad
              \Lambda^{-2} d\sigma(\Lambda^2 s)
-                 \ \longrightarrow\ c_T\,ds,\qquad
+                 \ \longrightarrow\ c_T\thinspace ds,\qquad
                   c_T=\frac{\dim\mathfrak g}{960\pi^5}
                       =\frac{1}{120\pi^5}\quad(SU(3)).
               \qquad}                                             \tag{3}
@@ -50,9 +50,9 @@ The fixed ground contribution is irrelevant to this asymptotic. The normalizatio
 In the shell formula
 $$
  C(t)=2\pi\int_0^\infty e^{-tE}
-                           \int (E^2-s)_+^{5/2}\,d\sigma(s)\,dE .
+                           \int (E^2-s)_+^{5/2}\thinspace d\sigma(s)\thinspace dE .
 $$
-Restrict $E$ to $[2\Lambda,3\Lambda]$ at $t=1/\Lambda$ to obtain $\sigma([0,\Lambda^2])\le C'\Lambda^2$ for $\Lambda\ge1$. Local finiteness handles smaller intervals. Hence the scaled measures in (3) have uniformly bounded mass on compact sets and a common linear growth bound. Along a vaguely converging subsequence use $t=u/\Lambda$ at every $u>0$ and pass to the integral by exponential domination. The limit measure must give $3\dim\mathfrak g/(\pi^4 u^8)$ in the last display. Laplace uniqueness determines the continuous inner expression at every $E$. Integrating that expression as a function of $E^2$ against $e^{-z E^2}\,d(E^2)$ gives $\Gamma(7/2)z^{-7/2}\int e^{-zs}d\sigma_{\rm lim}(s)$, determining the limit measure too. For $c_T ds$ the original integral equals $2880\pi c_T/u^8$. This proves (3).
+Restrict $E$ to $[2\Lambda,3\Lambda]$ at $t=1/\Lambda$ to obtain $\sigma([0,\Lambda^2])\le C'\Lambda^2$ for $\Lambda\ge1$. Local finiteness handles smaller intervals. Hence the scaled measures in (3) have uniformly bounded mass on compact sets and a common linear growth bound. Along a vaguely converging subsequence use $t=u/\Lambda$ at every $u>0$ and pass to the integral by exponential domination. The limit measure must give $3\dim\mathfrak g/(\pi^4 u^8)$ in the last display. Laplace uniqueness determines the continuous inner expression at every $E$. Integrating that expression as a function of $E^2$ against $e^{-z E^2}\thinspace d(E^2)$ gives $\Gamma(7/2)z^{-7/2}\int e^{-zs}d\sigma_{\rm lim}(s)$, determining the limit measure too. For $c_T ds$ the original integral equals $2880\pi c_T/u^8$. This proves (3).
 
 ## 2. Positive constants uniform in momentum
 
@@ -65,7 +65,7 @@ Use the continuous limit at $E=0$. In particular the factor $p^4$ common to the 
 $$
        b e^{2bp} I_l(b,p)
               =\frac{c_T}{2(l+1)}
-                       e^{2bp}\!\left[1-(1-e^{-2bp})^{l+1}\right]+o(1).
+                       e^{2bp}\negthinspace \left[1-(1-e^{-2bp})^{l+1}\right]+o(1).
                                                                     \tag{4}
 $$
 For bounded $x=bp$, substitute $s=b^{-2}z$, $u=bE=\sqrt{x^2+z}$. The integrand in the scaled measure is
@@ -80,9 +80,9 @@ The scaled integrand tends to $e^{-z}/2$, uniformly on compact $z$ sets. For $x\
 
 The three leading expressions in (4) are bounded above and bounded away from zero. Writing $y=1-e^{-2bp}$, the limiting ratios are
 $$
-     \frac{I_3}{I_2}=\frac34\,\frac{1-y^4}{1-y^3}+o(1)
+     \frac{I_3}{I_2}=\frac34\thinspace \frac{1-y^4}{1-y^3}+o(1)
                                   \ge3/4-o(1),\qquad
-     \frac{I_1}{I_2}=\frac32\,\frac{1-y^2}{1-y^3}+o(1)
+     \frac{I_1}{I_2}=\frac32\thinspace \frac{1-y^2}{1-y^3}+o(1)
                                   \le3/2+o(1).
 $$
 The factor $1-e^{-2bE}$ is the loss at step $b$. For $b\le h$ replacing it by $B_h$ can only improve both inequalities in the required directions. In particular every spatial superposition on one of these levels has a positive loss. This estimate includes momenta arbitrarily close to zero. Restricting to $p\ge p_0>0$ is unnecessary.
@@ -96,7 +96,7 @@ $$
 $$
 To check the largest unnormalized entry, cancel the factor $1-e^{-2bE}$ against the denominator of $B_h^{-1}$ by monotonicity. Since $1-e^{-2aE}\le 1-e^{-2bE}$ it remains to bound
 $$
-         \int e^{-b(E-p)}(1-e^{-2bE})\,\frac{d\sigma}{2E}
+         \int e^{-b(E-p)}(1-e^{-2bE})\thinspace \frac{d\sigma}{2E}
                                       \le C/b .
 $$
 Use $1-e^{-2bE}\le2(1-e^{-bE})$ and (4) at $b/2$ with $l=1$. The removed factor $e^{-(a+b)p}$ is restored before normalization, and (4) with $l=2$ proves (5). This calculation uses the nonnegative radial functions before allowing arbitrary complex coefficients.
@@ -121,8 +121,8 @@ A finite combination translates the same stress difference at each finer level c
 For (2), a finite family $u_1,\ldots,u_n$ uses the lower bound $b^*G^+ b$ on the squared projection with $G_{il}=\langle u_i,u_l\rangle$ and $b_i=\langle u_i,w_j\rangle$ at fixed depth $j$. Use the limiting Gram, or remove zero directions before inversion. These are all separated physical pairings. The supremum over finite families gives exactly the squared projection. For one preparation scale $h$ and its **whole spatial orbit** the captured square is
 $$
        \int_{\mathbb R^3} p^4
-            \frac{\left|\int e^{-jhE}v_h(E)^2\,d\sigma/(2E)\right|^2}
-                 {I_2(h,p)}\,d^3\mathbf p .
+            \frac{\left|\int e^{-jhE}v_h(E)^2\thinspace d\sigma/(2E)\right|^2}
+                 {I_2(h,p)}\thinspace d^3\mathbf p .
 $$
 Indeed the span of spatial exponentials is dense for the finite spatial measure of $v_h$ by uniqueness of Fourier transforms. The allowed grids suffice by continuity. The additional finer scales can only increase the captured square.
 

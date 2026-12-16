@@ -18,7 +18,7 @@ $$
 $$
 In particular [the two arithmetic conclusions](ordinary-loss.md#1-statement) hold whenever
 $$
-                         \log(1/b_J)=o\!\left(\sqrt J/\log J\right).
+                         \log(1/b_J)=o\negthinspace \left(\sqrt J/\log J\right).
                                                                     \tag{2}
 $$
 This permits, for example, an invariant mass density proportional near a positive edge to $\exp[-1/(s-M_*^2)^\alpha]$ for every $0<\alpha<1$. The hypothesis is only needed at a positive edge. The original unconditional implication from zero physical edge to zero arithmetic loss still applies.
@@ -42,7 +42,7 @@ $$
 
 The polynomial $P_j$ has real coefficients, degree $2m$ and no real zeros. Let $\mu_j$ count its complex zeros with multiplicity. For $r>0$ define the real Poisson average of the logarithm by
 $$
-        U_j(t,r)=\int_{\mathbb R} K_r(t-x)u_j(x)\,dx,\qquad
+        U_j(t,r)=\int_{\mathbb R} K_r(t-x)u_j(x)\thinspace dx,\qquad
                    K_r(x)=\frac{r}{\pi(x^2+r^2)}.
 $$
 Then
@@ -50,11 +50,11 @@ $$
       \partial_r U_j(t,r)=\int_{\mathbb C}
          \frac{r+|\operatorname{Im} z|}
            {(t-\operatorname{Re} z)^2+(r+|\operatorname{Im} z|)^2}
-                                    \,d\mu_j(z).                  \tag{4}
+                                    \thinspace d\mu_j(z).                  \tag{4}
 $$
 Indeed factor the polynomial and use the identity
 $$
-  \int_{\mathbb R} K_r(t-x)\log|x-z|\,dx
+  \int_{\mathbb R} K_r(t-x)\log|x-z|\thinspace dx
                =\log|t-\operatorname{Re}z+i(r+|\operatorname{Im}z|)|.
 $$
 Differentiate in $s=|\operatorname{Im}z|>0$. The convolution of $K_r$ and $\pi K_s$ is $\pi K_{r+s}$ by the Fourier multipliers $e^{-r|\xi|}$. Both sides minus $\log s$ tend to zero at infinity. Now differentiate the identity in $r$ to obtain (4).
@@ -74,7 +74,7 @@ $$
            \le C r\Big(m+(1+\log_+(J/r))\sum_{i=J}^{2J-1} c_i\Big).
                                                                     \tag{6}
 $$
-Indeed (4) at $t\in[j,j+1]$ has integrand at least $1/(8r)$ on the indicated disc. Thus it suffices to bound the sum of $\int_j^{j+1}\partial_r U_j(t,r)\,dt$. For the initial measure alone the answer is at most $2\pi m$, by integrating (4) over the whole real axis.
+Indeed (4) at $t\in[j,j+1]$ has integrand at least $1/(8r)$ on the indicated disc. Thus it suffices to bound the sum of $\int_j^{j+1}\partial_r U_j(t,r)\thinspace dt$. For the initial measure alone the answer is at most $2\pi m$, by integrating (4) over the whole real axis.
 
 For the changes use $u_j=u_J-\sum_{i=J}^{j-1}(u_i-u_{i+1})$, and sum the **adjacent intervals before taking absolute values**. Each difference at $i$ enters with the differentiated Poisson kernel integrated from $a=i+1$ to $b=2J$. The integral of that kernel as a function of $x$ is
 $$

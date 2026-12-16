@@ -110,7 +110,7 @@ All finite-coordinate marginal densities have positive lower bounds and uniform 
 Take a tube containing two fixed patches at distinct times with centers on the same spatial column. The bound applies to the actual functions of the observed patches even when the transverse positions of the other active links vary with time. For the exponentially localized field of [fixed stress §1](fixed-stress.md#1-local-norms-of-the-conditional-stress) we can apply (1) to the **full** conditional covariance given the tube exterior. The two readings may depend on every fixed exterior variable. Localize each in time to within a quarter of the separation, using the stronger box approximation at that radius. The cost in norm is exponentially small. Use the bounded fourth moments to truncate each at height given by an increasing exponential with sufficiently small exponent compared with $c_{m,q}$. Then (1) bounds the truncated conditional covariance exponentially, and the truncation errors retain a positive rate by Cauchy–Schwarz. This gives
 $$
     \big|C_j-\mathbb E[
-          \mathbb E[\Theta\tau_{ju}d\mid\mathcal E]\,
+          \mathbb E[\Theta\tau_{ju}d\mid\mathcal E]\thinspace 
           \mathbb E[d\mid\mathcal E]]\big|
                      \le C_{m,q,h} e^{-\eta_{m,q} j u},
                       \qquad \eta_{m,q}>0 .

@@ -8,7 +8,7 @@ Keep the notation
 $$
     M=M_*,\quad c=hM,\quad q=e^{-2c},\quad
     b_j=\frac{e_j}{e_0 q^j}
-              =\int e^{-2jh(E-M)}\,\frac{d\pi_h(E)}{e_0},
+              =\int e^{-2jh(E-M)}\thinspace \frac{d\pi_h(E)}{e_0},
        \quad H_J=1+\log(1/b_{2J+2}).
 $$
 Use $A_j=\|G_j\|^2$ and $\ell_j=1-A_{j+1}/A_j$, with the physical limits in [the prescribed order](directional.md#exact-rate-in-both-ordered-limits). Then the following statements hold.
@@ -16,7 +16,7 @@ Use $A_j=\|G_j\|^2$ and $\ell_j=1-A_{j+1}/A_j$, with the physical limits in [the
 * If $H_J=o(\sqrt J)$, both mean absolute errors in [ordinary loss (3)](ordinary-loss.md#1-statement) tend to zero. In particular the ordinary average tends to $1-e^{-2hM}$.
 * If $M>0$ and $H_J=O(\sqrt J)$, then
 $$
-             \liminf_{J\to\infty}\mathcal L\,\frac1J\sum_{j<J}\ell_j>0 .
+             \liminf_{J\to\infty}\mathcal L\thinspace \frac1J\sum_{j<J}\ell_j>0 .
                                                                     \tag{1}
 $$
 In this case we claim positivity only. Even $H_J=O(\sqrt J)$ on an unbounded subsequence suffices for a positive upper average.
@@ -84,7 +84,7 @@ $$
 $$
 For example subtract the disc Green functions with poles $i\eta,-i\eta$ and take the inward normal derivative on the diameter divided by $2\pi$. The disc Green function at a pole $a$ is $\log|(R_1^2-\bar a z)/(R_1(z-a))|$. Integrating the density gives $1-(4/\pi)\arctan(\eta/R_1)$. The arc term is nonpositive. Subharmonic comparison therefore gives
 $$
-   \int_{-R_1}^{R_1} P_\eta(x)\big(g(t)-u(x)\big)\,dx
+   \int_{-R_1}^{R_1} P_\eta(x)\big(g(t)-u(x)\big)\thinspace dx
                 \le \frac{4 |g(t)|}{\pi}\arctan(\eta/R_1)+O_t(\eta^2).
 $$
 One may truncate the logarithm below first, then send the truncation away. The nonzero analytic function has only finitely many zeros in the closed half-disc. Near zero on the diameter $g(t)-u(x)=O_t(x^2)$, and the other log singularities are integrable. Multiply by $\pi/\eta$ and pass to the limit. Now substitute the diameter upper bound for $u$ and change variables $s=x^2$. This proves (4), keeping the sign of the earlier deviations.
@@ -93,7 +93,7 @@ One may truncate the logarithm below first, then send the truncation away. The n
 
 Put $G(t)=g(t)$ for $J/2\le t\le3J$ and zero elsewhere on the real line. Use its bounded-variation representative for integrals. Define the left half derivative without its normalization by
 $$
-             D G(t)=\int_0^\infty \frac{G(t)-G(t-s)}{s^{3/2}}\,ds .
+             D G(t)=\int_0^\infty \frac{G(t)-G(t-s)}{s^{3/2}}\thinspace ds .
 $$
 It exists almost everywhere in $L^1$. Indeed the integral of the absolute numerator in $t$ is at most the smaller of $s\operatorname{Var}G$ and $2\|G\|_1$. This also permits integration in either order and gives $\int D G=0$.
 
@@ -103,7 +103,7 @@ $$
 $$
 The correction with $R_1^{-2}s^{-1/2}$ and the tail past $R_1^2$ cost at most $C H_J/R_1$. The cut at the left endpoint costs at most $C H_J/\sqrt{t-J/2}$. Before the interval the derivative is zero. After it the absolute integral is bounded by
 $$
-         \int_{J/2}^{3J} |g(v)|\frac{2\,dv}{\sqrt{3J-v}}
+         \int_{J/2}^{3J} |g(v)|\frac{2\thinspace dv}{\sqrt{3J-v}}
                         \le C H_J\sqrt J .
 $$
 Since the derivative integrates to zero, the bound on its positive part proves
@@ -114,7 +114,7 @@ Taking absolute values in (4) before this cancellation would not be justified.
 
 For $k(t)=\mathbf1_{t>0}/\sqrt t$ the Abel identity gives $D G=2 k*dG$, with $dG$ the distributional derivative measure. Indeed integrate that measure over $(t-s,t]$ first and then integrate $s^{-3/2}$. Also $k*k=\pi\mathbf1_{t>0}$ by a direct beta integral. These convolutions are locally absolutely integrable using the total variation measure and support bounded below. Thus $G=(2\pi)^{-1} k*D G$ almost everywhere. Since $\|k(\cdot+v)-k\|_1=4\sqrt v$ for $v>0$, (5) yields
 $$
-       \boxed{\quad \int_{\mathbb R}|G(t+v)-G(t)|\,dt
+       \boxed{\quad \int_{\mathbb R}|G(t+v)-G(t)|\thinspace dt
                               \le C H_J\sqrt{Jv} .\quad}           \tag{6}
 $$
 

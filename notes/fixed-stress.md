@@ -7,7 +7,7 @@ The long-time calculation can now use a single observable, without a family inde
 Here is the result. Take a sufficiently high but fixed level $m$ and write $b_m=\lceil\widehat\beta_m^{12}\rceil$. On a limiting probability $\mu$ of $U_m$ on the infinite lattice of spacing $a_m$ there is a real gauge-invariant $f\in L^4(\mu)$, with the estimates below, such that for $d=f-\tau_{2h} f$ and $u=2h$,
 $$
         \boxed{\quad
-          \left|e_j-\int (\Theta\tau_{ju}d)d\,d\mu\right|
+          \left|e_j-\int (\Theta\tau_{ju}d)d\thinspace d\mu\right|
                      \le C_{m,h}\exp[-\nu_m j u],\qquad
                   \nu_m=\frac{c_0}{a_m b_m}>0 .
         \quad}                                                     \tag{1}
@@ -18,7 +18,7 @@ By choosing $m$ sufficiently high once, the right side is exponentially small re
 $$
       E_{\rm up}=-u^{-1}\log(e_1/e_0).
 $$
-Positivity of the [physical measure](transfer.md#identifying-the-limit-and-the-exact-edge) gives $e_j\ge e_0 e^{-E_{\rm up}ju}$ by Jensen for integer $j\ge1$. Since $\nu_m\to\infty$ we can take $\nu_m>E_{\rm up}$. Thus the remaining correlation $C_j=\int(\Theta\tau_{ju}d)d\,d\mu$ is strictly positive on a late tail and
+Positivity of the [physical measure](transfer.md#identifying-the-limit-and-the-exact-edge) gives $e_j\ge e_0 e^{-E_{\rm up}ju}$ by Jensen for integer $j\ge1$. Since $\nu_m\to\infty$ we can take $\nu_m>E_{\rm up}$. Thus the remaining correlation $C_j=\int(\Theta\tau_{ju}d)d\thinspace d\mu$ is strictly positive on a late tail and
 $$
       C_j/e_j=1+O_{m,h}(e^{-(\nu_m-E_{\rm up})ju}),\qquad
       \lim_{j\to\infty}\left(1-\frac{C_{j+1}}{C_j}\right)
@@ -45,7 +45,7 @@ $$
 $$
 with $S_l$ its retained links. Its $L^2$ norm decays exponentially by [stopped literal (2)](stopped-literal.md#1-statement), and interpolation with the bounded $2p$ moments gives exponential decay in every fixed $L^p$ after decreasing the rate. Apply the same difference-quotient estimate, now with the $L^p$ derivative bounds (3) at order $r+1$ for the integral error. Shifted norms cost a fixed factor as above. With $\epsilon$ an appropriately small exponential in $l/b_m$ the difference of derivatives decays as well. If a link is outside the ball the derivative of its approximation vanishes. In particular for some $c>0$,
 $$
-          \sup_{n,R}\mathbb E\sum_e e^{c\,d(z,e)/b_m}
+          \sup_{n,R}\mathbb E\sum_e e^{c\thinspace d(z,e)/b_m}
                                    |\nabla_e f_{n,z}|^2<\infty .  \tag{4}
 $$
 Here and below use the high tails. For a link beyond a quarter period choose a smaller ball of fixed fractional radius. The four-dimensional count is absorbed by the exponential. This is a true positive-radius locality bound on the derivative on the stopped group.

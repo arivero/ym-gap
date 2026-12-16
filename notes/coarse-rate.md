@@ -13,7 +13,7 @@ This uses [conditional screening](conditional-screening.md) and the [pinned sour
 Keep $h=a_{m_0}$ and $u=2h$ as in [the matching prescription](matching.md). Fix a sufficiently high $m>m_0$ satisfying the cover demands in [screening §1](conditional-screening.md#1-statement-and-inputs) and write
 $$
      X=U_m,\quad B=\widehat\beta_m,\quad b=\lceil B^{12}\rceil,
-                        \qquad \kappa_m=\frac{c_0}{b\,a_m}.
+                        \qquad \kappa_m=\frac{c_0}{b\thinspace a_m}.
 $$
 Here $c_0>0$ is an absolute constant, decreased as necessary. In particular $\kappa_m\to\infty$ as $m$ increases. We use **one** $m$ for all sufficiently large fixed matching levels $k>m$, all cutoffs $n\ge k$ and all the large periods. The representative at level $k$ is $d_k=Y_{h}-Y_{3h}$ evaluated on $U_k$ before averaging to the fine field. Its pullback is $D_k$ and its supremum bound is $2C_k$. For an individual cell center $z$ on the $h$ grid set
 $$
@@ -24,7 +24,7 @@ The second variable keeps only links within $l$ native stop steps of $z$. Both a
 $$
  \boxed{\quad
      \|f_z\|_\infty,\|f_z^{(l)}\|_\infty\le C_k,\qquad
-     \|f_z-f_z^{(l)}\|_2\le C_{k,m}\,e^{-\kappa_m a_m l}.
+     \|f_z-f_z^{(l)}\|_2\le C_{k,m}\thinspace e^{-\kappa_m a_m l}.
        \quad}                                                     \tag{1}
 $$
 This holds for $0\le l\le R/(4a_m)$.
@@ -34,7 +34,7 @@ $$
  \boxed{\quad
    \left|\omega((\Theta\tau_{ju} D_k)D_k)
           -\mathbb E[(\Theta\tau_{ju}d)d]\right|
-          \le C_{k,m}\,e^{-\kappa_m j u} .
+          \le C_{k,m}\thinspace e^{-\kappa_m j u} .
        \quad}                                                     \tag{2}
 $$
 One may require $R>4(ju+8h)$ since the physical limits are taken at fixed $j$. For small separations enlarge the prefactor. No factor depending on the volume is present. Both differences are centered. The square of a conditional prediction and the full two-point reading need not coincide for this comparison.
@@ -72,7 +72,7 @@ in every selected phase. In particular the [equal-weight physical loss](window-l
 For example, it suffices to establish on all these limiting marginals a covariance bound on local functions of the form
 $$
        |\operatorname{Cov}(f,g)|\le C(1+|S_f|+|S_g|)^p
-          e^{-\theta\,{\rm dist}(S_f,S_g)}
+          e^{-\theta\thinspace {\rm dist}(S_f,S_g)}
                                 \|f\|_\infty\|g\|_\infty
 $$
 for native supports $S_f,S_g$ with fixed $p,\theta>0$. Take radii $l$ equal to one third of the original native separation, rounding down. The local covariance then has a polynomial prefactor times $e^{-\theta j u/(3a_m)}$ up to fixed margins. Replacing the two means costs $O_{k,m}(e^{-\kappa_m j u/3})$ by (1). This proves (3) at any smaller positive common rate. Only the single measured difference in (3) is needed if the general bound is unavailable.

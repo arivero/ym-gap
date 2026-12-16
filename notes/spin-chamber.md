@@ -89,7 +89,7 @@ $$
         \dot w&=\tfrac16 [u,[\omega,u]]+O(\tau^2 |u|^2).
  \end{split}
 $$
-Indeed $w=\int_0^1e^{r\operatorname{ad}_\omega}u\,dr$. The displayed formulas hold sitewise. By the Haar expansion in [the cell proof](good-cells.md#3-coercivity-on-that-domain), $-\nabla^2\log J=(6/12)I+O(\tau)$ on this chart. The real Hessian is the Riemannian action Hessian on $w$, plus the action score on $\dot w$ and the Jacobian term. Normalize $\sum |u|^2=1$.
+Indeed $w=\int_0^1e^{r\operatorname{ad}_\omega}u\thinspace dr$. The displayed formulas hold sitewise. By the Haar expansion in [the cell proof](good-cells.md#3-coercivity-on-that-domain), $-\nabla^2\log J=(6/12)I+O(\tau)$ on this chart. The real Hessian is the Riemannian action Hessian on $w$, plus the action score on $\dot w$ and the Jacobian term. Normalize $\sum |u|^2=1$.
 
 Use the [midpoint square](spin-curvature.md#1-completing-the-square-before-averaging) on $w$. The score term on the positive bonds is
 $$

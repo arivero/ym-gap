@@ -76,8 +76,8 @@ $$
 $$
 Set $r_i=1$ for a zero vector. These are **joint-sweep losses**, distinct from both the link resolvent losses and the actual moving fractions. On each finite history $r_i$ is nonincreasing until a possible zero, since
 $$
-       1-r_i=\frac{\int_0^1 x^{2i+1}\,d\nu_d(x)}
-                       {\int_0^1 x^{2i}\,d\nu_d(x)}
+       1-r_i=\frac{\int_0^1 x^{2i+1}\thinspace d\nu_d(x)}
+                       {\int_0^1 x^{2i}\thinspace d\nu_d(x)}
 $$
 and tilting by $x^2$ increases the mean of $x$. If a power vanishes after a nonzero input, the measure was supported at zero and the preceding losses were already one. Also $\|v_{i+1}\|^2\le(1-r_i)\|v_i\|^2$.
 
@@ -142,7 +142,7 @@ $$
 The first identity is the tower property applied to the conditional noise integration on $I$. Everything used by $Z$ is kept by $Q$, giving the second. The component at $1/2$ of the spectral measure on $d$ thus has mass at least $a^2/C$ uniformly on the tails. For any integer $i\ge0$ this proves
 $$
            \langle S^i d,(I-S) S^i d\rangle
-                    \ge \frac{a^2}{2C}\,4^{-i},\qquad
-                   \mathcal L r_i\ge c_{m,h}\,4^{-i} .             \tag{5}
+                    \ge \frac{a^2}{2C}\thinspace 4^{-i},\qquad
+                   \mathcal L r_i\ge c_{m,h}\thinspace 4^{-i} .             \tag{5}
 $$
 This part of the actual forced response is exactly calculable at every depth, including after leaving the translation span. For the rate in (4) we need an estimate **relative to the full surviving norm** that remains positive at large $i$. Formula (5) controls one component of that norm.

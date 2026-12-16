@@ -32,7 +32,7 @@ Use the actual sampled field $U_m$ at a high **fixed** stop. Write $\lambda=a_m\
 Let $w_{m,i}$ be the decreasing list of squared singular values of $V_{Q_m}$, padded by zeros. Arrange $w_i$ in the same order. For fixed $T$, with the partitions specified in §3,
 $$
           \boxed{\quad \lim_{m\to\infty}
-            \sup_{R\ge2T,\,n>m} \sum_i |w_{m,i}-w_i|=0 .\quad}     \tag{3}
+            \sup_{R\ge2T,\thinspace n>m} \sum_i |w_{m,i}-w_i|=0 .\quad}     \tag{3}
 $$
 The supremum is on the admitted high tails with $a=a_n$ and the stated common choices. The probabilities in the table still depend on the finer regulator. Their **number** does not. This result uses no hypothesis on a lower gap in growing volume.
 
@@ -83,7 +83,7 @@ $$
 $$
 By the bridge property on the geometric-mean circle, averaging the conditional relative entropy over its centers gives exactly $f(\ell-2r)-f(\ell)$. This works for **either** pairing. The average of $D_{\rm KL}(U\Vert W)+D_{\rm KL}(V\Vert W)$ is thus $4k$ times that difference.
 
-For two probabilities write $\mathfrak h^2=1-\int\sqrt{dU\,dV}$. The square root $\mathfrak h$ is a metric by the $L^2$ norm, and $\mathfrak h^2(U,W)\le D_{\rm KL}(U\Vert W)/2$ by Jensen. Hence $\mathfrak h^2(U,V)$ is at most the sum of the two relative entropies above. Its expectation under the normalized geometric mean of the centers is exactly the left side in (4), by disintegrating the affinity. This proves (4) from (5). In particular there is no uncontrolled likelihood ratio for a change from the original law to the exchanged circle.
+For two probabilities write $\mathfrak h^2=1-\int\sqrt{dU\thinspace dV}$. The square root $\mathfrak h$ is a metric by the $L^2$ norm, and $\mathfrak h^2(U,W)\le D_{\rm KL}(U\Vert W)/2$ by Jensen. Hence $\mathfrak h^2(U,V)$ is at most the sum of the two relative entropies above. Its expectation under the normalized geometric mean of the centers is exactly the left side in (4), by disintegrating the affinity. This proves (4) from (5). In particular there is no uncontrolled likelihood ratio for a change from the original law to the exchanged circle.
 
 **Uniformity in the cutoff.** At $b=\ell/2=T/4$ write $p_{\rm vol}$ for the *unnormalized* log partition per physical volume, as in [the pressure calculation](finite-period.md#1-why-the-unmarked-scalar-has-to-be-compared). Perron normalization cancels in $2\log Z(b)-\log Z(2b)$. It bounds $\log Z(b)$ above and equals $2b(2T)^3$ times the drop in pressure from $(b,2T,2T,2T)$ to $(2b,2T,2T,2T)$. Both boxes lie between the cubes of sides $R_0$ and $R$. By separate pressure monotonicity and [the two-cube comparison](finite-period.md#4-stopping-before-the-two-calibrations-can-separate),
 $$

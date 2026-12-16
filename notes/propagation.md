@@ -196,7 +196,7 @@ Summing the geometric series and bounding the remainder replaces
 $4e^{-\alpha r/2}$ by
 $$
  (1+t+z_t)e^{-\alpha_t r/2},\qquad
- \alpha_t=\operatorname{arcosh}\!\left(1+\frac{t\lambda_a}{(1+t)J}\right)
+ \alpha_t=\operatorname{arcosh}\negthinspace \left(1+\frac{t\lambda_a}{(1+t)J}\right)
 $$
 with $\alpha=\alpha_t$ in the choice of $m$. The slow interval stays
 fixed. The prefactor can grow with $t$.
@@ -255,7 +255,7 @@ independent of $n$. The period is taken large enough at that delay
 to keep the opposite way around the circle at least this long.
 Introduce
 $$
- f_n(w)=\int_{[1,\infty]}\frac{x}{x+w^2-1}\,d\mu_n(x),
+ f_n(w)=\int_{[1,\infty]}\frac{x}{x+w^2-1}\thinspace d\mu_n(x),
  \qquad \operatorname{Re}w>0 .
 $$
 The value of the integrand at infinity is one. At $w=1$ this gives
@@ -272,14 +272,14 @@ For each such $w$ the small-argument expansion of $\operatorname{arcosh}$
 gives
 $$
  |f_n(w)|\le\frac{4C_k^2}{1-\theta}
- \exp[-\sqrt\theta\,\gamma L_n\sqrt{w^2-1}].
+ \exp[-\sqrt\theta\thinspace \gamma L_n\sqrt{w^2-1}].
  \tag{5}
 $$
 All $w$ use the same weak limit. No lattice estimate uniform as
 $w\to\infty$ is being invoked.
 
 **Half-plane argument.** Fix $0<\epsilon<1$ and
-$p_n=\sqrt\theta\,\gamma L_n$. The function
+$p_n=\sqrt\theta\thinspace \gamma L_n$. The function
 $$
  g_n(w)=\frac{f_n(w)}{(1+w)^2}e^{p_n(w-\epsilon)}
 $$
@@ -301,7 +301,7 @@ Let $\eta\downarrow0$. This gives $|g_n|\le K_{k,\epsilon}$ throughout,
 **uniformly in $n$**. In particular
 $$
  |e_n|\le 4K_{k,\epsilon}
- \exp[-(1-\epsilon)\sqrt\theta\,\gamma L_n].
+ \exp[-(1-\epsilon)\sqrt\theta\thinspace \gamma L_n].
  \tag{6}
 $$
 This proves every rate strictly below $\gamma$ at fixed $k$.

@@ -32,7 +32,7 @@ For relative links outside the chart take $p=0$. The probability, including the 
 For an outcome $\sigma$ retain $W$, the failed locations and the same $10D$ buffer of relative links as in the joint calculation. Write $y$ for these continuous retained coordinates and $x$ for the active logs. Let $H_\sigma(y)$ be the expectation of $f$ given this information. Every active relative edge test has passed. Its pass probability is a factor of the conditional density. Other coin factors depend only on $y$ and cancel in the conditional expectation. We have precisely the same active product domain and the same Hessian lower bound as in [joint (5)](joint-blocks.md#3-coercivity-from-the-fine-curls-and-the-measured-discrepancies), with added convex one-variable costs. Consequently for
 $K=C D^{30}/\beta$,
 $$
- \operatorname{Var}_\sigma(f\mid y)\le K\,\mathbb E_\sigma[|\nabla_{\rm fine} f|^2\mid y].
+ \operatorname{Var}_\sigma(f\mid y)\le K\thinspace \mathbb E_\sigma[|\nabla_{\rm fine} f|^2\mid y].
  \tag{2}
 $$
 The gradient on the right is the original link gradient. The probability bound for ever needing a coordinate remains of the form [joint (2)](joint-blocks.md), since in the rarity proof $CD^7 D^{-100}<\delta/2$. This applies also to the **union of possible buffers** at given fields. Indeed a failure is possible only for a test larger than $\delta/2$. The set of such locations, including a fixed additional neighborhood to read their tests, suffices to evaluate every outcome of positive probability. The algorithm still has to locate those failures.
@@ -51,9 +51,9 @@ Two bounds control the entire differential.
 * At fixed active logs, each fine variable is a relative link times at most one copy of a bottom bond. A given bottom bond has at most $(\prod L_i)^3$ fine crossing copies. Left and right translations are isometries. Thus $|\nabla_y f|^2\le C D^4|\nabla_{\rm fine}f|^2$.
 * The mixed derivative satisfies $\|\partial_y\nabla_x\mathcal V\|_{\rm op}\le C\beta D^{20}$. Indeed no Haar or pass term has a mixed derivative. For each action row use the [local bounds](joint-blocks.md#2-local-tests-and-the-small-chart) in its own fixed trivialization. The lift reads at most one bottom bond per field entry. First and mixed second derivatives of the row in slot supremum norms cost at most $CD^3$ each by the product rule and the predictor estimates. The scalar cost per row is thus at most $C\beta D^6$ times the two local supremum norms. Bound those by local Euclidean norms and sum by Cauchy–Schwarz. Any coordinate occurs in at most $CD^{10}$ of the neighborhoods, leaving room in the displayed power. Each local choice of frame is held fixed when differentiating at the given point.
 
-Use the conditional Poincaré inequality twice, on $f$ and on $\partial_v\mathcal V$. The covariance squared is at most $K^2 C\beta^2D^{40}\,\mathbb E_\sigma[|\nabla_{\rm fine}f|^2\mid y]$. Take the supremum over **one unit vector of the entire retained product**, then use the first bound. This proves
+Use the conditional Poincaré inequality twice, on $f$ and on $\partial_v\mathcal V$. The covariance squared is at most $K^2 C\beta^2D^{40}\thinspace \mathbb E_\sigma[|\nabla_{\rm fine}f|^2\mid y]$. Take the supremum over **one unit vector of the entire retained product**, then use the first bound. This proves
 $$
- |\nabla H_\sigma|^2\le C D^{100}\,
+ |\nabla H_\sigma|^2\le C D^{100}\thinspace 
                 \mathbb E_\sigma[|\nabla_{\rm fine} f|^2\mid y]. \tag{3}
 $$
 The unused coordinates of $H_\sigma$ have derivative zero. This argument bounds the derivative of a conditional expectation. It does not bound the derivative of a marginal density containing unresolved forced terms.

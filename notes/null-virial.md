@@ -8,7 +8,7 @@ We obtain three results.
 
 1. **The ordinary test is a double commutator.** For $b^2R\le P/6$ the vacuum ordering in the reading $C_b(R)$ vanishes identically by energy–momentum support. Hence $C_b(R)=\langle\Omega,[A_b^*,[A_R,A_b]]\Omega\rangle$ with zero error. This uses the Wilson reconstruction inputs of the earlier notes and nothing else.
 2. **A virial identity on the null plane.** The transverse second moment of the null energy accelerates at the rate $4P^--2\int\Theta$, where $\Theta$ is the trace of the stress tensor integrated over the plane. With a positive null-energy form the second moment is nonnegative. The long-time average of the trace is then at most $2P^-$ in every state, and the lowest mass of a sector is bounded below by the smallest such average. In this formulation the trace is the only term able to hold a state together transversally.
-3. **Two controls and a calibration.** The bound is sharp in the free massive scalar. In every conformal theory the trace vanishes, the three null-plane operators generate $sl(2,\mathbb R)$, and helicity-two stress packets obey $R_\perp^2\langle s\rangle\ge9$. This explains the equal scalar and Maxwell constants found earlier. The free massive scalar passes the null two-window test at every transfer $Q\le1.01\,m_0$.
+3. **Two controls and a calibration.** The bound is sharp in the free massive scalar. In every conformal theory the trace vanishes, the three null-plane operators generate $sl(2,\mathbb R)$, and helicity-two stress packets obey $R_\perp^2\langle s\rangle\ge9$. This explains the equal scalar and Maxwell constants found earlier. The free massive scalar passes the null two-window test at every transfer $Q\le1.01\thinspace m_0$.
 
 **Status.** Result 1 is unconditional on the stated inputs. Result 2 assumes positivity of the null energy and conservation identities on the null plane, both unproved on the Yang–Mills history. The lower bound on the trace that would give a gap is open. Section 6 separates known ingredients from new ones.
 
@@ -65,13 +65,13 @@ $$
  \tag{1b}
 $$
 
-* The inequality (3a) of the two-window note reads $L_b\,\langle\Omega,[A_b^*,[T_{00}(g\otimes\sigma_R),A_b]]\Omega\rangle\ge0$. Its sign is a property of the causal three-point function alone.
+* The inequality (3a) of the two-window note reads $L_b\thinspace \langle\Omega,[A_b^*,[T_{00}(g\otimes\sigma_R),A_b]]\Omega\rangle\ge0$. Its sign is a property of the causal three-point function alone.
 * The range of the [angular bound](boosted-stress.md#1-the-experiment-at-finite-energy) is $2bR\le c$ with $b\le P/2$, so $b^2R\le cP/4$. Lemma 1 covers it whenever $c\le2/3$. In a gapless theory the failure of the test is therefore a statement about the double commutator.
 * In the converse half of [Proposition 1](ward-windows.md#1-two-windows-avoid-a-false-negative) the weakly null term is absent on these windows. Uniform recovery there rests on locality of the commutator tails.
 
 ## 2. A virial identity on the null plane
 
-Use $x^\pm=(t\pm x_3)/\sqrt2$, transverse two-vectors and $a\cdot b=a^+b^-+a^-b^+-\mathbf a_\perp\cdot\mathbf b_\perp$, as in [the null experiment](boosted-stress.md#4-a-separate-null-energy-experiment). Then $P^\mu=\int dx^-d^2x_\perp\,T^{+\mu}$, $\partial_+O=i[P^-,O]$ and the mass operator is $S=2P^+P^--\mathbf P_\perp^2$. Write $S_{\rm tot}=2P^+P^-$. The Minkowski trace is
+Use $x^\pm=(t\pm x_3)/\sqrt2$, transverse two-vectors and $a\cdot b=a^+b^-+a^-b^+-\mathbf a_\perp\cdot\mathbf b_\perp$, as in [the null experiment](boosted-stress.md#4-a-separate-null-energy-experiment). Then $P^\mu=\int dx^-d^2x_\perp\thinspace T^{+\mu}$, $\partial_+O=i[P^-,O]$ and the mass operator is $S=2P^+P^--\mathbf P_\perp^2$. Write $S_{\rm tot}=2P^+P^-$. The Minkowski trace is
 
 $$
  \Theta=T^\mu{}_\mu=2T^{+-}-T^{11}-T^{22},
@@ -82,9 +82,9 @@ vacuum subtracted, with $\langle p|\Theta(0)|p\rangle=2m^2$ on a particle of mas
 Let $\mathcal C$ be the vectors with compact joint spectral support in $p^+>0$. For a function $\rho$ on the transverse plane write
 
 $$
- \mathcal E[\rho]=\int\rho\,T^{++},\qquad
- \mathcal M_i[\rho]=\int\rho\,T^{+i},\qquad
- \mathcal S_{ij}[\rho]=\int\rho\,T^{ij},
+ \mathcal E[\rho]=\int\rho\thinspace T^{++},\qquad
+ \mathcal M_i[\rho]=\int\rho\thinspace T^{+i},\qquad
+ \mathcal S_{ij}[\rho]=\int\rho\thinspace T^{ij},
 $$
 
 all integrated over $x^-$ and $\mathbf x_\perp$ at $x^+=0$. Put $\Theta_{\rm null}=\int\Theta$ on the same plane.
@@ -110,7 +110,7 @@ Take $\rho=\mathbf x_\perp^2$ in (2). Then $\partial_i\partial_j\rho=2\delta_{ij
 $$
  \boxed{\quad
  -[P^-,[P^-,\mathcal I_\perp]]
-   =2\int(T^{11}+T^{22})=4P^--2\,\Theta_{\rm null}.\quad}
+   =2\int(T^{11}+T^{22})=4P^--2\thinspace \Theta_{\rm null}.\quad}
  \tag{3}
 $$
 
@@ -138,8 +138,8 @@ By (N1) the left function is nonnegative. For a probability $\nu$ on the plane, 
 **The ordinary counterpart.** For the three-dimensional detector the same conservation law gives, with no hypothesis beyond the earlier notes,
 
 $$
- \frac{d^2}{dt^2}\,e^{iHt}A_Re^{-iHt}
-   =R^{-2}e^{iHt}\,T_{ij}\big(g\otimes(\partial_i\partial_jw)(\cdot/R)\big)e^{-iHt}.
+ \frac{d^2}{dt^2}\thinspace e^{iHt}A_Re^{-iHt}
+   =R^{-2}e^{iHt}\thinspace T_{ij}\big(g\otimes(\partial_i\partial_jw)(\cdot/R)\big)e^{-iHt}.
 $$
 
 The reading through a bounded weight is bounded on finite-energy bands, so the long-time average of this second derivative is zero. An unbounded convex weight together with positivity is what yields an inequality.
@@ -152,7 +152,7 @@ Assume (N1)–(N3) throughout this section.
 
 $$
  \liminf_{T\to\infty}\frac1T\int_0^T
-   \langle v_\tau,\Theta_{\rm null}v_\tau\rangle\,d\tau
+   \langle v_\tau,\Theta_{\rm null}v_\tau\rangle\thinspace d\tau
    \ \le\ 2\langle v,P^-v\rangle .
  \tag{5}
 $$
@@ -164,7 +164,7 @@ Indeed let $f(\tau)=\langle v_\tau,\mathcal I_\perp v_\tau\rangle\ge0$. If the l
 $$
  \theta(\mathcal K)=\inf_{u\in\mathcal K\cap\mathcal D,\ \lVert u\rVert=1}\ 
    \liminf_{T\to\infty}\frac1T\int_0^T
-   \langle u_\sigma,\Theta_0u_\sigma\rangle\,d\sigma .
+   \langle u_\sigma,\Theta_0u_\sigma\rangle\thinspace d\sigma .
 $$
 
 **Theorem 2.**
@@ -183,7 +183,7 @@ Applied to the positive timelike spin-two part of the one-stress space, (6) read
 **3.3 On a narrow window the trace equals the mass up to the size.** Let $E$ project $\mathcal K$ onto $S_{\rm tot}\in W$ for an interval $W$ of length $w$, and suppose $E\mathcal R^2E$ is bounded. Then
 
 $$
- \lVert E(S_{\rm tot}-\Theta_0)E\rVert\ \le\ \frac{w^2}{16}\,\lVert E\mathcal R^2E\rVert .
+ \lVert E(S_{\rm tot}-\Theta_0)E\rVert\ \le\ \frac{w^2}{16}\thinspace \lVert E\mathcal R^2E\rVert .
  \tag{7}
 $$
 
@@ -230,7 +230,7 @@ $$
 This is the discrete series with lowest weight $r_0=(1+|\lambda|)/2$, the value of [conformal mechanics (2.9)–(2.10)](https://arxiv.org/pdf/1106.0726#page=2) at $g=\lambda^2-\tfrac14$. The compact generator $\tfrac12(K/a+aH)$ is at least $r_0$ for every $a>0$. Optimizing $a$ gives
 
 $$
- \boxed{\quad R_\perp^2\,\langle s\rangle\ \ge\ (1+|\lambda|)^2,
+ \boxed{\quad R_\perp^2\thinspace \langle s\rangle\ \ge\ (1+|\lambda|)^2,
    \qquad\text{equal to }9\text{ at }\lambda=\pm2 .\quad}
  \tag{9}
 $$
@@ -254,8 +254,8 @@ For a free scalar of mass $m_0$ the stress creates the helicity-two pair amplitu
 
 $$
  \Psi_b(x,\mathbf k)=(k_1+ik_2)^2
-   f\!\left(\frac{\mathbf k^2+m_0^2}{x(1-x)\,b^2}\right),
- \qquad\text{measure }\frac{dx\,d^2k}{x(1-x)} ,
+   f\negthinspace \left(\frac{\mathbf k^2+m_0^2}{x(1-x)\thinspace b^2}\right),
+ \qquad\text{measure }\frac{dx\thinspace d^2k}{x(1-x)} ,
 $$
 
 and a window triggers when $b>2m_0$. The null response is [the pair overlap (2)](stress-pair.md#1-which-spatial-distribution). The script uses the standard smooth step for $f$ between $1$ and $4$, Gauss–Legendre nodes in $x$ and a uniform transverse grid. The columns give the window, the means $\langle s\rangle$ and $\langle\Theta_0\rangle$, the squared radius $R_\perp^2$ and the response $F(Q)$ at three transfers, in units $m_0=1$.
@@ -270,12 +270,12 @@ and a window triggers when $b>2m_0$. The null response is [the pair overlap (2)]
 The response increases with $b$ at each sampled transfer. The first triggered window has half recovery at
 
 $$
- Q_*=1.009\,m_0\approx M/2,\qquad M=2m_0 .
+ Q_*=1.009\thinspace m_0\approx M/2,\qquad M=2m_0 .
 $$
 
 At this resolution the test passes for all $Q\le Q_*$ on the sampled windows. Half the mass squared of the first window is trace, $\langle\Theta_0\rangle/\langle s\rangle=0.49$, and the fraction falls to $0.07$ at $b=6$. The values respect $4m_0^2\le\langle\Theta_0\rangle\le\langle s\rangle$.
 
-**How much of the edge does a pass certify?** By [the null bound (12)](boosted-stress.md#4-a-separate-null-energy-experiment) a packet with masses up to $2b$ has response below $0.21$ once $Q\ge18b$. A pass at $Q$ therefore excludes triggered windows with $b\le Q/18$ and certifies $M\ge Q/18$. With $Q_*$ this is $0.028\,M$. In this example the certificate keeps one part in $36$ of the true edge. The numbers are a quadrature for one choice of $f$.
+**How much of the edge does a pass certify?** By [the null bound (12)](boosted-stress.md#4-a-separate-null-energy-experiment) a packet with masses up to $2b$ has response below $0.21$ once $Q\ge18b$. A pass at $Q$ therefore excludes triggered windows with $b\le Q/18$ and certifies $M\ge Q/18$. With $Q_*$ this is $0.028\thinspace M$. In this example the certificate keeps one part in $36$ of the true edge. The numbers are a quadrature for one choice of $f$.
 
 ## 6. What is known, what is new and what to do next
 

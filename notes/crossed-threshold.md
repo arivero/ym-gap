@@ -83,9 +83,9 @@ Here electric charge is global. Use a complex Proca field $A$ and complex spin-z
 $$
  \begin{aligned}
  J^\mu&=J^\mu[A^\dagger,s^\dagger,b]+J^\mu[A,s,c],\\
- J^\mu[A,s,\chi]&=iP_L:\!\left(
-    \mathcal F-i V\!\not\! A+\!\not\!\partial s+i V s
-                        \right)\gamma^\mu\chi\!:,\\
+ J^\mu[A,s,\chi]&=iP_L:\negthinspace \left(
+    \mathcal F-i V\negthinspace \not\negthinspace  A+\negthinspace \not\negthinspace \partial s+i V s
+                        \right)\gamma^\mu\chi\negthinspace :,\\
  \mathcal F&=\tfrac12 F_{\rho\sigma}\gamma^{\rho\sigma},
  \qquad F=dA,\qquad P_L=(1-\gamma_5)/2 .
  \end{aligned}
@@ -99,18 +99,18 @@ At $B=l=P=V$ rotate two real copies of [the massive current (19)–(21)](gluon-t
 For a term with spinor mass $m$ the divergence, divided by the common phase $i$, is
 
 $$
- P_L:\!\left[(V-m)(V\!\not\! A+i\mathcal F)
-        +(Vm-P^2)s+i(V-m)\!\not\!\partial s\right]\chi\!: .
+ P_L:\negthinspace \left[(V-m)(V\negthinspace \not\negthinspace  A+i\mathcal F)
+        +(Vm-P^2)s+i(V-m)\negthinspace \not\negthinspace \partial s\right]\chi\negthinspace : .
  \tag{7}
 $$
 
-Use $\partial^\rho F_{\rho\nu}=-V^2 A_\nu$, the Bianchi identity, $\Box s=-P^2s$ and $\!\not\!\partial\chi=-im\chi$. In particular the scalar terms are $(\Box s+Vm s)\chi+i(V-m)\!\not\!\partial s\chi$. The second copy supplies a neutral pion–lepton creation term while leaving every baryon-to-meson matrix element of the first unchanged. No mixing mass is needed.
+Use $\partial^\rho F_{\rho\nu}=-V^2 A_\nu$, the Bianchi identity, $\Box s=-P^2s$ and $\negthinspace \not\negthinspace \partial\chi=-im\chi$. In particular the scalar terms are $(\Box s+Vm s)\chi+i(V-m)\negthinspace \not\negthinspace \partial s\chi$. The second copy supplies a neutral pion–lepton creation term while leaving every baryon-to-meson matrix element of the first unchanged. No mixing mass is needed.
 
 At rest the $s c$ terms of (7) on an antispinor give coefficients $(l-P)(V+P)$ for meson annihilation and $(l+P)(V-P)$ for meson creation, before external normalizations. Thus for $V\ne P$ a nonzero matrix element at the crossed threshold entails continuum support arbitrarily close above it. For the ordering $P<V$, $l<B$ the full divergence has exact lower edge $P+l$. For the matrix element itself
 
 $$
  \frac{\langle \mu^-|d|\pi^-\rangle}{\langle \mu^-|J^0|\pi^-\rangle}
-       =-i\,33.9120145\ {\rm MeV},\qquad
+       =-i\thinspace 33.9120145\ {\rm MeV},\qquad
  M_d\le245.2287655\ {\rm MeV} .
  \tag{8}
 $$

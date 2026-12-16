@@ -42,8 +42,8 @@ Write $M=P\cap(B_i\setminus\{i\})$ for the pinned neighbors with values $z$. Use
 $$
  \begin{split}
        \kappa_M(z)&=
-          \inf_{w,w',\,0\le t\le1}
-          \int\frac{k_w(u)k_{w'}(u)}{t k_w(u)+(1-t) k_{w'}(u)}\,du,\\
+          \inf_{w,w',\thinspace 0\le t\le1}
+          \int\frac{k_w(u)k_{w'}(u)}{t k_w(u)+(1-t) k_{w'}(u)}\thinspace du,\\
        c_M(z)&=\kappa_M(z)^{-1}-1 .
  \end{split}                                                     \tag{2}
 $$
@@ -51,7 +51,7 @@ These are ordinary Haar integrals on one finite box. The coefficient $c_M(z)$ bo
 
 To prove this fix a real test $f$ of the center and write $m_w,V_w$ for its mean and variance under $k_w$. By the law of total variance the response ratio at any prior $\pi$ on $w$ is
 $$
-          \frac{\operatorname{Var}_\pi m_w}{\int V_w\,d\pi(w)}.
+          \frac{\operatorname{Var}_\pi m_w}{\int V_w\thinspace d\pi(w)}.
 $$
 Its supremum over nonconstant $f$ is $\rho^2/(1-\rho^2)$, with the corresponding prior used for $\rho$. For this fixed $f$, a bound by $c$ for all priors is equivalent to
 $$
@@ -116,13 +116,13 @@ Here is a version that charges rare values of $w$ by their conditional probabili
 
 For positive probability densities put
 $$
-      D_2(k\mid k')=\int (k/k'-1)^2 k'\,du,\qquad
+      D_2(k\mid k')=\int (k/k'-1)^2 k'\thinspace du,\qquad
       A(w,w')=D_2(k_w\mid k_{w'})D_2(k_{w'}\mid k_w).
 $$
 A second available upper bound on the response coefficient in (1) is
 $$
        d_{M'}(z')=\tfrac12
-        \left(\sup_{v,v'}\int A(w,w')\,d\pi_v(w)d\pi_{v'}(w')\right)^{1/2}.
+        \left(\sup_{v,v'}\int A(w,w')\thinspace d\pi_v(w)d\pi_{v'}(w')\right)^{1/2}.
                                                                     \tag{6}
 $$
 In fact Cauchy–Schwarz after subtracting the mean under $k_{w'}$ gives

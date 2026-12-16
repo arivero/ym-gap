@@ -15,7 +15,7 @@ $$
       \ell_j=1-A_{j+1}/A_j,\qquad
       q=e^{-2hM_*},\qquad
       b_j=\frac{e_j}{e_0 q^j}
-            =\int e^{-2jh(E-M_*)}\,\frac{d\pi_h(E)}{e_0}.
+            =\int e^{-2jh(E-M_*)}\thinspace \frac{d\pi_h(E)}{e_0}.
 $$
 Here $e_j$ and $\pi_h$ are the antipodal pairings and positive increment measure in [directional (3)–(4)](directional.md#exact-rate-in-both-ordered-limits). We have $0<q\le1$ and $0<b_j\le1$. For integer $J\ge2$ set
 $$
@@ -35,9 +35,9 @@ $$
 then
 $$
  \begin{split}
- \lim_{J\to\infty}\mathcal U\,\frac1J\sum_{j<J}
+ \lim_{J\to\infty}\mathcal U\thinspace \frac1J\sum_{j<J}
                  |\ell_j-(1-e^{-2hM_*})| &=0,\\
- \lim_{J\to\infty}\mathcal U\,\frac1J\sum_{j<J}
+ \lim_{J\to\infty}\mathcal U\thinspace \frac1J\sum_{j<J}
                 |-\log(1-\ell_j)-2h M_*| &=0 .
  \end{split}                                                     \tag{3}
 $$
@@ -62,7 +62,7 @@ The equality uses the tower property. No comparison of conditional kernels belon
 By [antipodal reflection](transfer.md#the-finite-operator) and convergence of the separated readings,
 $$
         \langle v_s,v_t\rangle\longrightarrow
-        \int e^{-(s+t)h(E-M_*)}\,\frac{d\pi_h(E)}{e_0} .
+        \int e^{-(s+t)h(E-M_*)}\thinspace \frac{d\pi_h(E)}{e_0} .
 $$
 This holds for odd $s+t$ too, since the reflected grid separation then differs by a single $h$. On any finite list we can therefore work with
 $$
@@ -82,9 +82,9 @@ $$
 For even $j=2n$, [directional (3)](directional.md#exact-rate-in-both-ordered-limits) yields
 $$
             \sqrt{a_{2n}}\ge
-             \frac{(\sqrt{e_0}\,b_n-2\eta_l\sqrt{b_{2n}})_+}{2C_l}.
+             \frac{(\sqrt{e_0}\thinspace b_n-2\eta_l\sqrt{b_{2n}})_+}{2C_l}.
 $$
-Choose a matching level with $s_l=\log(1/a_l^{\rm mesh})$ just above a sufficiently large multiple of $D_J$. The [scheduled estimates](matching-cost.md#what-the-actual-construction-costs) give $2\eta_l\le\sqrt{e_0}\,b_{2J+2}/2$ and $\log(2C_l)=O(D_J)$. This uses the bounded successive ratios of $s_l$ and the exponentially decreasing matching error. Use $b_n\ge b_{2J+2}$ and $b_{2n}\le1$. For odd $j$, nesting gives $a_j\ge q a_{j+1}$. The upper bound follows from (4). The level used for this comparison stays fixed through the two physical limits for each $J$.
+Choose a matching level with $s_l=\log(1/a_l^{\rm mesh})$ just above a sufficiently large multiple of $D_J$. The [scheduled estimates](matching-cost.md#what-the-actual-construction-costs) give $2\eta_l\le\sqrt{e_0}\thinspace b_{2J+2}/2$ and $\log(2C_l)=O(D_J)$. This uses the bounded successive ratios of $s_l$ and the exponentially decreasing matching error. Use $b_n\ge b_{2J+2}$ and $b_{2n}\le1$. For odd $j$, nesting gives $a_j\ge q a_{j+1}$. The upper bound follows from (4). The level used for this comparison stays fixed through the two physical limits for each $J$.
 
 ## 3. A finite polynomial with a decreasing matrix
 
@@ -136,7 +136,7 @@ Return to the $a_j$ with total error at most $2/J$. This proves (1) for every or
 
 Under (2), (1) is $o(J)$ on every such block. Add dyadic blocks and bound a partial block by the complete block of nonnegative costs. Divide by the total number of depths. This proves the second line of (3). For $0<x,q\le1$ one has $|x-q|\le|\log x-\log q|$. This proves the first line. If $M_*=0$ the terms of the second line are already nonnegative without the absolute value. Their average tends to zero by [directional (4)](directional.md#exact-rate-in-both-ordered-limits) and telescoping, so no regularity of the zero edge is needed.
 
-For $M_*>0$ suppose $\pi_h([M_*,M_*+r])\ge c r^p$ for all sufficiently small $r>0$. Use $r=1/(hJ)$ to get $b_J\ge c'J^{-p}$. This covers an atom of the invariant mass measure $d\bar\sigma(s)$ at $M_*^2$. Indeed for $|\mathbf p|\le c_0\sqrt r$ the energy excess on that shell is at most $r$. In [the stress measure](infrared.md#what-follows-from-the-stress-identities) the radial integral of $|\mathbf p|^4\,d^3\mathbf p$ then contributes a multiple of $r^{7/2}$, and the tilt, difference and $1/(2E)$ are bounded below. More generally a power lower bound on $\bar\sigma([M_*^2,M_*^2+r])$ gives a power lower bound on the energy measure by the same restriction with smaller constants. The phase average is the measure in these statements. A property proved in just one character of zero weight need not supply such a bound.
+For $M_*>0$ suppose $\pi_h([M_*,M_*+r])\ge c r^p$ for all sufficiently small $r>0$. Use $r=1/(hJ)$ to get $b_J\ge c'J^{-p}$. This covers an atom of the invariant mass measure $d\bar\sigma(s)$ at $M_*^2$. Indeed for $|\mathbf p|\le c_0\sqrt r$ the energy excess on that shell is at most $r$. In [the stress measure](infrared.md#what-follows-from-the-stress-identities) the radial integral of $|\mathbf p|^4\thinspace d^3\mathbf p$ then contributes a multiple of $r^{7/2}$, and the tilt, difference and $1/(2E)$ are bounded below. More generally a power lower bound on $\bar\sigma([M_*^2,M_*^2+r])$ gives a power lower bound on the energy measure by the same restriction with smaller constants. The phase average is the measure in these statements. A property proved in just one character of zero weight need not supply such a bound.
 
 The weaker (2) also follows if
 $$
