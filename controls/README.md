@@ -30,6 +30,7 @@ Run `make gluon-threshold` with NumPy, SciPy and SymPy. The scripts cover differ
 * [flux_splitting.py](flux_splitting.py) builds the two singlet sectors from fermion occupations. Exact polynomial root isolation certifies the derivative sign in [the one-link interpolation](../notes/flux-splitting.md). It requires SymPy.
 * [crossed_threshold.py](crossed_threshold.py) uses the Weyl modes to verify the divergence, the signs of both time orderings in [the two-leg current](../notes/crossed-threshold.md) and four centroid comparisons.
 * [odd_edge.py](odd_edge.py) checks the minimal transfer factors, frame overlap, Wilson traces, mixed coefficient and row bounds in [the joint expansion](../notes/odd-edge.md).
+* [boosted_stress.py](boosted_stress.py) verifies the unequal-mass axes, angular polynomial and constants of [the boosted spin-two estimate](../notes/boosted-stress.md) using SymPy and rational arithmetic.
 * [gap_response.py](gap_response.py) tests a moving low eigenspace, a degenerate thermal spectrum, positive variation with two turns, the midpoint filters and the matching projection. It uses rational enclosures for the free eight-vector crossing. [Spectral transport and the box](../notes/gap-response.md)
 
 The programs run without external ensembles. They give no numerical estimate of the gluonic lower edge in physical QCD. Use `make charge-pdfs` with Pandoc and pdfLaTeX to regenerate the reading copies.
