@@ -90,6 +90,7 @@ boosted-stress:
 	$(PYTHON) -B controls/stress_pair.py
 	$(PYTHON) -B controls/ward_windows.py
 	$(PYTHON) -B controls/current_support.py
+	$(PYTHON) -B controls/null_virial.py
 
 lepton-frame:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/lepton_frame.py
@@ -97,7 +98,7 @@ lepton-frame:
 charge-pdfs:
 	$(PYTHON) controls/render_charge_note.py composite-charge fourth-color baryon-charge
 	$(PYTHON) controls/render_charge_note.py gluon-threshold gluon-trigger framed-gluons gap-response lepton-frame light-spinor gluon-cause
-	$(PYTHON) controls/render_charge_note.py oriented-transport flux-splitting crossed-threshold odd-edge boosted-stress stress-pair ward-windows current-support
+	$(PYTHON) controls/render_charge_note.py oriented-transport flux-splitting crossed-threshold odd-edge boosted-stress stress-pair ward-windows current-support null-virial
 
 PIONGAP ?= ../piongap
 piongap:
