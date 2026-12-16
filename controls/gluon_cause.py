@@ -354,6 +354,108 @@ def link_identity():
     print("Link identity   [E^A E^A, U] f = C_F U f - 2 T^A U E^A f for SU(2), SU(3)")
 
 
+# ------------------------------------------------------ lattice structure
+
+def haar(N, rng):
+    z = (rng.standard_normal((N, N))+1j*rng.standard_normal((N, N)))/sqrt(2)
+    q, r = np.linalg.qr(z)
+    q = q*(np.diag(r)/np.abs(np.diag(r)))
+    return q/np.linalg.det(q)**(1/N)
+
+
+def lattice_P(links, L, N):
+    """(P_i phi)(x) = [U_{x,i} phi(x+e_i) - U_{x-e_i,i}^dag phi(x-e_i)]/(2i)."""
+    V = L**3
+    site = np.arange(V).reshape(L, L, L)
+    P = []
+    for i in range(3):
+        A = np.zeros((V, N, V, N), complex)
+        for x in np.ndindex(L, L, L):
+            up, dn = list(x), list(x)
+            up[i], dn[i] = (x[i]+1) % L, (x[i]-1) % L
+            s, su, sd = site[x], site[tuple(up)], site[tuple(dn)]
+            A[s, :, su, :] += links[i][tuple(x)]/2j
+            A[s, :, sd, :] -= links[i][tuple(dn)].conj().T/2j
+        P.append(A.reshape(V*N, V*N))
+    return P
+
+
+def block_norms(A, L, width):
+    """Norm of each width x width block, by displacement (y - x) mod L."""
+    V = L**3
+    B = A.reshape(V, width, V, width)
+    norms = np.linalg.norm(B, axis=(1, 3))
+    coords = np.array(list(np.ndindex(L, L, L)))
+    shift = (coords[None, :, :]-coords[:, None, :]) % L
+    return B, norms, [tuple(d) for d in shift.reshape(-1, 3)]
+
+
+def violation(A, L, width, allowed):
+    _, norms, shifts = block_norms(A, L, width)
+    flat = norms.reshape(-1)
+    bad = [n for n, d in zip(flat, shifts) if d not in allowed]
+    return max(bad) if bad else 0.
+
+
+def lattice_structure():
+    rng = np.random.default_rng(13)
+    L = 4
+    e = np.eye(3, dtype=int)
+
+    def mod(v):
+        return tuple(int(c) % L for c in v)
+    # On-site P^2 blocks are tested against 3/2 separately.
+    two = {mod(s*2*e[i]) for i in range(3) for s in (1, -1)} | {(0, 0, 0)}
+    one = {mod(s*e[i]) for i in range(3) for s in (1, -1)}
+    corner = [{mod(a*e[i]+b*e[j]) for i in range(3) for j in range(3)
+               if len({i, j, k}) == 3 for a in (1, -1) for b in (1, -1)}
+              for k in range(3)]
+    worst, line = 0., []
+    for N in (2, 3):
+        V = L**3
+        E0 = {}
+        for name in ("free", "random"):
+            if name == "free":
+                links = [np.broadcast_to(np.eye(N), (L, L, L, N, N))]*3
+            else:
+                links = [np.array([[[haar(N, rng) for _ in range(L)]
+                                    for _ in range(L)] for _ in range(L)])
+                         for _ in range(3)]
+            P = lattice_P(links, L, N)
+            herm = max(np.abs(p-p.conj().T).max() for p in P)
+            P2 = sum(p@p for p in P)
+            B, _, _ = block_norms(P2, L, N)
+            onsite = max(np.abs(B[s, :, s, :]-1.5*np.eye(N)).max() for s in range(V))
+            hop2 = violation(P2, L, N, two)
+            gB = [sum(LEVI[i, j, k]*(P[i]@P[j]-P[j]@P[i]) for i in range(3)
+                      for j in range(3))/2j for k in range(3)]
+            gviol = max(violation(gB[k], L, N, corner[k]) for k in range(3))
+            gnorm = np.sqrt(sum(np.linalg.norm(g)**2 for g in gB))
+            sP = sum(np.kron(p, s) for p, s in zip(P, SIG))
+            dviol = violation(sP, L, 2*N, one)
+            # P^2 = A^dag A with A = (P_1; P_2; P_3), so Tr sqrt(P^2) is the
+            # sum of singular values of A: exact zero modes stay at roundoff.
+            sv = np.linalg.svd(np.vstack(P), compute_uv=False)
+            E0[name] = (np.sum(sv)-np.sum(np.abs(np.linalg.eigvalsh(sP)))/2)/(N*V)
+            close(E0[name], ground_energy(P)/(N*V), 1e-7)
+            worst = max(worst, herm, onsite, hop2, gviol, dviol)
+            print(f"  SU({N}) {name:6s} |P-P^dag| {herm:.1e}  |P^2 site - 3/2| {onsite:.1e}"
+                  f"  P^2 off two-link {hop2:.1e}  gB off corner {gviol:.1e}"
+                  f"  sigma.P off one-link {dviol:.1e}  |gB|_F {gnorm:.4f}"
+                  f"  E0/(N L^3) {E0[name]:.6f}")
+            if name == "free":
+                below(f"SU({N}) free gB", gnorm, 1e-12)
+                assert abs(E0[name]) < 1e-9, f"SU({N}) free E0 per mode {E0[name]:.3e}"
+            else:
+                assert gnorm > 1., f"SU({N}) gB too small {gnorm:.3e}"
+                assert 0 < E0[name] < sqrt(1.5), f"SU({N}) E0 per mode {E0[name]:.6f}"
+        line.append(f"SU({N}) {E0['random']:.6f}")
+    below("lattice block structure", worst, 1e-12)
+    print(f"  E0 per mode on random links: {', '.join(line)}   sqrt(3/2) = {sqrt(1.5):.4f}")
+    print("Lattice structure   P^2 = 3/2 on site plus two-link hops; gB on corner"
+          " paths; 0 < E0 per mode < sqrt(3/2)")
+
+
 # ---------------------------------------------------------------- Check 4
 
 def band(m, eps, M):
@@ -624,7 +726,7 @@ def masses():
     print("Mass arithmetic   table of gluon-cause.md (16) and the window sums reproduced")
 
 
-CHECKS = [matter_algebra, matter_ground, link_identity, two_band,
+CHECKS = [matter_algebra, matter_ground, link_identity, lattice_structure, two_band,
           frequency_kernel, envelope, envelope_curved, row_sum, masses]
 
 

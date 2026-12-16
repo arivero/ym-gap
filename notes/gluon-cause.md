@@ -18,7 +18,7 @@ $$
  \tag{A}
 $$
 The coefficient is the gauge coupling. No soft mass is inserted. The gluon field energy is exactly the part of the Hamiltonian outside the algebra, and the electric half of the divergence is the variation of that energy under the charge.
-3. **On a Hamiltonian lattice the coefficient is the energy of a gluonic excitation.** On links carrying no flux the electric part of the breaking operator equals $M_E$ times the hopping part of the charge, where $M_E$ is the energy of one unit of fundamental flux. Every normalizable state has a strictly positive order parameter once the links are quantum variables.
+3. **On a Hamiltonian lattice the coefficient is the energy of a gluonic excitation.** On links carrying no flux the electric part of the breaking operator equals $M_E$ times the hopping part of the charge, where $M_E$ is the energy of one unit of fundamental flux. Every normalizable state has a strictly positive order parameter once the links are quantum variables. The splitting between the two species is zero for frozen flat links and reaches the hopping scale at large flux energy, equation (23).
 4. **The direction of causation is decided as follows.** The gauge sector's missing partner is the cause. The gap fixes where the breaking acts. All first-order breaking amplitudes of the charge connect states whose energies add to at least the vacuum threshold $M_d$ of the divergence. Below $M_d/2$ the charge is exactly conserved, and a spontaneously broken exact supersymmetry would instead make its own anomaly channel gapless. A fermion lighter than half a gluonic threshold carries no glue. A partner whose mass comes from glue obeys $m\ge M_G/2$.
 
 Sections 5 and 6 give mass relations and identify which gluonic threshold is available in QCD with light quarks. For the proposed chain baryon → meson → lepton the window result is a quantitative obstruction. The divergence of the single charge must create a meson–lepton pair from the vacuum at or below $m_M+m_\ell$. A purely gluonic or hadronic breaking term cannot drive the second leg.
@@ -341,7 +341,7 @@ $$
      \frac{\lVert\tfrac{g}{2m}\sigma\cdot\mathfrak B \Psi\rVert^2}{\Delta_{\rm src}} .
  \tag{21}
 $$
-Here a larger gluonic excitation energy gives a smaller breaking. The same sign appears in (22) below.
+Here a larger gluonic excitation energy gives a smaller breaking. On the lattice the absolute splitting behaves differently, see (23).
 
 For a dual description the object that matches across the duality is the supercurrent multiplet. Section 8 uses it and makes no identification of a magnetic vector with an electric gluon.
 
@@ -349,13 +349,27 @@ For a dual description the object that matches across the duality is the supercu
 
 **The normalized breaking can be small.** In the two-level system (1) the observable of [the scaling law](light-spinor.md#8-what-scales-and-what-survives-a-change-of-cutoff) is $B_G/(M\lVert V\rVert)=(1-r)\tan\vartheta$ with $r=m_-/M$. Any value is attained at any $r$ in $(0,1)$. A finite gluonic threshold with a lighter partner is compatible with arbitrarily mild breaking. The quantity that must be small is the mixing angle, the fraction of the charge's image that lies below the edge. By (15) the partner is inert for $r<1/2$.
 
-**The flux cost suppresses the mixing.** On the lattice of §3 let $\Psi_f,\Psi_b$ carry no flux. The site part $Q^0$ commutes with the electric term. The image $Q^1_\ell\Psi_b$ carries one unit of flux on $\ell$ and is orthogonal to $\Psi_f$. Hence
+**What the flux cost does to the low spectrum.** On the lattice of §3 let $\Psi_f,\Psi_b$ carry no flux. The site part $Q^0$ commutes with the electric term. The image $Q^1_\ell\Psi_b$ carries one unit of flux on $\ell$ and is orthogonal to $\Psi_f$. The magnetic term is made of open two-link paths and also changes the flux. Hence
 $$
-   \langle\Psi_f,[H_E,Q_\alpha]\Psi_b\rangle=0,\qquad
-   \lVert P_{\rm flux\text{-}free} [H_E,Q_\alpha] P_{\rm flux\text{-}free}\rVert=0 .
+   \langle\Psi_f,[H,Q_\alpha]\Psi_b\rangle=0,\qquad
+   P_{\rm ff} [H,Q_\alpha] P_{\rm ff}=0 ,
  \tag{22}
 $$
-The electric breaking acts only between sectors that differ by a unit of flux, at an energy cost $M_E$. This is the lattice image of (3). Between flux-free states the breaking arises at second order through the hopping terms, with denominator $M_E$, and through the magnetic term, which needs a plaquette. In the strong-coupling regime we expect the dimensionless breaking among low states to be of order $(t/M_E)^2$ for hopping strength $t$. The coefficient is an open step. The same number $M_E$ is the coefficient of the breaking operator in (9) and the denominator that makes its effect mild.
+with $P_{\rm ff}$ the projection on flux-free vectors. The nonconservation acts only between sectors that differ in flux, at an energy cost of at least $M_E$. This is the lattice image of (3).
+
+The two species are still split. Restore the hopping scale $t$ in $P_i$, so that $P_i=\tfrac{t}{2i}(U_iT_i-T_i^\dagger U_i^\dagger)$ with the shifts $T_i$. Since $(U_iT_i)(T_i^\dagger U_i^\dagger)=1$,
+$$
+  P^2=\frac{3t^2}{2}-\frac{t^2}{4}\sum_i\big[(U_iT_i)^2+(T_i^\dagger U_i^\dagger)^2\big],
+  \qquad
+  \boxed{\quad P_{\rm ff} H_m P_{\rm ff}
+      =\Pi \Pi^\dagger+\frac{3t^2}{2}\phi^\dagger\phi .\quad}
+ \tag{23}
+$$
+The return hop of a scalar creates no flux. A scalar quantum therefore costs $\omega_0=\sqrt{3/2} t$ in the flux-free sector at every value of the flux energy. The spinor term is of first order in the hop and has zero projection. Its levels appear at second order, of size $t^2/M_E$, through the effective Hamiltonian of [Bringoltz and Svetitsky, (2.8)–(2.14)](https://arxiv.org/pdf/hep-lat/0211018#page=7) and of [Smit](https://doi.org/10.1016/0550-3213(80)90056-5), an antiferromagnet in spinor bilinears. For $M_E\gg t$ the hierarchy is
+$$
+      t^2/M_E\ \ll\ \omega_0\ \ll\ M_E .
+$$
+Matter states built from the spinor lie far below the gluonic band, their scalar partners sit at $\omega_0$, and the order parameter (11) per site tends to $\omega_0\dim R$ at leading order. At $\kappa=0$ with flat links the two species are degenerate. The splitting is zero there and tends to $\omega_0$ at large flux energy, where its ratio to the gluonic threshold falls like $t/M_E$. The interpolation between the two limits is an open step. In this class the opening of the gluonic gap produces the splitting. The breaking is mild in units of the gap when the gap is large in units of the hopping. Its absolute size saturates at the hopping scale, which is a cutoff scale at fixed spacing.
 
 **A one-scale theory has no free parameter.** In an asymptotically free theory with massless matter the ratio $B_G/(M\sqrt{C(s)})$ at fixed $Ms$, $Mt$ and $E/M$ is a pure number. It can be small only through a parameter of the theory: $1/N_c$, for which gluonic probes decouple from quark hadrons at leading order and the low response is suppressed, the inverse mass of a heavy spectator as in (16), or a flavor splitting.
 
@@ -369,7 +383,7 @@ The Ferrara–Zumino multiplet obeys $\bar D^{\dot\alpha}\mathcal J_{\alpha\dot\
 $$
        F\ne0\quad\Longrightarrow\quad
        M_{\psi_X}=M_x=0,\qquad 4F^2=\langle T\rangle .
- \tag{23}
+ \tag{24}
 $$
 In a gauge theory $X$ is the sum of a tree term measuring the scale dependence of the superpotential, the gauge anomaly proportional to $\operatorname{tr}W^\alpha W_\alpha$ and the matter terms with anomalous dimensions, as in [Shifman and Vainshtein, (2.109)](https://arxiv.org/pdf/hep-th/9902018#page=37). The multiplet is an operator of the theory and is the same in an electric and a magnetic description.
 
@@ -391,16 +405,16 @@ The rank and counting questions of that proposal are untouched by this argument.
 **Causation.** In every construction examined the breaking is caused by the gauge sector's lack of a partner below its own edge, the condition (12). The gluonic threshold has three exact roles.
 
 1. It is the coefficient of the breaking operator at a cutoff. By (9) the electric divergence of the charge is the flux energy times the part of the charge that creates flux.
-2. It delimits the breaking. By (3) and (22) the charge is conserved between states whose energies add to less than the threshold of its divergence, and its electric nonconservation always crosses one unit of flux. A larger threshold gives milder breaking among the low states, by (21).
-3. It forbids the alternatives. A conserved charge cannot send a gapped gluonic probe to a lighter spinor, by (11) of the theorem. A spontaneously broken exact supersymmetry makes its anomaly channel gapless, by (2) and (23). A partner that takes its mass from glue sits above half the edge, by (15).
+2. It delimits the breaking. By (3) and (22) the charge is conserved between states whose energies add to less than the threshold of its divergence, and on the lattice its nonconservation always changes the flux. For a heavy constituent a larger excitation energy gives a smaller spin energy, (21). On the lattice the splitting of the two species saturates at the hopping scale at large flux energy, (23). It is then small in units of the flux energy.
+3. It forbids the alternatives. A conserved charge cannot send a gapped gluonic probe to a lighter spinor, by (11) of the theorem. A spontaneously broken exact supersymmetry makes its anomaly channel gapless, by (2) and (24). A partner that takes its mass from glue sits above half the edge, by (15).
 
-The statement that the gap generates the breaking holds in the sense of the first role, at fixed spacing, in the class (A). In the continuum the divergence is the Pauli operator of (A) with the running coupling, together with the scalar terms generated at the compositeness scale.
+The statement that the gap generates the breaking holds at fixed spacing in the class (A), in the sense of the first role and of (23): the splitting is zero for frozen flat links and reaches the hopping scale at large flux energy. In the continuum the divergence is the Pauli operator of (A) with the running coupling, together with the scalar terms generated at the compositeness scale.
 
 **Against the success criteria.**
 
 | Criterion | Status |
 |---|---|
-| An interacting construction where the generated gap forces breaking | Proposition 2 at fixed spacing: flux energy as coefficient, positive order parameter (11) on every state. The threshold diverges in physical units under naive refinement. |
+| An interacting construction where the generated gap forces breaking | Proposition 2 at fixed spacing: flux energy as coefficient, positive order parameter (11) on every state, and the splitting (23) that saturates at the hopping scale. The threshold and the splitting diverge in physical units under naive refinement. |
 | A theorem for a breaking scale or baryon mass | The window (3)–(4) with $M_d=m_B$, the residue identity and bound (13)–(14), and the half-threshold rule (15). |
 | A gluonic channel that survives light matter | In QCD the strict edges are (17). At fixed spacing the odd band survives color-transporting spinors above half its edge, (19)–(20). The variation of the electric energy is identified as the hybrid spinor. |
 | An obstruction with an alternative | The second leg requires a lepton term with vacuum weight at or below $m_M+m_\ell$. The spontaneous magnetic realization closes the anomaly channel. The class (A) with such a term is the alternative. |
@@ -411,9 +425,9 @@ The statement that the gap generates the breaking holds in the sense of the firs
 
 * Prove (0) for thick cone support. It would turn the selection rule into a statement about invariant masses for smeared words.
 * Check (19)–(20) against the conventions of [the fixed-spacing proof](framed-gluons.md#the-short-part-of-the-correlation). Prove the positivity of the pair term and with it the lower continuum at $2\alpha_f$.
-* In the lattice class of §3, compute the second-order effective Hamiltonian on the flux-free sector and the difference between its scalar and spinor parts. This gives the dimensionless breaking as a function of $t/M_E$.
+* In the lattice class of §3, compute the second-order effective Hamiltonian of the spinor sector, its lightest odd state, and the splitting as a function of $M_E/t$ between the two limits of (23).
 * Measure both residues in (13) for the $\Lambda$ with a three-quark and a hybrid interpolator. Their ratio tests whether the lightest baryon saturates the channel of the charge.
 * Write the lepton term of the second leg and test (4) on the pion and the muon.
 * For [the magnetic proposal](https://github.com/arivero/dualsm/issues/21), compute the Goldstino residue of $\operatorname{tr}W^\alpha W_\alpha$ and the Kähler dependence of $F$.
 
-The [calculation](../controls/gluon_cause.py) checks the four lines of (7) on a Fock space, the positivity (10), the link identity behind (9), the two-level relation (1), the time kernel, the envelope (0), the row sum (19)–(20) and the arithmetic of the mass table.
+The [calculation](../controls/gluon_cause.py) checks the four lines of (7) on a Fock space, the positivity (10), the link identity behind (9), the block structure of $P^2$, $\sigma\cdot P$ and $\mathfrak B$ on a lattice with random links behind (22)–(23), the two-level relation (1), the time kernel, the envelope (0), the row sum (19)–(20) and the arithmetic of the mass table.
