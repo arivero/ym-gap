@@ -24,7 +24,7 @@ PREAMBLE = r"""
 \definecolor{teal}{HTML}{096260}
 \definecolor{stone}{HTML}{B0C7CA}
 \hypersetup{colorlinks,linkcolor=ink,urlcolor=teal,bookmarksopen=true,
-  pdftitle={@TITLE@},pdfauthor={Codex}}
+  pdftitle={@TITLE@},pdfauthor={@AUTHOR@}}
 \setcounter{secnumdepth}{-1}
 \setlength{\emergencystretch}{2em}
 \setlength{\parskip}{5pt plus 1pt minus .8pt}
@@ -65,7 +65,10 @@ def render(name):
         return r"\href{" + WEB + dest.as_posix() + "}"
 
     body = re.sub(r"\\href\{([^}]+)\}", external, latex)
-    source = (PREAMBLE.replace("@TITLE@", title).replace("@LINK@", WEB+"notes/"+src.name)
+    byline = re.search(r"\*\*Research note · ([^·]+) ·", text)
+    author = byline[1].strip() if byline else "Codex"
+    source = (PREAMBLE.replace("@TITLE@", title).replace("@AUTHOR@", author)
+              .replace("@LINK@", WEB+"notes/"+src.name)
               + body + "\n" + r"\end{document}" + "\n")
     env = dict(os.environ, SOURCE_DATE_EPOCH="1797379200", FORCE_SOURCE_DATE="1", TZ="UTC")
     with tempfile.TemporaryDirectory() as work:

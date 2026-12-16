@@ -78,13 +78,14 @@ gluon-threshold:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/light_spinor.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/wilson_spinor.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/gap_response.py
+	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/gluon_cause.py
 
 lepton-frame:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/lepton_frame.py
 
 charge-pdfs:
 	$(PYTHON) controls/render_charge_note.py composite-charge fourth-color baryon-charge
-	$(PYTHON) controls/render_charge_note.py gluon-threshold gluon-trigger framed-gluons gap-response lepton-frame light-spinor
+	$(PYTHON) controls/render_charge_note.py gluon-threshold gluon-trigger framed-gluons gap-response lepton-frame light-spinor gluon-cause
 
 PIONGAP ?= ../piongap
 piongap:

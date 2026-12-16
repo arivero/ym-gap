@@ -1,0 +1,419 @@
+# Can the gluonic gap be the cause of supersymmetry breaking?
+
+**Research note · Fable 5.2 xmax · 16 December 2026** · [PDF](gluon-cause.pdf) · [Checks](../controls/gluon_cause.py) · [Local threshold theorem](gluon-threshold.md)
+
+The [threshold theorem](gluon-threshold.md) shows that a gluonic gap constrains a supercharge. Here we ask for the other direction. Can the cost of a gluonic excitation be the source of the breaking term, with its coefficient fixed by the dynamics?
+
+We work in the theory with matter throughout. The answer has four parts.
+
+1. **The theorem is confirmed, and it contains two further statements.** The slab in its support lemma is the flat part of the Jost–Lehmann–Dyson envelope of the excluded region. For exact cone support the envelope (0) is larger and optimal. The time kernel is the Bohr–Favard inequality with its sharp constant. Applied to an odd probe the conservation result (11) is the Goldstino theorem. Applied to the divergence of the current it gives an exact conservation law on a low-energy window, equation (3) below.
+2. **A breaking term follows from the dynamics.** Take matter with an exact rigid supersymmetry between scalars $\phi$ and spinors $\psi$ in one color representation and couple it to a gauge field that has no fermionic partner. The supercharges stay nilpotent, and
+$$
+ \boxed{\quad
+ \partial_\mu S^\mu_\alpha=-\sqrt2 g 
+     \phi^\dagger\sigma^{\mu\nu}F_{\mu\nu}\psi_\alpha,
+ \qquad
+ H=\tfrac14\sum_\alpha\lbrace Q_\alpha,Q_\alpha^\dagger\rbrace
+        +H_{\rm glue}.\quad}
+ \tag{A}
+$$
+The coefficient is the gauge coupling. No soft mass is inserted. The gluon field energy is exactly the part of the Hamiltonian outside the algebra, and the electric half of the divergence is the variation of that energy under the charge.
+3. **On a Hamiltonian lattice the coefficient is the energy of a gluonic excitation.** On links carrying no flux the electric part of the breaking operator equals $M_E$ times the hopping part of the charge, where $M_E$ is the energy of one unit of fundamental flux. Every normalizable state has a strictly positive order parameter once the links are quantum variables.
+4. **The direction of causation is decided as follows.** The gauge sector's missing partner is the cause. The gap fixes where the breaking acts. All first-order breaking amplitudes of the charge connect states whose energies add to at least the vacuum threshold $M_d$ of the divergence. Below $M_d/2$ the charge is exactly conserved, and a spontaneously broken exact supersymmetry would instead make its own anomaly channel gapless. A fermion lighter than half a gluonic threshold carries no glue. A partner whose mass comes from glue obeys $m\ge M_G/2$.
+
+Sections 5 and 6 give mass relations and identify which gluonic threshold is available in QCD with light quarks. For the proposed chain baryon → meson → lepton the window result is a quantitative obstruction. The divergence of the single charge must create a meson–lepton pair from the vacuum at or below $m_M+m_\ell$. A purely gluonic or hadronic breaking term cannot drive the second leg.
+
+All statements about (A) concern a specified class of models with elementary fields. QCD contains no elementary scalar diquark. The pure Yang–Mills gap, the QCD spectrum and a microscopic supercurrent of QCD remain open.
+
+## 1. Independent check of the threshold theorem
+
+We use the notation of [the theorem](gluon-threshold.md): a centered local probe $G$ with $P_{[0,M)}G\Omega=0$, the projections $P_{\le E}$, the response vectors $A(s),D(s)$ of its (9), and $B_G=\sup_s\lVert D(s)\rVert$.
+
+**The support lemma.** Its (4) states that a tempered $u$ supported in the thick cone, with $\widehat u=0$ on $D-|\mathbf k|<w<M$, has $\widehat u=0$ on the slab $2D-M<w<M$. For the exact cone the zero set follows from the [Jost–Lehmann–Dyson representation](https://doi.org/10.1103/PhysRev.110.1460), in the form of [Maharana, (62)–(63)](https://arxiv.org/pdf/1608.06402#page=25). There $\widehat u$ is a superposition of the two sheets
+$$
+     w=u^0\pm\sqrt{s+|\mathbf k-\mathbf u|^2},\qquad s\ge0,
+$$
+restricted to hyperboloids that avoid the region where $\widehat u$ vanishes. The upper sheet avoids $D-|\mathbf k|<w<M$ exactly when $u^0+\sqrt s\ge M$. The lower sheet does so exactly when $u^0+|\mathbf u|\le D$, since $\sup_{\mathbf k}\big(|\mathbf k|-\sqrt{s+|\mathbf k-\mathbf u|^2}\big)=|\mathbf u|$. On an admissible lower sheet
+$$
+   w\le u^0-\sqrt s\le 2u^0-M\le 2D-M .
+$$
+Upper sheets lie in $w\ge M$. The slab between them is free, and the choice $\mathbf u=0$, $u^0=D$, $\sqrt s=M-D$ touches both edges at $\mathbf k=0$. This reproduces the slab and its optimal endpoints by a route independent of the wave-equation proof in [the charge note](charge.md#1-the-support-calculation). The thick cone needs that proof. We reviewed its steps: the auxiliary wave equation in $(w,\mathbf k,s)$, the Holmgren step on the plane $s=0$, the two diamonds and the passage to the limit of the smoothing.
+
+**The envelope is larger than the slab.** At fixed $\mathbf k$ write $a=D-u^0\ge|\mathbf u|$. An admissible lower sheet obeys
+$$
+  w\le D-a-\sqrt{(M-D+a)^2+\max(|\mathbf k|-a,0)^2}
+   \le D-\sqrt{(M-D)^2+|\mathbf k|^2},
+$$
+because the middle expression decreases in $a$. For exact cone support the zero set is therefore
+$$
+      D-\sqrt{(M-D)^2+|\mathbf k|^2}<w<M .
+ \tag{0}
+$$
+The slab is its flat inscribed part. The Klein–Gordon example in [the endpoint test](charge.md#1-the-support-calculation) has its lower sheet exactly on this boundary, so (0) is optimal at every momentum. Translated to matrix elements, (0) replaces the energy of one of the two states in the selection rule by its invariant mass: the transfer with output energy $e$ vanishes for inputs of mass below $M-e$. For a covariant family the rule becomes a sum of two masses below $M$. This agrees with what analyticity of a form factor in the momentum transfer would give. For compactly smeared words the proof in this repository covers the slab. Extending (0) to the thick cone is a uniqueness statement for the same auxiliary wave equation and is left as a check. Nothing below uses it. The [calculation](../controls/gluon_cause.py) maximizes over admissible hyperboloids in one and three space dimensions.
+
+**The selection rule.** For $\psi$ in a spectral patch $K$ and the graded commutator $u(x)=\langle\psi,[G(x),A]\Omega\rangle$, the ordering $AG(x)\Omega$ has frequencies $w\ge M$. In the ordering $G(x)A(y)\Omega$ the transfer is $k=p-l$ with $p\in K$ and $l$ in the forward cone, so $k^0+|\mathbf k-\mathbf k_\ast|\le p^0+|\mathbf p-\mathbf k_\ast|\le D$. These are the premises of the lemma. Its conclusion at all spatial momenta gives (2) and (3) of the theorem. We confirm both, and the conservation result (11), the closure result (12) and the Euclidean form (A) there.
+
+**The time kernel.** Equation (13) of the theorem is the Bohr–Favard inequality, see [Hörmander, (1)](https://doi.org/10.7146/math.scand.a-10392): a bounded function whose spectrum avoids $(-\delta,\delta)$ satisfies $\lVert a\rVert_\infty\le\frac{\pi}{2\delta}\lVert a'\rVert_\infty$, with equality for the triangle wave. The constant $2/\pi$ in (14) is therefore optimal for the stated hypotheses. The radial integral behind (4C) was recomputed and agrees.
+
+**A two-level reading of (14).** Let a boson of energy $M$ be mapped by the charge onto a spinor direction $f_2$ that mixes with a lighter direction $f_1$. The spinor Hamiltonian on these two directions has diagonal entries $m,M$ and off-diagonal entry $\epsilon$. With lower eigenvalue $m_-$ and mixing angle $\vartheta$,
+$$
+   \frac{B_G}{(M-m_-)\lVert P_{\le m_-}V\rVert}=\frac1{\cos\vartheta}\ \ge1,
+   \qquad
+   \frac{B_G}{M\lVert V\rVert}=\frac{\epsilon}{M}
+      =\Big(1-\frac{m_-}{M}\Big)\tan\vartheta .
+ \tag{1}
+$$
+The first row of the eigenvector equation gives $(M-m_-)\sin\vartheta=\epsilon\cos\vartheta$. The general bound has $2/\pi$ where this system has $1/\cos\vartheta$. The inequality is therefore within a factor $\pi/2$ of an equality whenever the breaking is mild.
+
+### Two corollaries
+
+**The Goldstino theorem.** Let $F$ be a local odd word with threshold $M_F>0$ and $\delta$ a conserved local odd derivation. The conclusion of (11) is $P_{\le E}(\delta F)\Omega=0$ for every $E<M_F$. At $E=0$ this is the vacuum component. Hence
+$$
+       \langle\Omega,(\delta F)\Omega\rangle\ne0
+       \quad\Longrightarrow\quad M_F=0 .
+ \tag{2}
+$$
+Every odd local operator whose variation has an expectation value has spectral weight down to zero energy. An order parameter and a positive threshold of its odd source are incompatible under exact conservation.
+
+**The window of the divergence.** Let $d=\partial_\mu j^\mu$ be the divergence of an explicitly broken current, compactly smeared, and let $M_d$ be its vacuum threshold. It is a local odd field, so (2) of the theorem applies to it:
+$$
+   \boxed{\quad P_{\le a} d(x) P_{\le b}=0\qquad(a+b<M_d).\quad}
+ \tag{3}
+$$
+The current is conserved as a form between all states whose energies add to less than $M_d$. For two one-particle states $f,b$ of equal momentum the divergence identity gives $i(E_f-E_b)\langle f|j^0|b\rangle=\langle f|d|b\rangle$. Consequently, for every pair with a nonzero charge transition and different energies,
+$$
+               M_d\le E_f+E_b .
+ \tag{4}
+$$
+States below $M_d/2$ form exact multiplets of the charge or are annihilated by it. The threshold $M_d$ is the mass of the lightest state with the quantum numbers of the charge and a nonzero residue in $d$. For a neutral charge of weight $-1$ under $B-L$ it is the role the proposal assigns to a baryon. Equation (4) is the theorem's selection rule read in the crossed channel.
+
+## 2. A breaking term derived from gauging
+
+### The model class
+
+Take $\mathcal N=1$ chiral multiplets in a representation $R$ of the color group, with complex scalars $\phi$ and left-handed Weyl spinors $\psi_\alpha$, any gauge-invariant superpotential, and canonical kinetic terms. Couple them minimally to a gauge field $A_\mu=A_\mu^AT^A$ with coupling $g$ and the ordinary Yang–Mills action. Add neither a gaugino nor the quartic term that a gauge multiplet would bring. At $g=0$ the matter theory is exactly supersymmetric. This is the reference theory.
+
+Use the metric $(+,-,-,-)$, $D_\mu=\partial_\mu-igA_\mu$, the covariant momentum $P_i=-iD_i$, temporal gauge on physical states and
+$$
+ [P_i,P_j]=ig \epsilon_{ijk}\mathfrak B_k,\qquad
+ [H_{\rm glue},P_i]=-ig \mathfrak E_i,\qquad
+ H_{\rm glue}=\tfrac12\int(E^AE^A+B^AB^A),
+ \tag{5}
+$$
+with $\mathfrak E=E^AT^A$, $\mathfrak B=B^AT^A$ in the representation $R$. The canonical brackets are $[\phi,\Pi]=i$ and $\lbrace\psi_\alpha,\psi_\beta^\dagger\rbrace=\delta_{\alpha\beta}$ with $\Pi=(D_0\phi)^\dagger$. We display and verify the massless case. A superpotential adds its usual terms to the charge and to $H_m$. Its variation closes with the covariant chain rule alone, so the divergence in (A) is unchanged.
+
+The matter Hamiltonian and the charge are
+$$
+ \begin{split}
+ H_m&=\int\Big[\Pi \Pi^\dagger+(P_i\phi)^\dagger(P_i\phi)
+                -\psi^\dagger\sigma^iP_i\psi\Big],\\
+ Q_\alpha&=\sqrt2\int\Big[\Pi \psi_\alpha
+                -i (P_i\phi)^\dagger\sigma^i\psi_\alpha\Big].
+ \end{split}
+ \tag{6}
+$$
+Color indices are contracted between the row $\phi^\dagger$ or $\Pi$ and the column $\psi$. Pauli matrices act on the spinor index, and in $\sigma^i\psi_\alpha$ the free index $\alpha$ is the row index of the matrix. The charge is a gauge singlet. Its second term contains the gauge potential.
+
+### Result
+
+**Proposition 1.** For every gauge field,
+$$
+ \begin{aligned}
+ \lbrace Q_\alpha,Q_\beta\rbrace&=0,\\
+ \lbrace Q_\alpha,Q_\beta^\dagger\rbrace
+     &=2\delta_{\alpha\beta}H_m
+       -2\sigma^k_{\alpha\beta}\Big(\mathcal P_k
+          +g\int\phi^\dagger\mathfrak B_k\phi\Big),\\
+ [H_m,Q_\alpha]&=i\sqrt2 g\int\phi^\dagger\sigma\cdot\mathfrak B \psi_\alpha,\\
+ [H_{\rm glue},Q_\alpha]&=-\sqrt2 g\int\phi^\dagger\sigma\cdot\mathfrak E \psi_\alpha .
+ \end{aligned}
+ \tag{7}
+$$
+Here $\mathcal P_k$ is the kinetic momentum of the matter fields. Taking the trace of the second line and adding the last two,
+$$
+ H=\tfrac14\sum_\alpha\lbrace Q_\alpha,Q_\alpha^\dagger\rbrace+H_{\rm glue},
+ \qquad
+ \dot Q_\alpha=i[H,Q_\alpha]
+   =-i\sqrt2 g\int\phi^\dagger\sigma\cdot(\mathfrak E-i\mathfrak B)\psi_\alpha .
+ \tag{8}
+$$
+With $\sigma^{\mu\nu}=\tfrac i4(\sigma^\mu\bar\sigma^\nu-\sigma^\nu\bar\sigma^\mu)$ and $F_{0i}=-E_i$ one has $\sigma^{\mu\nu}F_{\mu\nu}=i\sigma\cdot(\mathfrak E-i\mathfrak B)$. This is the local form in (A).
+
+**Proof.** The first line holds because $Q_\alpha$ contains only $\Pi,\phi^\dagger,\psi$ and the commuting potentials. For the second use $\lbrace AB,CD\rbrace=A\lbrace B,C\rbrace D+C[D,A]B$ for bosonic $A,D$ and fermionic $B,C$. The contraction term gives $\Pi\Pi^\dagger+(P_i\phi)^\dagger(P_j\phi)\sigma^i\sigma^j$ and the two mixed products. The antisymmetric part of $\sigma^i\sigma^j$ meets $[P_i,P_j]$ and gives the scalar magnetic term. The commutator term gives the spinor energy and momentum. For the third line, $[H_m,\Pi]=i(P^2\phi)^\dagger$, $[H_m,(P_i\phi)^\dagger]$ replaces $\phi^\dagger$ by $-i\Pi$, and $[H_m,\psi]=\sigma\cdot P\psi$. The two terms with $\Pi$ cancel for the relative sign in (6). The remainder is
+$$
+  i\sqrt2\int\phi^\dagger\big[P^2-(\sigma\cdot P)^2\big]\psi,
+  \qquad(\sigma\cdot P)^2=P^2-g \sigma\cdot\mathfrak B .
+$$
+The last line of (7) follows from the second relation in (5). $\square$
+
+The [calculation](../controls/gluon_cause.py) tests the four lines of (7) as operator identities on a Fock space with noncommuting Hermitian matrices in place of $P_i$. It implements the definitions (6) and does not use the right sides.
+
+### What the proposition says
+
+* **The breaking operator is fixed.** It is linear in the field strength, with the gauge coupling as coefficient. For spinors this is the Pauli term: a particle of spin one half has a color magnetic moment and its scalar partner has none. In the heavy limit the same operator is the $1/m$ chromomagnetic term that breaks the [superflavor symmetry of Georgi and Wise](https://doi.org/10.1016/0370-2693(90)90851-V), as stated in [Grozin, §3.1](https://arxiv.org/pdf/2001.00434#page=17). Equation (7) gives it as the divergence of a relativistic current, together with the anticommutator.
+* **The gluon energy is outside the algebra.** The trace of the anticommutator reproduces the covariant matter energy exactly. The difference $H-\tfrac14\sum\lbrace Q,Q^\dagger\rbrace$ is the positive operator $H_{\rm glue}$.
+* **The electric half of the breaking is a variation.** The charge acts on the electric field through the potential in (6), $[Q_\alpha,E^A_k]=\sqrt2 g \phi^\dagger T^A\sigma^k\psi_\alpha$. Hence $[H_{\rm glue},Q]=-\tfrac12[Q,\int E^2]$. The response vector $V$ of the [divergence bound](gluon-threshold.md#4-a-quantitative-test-of-local-charge-breaking) for the probe $G=\tfrac12E^AE^A$ is the electric part of the divergence applied to the vacuum. The composite octet spinor $\phi^\dagger T^A\psi$ stands where a gaugino would.
+* **A second supersymmetry adds a central charge.** For Dirac matter with mass $m$ the fields form hypermultiplets. The two matter charges have opposite weights and close on $2\epsilon_{\alpha\beta}mN$ with $N$ the conserved matter number. This is the shortened algebra found in [the composite block](composite-charge.md#could-there-be-a-second-supersymmetry). Both charges have a divergence of the form (A). The central charge is exactly conserved while the energy relation fails by $H_{\rm glue}$.
+
+**Known and new.** The breaking of the scalar–spinor symmetry of heavy colored particles by the magnetic term alone is explicit in [Fleming and Mehen, (1)](https://arxiv.org/pdf/hep-ph/0509313#page=2). [Catto and Gürsey](https://doi.org/10.1007/BF02902548) and [Lichtenberg](https://arxiv.org/pdf/hep-ph/9912280#page=2) attribute the breaking of the quark–diquark symmetry to differences of mass, size and spin. [Komargodski and Seiberg, (5.43)–(5.46)](https://arxiv.org/pdf/0907.2441#page=28) remove a gaugino by a constraint and obtain a Goldstino coupled to the same operator. The relativistic divergence in (A), the trace identity (8) and the lattice statements (9)–(11) are deductions made here. A literature search found neither identity stated for matter gauged without a gaugino. The search was not exhaustive.
+
+**Hadronic reading.** Let $R=\bar{\mathbf 3}$, let $\phi$ carry the flavor of a scalar $[ud]$ pair and let $\psi$ annihilate an $\bar s$. Then $Q^\dagger$ implements $[ud]\to\bar s$ and is neutral with $B-L$ weight $-1$. Flavor $SU(3)$ acts on both fields as $\bar{\mathbf 3}$, so the three maps $[ud]\to\bar s$, $[ds]\to\bar u$, $[su]\to\bar d$ are components of one flavor-singlet charge. The divergence in (A) is a local hybrid operator: a color-octet $uds$ source contracted with the field strength. This dictionary describes an effective theory with a diquark field. In QCD the three-quark current has dimension $9/2$ and no such conservation law.
+
+**What quantum corrections add.** The gauge field renormalizes the scalar mass and generates the quartic term. Without a gaugino neither cancels. In a cutoff theory the divergence acquires $\delta m^2 \phi^\dagger\psi$ with $\delta m^2$ of order $g^2$ times the square of the cutoff. For an elementary scalar this is the usual tuning problem. For a composite scalar the cutoff is the compositeness scale. This is a second term with a coefficient fixed by the dynamics, and it is the one that sets the size of the breaking for light diquarks.
+
+## 3. The lattice form and the electric coefficient
+
+All of Proposition 1 uses only that the $P_i$ are Hermitian, depend on commuting link variables, and that the electric term acts on them. It therefore holds at fixed spatial cutoff. Take the [Kogut–Susskind Hamiltonian](https://doi.org/10.1103/PhysRevD.11.395)
+$$
+ H=\frac{\kappa}{2}\sum_\ell E_\ell^AE_\ell^A+H_B(U)+H_m(U),\qquad
+ (P_i\phi)(x)=\frac{1}{2i}\big[U_{x,i}\phi(x+\hat\imath)
+              -U_{x-\hat\imath,i}^\dagger\phi(x-\hat\imath)\big]
+$$
+in lattice units, with left generators $[E^A_\ell,U_\ell]=-T^AU_\ell$ and $H_m,Q_\alpha$ as in (6). Define $g\mathfrak B_k$ by the first relation in (5). It is a local covariant combination of two-link loops.
+
+**Proposition 2.** (a) The first three lines of (7) hold as written, and $H=\tfrac14\sum_\alpha\lbrace Q_\alpha,Q_\alpha^\dagger\rbrace+\tfrac\kappa2\sum E^2+H_B$.
+
+(b) Write $Q_\alpha=Q^0_\alpha+\sum_\ell Q^1_{\alpha,\ell}$ with the site term and the terms containing the link $\ell$. For the fundamental representation and its conjugate $[E^AE^A,U]=C_FU-2T^AU E^A$, so on every vector annihilated by the $E^A_\ell$,
+$$
+ \boxed{\quad
+ \Big[\frac\kappa2\sum E^2,\ Q^1_{\alpha,\ell}\Big]\Psi
+      =M_E Q^1_{\alpha,\ell}\Psi,\qquad
+        M_E=\frac{\kappa C_F}{2}.\quad}
+ \tag{9}
+$$
+$M_E$ is the energy of one unit of fundamental electric flux on a link.
+
+(c) For fixed links the ground energy of $H_m(U)$ is
+$$
+  E_m^0(U)=\operatorname{Tr}\sqrt{P^2}-\tfrac12\operatorname{Tr}|\sigma\cdot P|\ \ge0,
+ \tag{10}
+$$
+with equality exactly when all $\mathfrak B_k(U)=0$. Consequently every normalizable $\Psi$ in the Hilbert space with Haar-distributed links has
+$$
+ \tfrac14\sum_\alpha\big(\lVert Q_\alpha\Psi\rVert^2
+       +\lVert Q_\alpha^\dagger\Psi\rVert^2\big)
+     =\langle\Psi,H_m\Psi\rangle
+     \ge\int\rho_\Psi(U) E^0_m(U) dU>0 .
+ \tag{11}
+$$
+
+**Proof.** (a) is the same algebra. For (b), $E^A$ is a derivation with $E^AU=-T^AU$, so $E^AE^A(Uf)=C_FUf-2T^AU E^Af+U E^AE^Af$. The conjugate link uses the right generators and the same Casimir. For (c) the scalar frequencies are the eigenvalues of $\sqrt{P^2}$, one zero-point unit per complex mode. The spinor sea contributes $-\tfrac12\operatorname{Tr}|\sigma\cdot P|$ because $\sigma\cdot P$ is traceless. Averaging over the spin rotations is a unital positive map that sends $(\sigma\cdot P)^2=P^2-g\sigma\cdot\mathfrak B$ to $P^2$. The square root is strictly operator concave, which gives (10) and its equality case. The configurations with all $\mathfrak B_k=0$ form a proper analytic subset of the links, a Haar null set, and the link marginal $\rho_\Psi$ of a normalizable state is absolutely continuous. $\square$
+
+Equation (9) is the lattice form of the statement that prompted this investigation. The hopping part of the charge moves a color charge across a link and must create a unit of flux. Its failure to commute with the Hamiltonian is the energy of that gluonic excitation. With frozen flat links, $\kappa=0$, the electric term is absent, $\mathfrak B=0$ and the charge is exactly conserved. Turning on the electric term makes the links dynamical, gives flux a positive energy and produces the breaking term with that energy as its coefficient. At strong coupling the lowest gluonic excitation of the pure gauge sector is a plaquette of flux with energy $4M_E$ at leading order. The ratio of the breaking coefficient to that excitation energy is then the pure number $1/4$.
+
+Equation (11) is an order parameter. A state invariant under all four operators would have its link marginal supported on flat connections. To second order in the field, $E_m^0$ is the vacuum polarization of the matter multiplet, which is positive. The back-reaction of the breaking on the gauge sector therefore has a definite sign: it screens. In one-loop terms each chiral multiplet lowers the coefficient $b_0$ by $T(R)$ and with it the dynamical scale. The induced breaking does not stabilize the gap in this class.
+
+## 4. Three mechanisms and the direction of causation
+
+The three possibilities differ at the level of operators. Let $G$ be a gluonic probe with vacuum threshold $M_G$.
+
+| Mechanism | Operator statement | What a gluonic threshold does |
+|---|---|---|
+| Explicit, by matching to a gauge sector without partner | $d=\partial_\mu S^\mu\ne0$ as an operator, given by (A) | The divergence bound (14) of the theorem holds with $d$ known. The window (3) is exact. |
+| Spontaneous | $d=0$ and $\langle\delta F\rangle\ne0$ for some odd $F$ | By (2) every such $F$ is gapless. The comparison $M_{\delta G}\ge M_G$ and the closure equality still hold. |
+| Emergent, without extension to glue | A conserved odd $Q$ that commutes with the gluonic algebra | $\lbrace Q,Q^\dagger\rbrace$ commutes with every gluonic operator. It can equal a number operator or a central charge. It cannot generate time translations of glue. |
+
+**The emergent case has an exact example.** Give scalars and spinors the same spin-independent one-body operator $h(U)$ on a lattice, $H_m=a^\dagger h(U)a+c^\dagger h(U)c$. Then $Q=\sum_xc_x^\dagger a_x$ contains no link. It commutes with $H_m$, with the electric and magnetic terms and with Gauss's law, for any coupling and any gluonic spectrum. Its bracket is $\lbrace Q,Q^\dagger\rbrace=N$. This is the superflavor symmetry at finite cutoff. A fully gapped, confining gauge sector is compatible with it. A Pauli term $-\lambda \sigma\cdot\mathfrak B$ on the spinor alone breaks it with $[H,Q]=-\lambda\sum_xc_x^\dagger\sigma\cdot\mathfrak B_xa_x$.
+
+**The control.** A supersymmetric gauge theory in a gapped vacuum has a gaugino. The first superpartners of a gluonic probe include the gluino–gluon spinor, and the closure equality (12) of the theorem places the lowest of them exactly at $M_G$. Nothing breaks. The massive vector multiplet of [the theorem's §6](gluon-threshold.md#6-a-current-for-which-the-vector-gap-is-the-breaking-parameter) at equal masses is the free version.
+
+**The additional condition.** In the class (A) the gluon has no elementary partner. The charge still acts on a gauge-invariant gluonic probe. For $G=\tfrac12E^AE^A$ the variation is the electric hybrid spinor $\sqrt2 g \phi^\dagger\sigma\cdot\mathfrak E \psi$, which is also the electric half of the divergence. The mechanism of the theorem operates exactly when this spinor channel has weight below the gluonic edge,
+$$
+              m_B<M_G ,
+ \tag{12}
+$$
+where $m_B$ is the lightest state with the quantum numbers of the charge and nonzero residue in the hybrid operator. We call (12) a partner deficit. It is the physical condition absent in the control. In the control the corresponding spinor is the gluino–gluon state and it sits at $M_G$.
+
+**Does the gap force a nonzero breaking parameter?** In the class (A) the divergence is nonzero as an operator for every $g\ne0$, with or without a gap. Its electric coefficient on the lattice is the flux energy by (9). Under (12) the theorem then gives a lower bound on the measured response of the divergence, $B_G\ge\frac2\pi(M_G-E)\lVert P_{\le E}V\rVert$, in which $V$ is the hybrid operator on the vacuum. Under exact conservation, (2) excludes the spontaneous alternative for a gapped odd source.
+
+**Does the breaking generate or stabilize the gap?** By (10)–(11) the back-reaction is screening. It lowers the dynamical scale. We found no self-consistency equation that determines $M_G$ from the breaking. The relations that do close are the mass identities of §5.
+
+**Why the breaking is seen at the scale of the lightest baryon of the charge.** By (3) the charge is exactly conserved between states whose energies add to less than $M_d$, and $M_d$ is the mass $m_B$ of that lightest state. All its nonconservation involves energies summing to at least $m_B$. In a theory where the divergence is the hybrid operator of (A), this is the precise sense in which the breaking scale is a baryon mass.
+
+**An obstruction for the second leg.** The proposed charge takes a meson to a lepton of different mass. By (4) its divergence then has vacuum weight at or below $m_M+m_\ell$. In the neutral channel of weight $-1$ this weight is a state with lepton number, a meson–lepton pair or a neutral lepton. For the lightest candidates
+$$
+  m_{\pi^\pm}+m_\mu=245.23\ {\rm MeV},\qquad
+  m_{\pi^\pm}+m_e=140.08\ {\rm MeV},\qquad
+  \frac{m_\pi-m_\mu}{m_\pi+m_\mu}=0.138 .
+$$
+A divergence built from quark and gluon fields in a theory with separate baryon number has $M_d$ at least the mass of the lightest antibaryon with the flavor of the charge. It gives zero for every meson-to-lepton transition between nondegenerate states whose energies add to less than that mass. The second leg therefore needs its own term in the divergence, containing the lepton, with the matrix element $i(m_\ell-m_M)\langle\ell|j^0|M\rangle$ fixed by the two masses and the normalization of the charge. The baryon-to-meson leg is compatible with the hybrid operator. This sharpens [the two-leg tests](composite-charge.md#5-how-mild-is-the-breaking-in-this-block): the two legs of one charge are broken by operators with different vacuum channels.
+
+## 5. Mass relations
+
+**The baryon of the charge.** At fixed volume let $\mathcal D_\alpha=i[H,Q_\alpha]$. For every eigenstate $n$ with $E_n>0$,
+$$
+   E_n\langle n|Q_\alpha|\Omega\rangle=-i\langle n|\mathcal D_\alpha|\Omega\rangle .
+ \tag{13}
+$$
+In local form, with $\langle0|S^\mu|B(p)\rangle=(f_1\gamma^\mu+f_2p^\mu/m_B)u$ and $\langle0|d|B(p)\rangle=d_Bu$, one has $m_B(f_1+f_2)=i d_B$. This is the analogue of the partially conserved axial current: the mass of each state in the channel is the ratio of its residue in the hybrid operator to its residue in the current. Summing (13),
+$$
+ \langle\Omega,H_m\Omega\rangle
+    =\tfrac14\sum_\alpha\sum_n
+     \frac{|\langle n|\mathcal D_\alpha|\Omega\rangle|^2
+          +|\langle n|\mathcal D_\alpha^\dagger|\Omega\rangle|^2}{E_n^2},
+ \qquad
+ m_B\le\frac{\lVert[H,Q_\alpha]\Omega\rVert}{\lVert Q_\alpha\Omega\rVert}.
+ \tag{14}
+$$
+The first relation uses (8) and identifies the order parameter (11) with the inverse second moment of the spectral measure of the breaking operator. The second is the variational bound on the cyclic space of $Q_\alpha\Omega$, with equality when one state saturates the channel. With Euclidean smearing it reads $m_B^2\le C_Q''(s)/C_Q(s)$ for $C_Q(s)=\langle Q\Omega,e^{-sH}Q\Omega\rangle$ at every $s$, and the right side decreases to $m_B^2$. In this class the physical baryon mass measures the breaking of the composite charge: it is the rate at which the charge fails to commute with the Hamiltonian on the vacuum, per unit of charge norm. No elementary partner mass enters. Both sides of (14) are extensive at a cutoff and need the regulator of §2 in the continuum.
+
+**A gluonically inert partner or a heavy one.** By [the mass-response result (6)](gluon-threshold.md#3-which-masses-can-have-a-gluonic-contribution), a stable particle of mass $m<M_G/2$ has zero forward matrix elements of $G$. For a partner created by the variation of $G$ there are two cases.
+$$
+ \begin{array}{ll}
+  m\ge M_G/2: & \text{the mass can respond to glue (baryon-like)},\\
+  m<M_G/2: & \text{all forward matrix elements of }G\text{ vanish (lepton-like)} .
+ \end{array}
+ \tag{15}
+$$
+A partner whose mass is generated by the gluonic dynamics is lighter than the edge by at most a factor two. The ratio $r=E/M$ of [the scaling law (21)](light-spinor.md#8-what-scales-and-what-survives-a-change-of-cutoff) then lies in $[1/2,1)$. A much lighter partner is necessarily inert under every gluonic probe with that threshold. Both kinds of endpoint occur in the proposed chain.
+
+**The centroid rule and the size of the breaking.** The part of the breaking that depends on the orientation of the spin of $\psi$ relative to a spectator is traceless on the spin multiplet formed with that spectator. It drops out of the average $C(P,V)=(P+3V)/4$. With a heavy spectator $X$ the charge relates the baryon $X[q q']$ to the mesons $X\bar q''$, and
+$$
+   \Delta_{[qq']\bar q''}=m(X[qq'])-C\big(X\bar q''\big)
+ \tag{16}
+$$
+measures the explicit breaking that survives spin averaging: the difference of the two constituent masses including their separate gluonic self-energies. From the [2026 listings](https://pdg.lbl.gov/2026/listings/contents_listings.html):
+
+| Leg | Charm spectator | Bottom spectator |
+|---|---:|---:|
+| $[ud]\to\bar s$ | $\Lambda_c-C(D_s)=210.2$ | $\Lambda_b-C(B_s)=216.3$ |
+| $[ds]\to\bar u$ | $\Xi_c^0-C(D^0)=499.1$ | $\Xi_b^--C(B^-)=483.6$ |
+| $[su]\to\bar d$ | $\Xi_c^+-C(D^+)=492.7$ | $\Xi_b^0-C(B^0)=478.2$ |
+
+Values in MeV, recomputed in the [calculation](../controls/gluon_cause.py). The two spectators agree within 6.1 MeV on the first leg and within 16 MeV on the others. The first leg is the mildest, about $0.19 m_\Lambda$. A flavor-singlet charge would make the three rows equal in the limit of flavor symmetry. Their difference, 267 to 289 MeV, is the flavor breaking $(\Xi_Q-\Lambda_Q)+(\bar H_s-\bar H_u)$. Relations of this kind are known from [quark–diquark supersymmetry](https://arxiv.org/abs/hep-ph/9912280) and from [heavy quark–diquark symmetry](https://doi.org/10.1016/0370-2693(90)90035-5). Here they quantify the word mild for the $\overline{uds}$ charge: the spin-averaged breaking is 0.2 to 0.5 GeV, and the spin-dependent part is the vector–pseudoscalar splitting. With a light spectator the same difference is $m_p-C(K)=146$ MeV. The spread measures the corrections in the inverse spectator mass.
+
+## 6. Which gluonic threshold is available?
+
+### With light quarks the strict edges are multiples of the pion mass
+
+A local operator made of gluon fields alone is a flavor singlet with zero baryon number. Its vacuum channel contains every neutral multi-pion state with the same spin, parity and charge conjugation. For isoscalars $G$-parity equals $C$. An even operator reaches two pions when its spin and parity allow, and four otherwise. An odd operator reaches three. Wherever the overlap is nonzero,
+$$
+  M_G\le2m_\pi\ \ (0^{++},2^{++}),\qquad
+  M_G\le3m_\pi\ \ (C=-),\qquad M_G\le4m_\pi\ \ (0^{-+}).
+ \tag{17}
+$$
+The scalar case has the explicit chiral density quoted in [the color model, §1](gluon-trigger.md#1-what-must-cost-positive-energy). In the chiral limit every edge in (17) is zero. Soft-pion zeros reduce the weight near the edge and leave the edge in place.
+
+The theorem gives the same conclusion without a model of the pair amplitude. The gluonic stress tensor $T_g^{\mu\nu}$ has a nonzero forward matrix element in the pion, its gluon momentum fraction. A [lattice determination](https://arxiv.org/abs/2109.10692) at the physical pion mass gives $0.52(11)$ at 2 GeV. By the selection rule (2) of the theorem,
+$$
+       \langle\pi|T_g^{\mu\nu}|\pi\rangle\ne0
+       \quad\Longrightarrow\quad M_{T_g}\le2m_\pi .
+ \tag{18}
+$$
+A glueball pole near 1.7 GeV is a feature of the weight. The lower edge is the two-pion threshold.
+
+**Leptons and the half-threshold rule.** With (17), the lepton-like case of (15) for even gluonic probes is $m<m_\pi$. The electron and the muon satisfy it and the tau does not. For a composite lepton built from quark words this is a strong requirement. If its momentum is carried by quarks and gluons, the gluonic and quark stress operators have nonzero forward matrix elements in it, and their vacuum edges are at most $2m_\ell$. A hard gluonic threshold of hadronic size and a light lepton carrying glue exclude each other. This holds in the tuned theory under the hypotheses of the theorem. It stands beside [the positive-mass exclusion (18)](lepton-frame.md#4-a-spectral-test-that-can-reject-the-lepton-interpretation) and [the mixing example (7)](gluon-threshold.md#3-which-masses-can-have-a-gluonic-contribution).
+
+### What protects an edge
+
+An exact symmetry protects a gluonic edge when it acts on the probe and leaves every lighter state invariant. The examples in this repository are of that kind. In [the Wilson sea of the light-spinor note](light-spinor.md#7-a-test-including-virtual-pairs) the spinor action is invariant under conjugation of each dressed link separately. Color transport by the spinor removes that symmetry. Global charge conjugation remains, and the odd sector then contains matter in odd configurations. The edge of an odd gluonic probe becomes the smaller of the gluonic value and the lowest odd neutral state with matter.
+
+**Transport that sees the color orientation.** We take up the open step of that note in the setting of [the fixed-spacing theorem](framed-gluons.md#2-a-massless-matter-experiment-at-fixed-spacing), which already contains fundamental Wilson fermions hopping with the links. Its row estimate (6) charges a closed hopping loop of length $j$ the factor $e^{tj}$. Two improvements are available within the same proof.
+
+* Two links on a closed loop of length $j$ are at graph distance at most $j/2$.
+* With Wilson parameter one a path that backtracks has zero spin trace, and the lattice is bipartite, so the first link-dependent loops have $j=4$.
+
+With $r_f=16\kappa_f$ and $y_f=r_fe^{t/2}$ the weighted row sum becomes
+$$
+ q_t\le27\tau e^t+\sum_f\frac{9y_f^4}{(1-y_f)^2},
+ \tag{19}
+$$
+using $\sum_{j\ge4}(j-1)y^j\le3y^4/(1-y)^2$. The one-link oscillation from the determinants is at most $6r_f^4/(1-r_f)$ per flavor. At $t=\theta=\log(1/(32\tau))$ the first term is $27/32$. For one flavor the three requirements $q_\theta<0.85$, $q_0<28\tau$ and oscillation at most $3\tau$ hold when
+$$
+     y_f\le0.145,\qquad\text{that is}\qquad \kappa_f\le0.051\sqrt\tau ,
+ \tag{20}
+$$
+throughout the range $0<\tau\le10^{-6}$ of that theorem. Under (20) the first line of that theorem's (5) holds unchanged: the odd plaquette and the framed vector probes have no weight below $\theta$. The original condition was $\kappa_f\le\tau/48$. The single-line rate $\alpha_f=\log(1/(2\kappa_f)-3)$ of [the occupied-band estimate](lepton-frame.md#4a-a-nonzero-breaking-bound-on-an-interacting-gauge-law) can now be as low as $\tfrac12\log(1/\tau)+2.28$. At $\tau=10^{-6}$ this gives
+$$
+      \alpha_f>9.18,\qquad \theta>10.34,\qquad 2\alpha_f>\theta .
+$$
+A color-transporting spinor line may thus lie below the odd gluonic band, provided the pair stays above it. The count uses the conventions of that proof and should be checked against them.
+
+The factor two is the limit. A closed spinor loop that encircles one odd plaquette, runs $n$ steps in time along a line and back, and encircles a second plaquette contributes to the odd plaquette correlation at order $\kappa^{8+2n}$. Integrating the links of the doubled line leaves the product of the two plaquette traces, and the sum over the two orientations contains the product of their imaginary parts with a nonzero coefficient. At leading order in the hopping expansion the odd correlation therefore has a term of rate $2\alpha_f$. When $2\alpha_f<\theta$ a lower continuum opens at the pair cost. This is the lattice counterpart of (15): the protected band survives while every color-transporting spinor costs more than half of it. A full proof of the lower continuum needs the positivity of the leading coefficient after the gauge average, which we have argued only at leading order in $\tau$ and $\kappa_f$.
+
+A physical one-spinor state needs a gauge-invariant dressing. In that model the frame-dressed components propagate with an extra factor of order $\tau$ per step at leading order, which places them above the band. The singlet spinor of the light-spinor note and the color-transporting lines above can be present together.
+
+### The channel used by the breaking operator
+
+The divergence in (A) is the field strength contracted with a color-octet matter source. In the limit of static matter its correlation is that of a field strength attached to an adjoint line, the gluelump of [the color model, §1](gluon-trigger.md#1-what-must-cost-positive-energy). The mass of that object contains the linear self-energy of the line. A splitting between two channels of one source is physical. The second-order spin energy of a heavy constituent has this form. With $\Delta_{\rm src}$ the excitation energy of the gluonic field in the sector of the given sources, and a state $\Psi$ in which the first-order term vanishes by rotation symmetry,
+$$
+  0\le-\delta E^{(2)}\le
+     \frac{\lVert\tfrac{g}{2m}\sigma\cdot\mathfrak B \Psi\rVert^2}{\Delta_{\rm src}} .
+ \tag{21}
+$$
+Here a larger gluonic excitation energy gives a smaller breaking. The same sign appears in (22) below.
+
+For a dual description the object that matches across the duality is the supercurrent multiplet. Section 8 uses it and makes no identification of a magnetic vector with an electric gluon.
+
+## 7. Scaling and mild breaking
+
+**The normalized breaking can be small.** In the two-level system (1) the observable of [the scaling law](light-spinor.md#8-what-scales-and-what-survives-a-change-of-cutoff) is $B_G/(M\lVert V\rVert)=(1-r)\tan\vartheta$ with $r=m_-/M$. Any value is attained at any $r$ in $(0,1)$. A finite gluonic threshold with a lighter partner is compatible with arbitrarily mild breaking. The quantity that must be small is the mixing angle, the fraction of the charge's image that lies below the edge. By (15) the partner is inert for $r<1/2$.
+
+**The flux cost suppresses the mixing.** On the lattice of §3 let $\Psi_f,\Psi_b$ carry no flux. The site part $Q^0$ commutes with the electric term. The image $Q^1_\ell\Psi_b$ carries one unit of flux on $\ell$ and is orthogonal to $\Psi_f$. Hence
+$$
+   \langle\Psi_f,[H_E,Q_\alpha]\Psi_b\rangle=0,\qquad
+   \lVert P_{\rm flux\text{-}free} [H_E,Q_\alpha] P_{\rm flux\text{-}free}\rVert=0 .
+ \tag{22}
+$$
+The electric breaking acts only between sectors that differ by a unit of flux, at an energy cost $M_E$. This is the lattice image of (3). Between flux-free states the breaking arises at second order through the hopping terms, with denominator $M_E$, and through the magnetic term, which needs a plaquette. In the strong-coupling regime we expect the dimensionless breaking among low states to be of order $(t/M_E)^2$ for hopping strength $t$. The coefficient is an open step. The same number $M_E$ is the coefficient of the breaking operator in (9) and the denominator that makes its effect mild.
+
+**A one-scale theory has no free parameter.** In an asymptotically free theory with massless matter the ratio $B_G/(M\sqrt{C(s)})$ at fixed $Ms$, $Mt$ and $E/M$ is a pure number. It can be small only through a parameter of the theory: $1/N_c$, for which gluonic probes decouple from quark hadrons at leading order and the low response is suppressed, the inverse mass of a heavy spectator as in (16), or a flavor splitting.
+
+**Units, continuum limit and flow.** Equation (9) relates two quantities in the same units. The ratio of the electric breaking coefficient to the flux energy is one at every $\kappa$. In physical units $M_E=\kappa C_F/(2a)$ diverges under refinement at fixed $\kappa$. That is a change of units. A continuum limit along an asymptotically free trajectory sends $\kappa=g^2(a)$ to zero, holds physical thresholds fixed by dimensional transmutation and has no flux-free sector to project on. What survives is the operator identity (A) with a running coupling, the chromomagnetic coefficient and the generated scalar terms of §2. The flow moves weight between these terms. A trajectory with a finite physical threshold and nonvanishing gauge interaction is the interacting continuum limit itself. [The free scaling limit](framed-gluons.md#3-a-scaling-limit-with-a-baryon-spinor) keeps the threshold by sending $g/a^4$ to zero. We have no construction between these two.
+
+## 8. Five flavors and the heavy top
+
+This section concerns [the magnetic proposal](https://github.com/arivero/dualsm/issues/21). Results about its flavor structure belong there. One consequence involves the gluonic channel.
+
+The Ferrara–Zumino multiplet obeys $\bar D^{\dot\alpha}\mathcal J_{\alpha\dot\alpha}=D_\alpha X$. In [Komargodski and Seiberg, (2.1)–(2.3)](https://arxiv.org/pdf/0907.2441#page=5) the spinor component of $X$ is $\tfrac{\sqrt2}{3}\sigma^\mu\bar S_\mu$ and its top component is $\tfrac23T+i\partial_\mu j^\mu$, with $T$ the trace of the stress tensor. At long distance $X$ flows to the Goldstino superfield of their (2.16)–(2.19). When supersymmetry is spontaneously broken the supercurrent has a Goldstino pole with residue $F$, and so does the spinor of $X$. By (2) and the comparison (11) of the theorem applied to the lowest component $x$,
+$$
+       F\ne0\quad\Longrightarrow\quad
+       M_{\psi_X}=M_x=0,\qquad 4F^2=\langle T\rangle .
+ \tag{23}
+$$
+In a gauge theory $X$ is the sum of a tree term measuring the scale dependence of the superpotential, the gauge anomaly proportional to $\operatorname{tr}W^\alpha W_\alpha$ and the matter terms with anomalous dimensions, as in [Shifman and Vainshtein, (2.109)](https://arxiv.org/pdf/hep-th/9902018#page=37). The multiplet is an operator of the theory and is the same in an electric and a magnetic description.
+
+For the proposed four-doublet sector the consequences are these.
+
+* The mechanism is spontaneous, of the kind in [Intriligator and Thomas, (2.1)–(2.4)](https://arxiv.org/pdf/hep-th/9603158#page=4). The gluino–gluon spinor of the electric theory is one component of the Goldstino interpolator, with the weight of the one-loop coefficient. The multiplet that contains the gluonic trace operator has a gapless spinor and a gapless lowest component there. This realization has the opposite relation between gap and breaking to the one sought: the breaking closes the anomaly channel.
+* With the canonical singlet normalization of that proposal the vacuum energy is $V=2|a_jb_j||\Lambda_I|^4$, and its matching identity gives
+$$
+   F^2=V=2\left|\frac{\eta_jh_1h_2\tilde h}{M_\ast}\right| m_t \Lambda_{e6}^3,\qquad
+   \langle T\rangle=4V .
+$$
+The breaking scale grows like the fourth root of the top mass at fixed high scale. The Kähler metric is the uncontrolled input.
+* A gapped spinor in that channel requires explicit breaking in addition. Its mass then obeys the first relation of §5 with the residue of the explicit term, as in the [pseudo-Goldstino formula](https://lss.fnal.gov/archive/1983/pub/Pub-83-051-T.pdf#page=2).
+
+The rank and counting questions of that proposal are untouched by this argument.
+
+## 9. Decision
+
+**Causation.** In every construction examined the breaking is caused by the gauge sector's lack of a partner below its own edge, the condition (12). The gluonic threshold has three exact roles.
+
+1. It is the coefficient of the breaking operator at a cutoff. By (9) the electric divergence of the charge is the flux energy times the part of the charge that creates flux.
+2. It delimits the breaking. By (3) and (22) the charge is conserved between states whose energies add to less than the threshold of its divergence, and its electric nonconservation always crosses one unit of flux. A larger threshold gives milder breaking among the low states, by (21).
+3. It forbids the alternatives. A conserved charge cannot send a gapped gluonic probe to a lighter spinor, by (11) of the theorem. A spontaneously broken exact supersymmetry makes its anomaly channel gapless, by (2) and (23). A partner that takes its mass from glue sits above half the edge, by (15).
+
+The statement that the gap generates the breaking holds in the sense of the first role, at fixed spacing, in the class (A). In the continuum the divergence is the Pauli operator of (A) with the running coupling, together with the scalar terms generated at the compositeness scale.
+
+**Against the success criteria.**
+
+| Criterion | Status |
+|---|---|
+| An interacting construction where the generated gap forces breaking | Proposition 2 at fixed spacing: flux energy as coefficient, positive order parameter (11) on every state. The threshold diverges in physical units under naive refinement. |
+| A theorem for a breaking scale or baryon mass | The window (3)–(4) with $M_d=m_B$, the residue identity and bound (13)–(14), and the half-threshold rule (15). |
+| A gluonic channel that survives light matter | In QCD the strict edges are (17). At fixed spacing the odd band survives color-transporting spinors above half its edge, (19)–(20). The variation of the electric energy is identified as the hybrid spinor. |
+| An obstruction with an alternative | The second leg requires a lepton term with vacuum weight at or below $m_M+m_\ell$. The spontaneous magnetic realization closes the anomaly channel. The class (A) with such a term is the alternative. |
+
+**What must change in the proposal.** The lepton leg and the baryon leg of one charge need different breaking operators. A hard gluonic threshold of hadronic size is unavailable for flavor-singlet probes in QCD with light quarks, where the edge is $2m_\pi$ or $3m_\pi$. With that edge the light leptons are the inert endpoints of (15) and baryons are the heavy ones. The quantitative meaning of mild breaking for the $\overline{uds}$ charge is the table under (16): 0.2 GeV on its best leg, with a spin-dependent part equal to the vector–pseudoscalar splitting.
+
+**Open steps.**
+
+* Prove (0) for thick cone support. It would turn the selection rule into a statement about invariant masses for smeared words.
+* Check (19)–(20) against the conventions of [the fixed-spacing proof](framed-gluons.md#the-short-part-of-the-correlation). Prove the positivity of the pair term and with it the lower continuum at $2\alpha_f$.
+* In the lattice class of §3, compute the second-order effective Hamiltonian on the flux-free sector and the difference between its scalar and spinor parts. This gives the dimensionless breaking as a function of $t/M_E$.
+* Measure both residues in (13) for the $\Lambda$ with a three-quark and a hybrid interpolator. Their ratio tests whether the lightest baryon saturates the channel of the charge.
+* Write the lepton term of the second leg and test (4) on the pion and the muon.
+* For [the magnetic proposal](https://github.com/arivero/dualsm/issues/21), compute the Goldstino residue of $\operatorname{tr}W^\alpha W_\alpha$ and the Kähler dependence of $F$.
+
+The [calculation](../controls/gluon_cause.py) checks the four lines of (7) on a Fock space, the positivity (10), the link identity behind (9), the two-level relation (1), the time kernel, the envelope (0), the row sum (19)–(20) and the arithmetic of the mass table.

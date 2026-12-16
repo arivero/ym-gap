@@ -1,0 +1,646 @@
+#!/usr/bin/env python3
+"""Exact finite identities for gluon-cause.md: a matter supercharge gauged
+without a gaugino, the link identity, the two-band saturation, the frequency
+kernel and the Jost-Lehmann-Dyson envelope. These tests determine no hadron
+mass.
+"""
+
+import sys
+import time
+from math import pi, sqrt
+
+import numpy as np
+import scipy.sparse as sp
+from scipy.integrate import quad
+from scipy.optimize import minimize
+from scipy.special import digamma
+
+SIG = np.array([[[0, 1], [1, 0]], [[0, -1j], [1j, 0]], [[1, 0], [0, -1]]])
+LEVI = np.zeros((3, 3, 3))
+for _i, _j, _k in [(0, 1, 2), (1, 2, 0), (2, 0, 1)]:
+    LEVI[_i, _j, _k], LEVI[_j, _i, _k] = 1., -1.
+
+# PDG 2026 central values, MeV (pdg.lbl.gov/2026/listings)
+MASS = dict(
+    pi_pm=139.57039, mu=105.6583755, e=0.51099895069, K_pm=493.677,
+    K0=497.611, Kst_pm=891.88, Kst0=895.56, phi=1019.460, p=938.27208943,
+    n=939.56542194, Lambda=1115.683, Lambda_c=2286.46, Xi_c_plus=2467.79,
+    Xi_c_zero=2470.50, Lambda_b=5619.57, Xi_b_zero=5791.7, Xi_b_minus=5797.0,
+    D0=1864.84, D_pm=1869.66, Dst0=2006.86, Dst_pm=2010.27, Ds=1968.35,
+    Dsst=2112.2,
+    B_pm=5279.41, B0=5279.72, Bst=5324.75, Bs=5366.93, Bsst=5415.4)
+
+
+def close(x, y, tol=4e-11):
+    np.testing.assert_allclose(x, y, rtol=tol, atol=tol)
+
+
+def below(name, value, tol):
+    assert value < tol, f"{name}: residual {value:.3e} >= {tol:.0e}"
+
+
+def hermitian(rng, n):
+    z = rng.standard_normal((n, n))+1j*rng.standard_normal((n, n))
+    return (z+z.conj().T)/2
+
+
+# ---------------------------------------------------------------- Check 1
+
+def fock(n, K):
+    """phi_j, Pi_j on 2n oscillators; psi_{j alpha} = psi[2j+alpha]."""
+    dims = [K+1]*(2*n)
+
+    def slot(op, s, dims):
+        out = sp.identity(1, format="csr")
+        for t, d in enumerate(dims):
+            out = sp.kron(out, op if t == s else sp.identity(d), format="csr")
+        return out
+
+    low = sp.diags(np.sqrt(np.arange(1., K+1)), 1, format="csr")
+    a = [slot(low, j, dims) for j in range(n)]
+    b = [slot(low, n+j, dims) for j in range(n)]
+    phi = [(a[j]+b[j].conj().T)/sqrt(2) for j in range(n)]
+    Pi = [1j*(a[j].conj().T-b[j])/sqrt(2) for j in range(n)]
+    c = sp.csr_matrix(np.array([[0., 1.], [0., 0.]]))
+    z = sp.diags([1., -1.])
+    psi = []
+    for m in range(2*n):
+        ops = [z]*m+[c]+[sp.identity(2)]*(2*n-m-1)
+        out = sp.identity(1, format="csr")
+        for op in ops:
+            out = sp.kron(out, op, format="csr")
+        psi.append(out)
+    return phi, Pi, psi
+
+
+def low_vectors(n, K, count, rng):
+    """Random states with total boson occupation <= 1."""
+    nb, nf = (K+1)**(2*n), 4**n
+    bos = [0]+[(K+1)**(2*n-1-s) for s in range(2*n)]
+    idx = np.array([b*nf+f for b in bos for f in range(nf)])
+    out = []
+    for _ in range(count):
+        v = np.zeros(nb*nf, complex)
+        v[idx] = rng.standard_normal(len(idx))+1j*rng.standard_normal(len(idx))
+        out.append(v/np.linalg.norm(v))
+    return out
+
+
+def matter_operators(P, K):
+    n = P[0].shape[0]
+    phi, Pi, psi = fock(n, K)
+    Ib, If = sp.identity(phi[0].shape[0]), sp.identity(psi[0].shape[0])
+    dag = [x.conj().T for x in psi]
+    phid = [x.conj().T for x in phi]
+    Pid = [x.conj().T for x in Pi]
+
+    def B(x):
+        return sp.kron(x, If, format="csr")
+
+    def F(y):
+        return sp.kron(Ib, y, format="csr")
+
+    def BF(x, y):
+        return sp.kron(x, y, format="csr")
+
+    gB = [sum(LEVI[i, j, k]*(P[i]@P[j]-P[j]@P[i]) for i in range(3)
+              for j in range(3))/2j for k in range(3)]
+    one = sum(np.kron(P[i], SIG[i]) for i in range(3))
+    H = sum(B(Pi[j]@Pid[j]) for j in range(n))
+    for i in range(3):
+        for j in range(n):
+            for k in range(n):
+                for l in range(n):
+                    H = H+np.conj(P[i][j, k])*P[i][j, l]*B(phid[k]@phi[l])
+    for x in range(2*n):
+        for y in range(2*n):
+            if one[x, y] != 0:
+                H = H-one[x, y]*F(dag[x]@psi[y])
+    Q = []
+    for al in range(2):
+        q = sum(BF(Pi[j], psi[2*j+al]) for j in range(n))
+        for i in range(3):
+            for j in range(n):
+                for k in range(n):
+                    for be in range(2):
+                        coef = np.conj(P[i][j, k])*SIG[i][al, be]
+                        if coef != 0:
+                            q = q-1j*coef*BF(phid[k], psi[2*j+be])
+        Q.append(sqrt(2)*q)
+    mom, mag = [], []
+    for k in range(3):
+        m = sum(P[k][j, l]*F(dag[2*j+al]@psi[2*l+al])
+                for j in range(n) for l in range(n) for al in range(2))
+        for j in range(n):
+            for l in range(n):
+                m = m-1j*P[k][j, l]*B(Pi[j]@phi[l])
+                m = m+1j*np.conj(P[k][j, l])*B(phid[l]@Pid[j])
+        mom.append(m)
+        mag.append(sum(gB[k][j, l]*B(phid[j]@phi[l])
+                       for j in range(n) for l in range(n)))
+    rhs3 = []
+    for al in range(2):
+        r = 0
+        for k in range(3):
+            for j in range(n):
+                for l in range(n):
+                    for be in range(2):
+                        r = r+gB[k][j, l]*SIG[k][al, be]*BF(phid[j], psi[2*l+be])
+        rhs3.append(1j*sqrt(2)*r)
+    ccr = dict(phi=[B(x) for x in phi], Pi=[B(x) for x in Pi])
+    return dict(H=H, Q=Q, mom=mom, mag=mag, rhs3=rhs3, gB=gB, ccr=ccr)
+
+
+def algebra_residuals(ops, vecs):
+    H, Q, mom, mag, rhs3 = (ops[k] for k in ("H", "Q", "mom", "mag", "rhs3"))
+    Qd = [q.conj().T for q in Q]
+    r = dict(I1=0., I2=0., sum=0., I3=0., ccr=0., I3size=0.)
+    nrm = np.linalg.norm
+    for v in vecs:
+        for a in range(2):
+            for b in range(2):
+                x, y = Q[a]@(Q[b]@v), Q[b]@(Q[a]@v)
+                # Q_a^2 = 0, so scale by |Q_a v||Q_b v| when a = b.
+                scale = max(nrm(x)+nrm(y), nrm(Q[a]@v)*nrm(Q[b]@v))
+                r["I1"] = max(r["I1"], nrm(x+y)/scale)
+                lhs = Q[a]@(Qd[b]@v)+Qd[b]@(Q[a]@v)
+                rhs = 2*(a == b)*(H@v)-2*sum(
+                    SIG[k][a, b]*((mom[k]+mag[k])@v) for k in range(3))
+                r["I2"] = max(r["I2"], nrm(lhs-rhs)/max(nrm(lhs), nrm(rhs)))
+            x, y = H@(Q[a]@v), Q[a]@(H@v)
+            r["I3"] = max(r["I3"], nrm(x-y-rhs3[a]@v)/(nrm(x)+nrm(y)))
+            r["I3size"] = max(r["I3size"], nrm(x-y))
+        total = sum(Q[a]@(Qd[a]@v)+Qd[a]@(Q[a]@v) for a in range(2))
+        r["sum"] = max(r["sum"], nrm(total-4*(H@v))/nrm(total))
+        phi, Pi = ops["ccr"]["phi"], ops["ccr"]["Pi"]
+        for j in range(len(phi)):
+            for k in range(len(phi)):
+                c = phi[j]@(Pi[k]@v)-Pi[k]@(phi[j]@v)
+                r["ccr"] = max(r["ccr"], nrm(c-1j*(j == k)*v))
+                c = phi[j]@(Pi[k].conj().T@v)-Pi[k].conj().T@(phi[j]@v)
+                r["ccr"] = max(r["ccr"], nrm(c))
+    return r
+
+
+def one_body(P):
+    # Ordering C^n (x) C^2: index 2j+alpha, i.e. np.kron(P_i, sigma^i).
+    gB = [sum(LEVI[i, j, k]*(P[i]@P[j]-P[j]@P[i]) for i in range(3)
+              for j in range(3))/2j for k in range(3)]
+    sP = sum(np.kron(P[i], SIG[i]) for i in range(3))
+    P2 = sum(p@p for p in P)
+    rhs = np.kron(P2, np.eye(2))-sum(np.kron(gB[k], SIG[k]) for k in range(3))
+    return np.abs(sP@sP-rhs).max()
+
+
+KEY = "I3'"
+
+
+def matter_algebra():
+    rng = np.random.default_rng(7)
+    n, K = 2, 6
+    cases = dict(noncommuting=[hermitian(rng, n) for _ in range(3)],
+                 commuting=[np.diag(rng.standard_normal(n)) for _ in range(3)])
+    results = {}
+    for name, P in cases.items():
+        ops = matter_operators(P, K)
+        vecs = low_vectors(n, K, 4, rng)
+        r = algebra_residuals(ops, vecs)
+        r["I3'"] = one_body(P)
+        r["gB"] = max(np.abs(g).max() for g in ops["gB"])
+        r["mag"] = max(np.linalg.norm(m@v) for m in ops["mag"] for v in vecs)
+        r["rhs3"] = max(np.linalg.norm(x@v) for x in ops["rhs3"] for v in vecs)
+        results[name] = r
+        print(f"  {name:13s} I1 {r['I1']:.1e}  I2 {r['I2']:.1e}  "
+              f"sum=4H {r['sum']:.1e}  I3 {r['I3']:.1e}  I3' {r[KEY]:.1e}"
+              f"  CCR {r['ccr']:.1e}  |[H,Q]v| {r['I3size']:.2e}"
+              f"  max|gB| {r['gB']:.2e}  |Mag v| {r['mag']:.1e}  |rhs3 v| {r['rhs3']:.1e}")
+    for name, r in results.items():
+        for key in ("I1", "I2", "sum", "I3"):
+            below(f"{name} {key}", r[key], 1e-9)
+        below(f"{name} I3'", r["I3'"], 1e-12)
+        below(f"{name} CCR", r["ccr"], 1e-12)
+    com = results["commuting"]
+    below("commuting Mag", com["mag"], 1e-13)
+    below("commuting rhs3", com["rhs3"], 1e-13)
+    below("commuting [H,Q]", com["I3size"], 1e-12)
+    assert results["noncommuting"]["I3size"] > 1e-2
+    print("Matter algebra on Fock space (n=2, K=6)   I1, I2, sum rule, I3, I3' hold")
+
+
+# ---------------------------------------------------------------- Check 2
+
+def ground_energy(P):
+    P2 = sum(p@p for p in P)
+    sP = sum(np.kron(p, s) for p, s in zip(P, SIG))
+    lam = np.clip(np.linalg.eigvalsh(P2), 0, None)
+    return np.sum(np.sqrt(lam))-np.sum(np.abs(np.linalg.eigvalsh(sP)))/2
+
+
+def boson_ground(W):
+    # phi=(x+iy)/sqrt2, Pi=(p-iq)/sqrt2: H = (p^2+q^2)/2 + z^T K z/2.
+    A, Bm = W.real, W.imag
+    Kr = np.block([[A, -Bm], [Bm, A]])
+    return np.sum(np.sqrt(np.clip(np.linalg.eigvalsh(Kr), 0, None)))/2
+
+
+def fermion_ground(P):
+    n = P[0].shape[0]
+    psi = fock(n, 0)[2]
+    h = sum(np.kron(P[i], SIG[i]) for i in range(3))
+    H = sum(-h[x, y]*(psi[x].conj().T@psi[y]) for x in range(2*n)
+            for y in range(2*n))
+    return np.linalg.eigvalsh(H.toarray()).min(), h
+
+
+def matter_ground():
+    rng = np.random.default_rng(11)
+    low = np.inf
+    for n in (2, 3, 5, 8):
+        for _ in range(25):
+            P = [hermitian(rng, n)*rng.uniform(.1, 3) for _ in range(3)]
+            low = min(low, ground_energy(P))
+            C = [np.diag(rng.standard_normal(n)) for _ in range(3)]
+            close(ground_energy(C), 0., 1e-10)
+    assert low >= 0, f"negative E0 {low:.3e}"
+    P0 = [np.diag(rng.standard_normal(3)) for _ in range(3)]
+    R = [hermitian(rng, 3) for _ in range(3)]
+    ratios = []
+    for t in (1e-1, 1e-2, 1e-3, 1e-4):
+        ratios.append(ground_energy([a+t*r for a, r in zip(P0, R)])/t**2)
+    print("  E0/t^2 for t=1e-1,1e-2,1e-3,1e-4: "
+          + "  ".join(f"{x:.8f}" for x in ratios))
+    # E0/t^2 = c + O(t): successive differences shrink tenfold per decade.
+    steps = np.abs(np.diff(ratios))
+    assert ratios[-1] > 0, "E0/t^2 not positive"
+    assert steps[2] < .2*steps[1] and steps[2] < 2e-3*ratios[-1], \
+        f"E0/t^2 does not settle: differences {steps}"
+    # n=2 with the same construction as Check 1.
+    same = np.random.default_rng(7)
+    P = [hermitian(same, 2) for _ in range(3)]
+    W = sum(p.conj().T@p for p in P)
+    eb = boson_ground(W)
+    ef, h = fermion_ground(P)
+    lam = np.linalg.eigvalsh(h)
+    close(np.trace(h).real, 0., 1e-13)
+    close(ef, np.sum(np.minimum(-lam, 0)), 1e-12)
+    close(eb, np.sum(np.sqrt(np.linalg.eigvalsh(W))), 1e-12)
+    close(eb+ef, ground_energy(P), 1e-12)
+    print(f"  n=2: bosonic {eb:.12f}  fermionic {ef:.12f}  sum {eb+ef:.3e}"
+          f"  E0 {ground_energy(P):.3e}")
+    print(f"Matter ground energy   min E0 over random triples {low:.3e} >= 0,"
+          " zero when commuting, O(t^2) near commuting")
+
+
+# ---------------------------------------------------------------- Check 3
+
+def generators(N):
+    if N == 2:
+        return [s/2 for s in SIG]
+    lam = np.zeros((8, 3, 3), complex)
+    for a, (j, k) in enumerate([(0, 1), (0, 2), (1, 2)]):
+        lam[2*a][j, k] = lam[2*a][k, j] = 1
+        lam[2*a+1][j, k], lam[2*a+1][k, j] = -1j, 1j
+    lam[6] = np.diag([1, -1, 0])
+    lam[7] = np.diag([1, 1, -2])/sqrt(3)
+    return list(lam/2)
+
+
+def link_identity():
+    rng = np.random.default_rng(3)
+    c = rng.standard_normal(6)+1j*rng.standard_normal(6)
+    h = 2e-3
+
+    def f(U):
+        V = U.conj().T
+        return (c[0]+c[1]*U[0, 0]+c[2]*U[0, 1]*V[1, 0]
+                + c[3]*np.trace(U@U)*np.conj(U[1, 1])
+                + c[4]*U[1, 0]**2*V[0, 0]+c[5]*np.trace(V@V@U))
+
+    def d1(g):
+        return (-g(2*h)+8*g(h)-8*g(-h)+g(-2*h))/(12*h)
+
+    def d2(g):
+        return (-g(2*h)+16*g(h)-30*g(0.)+16*g(-h)-g(-2*h))/(12*h*h)
+
+    worst = 0.
+    for N in (2, 3):
+        T = generators(N)
+        for A in T:
+            for B in T:
+                close(np.trace(A@B), (A is B)/2, 1e-14)
+        CF = (N*N-1)/(2*N)
+        for _ in range(3):
+            X = sum(rng.standard_normal()*t for t in T)
+            w, V = np.linalg.eigh(X)
+            U = V@np.diag(np.exp(1j*w))@V.conj().T
+            lhs, eef, ef = 0, 0, []
+            casimir_U = 0
+            for t in T:
+                tw, tv = np.linalg.eigh(t)
+
+                def curve(e, tw=tw, tv=tv):
+                    return tv@np.diag(np.exp(1j*e*tw))@tv.conj().T@U
+                close(1j*d1(curve), -t@U, 1e-9)
+                lhs = lhs-d2(lambda e: curve(e)*f(curve(e)))
+                eef = eef-d2(lambda e: f(curve(e)))
+                ef.append(1j*d1(lambda e: f(curve(e))))
+                casimir_U = casimir_U-d2(curve)
+            lhs = lhs-U*eef
+            rhs = CF*U*f(U)-2*sum(t@U*e for t, e in zip(T, ef))
+            res = np.abs(lhs-rhs).max()/np.abs(rhs).max()
+            worst = max(worst, res, np.abs(casimir_U-CF*U).max())
+    print(f"  max relative residual {worst:.2e} (4th-order differences, h={h})")
+    below("link identity", worst, 1e-6)
+    print("Link identity   [E^A E^A, U] f = C_F U f - 2 T^A U E^A f for SU(2), SU(3)")
+
+
+# ---------------------------------------------------------------- Check 4
+
+def band(m, eps, M):
+    lam, vec = np.linalg.eigh(np.array([[m, eps], [eps, M]]))
+    v = vec[:, 0]
+    low = abs(v[1])
+    Bnorm = np.linalg.norm(np.array([[m, eps], [eps, M]])@[0, 1]-M*np.array([0, 1]))
+    close((M-lam[0])*low, eps*abs(v[0]), 1e-12)
+    close(Bnorm, eps, 1e-14)
+    ratio = Bnorm/((M-lam[0])*low)
+    close(ratio, 1/abs(v[0]), 1e-11)
+    assert ratio >= 1-1e-14 and lam[0] < lam[1]
+    return lam[0]/M, low, Bnorm/M, ratio
+
+
+def two_band():
+    M = 1.
+    print("    m/M   eps/M        r        low     Bnorm/M      ratio")
+    for m in (.1, .5, .9):
+        for eps in (.3, .1, 1e-2):
+            r, low, b, ratio = band(m*M, eps*M, M)
+            print(f"  {m:5.2f} {eps:7.3f} {r:10.6f} {low:10.6f} {b:10.3e} {ratio:10.7f}")
+    print("  fixed r = 0.5, m = r M + eps^2/((1-r)M):")
+    for eps in (1e-1, 1e-2, 1e-3, 1e-4):
+        r0 = .5
+        r, low, b, ratio = band(r0*M+eps**2/((1-r0)*M), eps*M, M)
+        close(r, r0, 1e-12)
+        print(f"  {'':5s} {eps:7.0e} {r:10.6f} {low:10.3e} {b:10.3e} {ratio:10.7f}")
+    assert abs(ratio-1) < 1e-7 and b < 2e-4
+    print("Two-band saturation   ratio = 1/|<v-,f1>| >= 1 > 2/pi, -> 1 with Bnorm -> 0 at fixed r")
+
+
+# ---------------------------------------------------------------- Check 5
+
+def laplace(t):
+    """Series 1/t - 2 sum (-1)^(n+1)/(t+n pi), summed in pairs by digamma."""
+    return 1/t-(digamma(t/(2*pi)+1)-digamma(t/(2*pi)+.5))/pi
+
+
+def frequency_kernel():
+    n = np.arange(1, 400001)
+    for t in (.3, 1., 4.):
+        terms = (-1.)**(n+1)/(t+n*pi)
+        part = np.cumsum(terms)
+        series = 1/t-(part[-1]+part[-2])
+        direct = quad(lambda u: np.exp(-u*t)*np.tanh(pi*u/2), 0, np.inf,
+                      epsabs=1e-13, epsrel=1e-13)[0]
+        close(series, laplace(t), 1e-10)
+        close(direct, laplace(t), 1e-10)
+    x, w = np.polynomial.legendre.leggauss(40)
+    norms = []
+    for count in (1000, 4000):
+        a = np.arange(count)[:, None]*pi
+        t = a+(x[None, :]+1)*pi/2
+        body = np.sum(w*np.abs(np.sin(t))*laplace(t))*pi/2
+        norms.append(body+1/(count*pi))  # tail of (2/pi)(pi/2)/t^2
+    print(f"  int |k| = {norms[-1]:.10f}   pi/2 = {pi/2:.10f}"
+          f"   (cut 1000pi: {norms[0]:.10f})")
+    close(norms[-1], pi/2, 1e-6)
+    cut = 20.
+    for nu in (1.5, 2., 3.7):
+        head = quad(lambda s: np.sin(s)*np.sin(nu*s)*laplace(s), 0, cut,
+                    limit=400, epsabs=1e-13, epsrel=1e-13)[0]
+        tail = [quad(laplace, cut, np.inf, weight="cos", wvar=v,
+                     epsabs=1e-13)[0] for v in (nu-1, nu+1)]
+        transform = -1j*(head+(tail[0]-tail[1])/2)
+        print(f"  nu={nu:3.1f}  transform={transform:.10f}   1/(i nu)={1/(1j*nu):.10f}")
+        close(transform, 1/(1j*nu), 1e-5)
+    print("Frequency kernel   series, L1 norm pi/2 and transform 1/(i nu)")
+
+
+# ---------------------------------------------------------------- Check 6
+
+def k_samples(u, d, rng):
+    nu = np.linalg.norm(u)
+    lead = u/nu if nu > 0 else np.eye(d)[0]
+    dirs = [lead, -lead]
+    if d == 3:
+        g = rng.standard_normal((12, 3))
+        dirs += list(g/np.linalg.norm(g, axis=1)[:, None])
+    lam = np.concatenate([[0.], np.logspace(-3, 7, 500), [nu]])
+    ks = [lam[:, None]*e for e in dirs]
+    ks.append(u+1e-3*rng.standard_normal((20, d)))
+    return np.vstack(ks)
+
+
+def sheets(u0, u, s, k):
+    r = np.sqrt(s+np.sum((k-u)**2, axis=1))
+    return np.concatenate([u0+r, u0-r]), np.concatenate([k, k])
+
+
+def admissible_scan(u0, u, s, D, M, rng):
+    w, k = sheets(u0, u, s, k_samples(u, len(u), rng))
+    inside = (w > D-np.linalg.norm(k, axis=1)) & (w < M)
+    return not inside.any(), w
+
+
+def envelope():
+    rng = np.random.default_rng(5)
+    for D, M in [(.3, 1.), (.6, 1.)]:
+        for d in (1, 3):
+            agree = adm = skip = 0
+            for _ in range(3000):
+                u = rng.standard_normal(d)
+                u *= rng.uniform(0, 2)/np.linalg.norm(u)
+                u0 = rng.uniform(-2, 1.5) if rng.random() < .5 else rng.uniform(-1, D)-np.linalg.norm(u)
+                rs = rng.uniform(0, 3)
+                g1, g2 = D-u0-np.linalg.norm(u), u0+rs-M
+                if min(abs(g1), abs(g2)) < 2e-2:
+                    skip += 1
+                    continue
+                claim = g1 > 0 and g2 > 0
+                scan, w = admissible_scan(u0, u, rs*rs, D, M, rng)
+                assert scan == claim, f"(a) fails at u0={u0}, u={u}, s={rs*rs}"
+                agree += 1
+                if claim:
+                    adm += 1
+                    slab = (w > 2*D-M+1e-12) & (w < M-1e-12)
+                    assert not slab.any(), f"(b) fails at u0={u0}, u={u}, s={rs*rs}"
+            print(f"  D={D} M={M} d={d}: {agree} samples agree with (a)"
+                  f" ({adm} admissible, all avoid the slab; {skip} near boundary skipped)")
+    print("JLD envelope   (a) admissibility criterion and (b) slab 2D-M < w < M hold")
+
+
+def best_lower(kstar, D, M, rng):
+    """Max of the lower sheet at k* over admissible hyperboloids."""
+    d = len(kstar)
+
+    def value(z):
+        u, a, b = z[:d], z[d]**2, z[d+1]**2
+        u0 = D-np.linalg.norm(u)-a
+        rs = M-u0+b
+        return u0-np.sqrt(rs*rs+np.sum((kstar-u)**2))
+
+    best = None
+    starts = [np.zeros(d+2), np.r_[kstar, 0, 0], np.r_[kstar/2, .1, .1]]
+    starts += [rng.standard_normal(d+2) for _ in range(20)]
+    for z in starts:
+        res = minimize(lambda z: -value(z), z, method="Nelder-Mead",
+                       options=dict(xatol=1e-12, fatol=1e-14, maxiter=20000))
+        if best is None or -res.fun > value(best):
+            best = res.x
+    return value(best), best
+
+
+def lower_bound(a, kn, D, M):
+    """Bound on the lower sheet at |k| = kn, with a = D - u0 >= |u|."""
+    return D-a-np.sqrt((M-D+a)**2+np.maximum(0., kn-a)**2)
+
+
+def envelope_curved():
+    rng = np.random.default_rng(9)
+    reached = blocked = 0
+    grid = np.linspace(0., 6., 6001)
+    for D, M in [(.3, 1.), (.6, 1.)]:
+        for kn in np.linspace(0., 6., 61):
+            step = np.diff(lower_bound(grid, kn, D, M))
+            assert step.max() <= 1e-14, f"bound increases in a at |k|={kn}"
+            top = D-np.sqrt((M-D)**2+kn*kn)
+            close(lower_bound(0., kn, D, M), top, 1e-15)
+            assert top <= 2*D-M+1e-15 and (kn == 0) == (top > 2*D-M-1e-15)
+        for d in (1, 3):
+            e = np.eye(d)[0] if d == 1 else np.array([.6, -.48, .64])
+            for kn in (0., .3, .5, 1., 2., 5.):
+                kstar, top = kn*e, D-np.sqrt((M-D)**2+kn*kn)
+                found = best_lower(kstar, D, M, rng)[0]
+                close(found, top, 1e-7)
+                # Random admissible hyperboloids obey the bound in a.
+                u = rng.standard_normal((4000, d))
+                u *= (rng.uniform(0, 3, 4000)/np.linalg.norm(u, axis=1))[:, None]
+                a = np.linalg.norm(u, axis=1)+rng.exponential(.5, 4000)
+                u0 = D-a
+                rs = M-u0+rng.exponential(.5, 4000)
+                gap = np.sqrt(rs*rs+np.sum((kstar-u)**2, axis=1))
+                assert np.all(u0-gap <= lower_bound(a, kn, D, M)+1e-12)
+                assert np.all(u0-gap <= top+1e-12) and np.all(u0+rs >= M)
+                for w in (top-1e-6, top-.3, top-3.):
+                    s = (D-w)**2-kn*kn
+                    assert np.sqrt(s) >= M-D-1e-12
+                    ok, _ = admissible_scan(D, np.zeros(d), s, D, M, rng)
+                    assert ok, f"explicit hyperboloid not admissible at |k|={kn}"
+                    close(D-np.sqrt(s+kn*kn), w, 1e-12)
+                    reached += 1
+                for w in (top+1e-3, (top+M)/2, M-1e-3):
+                    assert found < w and np.all(u0-gap < w)
+                    blocked += 1
+    print(f"JLD envelope   (c) sup of admissible lower sheets is D - sqrt((M-D)^2+|k|^2):"
+          f" {reached} targets below reached, {blocked} above not reached")
+
+
+# ---------------------------------------------------------------- row sum
+
+def row_sum():
+    from fractions import Fraction as Fr
+    for y in (Fr(1, 20), Fr(29, 200), Fr(1, 2)):
+        closed = y**4*(3-2*y)/(1-y)**2
+        assert closed <= 3*y**4/(1-y)**2
+        yf = float(y)
+        j = np.arange(4, 400)
+        close(np.sum((j-1)*yf**j), float(closed), 1e-14)
+    print("  tau      theta      alpha    2alpha       y     q_theta    q_0/tau"
+          "  osc/tau  alpha_old")
+    for tau in (1e-6, 1e-7, 1e-8, 1e-10):
+        theta = np.log(1/(32*tau))
+        kappa = .051*sqrt(tau)
+        r = 16*kappa
+        y = r*np.exp(theta/2)
+        q_theta = 27/32+9*y**4/(1-y)**2
+        q_0 = 27*tau+9*r**4/(1-r)**2
+        osc = 6*r**4/(1-r)
+        alpha = np.log(1/(2*kappa)-3)
+        alpha_old = np.log(1/(2*(tau/48))-3)
+        print(f"  {tau:.0e} {theta:9.4f} {alpha:9.4f} {2*alpha:9.4f} {y:8.5f}"
+              f" {q_theta:10.6f} {q_0/tau:10.6f} {osc/tau:8.2e} {alpha_old:9.4f}")
+        assert y <= .145 and q_theta < .85 and q_0 < 28*tau and osc <= 3*tau
+        assert alpha < theta < 2*alpha and alpha_old > theta
+    print("Row sum   closed form and bound; y <= 0.145, q_theta < 0.85,"
+          " q_0 < 28 tau, osc <= 3 tau, alpha < theta < 2 alpha")
+
+
+# ---------------------------------------------------------------- Check 7
+
+def masses():
+    m = MASS
+
+    def C(P, V):
+        return (m[P]+3*m[V])/4
+
+    rows = {
+        "ud->sbar": [("charm", "Lambda_c", "Ds", "Dsst"),
+                     ("bottom", "Lambda_b", "Bs", "Bsst"),
+                     ("light", "p", "K_pm", "Kst_pm")],
+        "ds->ubar": [("charm", "Xi_c_zero", "D0", "Dst0"),
+                     ("bottom", "Xi_b_minus", "B_pm", "Bst")],
+        "su->dbar": [("charm", "Xi_c_plus", "D_pm", "Dst_pm"),
+                     ("bottom", "Xi_b_zero", "B0", "Bst")],
+    }
+    delta = {}
+    for kind, items in rows.items():
+        for flav, bar, P, V in items:
+            delta[kind, flav] = m[bar]-C(P, V)
+            print(f"  Delta[{kind}] {flav:6s} {bar:10s} - C({P},{V}) ="
+                  f" {m[bar]:9.3f} - {C(P, V):9.4f} = {delta[kind, flav]:9.4f} MeV")
+    for kind in rows:
+        print(f"  Delta[{kind}] charm - bottom = "
+              f"{delta[kind, 'charm']-delta[kind, 'bottom']:9.4f} MeV")
+    for flav in ("charm", "bottom"):
+        print(f"  Delta[ds->ubar] - Delta[ud->sbar] ({flav}) = "
+              f"{delta['ds->ubar', flav]-delta['ud->sbar', flav]:9.4f} MeV")
+    pm, mu, e = m["pi_pm"], m["mu"], m["e"]
+    print(f"  pi+mu = {pm+mu:.7f}   pi+e = {pm+e:.8f}   pi-mu = {pm-mu:.7f}"
+          f"   (pi-mu)/(pi+mu) = {(pm-mu)/(pm+mu):.9f}   Lambda/2 = {m['Lambda']/2:.4f}")
+    order = [("ud->sbar", "charm"), ("ud->sbar", "bottom"), ("ud->sbar", "light"),
+             ("ds->ubar", "charm"), ("ds->ubar", "bottom"),
+             ("su->dbar", "charm"), ("su->dbar", "bottom")]
+    table = [210.2, 216.3, 145.9, 499.1, 483.6, 492.7, 478.2]
+    for key, want in zip(order, table):
+        assert abs(delta[key]-want) < .06, f"Delta{key} = {delta[key]:.4f}, table {want}"
+    for kind, cap in (("ud->sbar", 6.2), ("ds->ubar", 16.), ("su->dbar", 16.)):
+        split = abs(delta[kind, "charm"]-delta[kind, "bottom"])
+        assert split < cap, f"{kind} charm-bottom {split:.4f} >= {cap}"
+    for flav in ("charm", "bottom"):
+        gap = delta["ds->ubar", flav]-delta["ud->sbar", flav]
+        assert 267 <= gap <= 289, f"Delta[ds]-Delta[ud] ({flav}) = {gap:.4f}"
+    assert abs(pm+mu-245.23) < .01, f"pi+mu = {pm+mu:.5f}"
+    assert abs(pm+e-140.08) < .01, f"pi+e = {pm+e:.5f}"
+    assert abs((pm-mu)/(pm+mu)-.138) < .001, f"ratio = {(pm-mu)/(pm+mu):.6f}"
+    print("Mass arithmetic   table of gluon-cause.md (16) and the window sums reproduced")
+
+
+CHECKS = [matter_algebra, matter_ground, link_identity, two_band,
+          frequency_kernel, envelope, envelope_curved, row_sum, masses]
+
+
+def main():
+    start, failed = time.time(), []
+    for check in CHECKS:
+        try:
+            check()
+        except AssertionError as err:
+            failed.append(check.__name__)
+            print(f"FAIL {check.__name__}: {err}")
+    passed = len(CHECKS)-len(failed)
+    print(f"{passed}/{len(CHECKS)} checks passed in {time.time()-start:.1f} s"
+          + (f"; failed: {', '.join(failed)}" if failed else ""))
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
