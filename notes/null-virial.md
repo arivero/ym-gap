@@ -45,7 +45,7 @@ $$
  k^0=\frac{(\mathbf p'+\mathbf p)\cdot\mathbf k+s'-s}{p'^0+p^0}.
 $$
 
-On the cap $|(\mathbf p'+\mathbf p)_\perp|<P/5$ and $|(p'+p)_3|<4P$, while $|\mathbf k_\perp|\le9/(8R)$ and $|k_3|\le1/(8R)$. The first term of the numerator is below $29P/(40R)$. Also $s'-s\le5b^2$ and $p'^0+p^0\ge(1+\sqrt3/2)P$. With $b^2\le P/(6R)$,
+On the cap the transverse part of $\mathbf p'+\mathbf p$ has norm below $P/5$ and its third component is below $4P$, while $|\mathbf k_\perp|\le9/(8R)$ and $|k_3|\le1/(8R)$. The first term of the numerator is below $29P/(40R)$. Also $s'-s\le5b^2$ and $p'^0+p^0\ge(1+\sqrt3/2)P$. With $b^2\le P/(6R)$,
 
 $$
  k^0<\frac{1}{1.866}\left(\frac{29}{40}+\frac56\right)\frac1R
@@ -58,11 +58,13 @@ The [check](../controls/null_virial.py) confirms the margin $b^2R/P<3631/20000$ 
 
 **Consequences.** Put $\rho_R=1-w(\cdot/R)$ and $\sigma_R=2w(\cdot/R)-1$. Since $|w|\le1$ and $w$ is even with $w(0)=1$, one has $0\le\rho_R\le2$ and $\rho_R(\mathbf x)\le C_w|\mathbf x|^2/R^2$.
 
-* The comparison asked for in [the plan](../NEXT_STEPS.md#the-translation-charge-at-fixed-radius) has no error term. The whole deficit is an exterior commutator,
+The comparison asked for in [the plan](../NEXT_STEPS.md#the-translation-charge-at-fixed-radius) has no error term. The whole deficit is an exterior commutator,
+
 $$
  N_b-C_b(R)=\langle v_b,[T_{00}(g\otimes\rho_R),A_b]\Omega\rangle .
  \tag{1b}
 $$
+
 * The inequality (3a) of the two-window note reads $L_b\,\langle\Omega,[A_b^*,[T_{00}(g\otimes\sigma_R),A_b]]\Omega\rangle\ge0$. Its sign is a property of the causal three-point function alone.
 * The range of the [angular bound](boosted-stress.md#1-the-experiment-at-finite-energy) is $2bR\le c$ with $b\le P/2$, so $b^2R\le cP/4$. Lemma 1 covers it whenever $c\le2/3$. In a gapless theory the failure of the test is therefore a statement about the double commutator.
 * In the converse half of [Proposition 1](ward-windows.md#1-two-windows-avoid-a-false-negative) the weakly null term is absent on these windows. Uniform recovery there rests on locality of the commutator tails.
@@ -90,13 +92,16 @@ all integrated over $x^-$ and $\mathbf x_\perp$ at $x^+=0$. Put $\Theta_{\rm nul
 **Hypotheses.**
 
 * **(N1)** For bounded smooth $\rho$ the form $\mathcal E[\rho]$ exists on $\mathcal C$, is nonnegative for $\rho\ge0$, and $\mathcal E[1]=P^+$. This is the positive complete null-energy form of the angular note.
-* **(N2)** The forms $\mathcal M_i[\rho]$, $\mathcal S_{ij}[\rho]$ and $\Theta_{\rm null}$ exist on $\mathcal C$, $\int T^{+-}=P^-$, and the conservation law integrates to
+* **(N2)** The forms $\mathcal M_i[\rho]$, $\mathcal S_{ij}[\rho]$ and $\Theta_{\rm null}$ exist on $\mathcal C$, $\int T^{+-}=P^-$, and the conservation law integrates to the two identities (2) below.
+* **(N3)** On a dense set $\mathcal D\subseteq\mathcal C$, invariant under $e^{-i\tau P^-}$, the increasing limit $\mathcal I_\perp=\mathcal E[\mathbf x_\perp^2]$ is finite, (2) extends to $\rho=\mathbf x_\perp^2$ and $\rho=x_i$, and $\tau\mapsto\langle v_\tau,\mathcal I_\perp v_\tau\rangle$ is twice differentiable.
+
+The identities of (N2) are
+
 $$
  i[P^-,\mathcal E[\rho]]=\mathcal M_i[\partial_i\rho],\qquad
  i[P^-,\mathcal M_j[\rho]]=\mathcal S_{ij}[\partial_i\rho].
  \tag{2}
 $$
-* **(N3)** On a dense set $\mathcal D\subseteq\mathcal C$, invariant under $e^{-i\tau P^-}$, the increasing limit $\mathcal I_\perp=\mathcal E[\mathbf x_\perp^2]$ is finite, (2) extends to $\rho=\mathbf x_\perp^2$ and $\rho=x_i$, and $\tau\mapsto\langle v_\tau,\mathcal I_\perp v_\tau\rangle$ is twice differentiable.
 
 Formally (2) is $\partial_+T^{+\nu}=-\partial_-T^{-\nu}-\partial_iT^{i\nu}$ integrated against $\rho$. The term with $\partial_-$ integrates to zero along the null line and the transverse derivative moves to $\rho$. All three hypotheses hold for free scalar fields on Fock vectors with Schwartz wavefunctions. There the pair terms carry $\delta(p_1^++p_2^+)$ and vanish on $\mathcal C$. On the Yang–Mills history they are assumptions. The restriction of matrix elements to equal $p^+$ and equal transverse momentum is the same substantive step as in the angular note. For interacting theories the rigorous proofs of null-energy positivity recorded by [Kontou and Sanders, §4.3](https://arxiv.org/pdf/2003.01815#page=36) are two-dimensional. [Faulkner et al., §5.1](https://arxiv.org/pdf/1605.08072#page=25) and [Ceyhan and Faulkner (2.2)–(2.4)](https://arxiv.org/pdf/1812.04683#page=4) state what a general proof still requires.
 
@@ -241,7 +246,7 @@ $$
 
 For hard support $s\le\mu^2$ the sharp conformal constant is $R_\perp^2\ge j_{2,1}^2/\mu^2\approx26.4/\mu^2$, against $1/(27\mu^2)$ from the general bound.
 
-**Reading for Yang–Mills.** The classical action is conformal. In the quantum theory the trace is the anomaly, proportional to the square of the field strength with the coefficient of the beta function ([Ji (5)](https://arxiv.org/pdf/hep-ph/9410274#page=3)). In (4) it is the entire departure from the conformal law $\ddot{\mathcal R^2}=2S_{\rm tot}$. A massless scalar has $\Theta_{\rm null}=0$ on $\mathcal C$ for the canonical and the improved stress alike, since the improvement is a total derivative in the plane. Its trace pair reconstructs the stress, and its single trace gives no binding.
+**Reading for Yang–Mills.** The classical action is conformal. In the quantum theory the trace is the anomaly, proportional to the square of the field strength with the coefficient of the beta function ([Ji (5)](https://arxiv.org/pdf/hep-ph/9410274#page=3)). In (4) it is the entire departure from the conformal law $\ddot{\mathcal R^2}=2S_{\rm tot}$. A massless scalar has $\Theta_{\rm null}=0$ on $\mathcal C$ for the canonical and the improved stress alike. The canonical trace is $-\tfrac12\Box\phi^2$ on shell, and each term of it is a derivative along the plane. Its trace pair reconstructs the stress, and its single trace gives no binding.
 
 ## 5. A passing instance of the two-window test
 
