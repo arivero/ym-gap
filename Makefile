@@ -82,6 +82,7 @@ gluon-threshold:
 	$(PYTHON) -B controls/oriented_transport.py
 	$(PYTHON) -B controls/flux_splitting.py
 	$(PYTHON) -B controls/crossed_threshold.py
+	$(PYTHON) -B controls/odd_edge.py
 
 lepton-frame:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/lepton_frame.py
@@ -89,7 +90,7 @@ lepton-frame:
 charge-pdfs:
 	$(PYTHON) controls/render_charge_note.py composite-charge fourth-color baryon-charge
 	$(PYTHON) controls/render_charge_note.py gluon-threshold gluon-trigger framed-gluons gap-response lepton-frame light-spinor gluon-cause
-	$(PYTHON) controls/render_charge_note.py oriented-transport flux-splitting crossed-threshold
+	$(PYTHON) controls/render_charge_note.py oriented-transport flux-splitting crossed-threshold odd-edge
 
 PIONGAP ?= ../piongap
 piongap:
