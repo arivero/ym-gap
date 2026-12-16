@@ -382,12 +382,12 @@ Watson's argument, proved here by integrating the local Taylor
 polynomials against $\varepsilon^{k-1}e^{-t\varepsilon}$, gives
 
 $$
- F_a(t)=C_*e^{-Mt}t^{-7/2-k}w_a(M)
+ F_a(t)=C_{\ast}e^{-Mt}t^{-7/2-k}w_a(M)
         \left(1+\frac{D_{1,a}}t+\frac{D_{2,a}}{t^2}
                         +O(t^{-3})\right),                   \tag{17}
 $$
 
-where $C_*>0$ is independent of $a$ and, with derivatives at fixed $a$,
+where $C_{\ast}>0$ is independent of $a$ and, with derivatives at fixed $a$,
 
 $$
  \begin{split}

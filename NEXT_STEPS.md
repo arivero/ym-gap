@@ -90,10 +90,12 @@ Run `make baryon-charge` for the rational margins, counterexamples and finite ma
 ## Independent planar test
 
 Start with [the two-reading test](notes/axial-loss.md) checked in [#17](https://github.com/arivero/ym-gap/issues/17). The bound it needs along unbounded delays is [#4](https://github.com/arivero/ym-gap/issues/4). For the [matched planar source](notes/transverse-displacement.md#1-what-to-measure), let $W(t,x)$ be the physical prediction correlation at delay $t$ and axial shift $x$. Put $F(t)=W(t,0)$, $\chi(t)=\int W(t,x)\thinspace dx$ and let $M$ be the lowest spin-two threshold across the selected phases. Fix $u>0$. In the physical limit an axial shift $x_t=\sqrt{2ut+u^2}$ gives
+
 $$
       1-\frac{W(t,x_t)}{W(t,0)}
          =1-\frac{F(t+u)}{F(t)}\ \downarrow\ 1-e^{-uM}.
 $$
+
 A positive lower bound along an unbounded sequence would give the common gap through the spin-two charge comparison. One finite delay bounds the edge $M$ from above. Keep matching errors relative to the surviving norm at each fixed delay.
 
 **If a mixed correlation is easier to bound**, use [the antipodal projection from #19](notes/planar-trials.md#1-three-correlations). For the matched planar insertion $Y$ and one near-slice trial $Z$ odd under reflection about $x_3=d$ with $2d\sim b\sqrt t$ and $b>0$, bound $|\langle Y,Z\rangle|^2$ below by a fixed positive fraction of $\langle\Theta_\tau Y,Y\rangle\thinspace \langle Z,Z\rangle$. This needs only three correlations. It bypasses the displaced far boundary and the auxiliary clock.
@@ -103,10 +105,12 @@ A positive lower bound along an unbounded sequence would give the common gap thr
 ### The displacement moment
 
 Prepare [the planar stress (1)](notes/transverse-displacement.md#1-what-to-measure) with one fixed compact test. At $t=2(j+1)h$ seek a finite $B$ such that
+
 $$
        \int_{\mathbb R} x^2 W(t,x)\thinspace dx
             =\int_t^\infty v\chi(v)\thinspace dv \ \le\ B t\chi(t)
 $$
+
 along an unbounded sequence. The equality is derived in [the moment calculation](notes/transverse-displacement.md#4-a-moment-and-a-directly-measurable-loss). The inequality would give $\Delta_\alpha\ge1/(2B)$ and loss at least $1-e^{-h/B}$ for the original increment at every depth. The [summability estimate (7)](notes/transverse-displacement.md#5-summability-and-a-test-at-successive-doublings) also permits the comparison (8) with a logarithmic loss.
 
 For a direct tail argument split at $|x|=b\sqrt t$. The inside costs at most $b^2t\chi(t)$. The outside must retain the same denominator after conditioning. The [finite-radius prescription](notes/transverse-displacement.md#4-a-moment-and-a-directly-measurable-loss) permits $L_t/\sqrt t\to\infty$.
@@ -116,9 +120,11 @@ For the original energy-density predictor use its [positive three-dimensional di
 ### The original energy-density loss
 
 The [calculation across the conditioning plane](notes/charge-through-seam.md#5-the-exact-moving-loss) now identifies the original squared prediction $A_j$ with the reflected stress reading $e_j$ at each fixed depth after refinement and period growth. Thus the loss in the actual experiment decreases to its long-run average. For the **physical** fractions it suffices to prove, at any unbounded sequence of individual depths,
+
 $$
        \mathcal L\left(1-A_{j+1}/A_j\right)\ge\epsilon>0 .
 $$
+
 The present explicit lower bound is $1-b_{j+1}/b_j$ for $b_j=(j+1)^{-6}-2(j+2)^{-6}+(j+3)^{-6}$. It gives $8\log J-O(1)$ cumulative loss, while a positive average requires linear growth. No hypothesis about the sharpness of the spectral onset is needed.
 
 ## When numerical work would help
@@ -133,7 +139,7 @@ The earlier link-clock and microscopic screening studies below are background. R
 
 | Question | Result and limit |
 |---|---|
-| What does moving the boundaries measure? | For the original stress difference, the [limiting loss per step and its long-run average](notes/charge-through-seam.md#5-the-exact-moving-loss) both approach $1-e^{-2hM_*}$, with $M_*$ the lowest energy seen across the selected phases. The explicit cumulative lower bound grows as $8\log J-O(1)$. A positive average needs growth proportional to $J$. |
+| What does moving the boundaries measure? | For the original stress difference, the [limiting loss per step and its long-run average](notes/charge-through-seam.md#5-the-exact-moving-loss) both approach $1-e^{-2hM_{\ast}}$, with $M_{\ast}$ the lowest energy seen across the selected phases. The explicit cumulative lower bound grows as $8\log J-O(1)$. A positive average needs growth proportional to $J$. |
 | Where is a positive rate known? | At fixed spatial side $S$ the [transfer estimate](notes/spatial-torus.md#6-counting-a-time-interface-once) gives a rate at least $e^{-C_m(1+S^3)}$ in physical units. Its dependence on $S$ prevents passage to growing cubes. |
 | What is the main new measurement? | The [compact planar stress](notes/transverse-displacement.md) removes longitudinal and null contributions. Its axial correlation is positive. Its displacement variance per unit time tends to the reciprocal of the spin-two threshold. That threshold still controls the full gap within a factor of two. |
 | What do the short-distance estimates buy? | [Separated color lines](notes/temporal-lines.md) have a computable prediction rate. The [magnetic](notes/magnetic-weight.md) and [conditioned electric](notes/electric-weight.md) plaquette gradients give the same normalized limiting weights. These local estimates do not yet bound the surviving, color-neutral stress prediction at long times. |
@@ -208,16 +214,20 @@ The longer-term question is whether an iron–nickel crystal ever minimizes the 
 **An alternative using whole time intervals.** The following update asks for persistence on a single initial reading.
 
 Use the original Wilson links and all the sampled variables down to one sufficiently fine **fixed** physical level $m$. Let $d$ be the conditional mean of the literal difference at that level. Choose a fixed spacing $l$, with $l=h$ in the basic experiment. Let $P$ redraw the complete joint variables in time intervals of radius $l/3$ centered at multiples of $l$, conditioning on their complement. Let $Q$ do the same with centers displaced by $l/2$. Define
+
 $$
        S=(P+Q)/2,\qquad v_0=d,\qquad v_{i+1}=S v_i .
 $$
+
 **Prove for some $\epsilon>0$**
+
 $$
        \inf_{i\ge0}\ \mathcal L\thinspace 
        \frac{\|(1-P)v_i\|^2+\|(1-Q)v_i\|^2}{2\|v_i\|^2}
                        \ \ge\ \epsilon ,
        \qquad \mathcal L=\liminf_R\liminf_{a\downarrow0}.
 $$
+
 Each finite list is taken through the physical limits before increasing its length. At a zero vector use loss one. The quotient is nonincreasing along a nonzero orbit. By [joint sweep (4)](notes/joint-sweep.md#4-a-sharper-rate-for-the-same-target) the estimate would imply a common positive physical gap.
 
 * [The initial bound](notes/joint-sweep.md#2-positive-initial-loss-with-arbitrary-translates) is uniform for all finite spacetime sums of translated stress differences. The sum of the two variances retains terms that can cancel between conditional means.
@@ -234,7 +244,7 @@ Use [the history and normalization](notes/matching.md) from the November constru
 
 $$
  d\omega=Z^{-1}\exp\left[-\beta\sum_p(1-\operatorname{Re}\operatorname{tr}U_p/N)\right]\prod_e dU_e,
- \qquad A=d_\omega^*d,\quad
+ \qquad A=d_\omega^{\ast}d,\quad
  \mathcal E(f)=\int\sum_e|\nabla_e f|^2\thinspace d\omega .
 $$
 
@@ -251,7 +261,7 @@ $$
  A_j=\|G_j\|^2 .
 $$
 
-The interval containing the source grows at both ends. By [the nested calculation, (1)–(4)](notes/directional.md), $A_j-A_{j+1}=\|G_j-G_{j+1}\|^2$ and both ordered asymptotic values of $-\log A_j/(2jh)$ equal $M_*=\inf_\alpha M_{00,\alpha}$. The normalized vector exists on the tails at each fixed depth. The means of $D_k$ approximate these means in norm. The ordinary variance of the literal cutoff reading is never used as a uniform bound.
+The interval containing the source grows at both ends. By [the nested calculation, (1)–(4)](notes/directional.md), $A_j-A_{j+1}=\|G_j-G_{j+1}\|^2$ and both ordered asymptotic values of $-\log A_j/(2jh)$ equal $M_{\ast}=\inf_\alpha M_{00,\alpha}$. The normalized vector exists on the tails at each fixed depth. The means of $D_k$ approximate these means in norm. The ordinary variance of the literal cutoff reading is never used as a uniform bound.
 
 **Original sufficient target.** Set $\tau=3\beta\pi^2a^2/(8Nh^2)$ for diffusion and $\widehat G_j=G_j/\|G_j\|$. The proposed estimate was
 
@@ -275,7 +285,7 @@ Then [directional (6)](notes/directional.md#a-sufficient-input-with-no-slow-band
 
 The [forward comparison](notes/all-scale-pullback.md) now reaches the fixed physical matched level. With the [color cancellation](notes/color-moments.md), the [improved estimate](notes/quadratic-pullback.md) excludes weight of $D_k$ above $a^2\exp(\widehat\beta_n^\delta)$ for exact draws or $\beta a^2\exp(\widehat\beta_n^\delta)$ for diffusion, for every fixed $\delta>0$. The [single-insertion argument](notes/flag-chains.md) controls encounters with exceptional regions across all levels. The remaining accumulation is second order in the local small-field scale. The reverse projection of an arbitrary slow trial is a separate problem.
 
-[PionGap's frame and residual test](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/spectral-matching.md#2-a-certificate-in-the-physical-hilbert-space) now has a Wilson implementation. With $L=\ell^2 A/(\beta a^2)$ put $T=\iota(1+L)^{-1}\iota^*$ on the joint law, where $\iota$ includes functions of fine links. Compress $T$ to the actual bottom field of a growing initial segment and its exceptional information. Call the compression $B$. For $d_m=\mathbb E[d_k\mid U_m]$ in the [common measurement chain](notes/matching.md),
+[PionGap's frame and residual test](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/spectral-matching.md#2-a-certificate-in-the-physical-hilbert-space) now has a Wilson implementation. With $L=\ell^2 A/(\beta a^2)$ put $T=\iota(1+L)^{-1}\iota^{\ast}$ on the joint law, where $\iota$ includes functions of fine links. Compress $T$ to the actual bottom field of a growing initial segment and its exceptional information. Call the compression $B$. For $d_m=\mathbb E[d_k\mid U_m]$ in the [common measurement chain](notes/matching.md),
 
 $$
  \sup_{j\ge1}\left|\langle D_k,(1+L)^{-j}D_k\rangle-
@@ -325,7 +335,7 @@ The earlier sufficient condition can also use **one spatial momentum band**. [Pi
 
 **Ordinary single steps.** [The charge proof (9)–(11)](notes/charge-through-seam.md#5-the-exact-moving-loss) gives the common limit of individual and average physical loss. [Equal-weight windows](notes/window-loss.md), [translated projections](notes/ordinary-loss.md) and [the half-derivative estimate](notes/half-derivative.md) give earlier tests using fewer physical inputs.
 
-**The distant boundary.** Shifting only the far end of a slab by a fixed distance loses at most [order $R^2$ of conditional mutual information](notes/far-information.md#2-a-difference-of-conditional-informations) about an entire near slab with spatial volume $R^3$. The [two-copy estimate](notes/seam-regularity.md) instead controls the longer arc by the original reflection cells. The [energy charge](notes/charge-through-seam.md) identifies the squared prediction without needing either of the older sufficient tests in far information.
+**The distant boundary.** Shifting only the far end of a slab by a fixed distance loses at most order $R^2$ of [conditional mutual information](notes/far-information.md#2-a-difference-of-conditional-informations) about an entire near slab with spatial volume $R^3$. The [two-copy estimate](notes/seam-regularity.md) instead controls the longer arc by the original reflection cells. The [energy charge](notes/charge-through-seam.md) identifies the squared prediction without needing either of the older sufficient tests in far information.
 
 **Earlier local test.** The [comparison by redrawing a box](notes/local-redraw.md) controls every bounded local test of the change in law by $O(R^{-1/2})$, uniformly in the mesh. The new argument avoids the inversion of individual time layers in (4) there.
 

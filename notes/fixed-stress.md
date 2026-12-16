@@ -5,6 +5,7 @@
 The long-time calculation can now use a single observable, without a family indexed by a matching cutoff. Its correlations on an actual stopped measure recover the physical rate **with an exponentially small relative error**. The observable also has exponentially decreasing sensitivity to distant links. These assertions use [the higher-order source estimate](stopped-literal.md) for conditional readings of the literal cutoff label. We use the original Wilson chain and the original normalization.
 
 Here is the result. Take a sufficiently high but fixed level $m$ and write $b_m=\lceil\widehat\beta_m^{12}\rceil$. On a limiting probability $\mu$ of $U_m$ on the infinite lattice of spacing $a_m$ there is a real gauge-invariant $f\in L^4(\mu)$, with the estimates below, such that for $d=f-\tau_{2h} f$ and $u=2h$,
+
 $$
         \boxed{\quad
           \left|e_j-\int (\Theta\tau_{ju}d)d\thinspace d\mu\right|
@@ -12,27 +13,34 @@ $$
                   \nu_m=\frac{c_0}{a_m b_m}>0 .
         \quad}                                                     \tag{1}
 $$
+
 The origin of $f$ is the preparation at $(\mathbf0,h)$. The $e_j$ are the **literal** positive physical pairings on the selected period sequence. $\Theta$ includes time reflection about zero. The assertion holds on every simultaneous limiting extraction described in §2. It does not identify all such measures.
 
 By choosing $m$ sufficiently high once, the right side is exponentially small relative to $e_j$. Indeed, let
+
 $$
       E_{\rm up}=-u^{-1}\log(e_1/e_0).
 $$
+
 Positivity of the [physical measure](transfer.md#identifying-the-limit-and-the-exact-edge) gives $e_j\ge e_0 e^{-E_{\rm up}ju}$ by Jensen for integer $j\ge1$. Since $\nu_m\to\infty$ we can take $\nu_m>E_{\rm up}$. Thus the remaining correlation $C_j=\int(\Theta\tau_{ju}d)d\thinspace d\mu$ is strictly positive on a late tail and
+
 $$
       C_j/e_j=1+O_{m,h}(e^{-(\nu_m-E_{\rm up})ju}),\qquad
       \lim_{j\to\infty}\left(1-\frac{C_{j+1}}{C_j}\right)
-                 =1-e^{-u M_*}.                                   \tag{2}
+                 =1-e^{-u M_{\ast}}.                                   \tag{2}
 $$
+
 In particular **one lower bound on $1-C_{j+1}/C_j$ on an unbounded sequence of this fixed lattice** suffices. For a lower bound $\rho>0$ the [charge comparison](charge.md) gives $\Delta_\alpha\ge-\log(1-\rho)/(4h)$ in every phase. This is the same decision as in [the physical window test](window-loss.md). The result requires no uniform control of a separate $C_k$ as the time separation grows.
 
 ## 1. Local norms of the conditional stress
 
 Use $f_{n,z}=\mathbb E[O_n(z)\mid X]$, $X=U_m$. For any subset of the stop links write $f_{n,z}^{S}=\mathbb E[O_n(z)\mid X_S]$. This includes the actual observed boxes from [stopped literal (2)](stopped-literal.md#1-statement). We claim that for any fixed $p\ge1$ and any fixed number $r$ of prescribed unit left derivatives,
+
 $$
              \|D_{e_1}\cdots D_{e_r} f_{n,z}^S\|_p
                                      \le C_{m,p,r,h}              \tag{3}
 $$
+
 uniformly in $S$, the links and directions, volume and fine cutoff on their tails. A derivative outside $S$ gives zero. This statement concerns any one ordered list. No volume-dependent count is hidden in the norm.
 
 First use the [approximating cylinders at a higher horizon](stopped-literal.md#3-increasing-the-order-only-on-the-high-tail). For $k>m$, $Y_{k,n}$ is determined before the last independent bond noise. Its mean given $X_S$ has each of these derivatives bounded in supremum by $C_{m,r}\|Y_{k,n}\|_\infty$. Integrate the unused noises and differentiate the ratio of the two remaining integrals. Each fixed derivative of their product density divided by that density is bounded by a fixed polynomial in the last inverse coupling, including repeated derivatives of a single factor. Positivity and the quotient rule prove the claim. It applies also with the literal field and its top supremum bound. For fixed $m$ the coupling bound is uniform. Furthermore a shift of any fixed number of $X_S$ links by arbitrary group elements changes its marginal density by at most a fixed ratio, by the same product argument.
@@ -40,14 +48,18 @@ First use the [approximating cylinders at a higher horizon](stopped-literal.md#3
 Apply (9) of [the higher-order estimate](stopped-literal.md#4-removing-the-intermediate-cylinder-in-ordinary-norms) and conditional contraction to each $S$. For a consecutive difference $v$ of projected approximants the $p$-norm costs $C e^{-K s_k}$ and all the fixed derivatives in supremum cost at most $e^{4s_k+o(s_k)}$. The same bounds hold for the final comparison at $k=n$. For a product of $r$ forward differences along the unit directions, each of step $\epsilon$, division by $\epsilon^r$ costs at most $C_{m,r}\epsilon^{-r}\|v\|_p$ by the density ratios. The derivative error is bounded by $C_r\epsilon$ times the maximum derivatives through order $r+1$ on those links, by the iterated integral formula. Use the specified order of the left translations. Taking $\epsilon=e^{-5s_k}$ and $K>5r+1$ makes both costs summable in $k$. The first approximant is at a fixed level. This proves (3). The horizon can be chosen for each finite demand and does not change $f_{n,z}^S$.
 
 It follows that each mixed derivative of the full posterior with at least one remote link decays exponentially in the distance of that link from $z$. In fact for a ball of radius $l$ use
+
 $$
                      v=f_{n,z}-f_{n,z}^{S_l}
 $$
+
 with $S_l$ its retained links. Its $L^2$ norm decays exponentially by [stopped literal (2)](stopped-literal.md#1-statement), and interpolation with the bounded $2p$ moments gives exponential decay in every fixed $L^p$ after decreasing the rate. Apply the same difference-quotient estimate, now with the $L^p$ derivative bounds (3) at order $r+1$ for the integral error. Shifted norms cost a fixed factor as above. With $\epsilon$ an appropriately small exponential in $l/b_m$ the difference of derivatives decays as well. If a link is outside the ball the derivative of its approximation vanishes. In particular for some $c>0$,
+
 $$
           \sup_{n,R}\mathbb E\sum_e e^{c\thinspace d(z,e)/b_m}
                                    |\nabla_e f_{n,z}|^2<\infty .  \tag{4}
 $$
+
 Here and below use the high tails. For a link beyond a quarter period choose a smaller ball of fixed fractional radius. The four-dimensional count is absorbed by the exponential. This is a true positive-radius locality bound on the derivative on the stopped group.
 
 ## 2. Passing to one lattice

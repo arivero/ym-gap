@@ -7,6 +7,7 @@ The [multiscale estimate](flag-chains.md) adds a product bound for a prescribed 
 Use the same [joint Wilson history](matching.md). A flag at level $i$ means an incident plaquette of chord $r(U_p)=\|U_p-I\|_{\rm HS}/\sqrt N$ larger than $t_i=\varpi_i/\sqrt{\widehat\beta_i}$, with $\varpi_i=\exp[(\log\log\widehat\beta_i)^2]$. Here $\widehat\beta_i=\bar\beta+b\log(1/a_i)$ is the reference inverse coupling, distinct from the actual step coupling $\beta_i$. The following probability concerns the actual field $U_i$ sampled from any finer level $n\ge i$.
 
 For a specified site $x$ on the strengthened November schedule,
+
 $$
  \boxed{\quad
  \mathbb P(x\in\operatorname{Bad}(U_i))
@@ -15,6 +16,7 @@ $$
  \le \exp[-\varpi_i^{\thinspace 2-o(1)}].
  \quad} \tag{1}
 $$
+
 The constant $b_i>0$ here is the **clipped direct plaquette coefficient** at level $i$, unrelated to $b$ in the reference running. The estimate holds for large $i$ on the admitted period tails. It uses no signed component as an event.
 
 ### Which schedule and density estimates enter?
@@ -24,10 +26,12 @@ The references below are to the [pinned combined proof][density]. Use the fixed 
 ### Replicate in the fine law
 
 Center the site at the origin by hierarchy translations and take cells of physical side $a_{i-1}$, with link seams at their faces. Apply the Wilson chessboard inequality to the **conditional probability** of a flag at the center given $U_n$. This is a bounded gauge-invariant fine cylinder. By the argument on [p. 340][pull], its dependence radius including the needed sampling choices is at most
+
 $$
  C a_i + C\sum_{j>i}(1+J_j)a_{j-1}
  \le C'(1+J_i)a_i .
 $$
+
 Here $L_j\ge3$ and $J_{i+l}\le J_i+l$. This fits strictly inside the cell since $L_i\ge\exp(J_i^2)$ eventually by (16.6). All reflected placements preserve the roots through level $i$, since the step lengths are odd, and their sampling choices are disjoint. The incident-plaquette event is invariant under the signed coordinate transformations. Thus the product of the conditional probabilities equals the conditional probability of simultaneous flags. By [(23.9)–(23.10)][chess] the one-site probability is bounded by the replication root of the actual simultaneous event. This uses reflection positivity only at the fine Wilson level.
 
 ### Price the array at the actual stop
@@ -39,11 +43,13 @@ For clarity, the unmarked argument of [(22.15)–(22.16)][terminal] suffices. Ca
 ### What can safely be discarded
 
 At each $i$ let $\mathcal P_i$ be a **predetermined** set of at most $\widehat\beta_i^K$ sites. For any fixed $K,K'\ge0$ and every $A>0$,
+
 $$
  \sum_{i=k}^n\widehat\beta_i^{K'}
        \mathbb P(\mathcal P_i\cap\operatorname{Bad}(U_i)\ne\varnothing)
        =O_{K,K',A}(\widehat\beta_k^{-A}).
 $$
+
 Indeed the single-site bound beats every power of $\widehat\beta_i$ since $\log\widehat\beta_i=o(\varpi_i)$, and $\widehat\beta_i\ge\widehat\beta_k+b(i-k)\log3$. This gives a summable loss for bounded or polynomially priced observations of local neighborhoods across the scales, with no assumption that different levels are independent. The same holds for conditional-noise chords above $t_i$, by the normalized one-bond density.
 
 The distinction that matters for the [retained mean](smooth-mean.md) is the size of the query. A fixed physical region at level $i$ contains order $\exp(4\log(1/a_i))$ sites. The exponent in (1) is $o(\log(1/a_i))$. A union bound over the whole region therefore fails. The estimate alone supplies neither a pointwise Hessian bound on a coarse marginal nor a probability estimate along a path selected to visit exceptional sites. A remaining test is to weight the exceptional record by the actual response of the measured mean, and compare that sum to the bound from counting every possible ancestor.

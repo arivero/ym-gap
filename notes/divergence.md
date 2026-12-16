@@ -18,7 +18,7 @@ Write $E_i$ for conditional expectation given the exterior of update $i$. Use re
 
 $$
  h_i=\chi_i d\phi,\qquad
- g_i=d_\omega^*h_i=-\operatorname{div}h_i+\langle dS,h_i\rangle ,
+ g_i=d_\omega^{\ast}h_i=-\operatorname{div}h_i+\langle dS,h_i\rangle ,
  \qquad S=\beta\sum_p(1-\operatorname{Re}\operatorname{tr}U_p/N).
 $$
 
@@ -31,7 +31,7 @@ $$
 
 Here is a way to control the last cost without differentiating $v$ or the conditional means. Let $p_i(e)=\sqrt{r_i}\chi_i(e)$ and append a dummy component if necessary to make $\|p(e)\|^2=C$ constant. The dummy pays a nonnegative cost only. Suppose $\|p(e)-p(f)\|^2\le D$ whenever distinct links share a plaquette.
 
-On one-forms write $B=dd_\omega^*+d_1^*d_1$ as in [the propagation calculation](propagation.md#2-a-finite-inverse-between-two-supports). Use $dd_\omega^*\le B$ and $Bd\phi=dA\phi$. For $\xi=d\phi$,
+On one-forms write $B=dd_\omega^{\ast}+d_1^{\ast}d_1$ as in [the propagation calculation](propagation.md#2-a-finite-inverse-between-two-supports). Use $dd_\omega^{\ast}\le B$ and $Bd\phi=dA\phi$. For $\xi=d\phi$,
 
 $$
  \sum_i r_i\|g_i\|^2\le\sum_{j\ {\rm including\ dummy}}\langle p_j\xi,Bp_j\xi\rangle

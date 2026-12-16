@@ -47,10 +47,12 @@ $$
 $$
 
 where the cosine for $x<1$ is $\cosh(t\sqrt{1-x})$. It has growth at most $O(e^t)$. Its Laplace transform for real $z>1$ is exactly
+
 $$
  \int_0^\infty e^{-zt}H(t)\thinspace dt
  =\frac{z}{z^2-1}\int\frac{x}{x+z^2-1}\thinspace d\mu(x). \tag{4}
 $$
+
 This follows by integrating the cosine against the exponential for each $x$, justified by the uniform $\cosh t$ bound.
 
 Here is the support step for a signed or complex transform. Push $e^{-2t}H(t)\thinspace dt$ forward by $y=e^{-t}$ to a finite measure $\sigma$ on $[0,1]$. By (3)–(4) its moments at integers $m\ge0$ have moduli bounded by $C_\theta b^m$, with $b=\exp(-\sqrt\theta\thinspace \gamma L)$, using $z=m+2$. Its Cauchy transform
@@ -66,6 +68,7 @@ This identity lives after the two physical limits. No finite-lattice wave equati
 ## Retaining the slow part
 
 At $t=T=\gamma L$ the multiplier has modulus at most $h$ on $[1,\infty)$ and at most one everywhere. One can retain the norms of the two complementary parts separately. Define $H_F=(1-S)F$ and $H_G=(1-S)G$. Then
+
 $$
  \mathcal U\big(
  |\langle F,G\rangle|-\|SF\|\|SG\|-h\|H_F\|\|H_G\|\big)_+=0 . \tag{6}
@@ -80,9 +83,11 @@ Besides proving the full rate with a nonzero error, (5) explains why one cannot 
 ### A check with equality
 
 A signed measure supported entirely on $[1,\infty)$ can saturate the high-frequency coefficient $h$. Fix $T>0$. Expand the even function $\cosh t$ on $[-T,T]$ in the cosine basis with frequencies $m\pi/T$. Integration twice, or direct integration, gives
+
 $$
  \cosh t=\frac{\sinh T}{T}
  +\frac{2\sinh T}{T}\sum_{m\ge1}
        \frac{(-1)^m\cos(m\pi t/T)}{1+(m\pi/T)^2}.
 $$
+
 The series is absolutely convergent and agrees also at the endpoints. Place those coefficients at $x_m=1+(m\pi/T)^2$. The total mass is one by evaluation at zero and the total variation is $\cosh T$ by evaluation at $T$. After normalization to unit variation (5) holds through $T$ with $e=\operatorname{sech}T$. Even adding a positive atom at zero to this normalized measure in a convex mixture saturates the linear interpolation of the two bounds. This checks optimality for the window identity alone. It does not construct a slow Wilson mode.

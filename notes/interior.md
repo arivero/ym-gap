@@ -9,10 +9,10 @@ Use the [same fundamental $SU(3)$ history, matched label and physical grid](matc
 $$
  d\bar\mu=|\mathbf p|^4\frac{d^3\mathbf p}{2E}\thinspace d\bar\sigma(s),
  \qquad E^2=|\mathbf p|^2+s,\qquad
- M_*=\inf_{\operatorname{supp}\bar\sigma}\sqrt{s}.
+ M_{\ast}=\inf_{\operatorname{supp}\bar\sigma}\sqrt{s}.
 $$
 
-Thus $M_*$ is the infimum of the measured positive-energy edges over the vacuum characters. A lower bound on $M_*$ yields half that bound on the physical gap of every character by [the charge argument](charge.md). The common phase gap $\inf_\alpha\Delta_\alpha$ is positive exactly when $M_*>0$.
+Thus $M_{\ast}$ is the infimum of the measured positive-energy edges over the vacuum characters. A lower bound on $M_{\ast}$ yields half that bound on the physical gap of every character by [the charge argument](charge.md). The common phase gap $\inf_\alpha\Delta_\alpha$ is positive exactly when $M_{\ast}>0$.
 
 ## How the spatial momentum is read on a torus
 
@@ -50,12 +50,14 @@ $$
 The result is independent of the chosen center. No omission of high-momentum copies is needed at finite cutoff. In the limit any contributing physical energy is below $\pi/h$, hence $|\mathbf p|\le E<\pi/h$ and no spatial alias can occur. The square's boundaries have zero measure in (1). Indeed on each shell $v=|\mathbf p|^2$ varies with density, $t=v+s$, and angles integrate out to give $d\bar\mu=\pi v^{5/2}\thinspace dv\thinspace d\bar\sigma(s)/\sqrt{v+s}$. This justifies using the discontinuous multiplier by continuous approximation. Its weight cancels the density and the filter in (1). At fixed $s$ the remaining interval of $v$ has length $(2b-s)_+$.
 
 The right and left derivatives of the convex function $I$ are respectively $2\bar\sigma([0,2b])$ and $2\bar\sigma([0,2b))$. In particular
+
 $$
  \frac{I(b)}{2b}\ \le\ \bar\sigma([0,2b))\ \le\
  \bar\sigma([0,2b])\ \le\ \frac{I(b')-I(b)}{2(b'-b)}
  \qquad(b'>b)
 $$
-for admissible widths, and $I(b)/(2b)\to\bar\sigma(\{0\})$ as $b\downarrow0$. A measured positive $I(b)$ implies $M_*<\sqrt{2b}$. Vanishing for a single $b>0$ is equivalent to $M_*\ge\sqrt{2b}$ and gives $\Delta_\alpha\ge\sqrt{b/2}$ in every character. The kinematic weight is strictly positive and bounded below on the square, so the **absence** test needs just the unweighted projection there. The square width, not the center, sets the trial mass scale.
+
+for admissible widths, and $I(b)/(2b)\to\bar\sigma(\{0\})$ as $b\downarrow0$. A measured positive $I(b)$ implies $M_{\ast}<\sqrt{2b}$. Vanishing for a single $b>0$ is equivalent to $M_{\ast}\ge\sqrt{2b}$ and gives $\Delta_\alpha\ge\sqrt{b/2}$ in every character. The kinematic weight is strictly positive and bounded below on the square, so the **absence** test needs just the unweighted projection there. The square width, not the center, sets the trial mass scale.
 
 ## A repeated local test with a known critical value
 
@@ -79,7 +81,7 @@ $$
  \tag{4}
 $$
 
-Indeed $|1-i e^{iy}|^2/4=(1+\sin y)/2$. The extra padding on each side supplies the temporal factor. Spatial parity also permits reversing the sign of the phase. The $C_n$ are positive. Their ratios are nondecreasing by Cauchy–Schwarz and converge to the upper support edge of $Z$ by the root test. Put $s_*=hM_*$ and define
+Indeed $|1-i e^{iy}|^2/4=(1+\sin y)/2$. The extra padding on each side supplies the temporal factor. Spatial parity also permits reversing the sign of the phase. The $C_n$ are positive. Their ratios are nondecreasing by Cauchy–Schwarz and converge to the upper support edge of $Z$ by the root test. Put $s_{\ast}=hM_{\ast}$ and define
 
 $$
  \Phi(s)=\min_{0\le p\le\pi/2}
@@ -89,12 +91,12 @@ $$
 Then the exact ratio and its massless endpoint are
 
 $$
- \boxed{\quad \sup_n\frac{C_{n+1}}{C_n}=e^{-\Phi(s_*)},\qquad
+ \boxed{\quad \sup_n\frac{C_{n+1}}{C_n}=e^{-\Phi(s_{\ast})},\qquad
  r_0=e^{-\Phi(0)}=(4/5)^4e^{-2p_0}=0.11308942\ldots,\qquad
  p_0=\arctan(3/4) .\quad} \tag{5}
 $$
 
-To see this first minimize the energy at fixed $p=hp_1$, using zero transverse momentum and masses approaching $M_*$. For an arbitrary real $p$, the same spatial factor is obtained at a representative in $[-\pi/2,\pi/2]$ with no larger absolute value, by choosing $\arcsin(\sin p)$. Taking its absolute value can only increase the factor. This accounts for all aliases in (4). On the resulting interval, increasing $s$ strictly increases the minimized value, by the strictly positive minimum of the change in the energy term on the compact interval. At $s=0$ the derivative with respect to $p$ is $2-4\tan((\pi/2-p)/2)$ in the interior, zero at $p_0$. For $s>0$ the unique minimum lies between $p_0$ and $\pi/2$, by strict convexity and the derivative signs. In particular the maximizing physical momentum is nonzero. Every neighborhood of the optimum has positive measure by the shell law, even when the limiting mass itself carries no atom. Substitution of $\tan((\pi/2-p_0)/2)=1/2$ gives (5).
+To see this first minimize the energy at fixed $p=hp_1$, using zero transverse momentum and masses approaching $M_{\ast}$. For an arbitrary real $p$, the same spatial factor is obtained at a representative in $[-\pi/2,\pi/2]$ with no larger absolute value, by choosing $\arcsin(\sin p)$. Taking its absolute value can only increase the factor. This accounts for all aliases in (4). On the resulting interval, increasing $s$ strictly increases the minimized value, by the strictly positive minimum of the change in the energy term on the compact interval. At $s=0$ the derivative with respect to $p$ is $2-4\tan((\pi/2-p)/2)$ in the interior, zero at $p_0$. For $s>0$ the unique minimum lies between $p_0$ and $\pi/2$, by strict convexity and the derivative signs. In particular the maximizing physical momentum is nonzero. Every neighborhood of the optimum has positive measure by the shell law, even when the limiting mass itself carries no atom. Substitution of $\tan((\pi/2-p_0)/2)=1/2$ gives (5).
 
 For any $\delta>0$, a bound $C_{n+1}\le r_0 e^{-\delta} C_n$ on any unbounded sequence of $n$ therefore implies
 
@@ -104,6 +106,6 @@ $$
        \text{in every character}.\quad} \tag{6}
 $$
 
-In fact $\delta\le\Phi(s_*)-\Phi(0)\le2(\sqrt{p_0^2+s_*^2}-p_0)$ by evaluating the minimum at $p_0$. Conversely a common positive phase gap gives such a deficit. For a proposed $M_*\ge m>0$ a **single** strictly larger ratio than $e^{-\Phi(hm)}$ rules out that lower bound. If $M_*<m$, a finite $n$ with such a strict violation exists. A finite list strictly below $r_0$ cannot establish a gap.
+In fact $\delta\le\Phi(s_{\ast})-\Phi(0)\le2(\sqrt{p_0^2+s_{\ast}^2}-p_0)$ by evaluating the minimum at $p_0$. Conversely a common positive phase gap gives such a deficit. For a proposed $M_{\ast}\ge m>0$ a **single** strictly larger ratio than $e^{-\Phi(hm)}$ rules out that lower bound. If $M_{\ast}<m$, a finite $n$ with such a strict violation exists. A finite list strictly below $r_0$ cannot establish a gap.
 
 The [control](../controls/interior.py) compares a direct binomial sum with positive shell quadrature and tests both sides of (5). **Open step.** Obtain a strictly positive uniform deficit in (5) for the actual half-period means or prove a nonzero interior projection for every sufficiently small width in (2). The repeated spatial filter has bounded coefficient cost, but at large $n$ the absolute signal is exponentially small even at zero mass. An ordinary absolute error bound alone will not settle the ratio.

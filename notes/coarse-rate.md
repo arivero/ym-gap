@@ -11,25 +11,32 @@ This uses [conditional screening](conditional-screening.md) and the [pinned sour
 ## 1. Fixed stop, arbitrary matching level above it
 
 Keep $h=a_{m_0}$ and $u=2h$ as in [the matching prescription](matching.md). Fix a sufficiently high $m>m_0$ satisfying the cover demands in [screening §1](conditional-screening.md#1-statement-and-inputs) and write
+
 $$
      X=U_m,\quad B=\widehat\beta_m,\quad b=\lceil B^{12}\rceil,
                         \qquad \kappa_m=\frac{c_0}{b\thinspace a_m}.
 $$
+
 Here $c_0>0$ is an absolute constant, decreased as necessary. In particular $\kappa_m\to\infty$ as $m$ increases. We use **one** $m$ for all sufficiently large fixed matching levels $k>m$, all cutoffs $n\ge k$ and all the large periods. The representative at level $k$ is $d_k=Y_{h}-Y_{3h}$ evaluated on $U_k$ before averaging to the fine field. Its pullback is $D_k$ and its supremum bound is $2C_k$. For an individual cell center $z$ on the $h$ grid set
+
 $$
               f_z(X)=\mathbb E[Y_z(U_k)\mid X],\qquad
               f_z^{(l)}=\mathbb E[Y_z(U_k)\mid X_{z,l}].
 $$
+
 The second variable keeps only links within $l$ native stop steps of $z$. Both are evaluated with the same original law, including all shared choices. We suppress the dependence on $n,R,k,m$. Then for some $C_{k,m}<\infty$ independent of $n,R$,
+
 $$
  \boxed{\quad
      \|f_z\|_\infty,\|f_z^{(l)}\|_\infty\le C_k,\qquad
      \|f_z-f_z^{(l)}\|_2\le C_{k,m}\thinspace e^{-\kappa_m a_m l}.
        \quad}                                                     \tag{1}
 $$
+
 This holds for $0\le l\le R/(4a_m)$.
 
 Put $d=f_h-f_{3h}$, let $\Theta$ denote time reflection and take the reflected placement $\Theta\tau_{ju}d$. For every nonnegative integer $j$ on the admitted large-period tails,
+
 $$
  \boxed{\quad
    \left|\omega((\Theta\tau_{ju} D_k)D_k)
@@ -37,6 +44,7 @@ $$
           \le C_{k,m}\thinspace e^{-\kappa_m j u} .
        \quad}                                                     \tag{2}
 $$
+
 One may require $R>4(ju+8h)$ since the physical limits are taken at fixed $j$. For small separations enlarge the prefactor. No factor depending on the volume is present. Both differences are centered. The square of a conditional prediction and the full two-point reading need not coincide for this comparison.
 
 ## 2. Checking the marker inputs
@@ -58,23 +66,29 @@ For fixed $l$ there are finitely many group arguments on a common compact box. T
 ## 4. How much decay is still needed?
 
 A sufficient input at this one stop is a bound
+
 $$
       |\mathbb E[(\Theta\tau_{ju}d)d]|
                             \le C_{k,m}' e^{-\gamma j u}             \tag{3}
 $$
+
 in the ordered upper limit for each sufficiently large fixed $k$, with a common $\gamma>0$. By (2) the fine increment has rate at least $\min(\gamma,\kappa_m)$ with a prefactor allowed to depend on $k,m$. By [the positive moment argument](propagation.md#4-removing-c_k-and-matching-the-two-cells), this gives
+
 $$
-                 M_*\ge\min(\gamma,\kappa_m),\qquad
+                 M_{\ast}\ge\min(\gamma,\kappa_m),\qquad
                  \Delta_\alpha\ge\tfrac12\min(\gamma,\kappa_m)
 $$
+
 in every selected phase. In particular the [equal-weight physical loss](window-loss.md) is at least $1-\exp[-2h\min(\gamma,\kappa_m)]$. The argument uses the reflection positivity of the original fine readings. No reflection positivity is required of the coarse conditional means.
 
 For example, it suffices to establish on all these limiting marginals a covariance bound on local functions of the form
+
 $$
        |\operatorname{Cov}(f,g)|\le C(1+|S_f|+|S_g|)^p
           e^{-\theta\thinspace {\rm dist}(S_f,S_g)}
                                 \|f\|_\infty\|g\|_\infty
 $$
+
 for native supports $S_f,S_g$ with fixed $p,\theta>0$. Take radii $l$ equal to one third of the original native separation, rounding down. The local covariance then has a polynomial prefactor times $e^{-\theta j u/(3a_m)}$ up to fixed margins. Replacing the two means costs $O_{k,m}(e^{-\kappa_m j u/3})$ by (1). This proves (3) at any smaller positive common rate. Only the single measured difference in (3) is needed if the general bound is unavailable.
 
 The strictly positive rate already obtained in (2) is for the fluctuations discarded by the observation. It establishes that an arbitrarily fine mesh and the growth of the period can both be handled in this part of the loss estimate. Proving a positive rate of the remaining term (3) is the infrared task.

@@ -17,13 +17,17 @@ The simulation and analysis programs were written by Opus 5.5 subagents to speci
 ## 1. The two-copy estimator
 
 Let $\mathcal X$ be all spatial links. Given $\mathcal X$ the temporal layers are independent, and the links $V_x$ of one layer between bottom links $A_i(x)$ and top links $B_i(x)$ have density proportional to
+
 $$
    \exp\Big(\frac\beta3\sum_{x,i}\operatorname{Re}\operatorname{tr}\big[V_xB_i(x)V_{x+i}^\dagger A_i(x)^\dagger\big]\Big)                \tag{1}
 $$
+
 against Haar measure. Every staple of a temporal link is a temporal plaquette, so the ordinary link update restricted to the time direction samples (1) exactly. The program takes an equilibrium configuration, copies its temporal links twice and runs two independent chains of such updates with the spatial links frozen. For $F_L$ as in [temporal lines (1)](temporal-lines.md#1-statement) and two conditionally independent copies $V,V'$,
+
 $$
    P_L=\frac1d\ \mathbb E\operatorname{Re}\operatorname{tr}\big(F_L(V)^\dagger F_L(V')\big)
 $$
+
 is the fraction of the squared norm of $F_L$ that the spatial links predict. With $W_L$ the ordered product of $L$ temporal links at one site and $\tau=\operatorname{tr}(W_L^\dagger W_L')$, one adjoint line gives $(\lvert\tau\rvert^2-1)/8$, and a fundamental line at $x$ with an antifundamental line at $y$ gives $\operatorname{Re}(\tau_x\bar\tau_y)/9$.
 
 The original temporal links are themselves a conditional sample, so one chain paired with the original has the same law. Two chains double the separation from the common start. In the ordered phase local updates never move a whole layer to another center sector during a run. Every measured quantity is invariant under that center, so the estimate is unaffected.
@@ -31,23 +35,29 @@ The original temporal links are themselves a conditional sample, so one chain pa
 ## 2. The constants are Coulomb self-energies
 
 Write $V_x=\exp(s\phi_x)\bar V_x$ around the conditional mode, with $s^2=3/\beta$. To leading order (1) is $\tfrac12\sum_{x,i}\lvert\phi_x-\phi_{x+i}\rvert^2$ in each of the eight colours, and $\phi$ has the covariance of the three-dimensional lattice Laplacian. This is the instantaneous Coulomb propagator, and $c_3$ is its value at coincident points. In the usual variables $g^2=6/\beta$, a static source in a representation with Casimir $C_r$ has the one-loop lattice self-energy
+
 $$
    a\delta m_r=\frac{C_rg^2}2 c_3=\frac{3c_3C_r}\beta,\qquad a\delta m_{\rm f}=0.16849\ g^2 ,
 $$
+
 and the squared norm of one line is retained at the rate $2a\delta m_r$ per layer. A separated fundamental pair keeps the fraction $e^{-16c_3L/\beta}$, which is $e^{-4a\delta m_{\rm f}L}$. The adjoint rate $18c_3/\beta$ is $2a\delta m_{\rm ad}$. Conditioning on the spatial links and averaging the temporal ones integrates out $A_0$ at fixed $A_i$, and what is lost is the Coulomb self-energy of the sources.
 
 ## 3. A screening mass
 
 **The quadratic form.** Let $A_i=\exp(sa_i)$ and write the top link in the frame of the mode, $\bar V_xB_i\bar V_{x+i}^\dagger=\exp(sb_i)$. For a rotation $\phi$ that is constant over the layer the bond energy is $\tfrac{s^2}2\langle[\phi,a_i],[\phi,b_i]\rangle$ to leading order, so the eight constant modes of the Laplacian are lifted. They also couple to gradient modes at order $s$. Eliminating the gradient modes removes the longitudinal parts, and the stiffness matrix of the soft modes is
+
 $$
  \boxed{\quad K_{cc'}=\frac{s^2}{N^3}\sum_{x,i}\big\langle[T_c,a_{\perp,i}(x)],[T_{c'},b_{\perp,i}(x)]\big\rangle\quad}     \tag{2}
 $$
+
 to leading order, with $\perp$ the transverse projection on the three-dimensional lattice. In terms of the midway connection $\tfrac12(a+b)$ and the electric field $b-a$, (2) is the commutator square of the first minus a quarter of that of the second. The [control](../controls/zero_mode_stiffness.py) compares (2) with the exact Hessian at the exact minimizer for random backgrounds on $4^3$ sites. The relative error is between $0.003$ and $0.025$ and doubles when $s$ doubles. Keeping the midway connection alone misses by 33 percent or more whenever the two slices differ, and omitting the projection misses by 44 percent or more in every case.
 
 **Its value on the Wilson law.** At leading order $a_\perp$ and $b_\perp$ are the transverse spatial fields on two consecutive slices. Per link and colour their product has mean $\tfrac23(c_4-\tfrac18)$: two transverse polarizations among three directions, with the four-dimensional Green function taken one time step apart. With $\sum_c\lvert[T_c,X]\rvert^2=6\lvert X\rvert^2$ and three directions,
+
 $$
    \mu^2=18 s^2\cdot\tfrac23\big(c_4-\tfrac18\big)=\frac{36 (c_4-\tfrac18)}\beta=\frac{1.0776}\beta .                \tag{3}
 $$
+
 The midway connection alone would give $6(2c_4-\tfrac18)s^2$, the constant of [spin curvature (8)](spin-curvature.md). The transverse electric field lowers it by $\tfrac34s^2$ to (3).
 
 **Consequences.**
@@ -59,9 +69,11 @@ The midway connection alone would give $6(2c_4-\tfrac18)s^2$, the constant of [s
 *Zero-momentum modes.* The constant part of the spatial field also enters (2). On a symmetric torus these modes have angles of order one, add a stiffness of order $N^{-2}$, and are not equilibrated by local updates. They dominate the finite-size effects for $N\mu\lesssim3$ and belong to the torus.
 
 *The connected correlation.* For two sites of one layer at distance $r$ the pair overlap at one link exceeds its plateau by
+
 $$
    D(r)=P_1^{\rm pair}(r)-P_1^{\rm pair}(\infty)=\frac{16}{\beta^2} g(r)^2\big(1+O(1/\beta)\big),                \tag{4}
 $$
+
 where $g$ is the screened propagator. This quantity is gauge invariant and decays like $e^{-2\mu r}/r^2$.
 
 *The range of the induced interaction.* Integrating out a layer leaves the screened propagator between spatial links, with length $1/\mu=0.963\sqrt\beta$ lattice units. This suggests that the range in [the spatial screening estimate (5)–(6)](spin-screening.md#5-what-remains-on-the-spatial-links) is of order $\beta^{1/2}$, inside the bound $\beta^{3/5}$ proved there. In an abelian theory the commutators vanish and the kernel is the unscreened dipole.

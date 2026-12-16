@@ -23,33 +23,41 @@ Here is a construction.
 
 Only the boundary **gauge** was extended continuously up to dimension three. The four-dimensional filling extends the small **connection coordinates**. It imposes no null-homotopy requirement on a gauge defined on a three-sphere.
 
-From now on take $l=\lceil C_*/\sqrt t\rceil$ with $C_*$ so large that $C/l^2<t/4$. Thus $l\le B^{1/4+o(1)}$. If the marked cells are partitioned into separated clusters, starting from the repaired field we can restore the original changed links in any union of clusters. This restores all the original flags of those clusters and leaves no true flags elsewhere. A plaquette touching a changed link is contained in the marked region, since any link in an unmarked cell was retained. A fixed enlargement by the neighboring faces is harmless. There is no plaquette meeting two distinctly separated clusters.
+From now on take $l=\lceil C_{\ast}/\sqrt t\rceil$ with $C_{\ast}$ so large that $C/l^2<t/4$. Thus $l\le B^{1/4+o(1)}$. If the marked cells are partitioned into separated clusters, starting from the repaired field we can restore the original changed links in any union of clusters. This restores all the original flags of those clusters and leaves no true flags elsewhere. A plaquette touching a changed link is contained in the marked region, since any link in an unmarked cell was retained. A fixed enlargement by the neighboring faces is harmless. There is no plaquette meeting two distinctly separated clusters.
 
 ## 2. A lower bound for one isolated cluster
 
 Write the actual density at level $i$ in the [representation (7.4), pp. 43–46][rep],
+
 $$
                 p(X)= e^{v|\Lambda|-V(X)} S(X),\qquad
  S(X)=\sum_{\mathcal A\ \mathrm{admissible}}\ \prod_{\gamma\in\mathcal A} K_\gamma(X).
 $$
+
 Here $V$ is the clipped base with the regular and curvature terms in the negative log. The gas covers the true flags, those at threshold $t$, and has no gas labels on a field without such flags, so $S=1$ there. Each label has nonempty flag set $D_\gamma\subset X_\gamma$ in its support and $D_\gamma=\mathrm{Bad}(X)\cap X_\gamma$ in a contributing product. Its final predicate can also read a one-plaquette neighborhood, as in §7.4. The actual exclusions are disjointness of the supports and exact flag coverage. Keep internal exclusions in the label. We use the uniform site-hit bound
+
 $$
            \sup_x \sum_{\gamma:\thinspace x\in X_\gamma}
                       e^{A d_r(X_\gamma)}\|K_\gamma\|_\infty\le w    \tag{1}
 $$
+
 for a fixed $A>0$. All support reads and histories count.
 
 For two configurations differing on at most $s$ links,
+
 $$
       |\log p(X)-\log p(X')|\le C B s,\qquad
                        |V(X)-V(X')|\le C B^2 s.                   \tag{2}
 $$
+
 For $i=n$ the first bound is from the bare plaquettes. Otherwise, conditional on the previous predictors, changing the output costs at most $C\beta_{i+1}$ per changed link in the log of the translated noise product. Average the positive ratio inequalities over the common predictor mixture. This proves (2) for the actual marginal at unchanged history. For the second bound sum the absolute hit of every term that can see a changed link. The direct plaquette and kept-row base have polynomial cost, using the exponential path row bounds including the true lengths. Each kept-row mask reads only the $O_{J_i}(1+\log(1/t))$ neighborhood in [§7.4][rep]. For curvature terms sum their actual support and mask hits by the prescribed path moments. For regular terms pass from the anchored derivative norm to a site hit using the spare cover exponent, as on p. 46, including the final one-plaquette read. All multiplicities, stage factors and fixed powers beyond the coupling itself are $B^{o(1)}$ on the [slow schedule][cost]. The generous power two allows the full switch in any of the masks. No derivative at a mask boundary is being estimated.
 
 Suppose clusters of marked cells have mutual distance at least $B^{20}$ and each consists of at most $B^5$ marked cells. They may also be grouped into larger sets with these bounds. Keep only the marked cells for each group when measuring its neighborhood. The number of links changed in restoring one group is at most $C l^4 B^5\le B^{6+o(1)}$. By (2), on the configuration with just that group restored,
+
 $$
                          S(X^{\rm group})\ge e^{-B^9}.             \tag{3}
 $$
+
 In this notation the density comparison may include an arbitrary common scalar, which cancels. There is no need to change the measure in the original calculation. These estimates can use the density identities almost everywhere. At fixed cutoff one can choose the repaired values of the changed links in small open neighborhoods with the strict $t/4$ margin relaxed to $t/2$. By Fubini, for almost every original field the clean configuration and every partial restoration can be chosen in the full-measure set of validity, for the finitely many possible coordinate subsets. The gas comparison below is then an almost-everywhere bound, as needed in integrals.
 
 ## 3. Relative factorization
@@ -57,18 +65,23 @@ In this notation the density comparison may include an arbitrary common scalar, 
 Call a label short if $d_r(X_\gamma)\le B^{12}$. Its entire stencil including the final flag read lies within $B^{13}$ of each of its recorded flags at large $i$. Use only short labels to cover the flags of one group $C$ and denote the sum of those products by $S_C^{\rm loc}$. The empty cover gives one. These sums use disjoint neighborhoods between groups. Their values do not change between the original field and the configuration with just that group restored.
 
 The short sum on the isolated configuration is positive and satisfies
+
 $$
                            S_C^{\rm loc}\ge\tfrac12 e^{-B^9}.      \tag{4}
 $$
+
 Indeed, let $F_C$ be the true flag sites of the group, with count at most $B^{6+o(1)}$. A long label covering one of them has total absolute weight at most $|F_C| w e^{-A B^{12}}$. All other labels in the product together cost at most $\exp(|F_C|w)$ by (1), dropping exclusions. Subtract this absolute error from (3).
 
 Now expand the full gas according to the precise set of selected long labels. Any group whose $B^{13}$ neighborhood is untouched by them contributes its exact factor $S_C^{\rm loc}$. This is an equality before taking absolute values. Every true flag they cover lies in a touched group. For each touched group, upper bound the sum of the remaining short products in modulus by $\exp(|F_C|w)$. After division by (4) the price is at most $\exp(2B^9)$ per touched group.
 
 A long label of cover size $d$ touches at most
+
 $$
                       C\big(1+(1+r)d/B^{20}\big)
 $$
+
 groups. Traverse a connected cover by a curve of length at most $C(1+r)d$, visiting its balls. Points of contact in different groups are separated by at least $B^{20}-2B^{13}-O(r)$. This reasoning also works for disconnected groups and for winding supports. Since $d>B^{12}$, the total price assigned to this label is at most $\exp(A d/2)$ on the tail. A nonempty long family is now bounded by summing those enlarged weights, using (1) at every site and dropping all incompatibilities. This gives
+
 $$
  \boxed{\quad
      \left|\frac{S(X)}{\prod_C S_C^{\rm loc}(X)}-1\right|
@@ -76,6 +89,7 @@ $$
        \le e^{-B^{10}} .
  \quad}                                                         \tag{5}
 $$
+
 Here $|\Lambda|=(R/a_i)^4$, with $\log|\Lambda|=O_R(B)$. This is a relative estimate for the actual signed gas at a fixed field with separated groups. Replacing all terms by their absolute values at the outset would have cost a factor exponential in the total number of flags.
 
 The [exchange on the actual marginals](iterated-seams.md) will use (5) with groups chosen from the **union** of bad locations of two copies. They need not be the same marked cells in each copy. Only a common separation, size bound and sufficient room around each group are needed.

@@ -28,29 +28,39 @@ Hypothesis (F1), the mass bound that follows from it and the Maxwell control are
 ## 1. The source and its normalisation
 
 Work on a periodic $N^4$ lattice with the Wilson action at coupling $\beta=6/g_0^2$, and let $U$ be the spatial links of one time slice. The spatial flow is Lüscher's flow equation restricted to that slice,
+
 $$
    \partial_tV_t(x,i)=-g_0^2\big(\partial_{x,i}S_3(V_t)\big)V_t(x,i),\qquad V_0=U ,                 \tag{1}
 $$
+
 with $S_3$ the Wilson action of the three-dimensional slice. The flowed links at time $x_0$ are a function of the unflowed spatial links at the same $x_0$ and of nothing else. In lattice units a mode of momentum $k$ is damped by $e^{-t\hat k^2}$ and the smoothing radius is quoted as $\sqrt{8t}$, the convention of the four-dimensional flow. The root-mean-square spread of the three-dimensional kernel is $\sqrt{6t}$. Two discretisations of the magnetic energy density $\tfrac14G^a_{ij}G^a_{ij}$ are measured on the flowed links,
+
 $$
    e_P(x)=2\sum_{i<j}\operatorname{Re}\operatorname{tr}\big[1-V_{ij}(x)\big],\qquad
    e_C(x)=-\sum_{i<j}\operatorname{tr}\big[\hat G_{ij}(x)^2\big],
 $$
+
 the plaquette form and the clover form. With $S(x_0)=\sum_{\mathbf x}e(\mathbf x,x_0)$ the slice sum,
+
 $$
    C(\tau)=N^{-3}\big[\langle S(x_0)S(x_0+\tau)\rangle-\langle S\rangle^2\big],\qquad \chi=C(0),\qquad \rho(\tau)=\frac{C(\tau)}{C(0)} .    \tag{2}
 $$
+
 The source of the issue is $F=(S-\langle S\rangle)/(N^3\chi)^{1/2}$. It is centred, has unit variance, depends on one slice, and $\rho(\tau)$ is its correlation $C_F(\tau)$. The energy density has dimension four and $\chi$ dimension five, so
+
 $$
    E_2=t^2\langle e\rangle,\qquad X=t^{5/2}\chi,\qquad R_\chi=\frac{X}{E_2^2}                         \tag{3}
 $$
+
 are pure numbers. The first clause of hypothesis [(F1)][f1] says that $\chi$ has a finite positive limit at fixed physical $t$. In a box of fixed physical side $L$ this is the convergence of $X$ along a line of fixed $t/L^2$.
 
 **Spectral form.** The Wilson transfer matrix $\mathsf T$ is positive, and $F$ acts by multiplication on the spatial links. On the periodic lattice $C_F(\tau)=\operatorname{Tr}(\mathsf T^{N-\tau}F\mathsf T^{\tau}F)/\operatorname{Tr}\mathsf T^N$. Pairing the matrix elements $(m,n)$ and $(n,m)$ and writing $\omega=\lvert E_m-E_n\rvert$,
+
 $$
    \rho(\tau)=\int_{[0,\infty]}\kappa_\tau(\omega)\ d\mu(\omega),\qquad
    \kappa_\tau(\omega)=\frac{e^{-\omega\tau}+e^{-\omega(N-\tau)}}{1+e^{-\omega N}},                     \tag{4}
 $$
+
 with $\mu$ a probability measure. This is the positive transfer sum of the issue. The weight $\mu([k_0,k_1])$ is the fraction of the variance of $F$ at energy differences in the band. Energies are quoted as $x=\omega L$ below, and $1/L=0.144$ GeV.
 
 **Lower bounds on the band weight.** Each uses only (4) and measured values of $\rho$.
@@ -62,10 +72,12 @@ with $\mu$ a probability measure. This is the positive transfer sum of the issue
 *First moment.* Since $\kappa_\tau(\omega)\ge e^{-\omega\tau}$, Jensen's inequality gives $-\log\rho(\tau)\le\tau\int\omega\ d\mu$, so $-N\log\rho(a)$ at one lattice spacing bounds the mean energy $\int x\ d\mu$ from below. By Proposition 3 of [the navstokgap note][f1] the lowest level lies below that mean, which equals $\tfrac12K_t/\chi_t$ in the notation there.
 
 **Lowest order.** For the linearised flow the field between two slices has the propagator $g_0^2\delta_{ij}D(\mathbf k;\tau)$ per colour, damped by $e^{-t\hat k^2}$, and the slice energy is a quadratic form $M(\mathbf k)$ on the transverse field. Wick's theorem gives
+
 $$
    \langle e\rangle_{\rm LO}=\frac{8g_0^2}{N^3}\sum_{\mathbf k\ne0}\tfrac12\operatorname{tr}M\ e^{-2t\hat k^2}D(\mathbf k;0),\qquad
    C_{\rm LO}(\tau)=\frac{8g_0^4}{N^3}\sum_{\mathbf k\ne0}\tfrac12\operatorname{tr}M^2\ e^{-4t\hat k^2}D(\mathbf k;\tau)^2 .       \tag{5}
 $$
+
 In the continuum and in infinite volume $E_2=g^2/(4\pi^2)$ and $X=3g^4/(256\pi^{3/2})$, the latter eight times the [Maxwell value][maxwell]. Then $R_\chi=3\pi^{5/2}/16=3.280$ independently of the coupling, $\rho(\tau)$ is the two-gluon form $I(\tau)/I(0)$ with $I(\tau)=\int_0^\infty k^4e^{-4tk^2-2k\tau}dk$, and the mean energy is $4.255/\sqrt{8t}$. This is the gapless control of the issue. On the finite lattice (5) is a sum of atoms at twice the lattice gluon energies, and the lowest sits at $x=4N\operatorname{arsinh}\sin(\pi/N)$, which is $11.97$, $12.29$, $12.41$ and $12.50$ for $N=8,12,16,24$ and tends to $4\pi$.
 
 ## 2. Lattices
@@ -113,9 +125,11 @@ At this size the lightest glueball has $x$ near 11 in the continuum, the Boltzma
 | 3 | 24 | 0.22897(44) | 0.22354(44) | 0.29641(367) | 0.28278(352) | 5.654(75) | 5.659(75) | 3.127 |
 
 The plaquette and clover forms differ by lattice artifacts and approach each other as $N$ grows. At the largest radius $X^P-X^C$ falls from $0.245$ to $0.068$, $0.034$ and $0.014$. A fit $X=X_0+X_1/N^2$ to the three lattices with $N\ge12$ gives $X_0=0.278(4)$ for the plaquette form and $0.285(4)$ for the clover form, with $\chi^2=0.02$ and $1.0$ for one degree of freedom. A joint fit with a common intercept gives
+
 $$
    t^{5/2}\chi_t=0.282(3)\qquad\text{at}\quad\sqrt{8t}=0.354L ,                                         \tag{6}
 $$
+
 with $\chi^2=2.9$ for three degrees of freedom, and the two finest lattices alone give $0.277(7)$ and $0.280(7)$. In box units (6) is $\chi_t=9.2(1)\times10^3/L^5$. The same fit of the ratio gives $R_\chi=5.29(5)$ with $\chi^2=0.7$, which is $1.7$ times the lowest-order value $3.15$ of this box. For $E_2$ it gives $0.2305(2)$ with $\chi^2=17$: at this precision the three lattices depart from a pure $N^{-2}$ law, and the two finest give $0.2283(8)$.
 
 At the two smaller radii the flow radius on $12^4$ is two to three lattice spacings and the plaquette form leaves the $N^{-2}$ law, with $\chi^2=9$ and $72$. The clover form follows it, with $X_0=0.137(1)$ at $f=2$ and $0.0746(5)$ at $f=1$. The two finest lattices give $0.133(2)$ and $0.135(2)$ at $f=2$ and $0.070(1)$ and $0.074(1)$ at $f=1$ for the two forms.

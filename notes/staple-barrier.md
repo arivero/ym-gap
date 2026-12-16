@@ -23,7 +23,7 @@ density, with no assertion about the probability of the worst exterior.
 First take $S$ with distinct positive singular values
 $a_1>a_2>a_3>0$. By complex conjugating both $S$ and $U$ if necessary
 take $\phi=\arg\det S\in[0,\pi]$. Write $S=Y|S|$ and
-$\delta=\pi-\phi$. Each $e^{i\phi/3}Y^*W_j$ belongs to $SU(3)$.
+$\delta=\pi-\phi$. Each $e^{i\phi/3}Y^{\ast}W_j$ belongs to $SU(3)$.
 Multiply by the central element $e^{2\pi i/3}1$ and use the minimum
 real trace $-3/2$ on $SU(3)$. This minimum follows by minimizing
 $2\cos t\cos s+\cos(2t)$ over eigenangles $t+s,t-s,-2t$. Summing
@@ -40,7 +40,7 @@ All subsequent steps use only this bound and the determinant phase.
 
 At a local maximum, variations by traceless anti-Hermitian generators
 give $US=H+i t1$ for Hermitian $H$ and real $t$. This matrix is normal
-and commutes with $S^*S$, hence diagonal in the right singular basis,
+and commutes with $S^{\ast}S$, hence diagonal in the right singular basis,
 with entries $a_j e^{i\theta_j}$ and $\sum\theta_j=\phi$ modulo $2\pi$.
 Every such diagonal choice gives an allowed $U$ by right multiplication
 with $S^{-1}$. The three imaginary parts agree. Consequently
@@ -54,28 +54,28 @@ $z$, since $a_2>a_3$. A local maximum already uses this pair. Follow it
 as $z$ varies, giving the profile
 
 $$
- F_*(z)=a_1\cos z+H_*(z),\qquad
- H_*(z)=|a_2+a_3 e^{i(\phi-z)}|.
+ F_{\ast}(z)=a_1\cos z+H_{\ast}(z),\qquad
+ H_{\ast}(z)=|a_2+a_3 e^{i(\phi-z)}|.
 $$
 
 On $[0,\pi]$ this profile increases up to a common maximum and then
 decreases, allowing a maximum at zero. Indeed on $0<z<\phi$,
 
 $$
- F_*'(z)/\sin z=-a_1+
- \frac{a_2a_3}{H_*(z)}(\sin\phi\cot z-\cos\phi).
+ F_{\ast}'(z)/\sin z=-a_1+
+ \frac{a_2a_3}{H_{\ast}(z)}(\sin\phi\cot z-\cos\phi).
 $$
 
 The expression in parentheses is positive and nonincreasing and
-$H_*$ increases. For $\phi<z<\pi$ the derivative is negative. This also
+$H_{\ast}$ increases. For $\phi<z<\pi$ the derivative is negative. This also
 settles $\phi=0,\pi$ directly. Thus every local maximum with $z\ge0$
 can reach the common maximum along this arc without loss.
 
-For a maximum with $z=-T<0$, the equation $F_*'(-T)=0$ forces
+For a maximum with $z=-T<0$, the equation $F_{\ast}'(-T)=0$ forces
 $\sin(\phi+T)<0$, so $0\le\delta<T<\pi/2$. Move toward zero. Past
 $-\delta$ both terms are nondecreasing. Up to that point let $s$ be
 the distance travelled and $y=\sin(s/2)$, so $0\le s\le T-\delta$.
-The reverse triangle inequality bounds the decrease of $H_*$ by
+The reverse triangle inequality bounds the decrease of $H_{\ast}$ by
 $2a_3 y$. The first term gains $2a_1y\sin(T-s/2)$. Since
 $\delta+s/2\le T-s/2\le\pi/2$ and $s+\delta\le\pi/2$,
 

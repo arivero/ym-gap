@@ -103,38 +103,38 @@ Completeness and the original cylinder give the diamond. In particular
 this conclusion is independent of the cylinder radius. There is no
 appeal to uniqueness across a characteristic cone.
 
-Now fix $(w_*,\mathbf k_*)$ in the claimed slab. For
-$|\mathbf k_*|\ge M-D$ the initial hypothesis already applies.
+Now fix $(w_{\ast},\mathbf k_{\ast})$ in the claimed slab. For
+$|\mathbf k_{\ast}|\ge M-D$ the initial hypothesis already applies.
 Otherwise choose $D_2>D$ close enough to $D$ and $M_2<M$ close enough
 to $M$ that
 
 $$
-|\mathbf k_*|<M_2-D_2,\qquad 2D_2-M_2<w_*<M_2.
+|\mathbf k_{\ast}|<M_2-D_2,\qquad 2D_2-M_2<w_{\ast}<M_2.
 $$
 
 Choose $D<D_1<D_2$ and $M_2<M_1<M$. Take $W>D_2$ sufficiently near
-$D_2$ that $|w_*-W|<\rho<M_2-W$ for some $\rho$. For a unit spatial
+$D_2$ that $|w_{\ast}-W|<\rho<M_2-W$ for some $\rho$. For a unit spatial
 vector $\mathbf e$ and large $P$ join the two points
 $(D_2-P,\pm P\mathbf e,0)$ to the **shifted** endpoint
-$(M_2,\mathbf k_*,0)$. Both segments are timelike by
-$P+|\mathbf k_*|<P+M_2-D_2$. At fraction $t$ along either segment
+$(M_2,\mathbf k_{\ast},0)$. Both segments are timelike by
+$P+|\mathbf k_{\ast}|<P+M_2-D_2$. At fraction $t$ along either segment
 the reverse triangle inequality gives
 
 $$
-w+|\mathbf k|\ge (1-t)D_2+t(M_2-|\mathbf k_*|)>D_1 .
+w+|\mathbf k|\ge (1-t)D_2+t(M_2-|\mathbf k_{\ast}|)>D_1 .
 $$
 
 Thus both diamonds consist of zeros. At wave time $W$ their union
-contains the closed ball of radius $\rho$ about $(\mathbf k_*,0)$.
+contains the closed ball of radius $\rho$ about $(\mathbf k_{\ast},0)$.
 Indeed it is inside the past of the common endpoint. Choose the earlier
 endpoint whose sign gives $\pm\mathbf e\cdot\mathbf k\ge0$ at the
 point in question. Its spatial distance is at most
-$\sqrt{P^2+(|\mathbf k_*|+\rho)^2}<P+W-D_2$ for all large enough $P$.
+$\sqrt{P^2+(|\mathbf k_{\ast}|+\rho)^2}<P+W-D_2$ for all large enough $P$.
 Consequently $V$ and $V_w$ have zero Cauchy data throughout that ball.
 Finite speed in $w$ in either direction gives zero for
 
 $$
-|w-W|+| (\mathbf k-\mathbf k_*,s)|<\rho .
+|w-W|+| (\mathbf k-\mathbf k_{\ast},s)|<\rho .
 $$
 
 All parameters of this last neighbourhood are independent of sufficiently
@@ -186,11 +186,11 @@ zero. Thus $\Delta=\inf\sigma(H|_{\Omega^\perp})\le M_{00}$,
 where $M_{00}=\inf_{\operatorname{supp}\mu}p^0$.
 
 Take $0<M<M_{00}$. In the region $0<p^0<M/2$ cover by countably many
-compact patches $K$ so small that for some $\mathbf p_*$ and $D$
+compact patches $K$ so small that for some $\mathbf p_{\ast}$ and $D$
 depending on the patch,
 
 $$
-\sup_{p\in K}\big(p^0+|\mathbf p-\mathbf p_*|\big)\le D<M/2 .
+\sup_{p\in K}\big(p^0+|\mathbf p-\mathbf p_{\ast}|\big)\le D<M/2 .
 $$
 
 For $\psi\in E(K)\mathcal H$, set
@@ -210,9 +210,9 @@ before subtraction.
   momentum lies in the closed set $K-\overline V_+$. Testing $x$ off
   that set gives zero as a distribution in $y$, hence also at $y=0$
   by smoothness of translated word tests. No field acts on $\psi$.
-  For $k=p-l$ one has $k^0+|\mathbf k-\mathbf p_*|\le D$.
+  For $k=p-l$ one has $k^0+|\mathbf k-\mathbf p_{\ast}|\le D$.
 
-Apply (1) to $e^{i\mathbf p_*\cdot\mathbf x}u$. The spatial modulation
+Apply (1) to $e^{i\mathbf p_{\ast}\cdot\mathbf x}u$. The spatial modulation
 moves the tip to zero. Since the conclusion covers **all** spatial
 momenta, undoing the modulation still gives $\widehat u=0$ throughout
 $2D-M<w<M$. This is where the larger zero set pays off.
@@ -244,7 +244,7 @@ $$
 $$
 
 **Check on the original boost argument.** With the weaker origin-only
-lemma one may instead take $\mathbf p_*=0$ and use Lorentz invariance
+lemma one may instead take $\mathbf p_{\ast}=0$ and use Lorentz invariance
 of the joint spectrum. A positive energy below $M/2$ has a nonzero
 projection in a compact subinterval there, with momentum bounded by
 the cone. This gives a joint support point. A timelike point boosts to

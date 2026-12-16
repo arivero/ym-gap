@@ -16,63 +16,74 @@ The following choices make the orders in this argument precise.
 * Take the two-order marker demands, finite dimension factors, and all their fixed adjacent-index reserves in the schedule. $C_J$ below can include pre-block constants for the adjacent smoothing indices. All sharp constants will be for waves or for actual column counts at smooth stationary inputs. For rough **Taylor coefficients** use the fixed-stage delays to bound all extra constants by a fixed polynomial in $z_i$, including the extra finite stencils in the two-form. For absolute **remainders** also allow fixed powers of $\varpi_i,M_i$ with the usual $B_i^{o(1)}$ cost. No such factors are allowed in the leading logarithm.
 
 Write $\Pi$ for the invariant subspace projection for the common action on $q$ adjoint slots and $\Pi^\perp=1-\Pi$. The inserted array has an entry for each ordered tuple $\mathbf e$ of links on the current grid. Each is **one** marker, transforming at the old common anchor $o$. We use an exact representation consisting of
+
 $$
           c_{\mathbf e},\qquad F_{\mathbf e}(A),\qquad
           G_{\mathbf e}(A,A),\qquad \mathcal R_{\mathbf e} .
 $$
+
 Here $A$ denotes raw link logarithms **without** dividing by $g$. The constant is in $\Pi$. The linear kernel takes values in $\Pi^\perp$. The symmetric quadratic kernel takes values in $\Pi$. Both are closed on each fine gradient leg. They are used as jets of genuine covariant germs, with their own good indicators as explained below. The remainder is a full weight-zero [regular and forced insertion](flag-chains.md#the-scalar-insertion-and-its-two-bounds) with every regular term zero at identity. A complementary quadratic contribution need not be included in $G$. We charge it to the complementary remainder.
 
 For positions $x$ use $|x|$ for native distance from the indicated anchor and put $d_{\mathbf e}=1+\max_{e\in\mathbf e}|e|$ using initial sites. Use the sizes
+
 $$
  \begin{split}
  C&=\sum_{\mathbf e}|c_{\mathbf e}|,\qquad
- C_*=\sum_{\mathbf e} d_{\mathbf e}^{12}|c_{\mathbf e}|,\\
- F_*&=\sum_{\mathbf e,u}(d_{\mathbf e}+|u|)^4 |F_{\mathbf e,u}|,\qquad
- G_*=\sum_{\mathbf e,u,v}|G_{\mathbf e,uv}|,\\
+ C_{\ast}=\sum_{\mathbf e} d_{\mathbf e}^{12}|c_{\mathbf e}|,\\
+ F_{\ast}&=\sum_{\mathbf e,u}(d_{\mathbf e}+|u|)^4 |F_{\mathbf e,u}|,\qquad
+ G_{\ast}=\sum_{\mathbf e,u,v}|G_{\mathbf e,uv}|,\\
  U&=\sum_{\mathbf e}\|\Pi\mathcal R_{\mathbf e}\|,\qquad
  V=\sum_{\mathbf e}\|\Pi^\perp\mathcal R_{\mathbf e}\|.
  \end{split}                                                     \tag{1}
 $$
-The last two are supported insertion norms including the forced divisor. On color entries take the Euclidean tensor norm, and fixed equivalent norms for finite-rank coefficient slots of the two kernels. $C$ in (1) is a size and not a generic bound. Write $Y=C_*+F_*+G_*$. Finite summations over orientations are included explicitly in these sizes.
+
+The last two are supported insertion norms including the forced divisor. On color entries take the Euclidean tensor norm, and fixed equivalent norms for finite-rank coefficient slots of the two kernels. $C$ in (1) is a size and not a generic bound. Write $Y=C_{\ast}+F_{\ast}+G_{\ast}$. Finite summations over orientations are included explicitly in these sizes.
 
 ## 2. Passing a real insertion and identifying its first two grades
 
 Let $\mathbf P$ be the product on the $q$ slots of the flat nonnegative column matrix $p_{be}$ of [color (1)](color-moments.md#1-matrices-along-an-actual-history), acting as the identity on the common color space. Its column sums are one on the indicated positions. Let $(c',F',G',\mathcal R')$ denote the outgoing data. We use the following formulas.
 
 1. For the constants,
+
 $$
  c'=\mathbf P c+g^2 \mathcal B_i(c,F,G)+e,\qquad
  \|e\|_1\le g^{3-o(1)}Y+C_0 U+g^{1-o(1)} V .                     \tag{2}
 $$
+
 Here $\mathcal B_i$ takes the invariant projection of the order-two term of the product of the inserted data and $M^{\otimes q}$ at **output identity**, in the flat conditional Gaussian. It includes the explicit $g^2$ term of the derivative matrix. Its absolute kernel cost satisfies
+
 $$
                          \|\mathcal B_i(c,F,G)\|_1
                                 \le C_0 z_i^{C_0}Y .              \tag{3}
 $$
+
 All equations on constant coefficients include the uniform residue average.
 
 2. To calculate $F'$ and $G'$, use the corresponding linear complementary and quadratic invariant terms of the same product on the **smooth linear stationary response** to the coarse log field. Use the full output transports there. No explicit $g^2$ term enters these two field kernels. We can choose them with
+
 $$
  \begin{split}
- F_*'&\le C_J C_*+(C_J/L) F_*,\\
- G_*'&\le C_J(C_*+F_*)+(C_J/L^2)G_* .                             \tag{4}
+ F_{\ast}'&\le C_J C_{\ast}+(C_J/L) F_{\ast},\\
+ G_{\ast}'&\le C_J(C_{\ast}+F_{\ast})+(C_J/L^2)G_{\ast} .                             \tag{4}
  \end{split}
 $$
 
 3. The remainders can be chosen to satisfy
+
 $$
  \begin{split}
  U'&\le \tfrac14 U+g^{1-o(1)}V+g^{3-o(1)}Y,\\
  V'&\le \tfrac14 V+g^{1-o(1)}U+g^{2-o(1)}Y .
  \end{split}                                                     \tag{5}
 $$
+
 The $U$ contribution to (2) uses the weight-zero scalar extraction. Even a fixed constant suffices there. The asymmetry in (5) avoids accumulating a rough estimate of an invariant quadratic field term.
 
 Here are details of the real-density argument for these assertions. We use the actual one-marker comparison and its derivative and support norms, not pointwise division by the coarse vacuum gas.
 
 **Remainders already present.** Apply [color moments §2](color-moments.md#2-a-root-with-a-fixed-tensor-space) with two or four slots to the incoming $\mathcal R$. The flat transport preserves the two projections separately. After moving the color to the fine root it has the weight-zero contraction for a zero-value regular term. Absolute estimates for the correction lose at most $g^{1-o(1)}$ and the enlarged support stencils have bounded cover. The same calculation works on the modified step by [the real sector estimates](auxiliary-kernel.md#3-controlling-the-change-on-the-real-sectors). A new likelihood vertex is an extra small vacuum vertex. Thus the old remainder gives the first two terms of (5), and the last two terms of (2). We do not Taylor expand this part. In particular we need only the first-order correction bound at a differentiated cutoff switch, as in [the component estimates](component-weights.md#bounds-before-the-connected-sums). The strict contractions absorb a diagonal perturbation of that size. Choose the isolated contractions below $1/8$ before this absorption.
 
-**Covariant realization of the linear and quadratic kernels.** At a fixed anchor choose a common short cube containing the arguments and use coordinate paths from the anchor to put the field on this cube in axial gauge. Form the indicated polynomial on the small logarithms of this representative. It is covariant at the anchor if its color tensor is equivariant under constant rotations. A change to this axial representative at linear order adds just a gradient. Thus its first-order coefficient is the given $F$, and the invariant projection of its second-order coefficient is $G$, since the linear representative has values entirely in $\Pi^\perp$. The cube gauge takes a field with good plaquettes into logs of size at most $C M_i t_i$ up to fixed-stage factors. The derivatives through fixed order of the gauge paths cost fixed powers of $M_i$ and the stage sizes. With the masks on their cubes the two contributions cost at most $g^{1-o(1)}F_*$ and $g^{2-o(1)}G_*$ in the supported source norm. Their old supports can be held fixed by a deterministic containing cube.
+**Covariant realization of the linear and quadratic kernels.** At a fixed anchor choose a common short cube containing the arguments and use coordinate paths from the anchor to put the field on this cube in axial gauge. Form the indicated polynomial on the small logarithms of this representative. It is covariant at the anchor if its color tensor is equivariant under constant rotations. A change to this axial representative at linear order adds just a gradient. Thus its first-order coefficient is the given $F$, and the invariant projection of its second-order coefficient is $G$, since the linear representative has values entirely in $\Pi^\perp$. The cube gauge takes a field with good plaquettes into logs of size at most $C M_i t_i$ up to fixed-stage factors. The derivatives through fixed order of the gauge paths cost fixed powers of $M_i$ and the stage sizes. With the masks on their cubes the two contributions cost at most $g^{1-o(1)}F_{\ast}$ and $g^{2-o(1)}G_{\ast}$ in the supported source norm. Their old supports can be held fixed by a deterministic containing cube.
 
 **Small real error after extracting the two grades.** The relevant proof from the source is [Lemma 63.1, pp. 519–529][comparison], specialized to a single local mark. For the order estimates use the [temporary marker radius on p. 521][radius], inverse polynomial in the geometric costs times the reciprocal of the tested mass. The positive tree test before the sufficient $g^2$ gate permits this choice, so restoring the marker costs only $g^{-o(1)}$ times its original mass. Here are the specifics that allow this use with a covariant, partly output-dependent mark.
 
@@ -100,32 +111,38 @@ We use two counting estimates for the unmodified smooth response.
 
 The $L^3$ normalization cancels the last column power. For an input velocity expressed at the old common root, the extra input transport from the root to $e$ uses $O(1+|e|)$ steps. Its first derivative on $A_0 B_{\rm ext}$ and its second derivative cost at most $C_J(1+|e|/L)$ and $C_J(1+|e|/L)^2$ in absolute **unweighted** external coefficients. For additional moments in the external positions multiply by the corresponding power of $1+|e|/L$. This follows by the first counting estimate along the path and the product rule. The output transport in $V$ costs the same powers since the output sites lie within $C_J+|e|/L$ of the new root. These bounds use real-space sums also for paths whose length grows with the old offset. They do not analytically continue a growing path with a uniform bound at fixed distance from the origin.
 
-For the first-order output from $c$, the fourth power of the joint position weight now costs at most $C_J(1+d_{\mathbf e}/L)^5$ including its one derivative. For the quadratic output the cost is at most $C_J(1+d_{\mathbf e}/L)^2$ without position weights. For $F$ mapped to $F'$ there is a factor $1/L$ from its stationary argument and the flat slot matrix has column sum one with output offset at most $C_J+d_{\mathbf e}/L$. For $G$ mapped to $G'$ there are two factors $1/L$. The mixed term using $F$ and one matrix variation fits the fourth moment of positions in $F_*$. These estimates prove (4). They also justify the bounded-radius realization in §2. Starting with kernels supported within $C M_i$ of the anchor, the next positions are projected into $C M_i/L+O_J(1)$ plus the exponentially decreasing stationary tails. Cut these tails inside a fixed larger multiple of $M_{i-1}$, with the same bound as for the other window discrepancies. Reimposing the gradient identities by the finite axial section on the cut cube changes the jets only by those tail errors times a fixed polynomial, since the uncut jets already satisfy the identities. The radius can be kept a fixed multiple of $M_{i-1}$ at successive steps. Fixed enlargements for the post-block stencil and derivative tests are made before taking the delays.
+For the first-order output from $c$, the fourth power of the joint position weight now costs at most $C_J(1+d_{\mathbf e}/L)^5$ including its one derivative. For the quadratic output the cost is at most $C_J(1+d_{\mathbf e}/L)^2$ without position weights. For $F$ mapped to $F'$ there is a factor $1/L$ from its stationary argument and the flat slot matrix has column sum one with output offset at most $C_J+d_{\mathbf e}/L$. For $G$ mapped to $G'$ there are two factors $1/L$. The mixed term using $F$ and one matrix variation fits the fourth moment of positions in $F_{\ast}$. These estimates prove (4). They also justify the bounded-radius realization in §2. Starting with kernels supported within $C M_i$ of the anchor, the next positions are projected into $C M_i/L+O_J(1)$ plus the exponentially decreasing stationary tails. Cut these tails inside a fixed larger multiple of $M_{i-1}$, with the same bound as for the other window discrepancies. Reimposing the gradient identities by the finite axial section on the cut cube changes the jets only by those tail errors times a fixed polynomial, since the uncut jets already satisfy the identities. The radius can be kept a fixed multiple of $M_{i-1}$ at successive steps. Fixed enlargements for the post-block stencil and derivative tests are made before taking the delays.
 
 ## 4. The sharp trace bound for two slots
 
 For $q=2$ the invariant tensor is spanned by the identity pairing in color. Identify its coordinates with scalar multiples of that pairing, normalized to color trace one. At output identity the integrated array is a positive semidefinite covariance matrix when the input was a positive covariance. Indeed a step sends the actual matrix to the conditional expectation of its conjugation by the single-slot matrix followed by its transpose, averaging also over residues. Every realization is positive semidefinite. In using the test at identity one can take the continuous version of the marked density near that point. On a field with no output flags the forced terms are absent, all regular terms use their smooth branches, and the denominator is locally positive. Positivity almost everywhere thus implies it at the identity. The constant $c$ is its exact value there because the remainders vanish at the identity. The same applies to a previous nonnegative scalar times the initial covariance of the current interval.
 
 Write $T$ for the trace after first summing each incoming slot over all positions in its direction. Thus
+
 $$
           T=\sum_{\mu}\sum_{e,f\parallel\mu} c_{ef}\ge0 .
 $$
+
 The aggregated four by four matrix is positive semidefinite, so the sum of the absolute values of its entries is at most $4T$. The leading flat step preserves $T$. For the change in trace in (2) we have
+
 $$
  \left|\mathfrak t\thinspace \mathcal B_i(c,F,G)-
              \frac{27}{44} b_0\log L\thinspace T\right|
        \le C_J\sqrt{1+\log L}\thinspace Y,                                \tag{6}
 $$
+
 where $\mathfrak t$ takes the same sum and trace.
 
-For $c$ this is precisely [lattice shell (8)](lattice-shell.md#6-offsets-and-input-frames). The uniform residue is important because $e$ is fixed relative to the old anchor while its residue within the next block varies. The mixed first-order input costs at most $C_J\sqrt{1+\log L}\thinspace F_*$ by the first-variation estimate there, Cauchy–Schwarz and the bounded single-link variance on the transverse representative. Indeed the linear input kills gradients, so gauge changes of the fine field at this order give the same coefficient. Any additional rotation of the input tensor differentiates the complementary part within the complementary space and is killed by the invariant projection on a flat transport. The $G$ term costs at most $C_J G_*$ by two bounded field variances on the same transverse representative. This proves (6).
+For $c$ this is precisely [lattice shell (8)](lattice-shell.md#6-offsets-and-input-frames). The uniform residue is important because $e$ is fixed relative to the old anchor while its residue within the next block varies. The mixed first-order input costs at most $C_J\sqrt{1+\log L}\thinspace F_{\ast}$ by the first-variation estimate there, Cauchy–Schwarz and the bounded single-link variance on the transverse representative. Indeed the linear input kills gradients, so gauge changes of the fine field at this order give the same coefficient. Any additional rotation of the input tensor differentiates the complementary part within the complementary space and is killed by the invariant projection on a flat transport. The $G$ term costs at most $C_J G_{\ast}$ by two bounded field variances on the same transverse representative. This proves (6).
 
-To see why the absolute sizes will not replace $T$ by a larger log coefficient, use two more bounds for the flat step. For each input orientation the probability vector $p_{\cdot e}$ changes by at most $C_J/L$ in sum norm when shifting the fine site one step. The first difference of a $J$-fold box convolution has supremum at most $C_J L^{-5}$, by taking a difference on one box and convolving with another. Sum over the $L$ connector positions, normalize by $L^3$ and count the $C_J$ overlapping patches. Replacing both columns by their values at the old anchor therefore costs at most $(C_J/L)C_*$. In the replacement use positivity of the aggregated matrix. For the twelfth moment use the offset bound above and $(x+y)^{12}\le2^{11}(x^{12}+y^{12})$. We obtain
+To see why the absolute sizes will not replace $T$ by a larger log coefficient, use two more bounds for the flat step. For each input orientation the probability vector $p_{\cdot e}$ changes by at most $C_J/L$ in sum norm when shifting the fine site one step. The first difference of a $J$-fold box convolution has supremum at most $C_J L^{-5}$, by taking a difference on one box and convolving with another. Sum over the $L$ connector positions, normalize by $L^3$ and count the $C_J$ overlapping patches. Replacing both columns by their values at the old anchor therefore costs at most $(C_J/L)C_{\ast}$. In the replacement use positivity of the aggregated matrix. For the twelfth moment use the offset bound above and $(x+y)^{12}\le2^{11}(x^{12}+y^{12})$. We obtain
+
 $$
- \|\mathbf P c\|_1\le4T+(C_J/L) C_*,
+ \|\mathbf P c\|_1\le4T+(C_J/L) C_{\ast},
  \qquad
- \|\mathbf P c\|_{1,12}\le C_J C+(C_J/L^{12}) C_* .              \tag{7}
+ \|\mathbf P c\|_{1,12}\le C_J C+(C_J/L^{12}) C_{\ast} .              \tag{7}
 $$
+
 No absolute value is taken in the leading trace of (6). The purpose of (7) is to control the remaining quantities only.
 
 [comparison]: https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=519

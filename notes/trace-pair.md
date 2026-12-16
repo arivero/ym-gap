@@ -5,10 +5,13 @@
 [PionGap's Schwinger example, (18)–(21)][pair] exhibits a massive one-density reading and a gapless pair. Its [longitudinal reconstruction, Theorem 1 and (17)][long] goes further by recovering a missing field from separated products in reflected norm. We use that second strategy on the pure Wilson history.
 
 Let $\Theta=\sum_{\mu=1}^4 T^E_{\mu\mu}$ be the **total stress trace**. In this note $\mathscr R$ denotes antilinear time reflection. At a positive-time point $z=(\mathbf0,d)$ put
+
 $$
  B_i(r;z)=\Theta(z-r e_i/2)\Theta(z+r e_i/2),\qquad i=1,2 .
 $$
+
 Each pair is purely spatial. On the November history with the full operator product expansion (OPE) and matching hypotheses specified below, we obtain
+
 $$
  \boxed{\quad
  \frac{\pi^2}{2}\thinspace  r^4\log^2(1/r)
@@ -16,13 +19,16 @@ $$
  \ \longrightarrow\ [T^E_{11}(z)-T^E_{22}(z)] .
  \quad} \tag{1}
 $$
+
 Brackets denote vectors in the reflected Hilbert space, and the length unit is $a_0=1$. The convergence is in **norm**, for fixed $d>0$, in the unselected hierarchy and every character phase. It concerns a pair of trace insertions. The ordinary trace two-point function alone can miss an entire traceless sector, as [PionGap's Maxwell countertest][trace] shows.
 
 **Physical consequence.** In a fixed phase, let $M_{\rm pair}(r)$ be the positive-energy threshold of $B_1(r;z)$, removing its vacuum part. For all but at most countably many $r>0$,
+
 $$
           \Delta\le M_{\rm pair}(r)\le M_{00}\le2\Delta . \tag{2}
 $$
-The same result holds for the averaged readings with the common edges $\inf_\alpha\Delta_\alpha$ and $M_*=\inf_\alpha M_{00,\alpha}$. A [deterministic test below](#an-exception-free-test-on-the-wilson-grids) avoids any need to guess a good $r$. It involves **scalar four-point functions** of one fixed theory. Positivity of their late-time rate is open.
+
+The same result holds for the averaged readings with the common edges $\inf_\alpha\Delta_\alpha$ and $M_{\ast}=\inf_\alpha M_{00,\alpha}$. A [deterministic test below](#an-exception-free-test-on-the-wilson-grids) avoids any need to guess a good $r$. It involves **scalar four-point functions** of one fixed theory. Positivity of their late-time rate is open.
 
 ## Inputs beyond the energy-density argument
 
@@ -38,35 +44,43 @@ The [released matched run][run] and [matching interface][lean] distinguish the s
 ## Coefficient and cancellation of lower fields
 
 In the orthonormal colour convention of the free frame write $A$ for a positive two-plane and set
+
 $$
  S^0=\tfrac12\sum_{A,c}:\negthinspace (F_A^c)^2\negthinspace :,\qquad
  T^0_{ii}=S^0-\sum_{A\ni i,c}:\negthinspace (F_A^c)^2\negthinspace : .
 $$
+
 The minus sign uses the translation flux in (65.10). At unit separation along $e_i$, the Maxwell two-form covariance in this basis is diagonal with entries
 $(1-2\mathbf1_{i\in A})/\pi^2$
 and the colour identity, by [the double curl in (51.2)][curl]. In the OPE of $S^0$ with itself, one cross contraction therefore gives at weight four
+
 $$
        \frac1{\pi^2}\sum_{A,c}(1-2\mathbf1_{i\in A}):\negthinspace (F_A^c)^2\negthinspace :
                =\frac{2}{\pi^2}T^0_{ii}. \tag{3}
 $$
+
 There are four choices of the two contracted legs cancelling the two factors $1/2$. Double contraction gives the common unit coefficient $3\dim\mathfrak g/\pi^4$. The uncontracted Wick product starts at weight eight.
 
 The cancellation of the scalar and unit in the **difference** is exact, including higher orders. Through grade four the only free labels are the unit and the curvature bilinears of [(55.3)][labels]. Sign flips force an axis-oriented unordered scalar pair to use only diagonal two-plane squares. Permutations fixing $i$ leave just the two sums over planes containing $i$ or avoiding $i$. Subtracting the $i=2$ result from $i=1$ kills the common scalar and the unit, leaving the line $T^0_{11}-T^0_{22}$. The frame intertwines these symmetries. This excludes contamination by a lower output multiplied by a divergent power of $r^{-1}$.
 
 Explicitly write
+
 $$
  \begin{split}
  r^4 J_r^{-1}(T^E_{11}-T^E_{22})&=a_r(T^0_{11}-T^0_{22}),\\
  r^4 J_r^{-1}\Theta&=4d_r S^0+4e_r\thinspace 1.
  \end{split}
 $$
+
 The stress formula gives $a_r\to1$, $e_r$ smaller than every fixed power of the running coupling and
 $4d_r=-2b_0 g^2+O(g^4)$ with $g^2\sim[2b_0\log(1/r)]^{-1}$. In particular $(4d_r)^2\log^2(1/r)\to1$. To check the normalization without the sign of the anomaly, center the trace in the selected phase. Its measured scalar component is the only nonunit even scalar of that weight. The scaled connected two-point function at unit separation is $(4d_r)^2$ times the measured connected $S^0$ correlation, since the unit cancels. Its leading constant from [the PionGap trace test][normalization] is the same $3\dim\mathfrak g/\pi^4$ as the Wick double contraction. This gives the same squared coefficient.
 
 By multilinearity, (3) and the whole-field estimate (71.1), the corresponding coefficient of the physical stress difference in $Q_4(B_1-B_2)$ is
+
 $$
  r^{-4} a_r^{-1}\big[(4d_r)^2(2/\pi^2+o(1))+o(\log^{-2}(1/r))\big].
 $$
+
 Here each input contributes $r^{-4}$ in changing to the measured frame and the traceless output contributes $r^4/a_r$ on return. A fixed scalar shift of the trace changes only terms with at most one nonunit input. It has no effect after the normalization in (1).
 
 ## Why the norm error vanishes
@@ -74,11 +88,13 @@ Here each input contributes $r^{-4}$ in changing to the measured frame and the t
 At first take $d$ sufficiently small and fixed. Use a tree with root at the reflection plane of radius $R_0=2d$, two children at the reflected centers, each of radius $r$, and two leaves of weight four at each child. The children remain separated in units of $R_0$. Supply horizon four at **both** children and mark both for the replacement $1-Q_4$ in [Corollary 75.2][signed]. Use its physical hierarchy version with no exterior fields. For $q=r/R_0$ the two child powers in the norm square are each
 $q^{-8}q^{4+\eta}$
 for some $\eta>0$. Allowing an arbitrarily small loss $0<\epsilon<\eta$, the estimate on any of the four reflected pair combinations is
+
 $$
  \left|S_\alpha\big(
        \mathscr R(1-Q_4)B_i\ (1-Q_4)B_j\big)\right|
  \le C_{d,\epsilon}\thinspace  r^{-8+2\eta-2\epsilon} .
 $$
+
 The root factor is fixed. The same holds in the unselected hierarchy. Thus the normalized remainder norm is $O_{d,\epsilon}(r^{\eta-\epsilon}\log^2(1/r))=o(1)$. Equation (1) follows. Moving a pair from a smaller positive depth to any larger fixed $d$ applies the same contraction $e^{-(d-d_0)H}$ to every term and its limit. There is no contact insertion at $r=0$.
 
 ## Why spatial stress sees the same edge
@@ -100,15 +116,19 @@ Use all rational positive open intervals in the positive axis with nonzero stres
 ## An exception-free test on the Wilson grids
 
 Fix $h$ as in [matching](matching.md) and $u=2h$. Choose $r_j=2(h+a_{m_0+j})$ for $j\ge1$. They accumulate at $2h>0$. At each fixed $j$, the center $z$ at $d=h$, both spatial offsets and all time translates are on a common allowed grid. For the unselected hierarchy put
+
 $$
  D_j=(1-\tau_u)B_1(r_j;z),\qquad
  C_n=\sum_{j\ge1}2^{-j}S(\mathscr R D_j\thinspace \tau_{nu}D_j).
 $$
+
 All readings are nonnegative and their zeroth moments are bounded on this compact range of separations. Each is a four-point reading with its **whole-pair** time subtraction. Removing all Wick-disconnected terms instead would change the spectral test. By analyticity, a band missed at every $r_j$ would be missed at all positive $r$. The positive sum therefore has threshold $M_C$ satisfying
+
 $$
- \inf_\alpha\Delta_\alpha\le M_C\le M_*\le2\inf_\alpha\Delta_\alpha,\qquad
+ \inf_\alpha\Delta_\alpha\le M_C\le M_{\ast}\le2\inf_\alpha\Delta_\alpha,\qquad
  M_C=-\lim_{n\to\infty}\frac{\log C_n}{nu}.
 $$
+
 Here the correspondence between averaged and phasewise absence uses [continuity and full support](propagation.md#5-what-reaches-each-phase) for the filtered pair vectors, exactly as for one label. In particular a positive rate gives $\Delta_\alpha\ge M_C/2$ in **every** phase. The sum realizes [PionGap's positive-family test][family] on an explicit family of scalar pairs, with coverage supplied by (1).
 
 For a Wilson test at each $j$ replace the two trace insertions separately by their same-history bounded representatives on this fixed finer grid. Their joint polynomial is the right reading. The four separated cells in a reflected pairing are covered by [the replacement argument](propagation.md#4-removing-c_k-and-matching-the-two-cells), now telescoping four factors. Take the mesh and period limits at fixed $j,k,n$, then remove $k$ at fixed $j,n$. One common lower rate for the positive-energy spectra of the family suffices, without summing any cutoff-dependent prefactors. As a sufficient input, a common auxiliary threshold with [the slow projection estimate](propagation.md#1-conditions-and-observable) for each matched **pair increment** gives the corresponding physical rate via the same two Hankel matrices. The bounds in matching level may depend on $j$.

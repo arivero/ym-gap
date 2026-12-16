@@ -15,24 +15,30 @@
 ## 1. The statement at a finite regulator
 
 Let the axis have $N$ sites, let the strip width $w$ divide $N$ and put $K=N/w$. Let $f=Vv$ be the unit vector of issue 12, $U$ the shift by $w$, and $c_n=\langle v,\tau_{nw}v\rangle=\langle f,U^nf\rangle$ by the isometry and covariance of $V$. Since $U^K=1$, the spectral measure of $f$ sits on the $K$-th roots of unity with weights
+
 $$
    \mu_k=\frac1K\sum_{n=0}^{K-1}c_n e^{-2\pi ikn/K}\ \ge0 .
 $$
+
 Let $P$ project on a strip whose centre may depend on the auxiliary time, $p=\lVert Pf\rVert^2$ and $z=Pf/\sqrt p$. The strips carrying $z$ and $U^nz$ are disjoint at every auxiliary time for $n\not\equiv0$, so $z$ has weight $1/K$ on each root. Cauchy–Schwarz on each spectral subspace of $\sqrt p=\langle z,f\rangle$ gives
+
 $$
  \boxed{\quad p\le\Big(\sum_{k=0}^{K-1}\sqrt{\mu_k/K}\Big)^2
         \le\sum_k\frac{\mu_k}{\phi_k}\qquad
         \Big(\phi_k>0,\ \frac1K\sum_k\phi_k=1\Big).\quad}            \tag{1}
 $$
+
 The second inequality is the weighted form in the issue, with equality at $\phi_k\propto\sqrt{\mu_k}$. Only the values of the weight at the roots enter. No spectral bins and no limit are used. In the limits of the issue the weights $\mu_k$ become $\theta_a dm$ and (1) becomes $\eta\le(\int\sqrt{\theta_a} dm)^2$.
 
 ## 2. The theta integral
 
 Poisson summation gives the two expansions
+
 $$
   \theta_a(x)=\sum_{n\in\mathbb Z}e^{-an^2/2}e^{inx}
      =\sqrt{\frac{2\pi}{a}}\sum_{j\in\mathbb Z}e^{-(x+2\pi j)^2/(2a)} ,
 $$
+
 which agree to $2\times10^{-13}$ on a grid for $a=0.6,1,2.5$. Write $\mathcal A(a)=(\int\sqrt{\theta_a} dm)^2$. Subadditivity of the square root over the images gives $\int\sqrt{\theta_a} dm\le(2\pi)^{-1}(2\pi/a)^{1/4}\sqrt{4\pi a}=(2a/\pi)^{1/4}$, which is the closed form $\mathcal A(a)\le\sqrt{2a/\pi}$ of the issue. On 240 values of $a$ between $10^{-4}$ and $25$ the periodic trapezoid rule gives the following.
 
 * $\mathcal A$ is increasing, $\mathcal A(a)\le\sqrt{2a/\pi}$ and $\mathcal A(a)\le\sqrt{1-e^{-a}}$. The last is the one-neighbour bound.
@@ -71,9 +77,11 @@ Strip centres are chosen separately on six intervals of auxiliary time, each max
 Twenty random positive weights satisfy the second form of (1) in each row. This small ring is far from saturating the bound.
 
 **The one-neighbour inequality.** With $p_j$ the share of the $j$-th translated strip and $P_j$ its projection, $p_{j+1}-p_j=\operatorname{Re}\langle P_{j+1}(f-Uf),P_{j+1}(f+Uf)\rangle$. Telescoping from a strip $J$ steps to the right uses the strips $1,\ldots,J$ and gives $p_0\le p_J+\lVert f-Uf\rVert \lVert f+Uf\rVert=p_J+2\sqrt{1-c_1^2}$. Averaging with the telescope from the left halves both sums, and the two sides use disjoint strips. Hence
+
 $$
     p_0\le\frac{p_J+p_{-J}}2+\sqrt{1-c_1^2},
 $$
+
 which is the inequality of issue 12 after choosing the two end strips with share at most $1/J$. The control checks it at every centre for $K\ge5$.
 
 ## 4. A free field attains the bound
@@ -109,9 +117,11 @@ Let $y_j$ be the component of $f$ in the $j$-th translated strip, $u_j=U^{-j}y_j
 **Coherent components.** If $u_j=\alpha_je$ for one unit vector $e$, then $c$ is the autocorrelation of $\alpha$ and the spectral density is $|\widehat\alpha|^2$. The central share is $\alpha_0^2=(\int\widehat\alpha dm)^2$ and the bound is $(\int|\widehat\alpha| dm)^2$. Equality holds exactly when $\widehat\alpha\ge0$. A Gaussian amplitude is positive with positive transform, which is the free field of §4.
 
 **A lower bound.** Suppose $\langle u_i,u_j\rangle\ge\kappa \alpha_i\alpha_j$ for all $i,j$ with one $\kappa\in(0,1]$. Then
+
 $$
    \max_jp_j\ \ge\ \frac{\kappa}{\sum_nc_n} .                         \tag{2}
 $$
+
 Indeed $\sum_nc_n=\lVert \sum_ju_j\rVert^2\ge\kappa(\sum_j\alpha_j)^2$ and $1=\sum_j\alpha_j^2\le\max_j\alpha_j\sum_j\alpha_j$. In the limits of the issue $\sum_nc_n=\theta_a(0)\le1+\sqrt{2\pi/a}$. With a coherence constant uniform along the sequence, the largest share lies between $\kappa/(1+\sqrt{2\pi/a})$ and $\sqrt{2a/\pi}$. A positive share is then equivalent to a positive edge, and the strip criterion becomes necessary as well as sufficient.
 
 **Relation to the sign recombination.** The orthogonal recombination of [Magicalliuning, §5][strip] preserves every $c_n$ and makes the largest share of order $\sqrt{w/L}$. By (2) it sends $\kappa$ to zero. Coherence is therefore one precise locality property that the translation scalar products cannot see. In the free field it comes from positivity of the Poisson kernel. Whether any coherence survives for the matched stress predictor is open, and (2) gives no gap by itself since its right side vanishes with the edge.

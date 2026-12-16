@@ -15,13 +15,17 @@
 ## 1. The identity
 
 Write $n=T/a$ and let $P_n$ be the mean plaquette $\langle\operatorname{Re}\operatorname{tr}U_p\rangle/3$ on the $n\times(2n)^3$ lattice and $P_{2n}$ the one on $(2n)^4$, at the same coupling. With Haar probability, $Z=1$ at $\beta=0$ and $\partial_\beta\log Z=-6V(1-P)$ on a lattice of $V$ sites. Box purity (4) is $H=Z(2n,2n,2n,2n)/Z(n,2n,2n,2n)^2$. Differentiating and integrating from zero,
+
 $$
  \boxed{\quad -\log(1-d)=96\ n^4\int_0^\beta\big[P_n(\beta')-P_{2n}(\beta')\big]d\beta' .\quad}   \tag{1}
 $$
+
 The right side is sixteen times
+
 $$
    \hat p=6\ n^4\int_0^\beta\big[P_n(\beta')-P_{2n}(\beta')\big]d\beta' ,          \tag{2}
 $$
+
 which is the integral-method pressure in units of $T^{-4}$ at temperature $1/T$, with time extent $n$, aspect ratio two and the symmetric lattice as the zero-temperature reference. Thus $d=1-e^{-16\hat p}$ at every finite lattice, and $d\le1/20$ is $\hat p\le-\log(19/20)/16=0.003206$.
 
 In the continuum, with $1+S(\tau)=\sum_ie^{-\tau(E_i-E_0)}$ on the spatial torus of side $2T$, one has $16\hat p=2\log(1+S(T))-\log(1+S(2T))$. The quantity $s_1$ of box purity §2 is $S(T)$. The subtraction removes the vacuum energy and the pressure at half the temperature, which is far smaller.

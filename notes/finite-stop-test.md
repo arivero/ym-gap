@@ -42,38 +42,48 @@ To check the implication, replace a graph edge within a clique by travel through
 ## 3. Paying for the connection
 
 Here is a quantitative sufficient choice. Pick $q_0<1/624$ and $\alpha>0$ with $624 q_0 e^{2\alpha}<1$. In (9) of paired localization take $K_0$ sufficiently large in terms of this slack, before fixing $m,L$. If
+
 $$
                      \boxed{\quad q<q_0\quad}                     \tag{1}
 $$
+
 in §1, the connection probability averaged over the original pair and choices is at most
+
 $$
                        C |S| e^{-\alpha D} ,                      \tag{2}
 $$
+
 where $S$ denotes the target cells and $D$ their minimum macro-grid distance from the exterior. One may decrease $\alpha$ to absorb a fixed change of metric for irregular tiles outside the test region. We use regular local tiles through the full test distance.
 
 For the proof select disjoint original exceptional balls greedily in decreasing radius. Their triples, up to a fixed enlargement, cover all the earlier balls. Treat the enlarged selected balls and the ordinary failed sites as objects and take a simple path of objects visiting this covering, starting near a target and ending near the exterior. An ordinary object has one position and a ball of radius $R$ permits travel through at most $C_1 R$ in the original metric. For a step between ordinary sites there are at most $5^4-1=624$ choices. For a step between balls of radii $R,R'$ there are at most $C_2 R^4 (R')^4$ locations of the second, by polynomial volume growth. With just one ball incident, only its fourth power is required. The same count holds for the first object from a fixed target, allowing a fixed factor. Hence all steps involving balls can be charged by $C_3 R^8$ per ball. A list of $n$ ordinary objects and balls of radii $R_\nu$ has spanning distance at most
+
 $$
                         2n+C_4\sum_\nu R_\nu+C_4 .
 $$
+
 For each prescribed path the ordinary uniforms cost $q_0^n$ on the tails conditioned on $W$. The original selected balls are disjoint, so (9) there gives the further factor $e^{-K_0\sum R_\nu}$. Do not condition that probability estimate on having found a path.
 
 Multiply by $e^{\alpha D}$ and use the distance bound. Summing over the ordered objects is then bounded by a constant per starting cell times the geometric sum with ratio
+
 $$
               624 q_0 e^{2\alpha}
                        +\sum_{R\ge1} C_3 R^8 e^{-(K_0-C_4\alpha)R}.
 $$
+
 The second term can be made smaller than the fixed remaining slack. This proves (2). In particular only the numerical counting margin has to be chosen before the high-stop delays. The test can use any sufficiently large **fixed** $L$ satisfying (7) of paired localization. The proof does not require the macro cells to be free of marks.
 
 ## 4. No covariance of exterior means
 
 In (2) of paired localization take $F$ supported in $S$ and $G$ on exterior variables. Both differences are odd under simultaneous exchange of the original lines. At fixed $W$ that exchange preserves the conditional density, including all the local tests and every opened term. Thus both conditional means are zero. Bound the covariance by comparing the conditional mean of the first difference given the exterior to its mean with an independent exterior at the same $W$. The coupling in §2 bounds the absolute difference by $4\|F\|_\infty$ times the connection probability. The other difference costs at most $2\|G\|_\infty$. Now average and use (2), obtaining
+
 $$
              |\operatorname{Cov}_{\mu_m}(F,G)|
                  \le C |S| e^{-\alpha D}\|F\|_\infty\|G\|_\infty . \tag{3}
 $$
+
 This is a statement on the **unconditioned** stopped probability. The conditioning was only a device on a symmetric pair. For a single fixed copy, specifying its own exceptional cells could leave a second covariance term of unknown range.
 
-Use (3) for the localized conditional readings of [coarse rate (1)–(2)](coarse-rate.md). The approximation costs and the higher-scale covariance already have a fixed common positive exponential rate. Localize the two bounded matched readings to a quarter of their separation on the stopped lattice and use (3) on the remainder, absorbing the polynomial target size in a smaller rate. Thus [coarse rate §4](coarse-rate.md#4-how-much-decay-is-still-needed) gives $M_*>0$ and a common gap in every phase. This implication also works on the one simultaneous extraction in §1. All the original separated continuum pairings on the selected history have unique values in the ordered limits, and one can include every fixed matching level and delay in the extraction before applying the positive moment argument. Finally [the exact moving loss](charge-through-seam.md#5-the-exact-moving-loss) gives a positive ordinary average.
+Use (3) for the localized conditional readings of [coarse rate (1)–(2)](coarse-rate.md). The approximation costs and the higher-scale covariance already have a fixed common positive exponential rate. Localize the two bounded matched readings to a quarter of their separation on the stopped lattice and use (3) on the remainder, absorbing the polynomial target size in a smaller rate. Thus [coarse rate §4](coarse-rate.md#4-how-much-decay-is-still-needed) gives $M_{\ast}>0$ and a common gap in every phase. This implication also works on the one simultaneous extraction in §1. All the original separated continuum pairings on the selected history have unique values in the ordered limits, and one can include every fixed matching level and delay in the extraction before applying the positive moment argument. Finally [the exact moving loss](charge-through-seam.md#5-the-exact-moving-loss) gives a positive ordinary average.
 
 The unresolved estimate in this approach is (1). The functions needed to evaluate it are finite-dimensional and the local chamber integration is positive. The known general bounds on the stopped action do not give a small value of that variation by themselves.
 
@@ -82,18 +92,22 @@ The unresolved estimate in this approach is (1). The functions needed to evaluat
 Using [the shorter record](paired-localization.md#7-recording-only-dense-collections), we can replace the three data lists of §1 by a **single function on a finite product of groups** and local plaquette counts. In the region tested there is no prescribed list of individual marks. Take $m$ sufficiently high, then $L$ sufficiently large as in that calculation and enlarge the fixed collars of the exceptional balls to include the patches below. Choose these constants with the slack in (1) reserved.
 
 Use the actual density at the fixed stop to define
+
 $$
       P_{8L}(U)=\log p(U\text{ in the patch of radius }8L,
                                 1\text{ elsewhere})-\log p(1).
 $$
+
 Allow a one-link rounding collar. This is a finite-dimensional function with uniform subsequential limits by [paired localization §4](paired-localization.md#4-a-finite-local-formula-for-the-first-term-of-5). Use one such simultaneous limit on the original sequence. In fact the finite-cutoff input is the difference of two logs of ordinary positive averages of products of the final translated noise densities. In (6) of that calculation the subtraction of the scalar is exact.
 
 Here is the integral test on **one field**. For cell $i$, pin any chosen neighbors $M$ in the 81-cell box $D_i$. Supply the other fixed fields $w$ in the patch. Integrate with density
+
 $$
                    e^{P_{8L}(U)}
                       \prod_{z\ {\rm tested}}\mathbf1_{D_z(U)=0}
                                                                     \tag{4}
 $$
+
 relative to product Haar on the free links of $D_i$, then normalize the marginal of the central cell. Here $D_z(U)$ denotes the **dense-collection indicator** of paired localization §7 on the single field, with large-cell index $z$, distinct from the notation $D_i$ for the integration box. Test all such counts whose read sets meet the box, with their full stencils. The range is below $d_0$. The observed arguments include the pinned values. All isolated marks allowed by the counts are integrated in (4).
 
 Take the maximal total variation between these central distributions as $w$ varies with the pins fixed, then over masks, feasible pins and local tiling offsets, using positive normalizers. It suffices that this one-field number be **strictly below $1/624$**, with the slack and order of choices as in (1). It is enough also to take only the completed exteriors described below. An unrestricted maximum provides a stronger sufficient test. There are finitely many link variables at fixed $m,L$. The function $P_{8L}$ still has to be obtained and the inequality verified.
@@ -101,17 +115,21 @@ Take the maximal total variation between these central distributions as $w$ vari
 ### Comparison with the ordinary conditional density
 
 We detail the two errors in using (4), first at finite cutoff. Fix a regular center, the exterior and the pins in the joint calculation. Consider two admissible interior values $u,v$ on one line. The record in §7 is unchanged since all the local tests in (4) are negative. Only the one-line factors involving the free coordinates remain, since every opened correction or exceptional factor is away from this box. The log ratio of those leading terms differs from the true $\log p(X^u)-\log p(X^v)$ by at most
+
 $$
                          \eta_L=C_m(1+L)^4 e^{-c d_0/b}.          \tag{5}
 $$
+
 In this expression $b=\lceil B^{12}\rceil$ is the native large-cell scale of paired localization. To see the bound, restore each small log correction of the exact one-line formula, prior to the choice (8) there. A projection difference at scale $d$ that can read the box has its root within $C d$ of it, so there are at most $C(1+L+d)^4$ candidates at each dyadic scale. The bound at that scale is $C_m e^{-c d/b}$, starting at $d_0$ up to fixed factors. The large leading terms and the short bulk terms with exceptional repair dependencies do not meet the box. In a long bulk term a repair reaching this box must come from a group of diameter below $d_0$ or the center would be exceptional. Thus the original support of any such term reaches the $O(d_0)$ collar, and its own per-hit tail bound gives the same estimate. Sum these bounds, reducing $c$ once. A correction absent in the conditional weight is a constant there, so it is precisely the original log correction that must be charged for this comparison.
 
 Next use an exterior completion to put the entire comparison on the finite patch. In maximum distance from the center of the test cell retain the given links through radius $3L$ and set all links beyond $7L$ to identity. A completion independent of the free arguments can be made as follows. Keep the unmarked small cells through radius $4L$ in the one-line marking convention, with identity prescribed beyond radius $6L$. Use the filling rule of [paired localization §4](paired-localization.md#4-a-finite-local-formula-for-the-first-term-of-5) in between and on the remaining marked cells. Restore the original values in all groups reaching the radius-$3L$ patch. Groups reaching that patch are small and surrounded by the retained cells before radius $4L$, because a large group would have an exceptional ball there. Restoring those groups preserves their neighbors. Equivalently, perform the filling only on components that reach the outer annulus and on the unretained groups there. All these components and their prescribed boundary values lie away from the integration box, which fits within radius $2L$. Thus the added values can be held fixed as $u,v$ vary. For a common exterior, marks and groups near the completion collar are fixed. The remaining links in the inner region, including all free ones, are unchanged. Outside the retained data the new plaquette chords are below $1/(4\ell^2)$, with $\ell$ the baseline small length. Only strict completion bounds on the **baseline** scale are needed beyond the tested region.
 
 Compare the four assignments before and after this completion at $u$ and $v$. The changes in the two slots are separated by at least $L$ up to a fixed factor. For the first slot use all free links of the test box. At every such starting position the sparsity conclusion of [paired localization (10)](paired-localization.md#7-recording-only-dense-collections) holds since there is no exceptional ball there. For both original assignments every connected set of large cells of size at least $cL/b$ from the box has the required marking bound. Baseline marks of the two completed assignments are contained in the old lists with the fixed enlargement. Hence [the mixed log estimate](stopped-interaction.md#3-exchanging-two-large-sets-of-links) bounds the difference in the two log ratios by
+
 $$
                           C_m(1+L)^4 e^{-c L/b}.
 $$
+
 The strict slack off the allowed marked cells permits the comparison at identity links by continuity. The completed ratio uses precisely $P_{8L}$. This argument works for almost every compatible data set, which suffices for the coupling. The test can include every such filling of each admissible exterior, with the additional inequalities or full maximization specified above.
 
 Choose (7) of paired localization and the size threshold for $L$ so both errors fit the reserved slack. An oscillation $\eta$ between two log weights bounds the total variation of the normalized densities by $e^\eta-1$. Uniform limits of $P_{8L}$ with the mask fixed have the same continuity property as in §1. Thus the one-line local condition transfers to the actual ordinary region with an arbitrarily small preset loss in the threshold.

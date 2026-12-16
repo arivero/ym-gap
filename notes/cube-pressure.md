@@ -84,27 +84,34 @@ Indeed the left side times $16(U/a_m)^4$ is $\mathcal L Q_m(U)$. Equations (2)â€
 Assume $\mathcal L d(T)\le1/20$ at one admissible $T$. Then on the same realizing extraction the cube cost is below $0.0465$ at $6T$ on the tail. The ordered lower limit also tends to zero along even multiples of $T$. This compares the two sufficient criteria when the size is free. It does not derive smallness from a phase gap.
 
 Use [box purity (6)â€“(8)](box-purity.md#2-a-rate-as-a-function-of-one-measured-number). Write $w=\phi^{-1}(P)$ for a short-side doubling cost $P$, where
+
 $$
  \phi(w)=2\log(1+w)-\log(1+w^2),\qquad
  B(w)=\frac{\phi(w)+w^2(1-2\log w)}{w\phi'(w)} .
 $$
-Start at $l=N=T/a$ with $P=-\log(1-d(T))$. On a realizing extraction $w_N\le w_*=33/1250$ eventually because $2w_* /(1+w_*)^2>1/20$. At a step of short length $l$, enlarge only $r$ transverse sides from $2l$ to $2l+2$, holding the other sides fixed, then increase $l$ by one. The axis exchange used for each enlargement requires precisely the side being enlarged to start at $2l$. For $r=0,1,2,3$ and sufficiently large $l$,
+
+Start at $l=N=T/a$ with $P=-\log(1-d(T))$. On a realizing extraction $w_N\le w_{\ast}=33/1250$ eventually because $2w_{\ast} /(1+w_{\ast})^2>1/20$. At a step of short length $l$, enlarge only $r$ transverse sides from $2l$ to $2l+2$, holding the other sides fixed, then increase $l$ by one. The axis exchange used for each enlargement requires precisely the side being enlarged to start at $2l$. For $r=0,1,2,3$ and sufficiently large $l$,
+
 $$
       \log w_{l+1}+rc\le(1+1/l)(\log w_l+rc),\qquad c=1.144 .        \tag{6}
 $$
 
-Start each step with $w_l\le w_*$. At most three transverse increases occur. The $O(1/l)$ bound in box purity (7) keeps every intermediate value below $v=0.0265$ for large $l$. The function $w\phi'(w)$ increases on $(0,v]$, so an increase starting at $w$ changes $\log w$ by at most
+Start each step with $w_l\le w_{\ast}$. At most three transverse increases occur. The $O(1/l)$ bound in box purity (7) keeps every intermediate value below $v=0.0265$ for large $l$. The function $w\phi'(w)$ increases on $(0,v]$, so an increase starting at $w$ changes $\log w$ by at most
+
 $$
        \frac{\phi(w)+w^2(1-2\log w)}{l w\phi'(w)}
              =\frac{B(w)}{l}\le\frac{B(v)}{l}.
 $$
-The short-side step multiplies the resulting upper bound for $\log w$ by $1+1/l$. Since $B(v)<1.143$, we have $(1+1/l) B(v)<c$ eventually, proving (6). A zero cost stays zero. As $-\log w_*-3c>1/5$, the initial bound persists.
 
-For any fixed integer $k\ge1$ grow all three sides until $l=kN$. Then $w_{kN}\le w_* e^{-(k-1)/5}$. To obtain $P_{r+1}$ at $U=2kT$, freeze $3-r$ transverse sides at $2kN$ and grow the other $r$ until $l=2kN$. By (6), $w_{2kN}\le w_{kN}^2 e^{rc}$. Thus $\phi(w)\le2w$ and (2) give
+The short-side step multiplies the resulting upper bound for $\log w$ by $1+1/l$. Since $B(v)<1.143$, we have $(1+1/l) B(v)<c$ eventually, proving (6). A zero cost stays zero. As $-\log w_{\ast}-3c>1/5$, the initial bound persists.
+
+For any fixed integer $k\ge1$ grow all three sides until $l=kN$. Then $w_{kN}\le w_{\ast} e^{-(k-1)/5}$. To obtain $P_{r+1}$ at $U=2kT$, freeze $3-r$ transverse sides at $2kN$ and grow the other $r$ until $l=2kN$. By (6), $w_{2kN}\le w_{kN}^2 e^{rc}$. Thus $\phi(w)\le2w$ and (2) give
+
 $$
-       Q(2kT)\le 2w_*^2 e^{-2(k-1)/5}
+       Q(2kT)\le 2w_{\ast}^2 e^{-2(k-1)/5}
                          \sum_{r=0}^3 2^{3-r}e^{rc}.                \tag{7}
 $$
+
 At $k=3$ use $e^{-4/5}<9/20$ and $e^c<16/5$ to obtain $Q(6T)<0.0465<\log(20/19)$. The [rational check](../controls/cube_pressure.py) encloses these elementary constants. If the original deficit has already been bounded, keep the stronger rate $1/(5T)$ from the original box. The factor six is a guarantee for changing geometry.
 
 ## 5. Exact cancellation on the fine lattice

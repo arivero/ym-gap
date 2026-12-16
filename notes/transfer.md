@@ -32,10 +32,12 @@ $$
 $$
 
 Write $T_L,T_R$ for left and right multiplication by $T$. They are commuting bounded positive self-adjoint operators on Hilbert–Schmidt kernels. Define the positive contraction
+
 $$
  J=\frac{2T_LT_R}{T_L^2+T_R^2}
  \tag{3}
 $$
+
 by joint spectral calculus, assigning zero at the joint origin. Equivalently, if $T$ has eigenvalues $\lambda_i$, entry $(i,j)$ is multiplied by $2\lambda_i\lambda_j/(\lambda_i^2+\lambda_j^2)$. This uses a bounded function, without a bounded-inverse assumption. For example $V=J W$ solves $T^2 V+V T^2=2T W T$ on the complement of the joint kernel. The scalar normalization of $T$ cancels in (3).
 
 ## Shift and normalization
@@ -87,7 +89,7 @@ Let $d\bar\nu(E)$ be the positive phase-averaged energy measure for the local en
 
 $$
  d\pi_h(E)=e^{-2hE}(1-e^{-2hE})^2\thinspace d\bar\nu(E),\qquad
- M_*=\inf\operatorname{supp}\pi_h .
+ M_{\ast}=\inf\operatorname{supp}\pi_h .
 $$
 
 Write $\mathcal U=\limsup_R\limsup_a$ on the chosen history. For every continuous $\varphi$ on $[0,1]$,
@@ -120,7 +122,7 @@ $$
  \lim_{j\to\infty}
  \left(\lim_{k\to\infty}\mathcal U
        \langle W(D_k),J^j W(D_k)\rangle_{\rm HS}\right)^{1/j}
-   =\operatorname{sech}(hM_*) .
+   =\operatorname{sech}(hM_{\ast}) .
 $$
 
 This follows by integrating the nonnegative powers in (7) and using the upper edge of their finite positive measure. Reversing the spectral and physical limits could select near-degeneracies of negligible weight.
@@ -161,7 +163,7 @@ $$
  \tag{10}
 $$
 
-Take the ordered limits for each polynomial with positive limiting denominator. The proof of (7) applies using sufficiently many higher moments for each polynomial. The infimum of these limiting quotients over $p$ is exactly $1-\operatorname{sech}(hM_*)$. Indeed the pointwise ratio is $1-\psi(x)$ on $[0,1]$, and polynomial approximation of continuous functions supported near the upper edge gives equality. Even the monomials $x^n$ approach this infimum because their squared weights concentrate at the upper edge. Each quotient uses only three reflected pairings with grid delays differing by $h$.
+Take the ordered limits for each polynomial with positive limiting denominator. The proof of (7) applies using sufficiently many higher moments for each polynomial. The infimum of these limiting quotients over $p$ is exactly $1-\operatorname{sech}(hM_{\ast})$. Indeed the pointwise ratio is $1-\psi(x)$ on $[0,1]$, and polynomial approximation of continuous functions supported near the upper edge gives equality. Even the monomials $x^n$ approach this infimum because their squared weights concentrate at the upper edge. Each quotient uses only three reflected pairings with grid delays differing by $h$.
 
 For a concrete obstruction test take $A_pT/\|A_pT\|_{\rm HS}$ wherever defined. This is a unit two-slice trial. A limiting quotient below $1-q$ implies positive filtered mass above $q$ by (10), hence also positive weight of the original prepared vector on that band. This trial belongs to the transfer calculation. It tests a different projection from the Wilson link diffusion.
 

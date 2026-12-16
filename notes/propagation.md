@@ -49,10 +49,12 @@ $D_k=P_k-\tau_uP_k$. The time difference has mean zero.
 Use $A$ below for the generator in the row being tested. Assume, for
 one common positive threshold parameter and every sufficiently large
 **fixed** $k$,
+
 $$
   \mathcal U\|\mathbf1_{[0,\lambda_a)}(A)D_k\|^2=0.
   \tag{1}
 $$
+
 Diffusion on the connected compact product has only constants at zero,
 so this is (W). For the baths retain zero. Take all translated blocks
 of $2^4$ cells of physical cell side $\ell_a\to\ell>0$, rate $1/16$,
@@ -61,24 +63,28 @@ links assigned by initial site. The three hypotheses stand separately.
 
 ## 2. A finite inverse between two supports
 
-Write $A=d_0^*d_0$ where $d_0$ denotes the gradient or update difference.
+Write $A=d_0^{\ast}d_0$ where $d_0$ denotes the gradient or update difference.
 We need $B\ge0$ on its target space with $Bd_0=d_0 A$. Distances $r$
 are between the time labels of index sets supporting $d_0F,d_0G$.
 For cylinders use the labels of their links or of all updates touching
 their links. Let $W$ be diagonal in these indices, the exponential of
 $\alpha$ times the periodic distance to the second set capped at $r$.
 Suppose
+
 $$
  \operatorname{Re}\big[W(B+s)W^{-1}\big]\ \ge\ B+s-J(\cosh\alpha-1),\qquad s>0.
  \tag{2}
 $$
+
 Here $\operatorname{Re}$ means Hermitian part. We give $J$ for each
 case below. With $0<\theta<1$ and
 $\alpha=\operatorname{arcosh}(1+\theta s/J)$ the right side is at
 least $(1-\theta)(B+s)$. Put $M=B+s$. Then
+
 $$
  \|M^{1/2}WM^{-1}W^{-1}M^{1/2}\|\le(1-\theta)^{-1}.
 $$
+
 Indeed, test $WMW^{-1}v=M^{1/2}f$ against $v$, then extend by density.
 All weights are constant in configuration space, bounded with bounded
 inverse on a fixed torus and preserve the operator domain.
@@ -86,6 +92,7 @@ inverse on a fixed torus and preserve the operator domain.
 For $\sigma_F=\|F-\omega F\|_2$, intertwining gives
 $\|M^{-1/2}d_0F\|^2=\langle F,A(A+s)^{-1}F\rangle\le\sigma_F^2$.
 Since $W$ equals $e^{\alpha r}$ and $1$ on the respective indices,
+
 $$
  \boxed{\quad
  |\langle F,A(A+s)^{-1}G\rangle|
@@ -93,6 +100,7 @@ $$
  \quad}
  \tag{3}
 $$
+
 Between the two gradients this is the bound for $M^{-1}$. On diffusion
 first use smooth functions. Smooth functions on each prescribed
 subproduct are dense in the marginal $L^2$, since the density is smooth
@@ -103,11 +111,11 @@ No convergence of their gradients or uniform comparison with Haar
 is needed.
 
 **Diffusion.** Use the exterior derivative and the weighted Hodge
-Laplacian $B=d_0d_0^*+d_1^*d_1$ on one-forms. Here $d_1d_0=0$ gives
+Laplacian $B=d_0d_0^{\ast}+d_1^{\ast}d_1$ on one-forms. Here $d_1d_0=0$ gives
 intertwining on smooth eigenfunctions and compact elliptic resolution
 gives the resolvent identity. In the product connection the only
 off-diagonal link terms are the mixed Hessian of the action. Indeed
-$d_\omega^*=d_{\rm vol}^*+\iota_{\nabla S}$ adds the Lie derivative
+$d_\omega^{\ast}=d_{\rm vol}^{\ast}+\iota_{\nabla S}$ adds the Lie derivative
 along $\nabla S$ to the ordinary Laplacian. This acts by transport
 plus the Hessian on covectors. The ordinary connection Laplacian and
 Ricci tensor preserve each link summand. In a plaquette the mixed
@@ -121,7 +129,7 @@ rate $r_i$. For disjoint updates with no plaquette meeting both, the
 two interiors conditional on the rest have a product law. Thus the
 two projections commute. Include precisely these unordered pairs as
 rows $(Cv)_{ij}=\sqrt{r_j}Q_jv_i-\sqrt{r_i}Q_iv_j$. Then $Cd_0=0$
-and $B=d_0d_0^*+C^*C$ is positive with the required intertwining.
+and $B=d_0d_0^{\ast}+C^{\ast}C$ is positive with the required intertwining.
 The two $ij$ entries $\sqrt{r_i r_j} Q_iQ_j$ and
 $-\sqrt{r_i r_j} Q_jQ_i$ cancel. Remaining off-diagonal entries
 have norm at most $\sqrt{r_i r_j}$. All operators here are bounded
@@ -147,10 +155,12 @@ $\cosh(\alpha/2)-1\le(\cosh\alpha-1)/4$. The rectangular norm
 bound uses the geometric mean of the row and column sums. Thus
 on the two norms of the spatial and temporal components the change
 is bounded in quadratic form magnitude by the matrix
+
 $$
  b(\cosh\alpha-1)
  \begin{pmatrix}2&\sqrt{4\cdot12}/4\\ \sqrt{4\cdot12}/4&0\end{pmatrix}.
 $$
+
 Its largest eigenvalue yields **$J=3b$** in (2). The single-link
 bath uses the same adjacency calculation.
 
@@ -173,11 +183,13 @@ $500/16$ of the draft also works.
 
 Take $\theta=1/2$, $s=\lambda_a$ and write $F_0,G_0$ for centered
 variables. For $m\ge0$ the scalar identity is
+
 $$
  \langle F_0,G_0\rangle=
  \sum_{j=0}^{m-1}\langle d_0F,s^j M^{-j-1}d_0G\rangle
  +\langle F_0,[s(A+s)^{-1}]^mG_0\rangle .
 $$
+
 Each summand costs at most $2^{j+1}e^{-\alpha r}\sigma_F\sigma_G$.
 Insert the conjugated inverse bound $j+1$ times with $j$ intervening
 $sM^{-1}$ contractions. For nonsmooth diffusion inputs take the scalar
@@ -194,10 +206,12 @@ weighted inverse now costs $z_t=1+1/t$, and on $A\ge\lambda_a$ each
 remainder factor costs $1/z_t$. Take $m=\lfloor\alpha r/(2\log z_t)\rfloor$.
 Summing the geometric series and bounding the remainder replaces
 $4e^{-\alpha r/2}$ by
+
 $$
  (1+t+z_t)e^{-\alpha_t r/2},\qquad
  \alpha_t=\operatorname{arcosh}\negthinspace \left(1+\frac{t\lambda_a}{(1+t)J}\right)
 $$
+
 with $\alpha=\alpha_t$ in the choice of $m$. The slow interval stays
 fixed. The prefactor can grow with $t$.
 
@@ -209,10 +223,12 @@ value at zero shift. This step uses the $a^2$ scaling of
 $\lambda_a/J$ for diffusion and single-link baths.
 
 Fix $k$. With $\Theta$ the antilinear time reflection, write
+
 $$
  b_n^{a,R}=\omega((\Theta P_k)\tau_{nu}P_k),\qquad
  e_n^{a,R}=b_n^{a,R}-2b_{n+1}^{a,R}+b_{n+2}^{a,R}.
 $$
+
 Translation invariance and $\Theta\tau_u=\tau_{-u}\Theta$ give
 $e_n^{a,R}=\langle F_n,G\rangle$ for
 $F_n=\overline{\tau_{-nu}\Theta D_k}$ and $G=D_k$.
@@ -221,9 +237,11 @@ translation invariance only of the probability law. It works even
 when the block schedule breaks that symmetry.
 
 Extract simultaneous limits of the $b_n^{a,R}$ and the complex measures
+
 $$
  \mu_n^{a,R}(I)=\langle F_n,\mathbf1_I(A/\lambda_a)G\rangle
 $$
+
 on the compactified $[0,\infty]$. Total variations are bounded by
 $4C_k^2$ by spectral Cauchy–Schwarz over partitions. Use weak
 convergence against continuous functions, diagonalizing in the
@@ -245,44 +263,54 @@ rate $\gamma$ in the table as $t\to\infty$. Use each fixed $t$ before
 passing to the endpoint by spectral support in §4.
 
 For either link generator set
+
 $$
  \gamma=\lim_{a\downarrow0}\frac{\sqrt{2\lambda_a/J}}{a}.
 $$
+
 With the midpoint $J$ this is the first or second $M_{00}$ rate in
 the table. For each fixed $n$ we can use $r\ge L_n/a$ eventually,
 $L_n=(nu-B_k)_+$, with a finite physical support allowance $B_k$
 independent of $n$. The period is taken large enough at that delay
 to keep the opposite way around the circle at least this long.
 Introduce
+
 $$
  f_n(w)=\int_{[1,\infty]}\frac{x}{x+w^2-1}\thinspace d\mu_n(x),
  \qquad \operatorname{Re}w>0 .
 $$
+
 The value of the integrand at infinity is one. At $w=1$ this gives
 $e_n$. For $x\ge1$ the denominator factors as
 $(w+i\sqrt{x-1})(w-i\sqrt{x-1})$. Thus $f_n$ is analytic, with
+
 $$
  |f_n(w)|\le 4C_k^2\left(1+\frac{|w^2-1|}{\epsilon^2}\right)
  \quad(\operatorname{Re}w\ge\epsilon>0).
  \tag{4}
 $$
+
 For real $w>1$ the integrand extends continuously over $[0,\infty]$.
 Apply (3) at $s=\lambda_a(w^2-1)$ **before** extracting the limit.
 For each such $w$ the small-argument expansion of $\operatorname{arcosh}$
 gives
+
 $$
  |f_n(w)|\le\frac{4C_k^2}{1-\theta}
  \exp[-\sqrt\theta\thinspace \gamma L_n\sqrt{w^2-1}].
  \tag{5}
 $$
+
 All $w$ use the same weak limit. No lattice estimate uniform as
 $w\to\infty$ is being invoked.
 
 **Half-plane argument.** Fix $0<\epsilon<1$ and
 $p_n=\sqrt\theta\thinspace \gamma L_n$. The function
+
 $$
  g_n(w)=\frac{f_n(w)}{(1+w)^2}e^{p_n(w-\epsilon)}
 $$
+
 is bounded on $\operatorname{Re} w=\epsilon$ by a constant $K_{k,\epsilon}$
 independent of $n$, by (4). It is bounded on $[\epsilon,\infty)$
 for each fixed $n$ by (4)–(5) and $w-\sqrt{w^2-1}\le1$ for $w>1$.
@@ -299,11 +327,13 @@ principle on right half disks to $g_n(w)/(1+\eta z)$ and let the
 radius grow again. Only the vertical boundary constant survives.
 Let $\eta\downarrow0$. This gives $|g_n|\le K_{k,\epsilon}$ throughout,
 **uniformly in $n$**. In particular
+
 $$
  |e_n|\le 4K_{k,\epsilon}
  \exp[-(1-\epsilon)\sqrt\theta\thinspace \gamma L_n].
  \tag{6}
 $$
+
 This proves every rate strictly below $\gamma$ at fixed $k$.
 The endpoint follows by spectral support. To check the scale of the
 argument, take the nearest-neighbour Gaussian precision
@@ -334,9 +364,11 @@ $b_n=\int_0^1 x^n d\rho_k$ and $e_n=\int x^n(1-x)^2d\rho_k$.
 The exponential bounds exclude every positive filtered mass above
 $q=e^{-\gamma u}$, since any closed interval strictly above it
 would violate one of those bounds at large $n$. Consequently
+
 $$
  0\le e_{n+1}\le q e_n \qquad(n\ge0). \tag{7}
 $$
+
 The constant $C_k$ is gone before $k$ varies.
 
 For clarity, two details are needed to identify the limit of $b_n$.

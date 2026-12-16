@@ -11,24 +11,29 @@ Use the [actual noisy history](matching.md), the [one-marker conventions and res
 On each level $i$ use a specified finite box of link indices around the ancestor $o_i$ of a fine bond. Its radius is $C(1+J_{i+1})$ in native units, large enough for the affected links of [the one-link disturbance](all-scale-pullback.md#1-the-affected-region-and-the-good-estimate). Include all directions. Use larger boxes for testing and for reading the predictor, of radius $C'(1+J_i)(1+L_i)$. A fixed placement suffices. All these geometric factors are $\widehat\beta_i^{o(1)}$ on the strengthened schedule. We use $t_i=\varpi_i/\sqrt{\widehat\beta_i}=\widehat\beta_i^{-1/2+o(1)}$ and the same $r_i$ as in the flag calculation.
 
 In left coordinates write $\mathscr J_i$ for the matrix of the derivative from level $i$ to $i-1$, **subtracting** the output gauge velocity of [sharp pullback (4)](sharp-pullback.md#2-a-sharp-one-step-derivative-on-invariant-functions) and multiplying by $L_i^3$. For output noise use right multiplication $V_b=Q_b W_b$. This has the prescribed law by centrality and keeps the left velocity unchanged. A matrix block acts from the Lie algebra at the initial site of a fine link to that at the initial site of an output bond. These frames transform independently by adjoints. On the flat field its blocks are
+
 $$
                  \mathscr J_i(1)_{be}=p_{be} I,\qquad
                   p_{be}\ge0,\quad\sum_b p_{be}\le1 .             \tag{1}
 $$
+
 This is the straight-connector column sum $L_i^{-3}$ after removing the two frame terms. The inequality allows omission of entries outside the boxes.
 
 Express the components at each level in the single frame at $o_i$, using adjoint transport along fixed short coordinate paths in the **field at that level**. This changes neither Euclidean length nor the sum of block lengths. Write $M_i(U,V)$ for the resulting matrix, and $P_i(U)$ for the orthogonal color transport from $o_i$ to the fine root $L_i o_{i-1}$ along a fixed short path. Here $U=U_i$ and $V=U_{i-1}$. On an input gauge rotation with its induced root rotation on $V$, both $M_{be}$ and $P_i$ transform from the frame at $o_i$ to that at $L_i o_{i-1}$. We suppress the index $i$ on entries.
 
 Use the following smooth extension on all field pairs. Set
+
 $$
         \widetilde M_{be}
           =p_{be}P_i+\chi_i(U,V)(M_{be}-p_{be}P_i) .               \tag{2}
 $$
+
 The scalar cutoff is one for all needed fine plaquette chords at most $3t_i$ and output noise chords $r(V_b Q_b(U)^{-1})\le t_i$ on the needed bonds. Use smooth product cutoffs of the squared chords, zero if any of the former reach $4t_i$ or any of the latter $2t_i$. Include the full stencils of all tested predictors, every frame and every transport. The fine factor is applied first. It places all predictors in the analytic chart with a margin on its support, so the correction extends by zero. No choice or derivative through a fallback is used. The output noise tests use the deterministic predictor only on this chart.
 
 On the support of the correction, a local axial gauge puts $U$ within $\widehat\beta_i^{o(1)} t_i$ of the identity on the required links. Use the same change of frames at the roots. The predictions and the indicated $V$ are then also that close to the identity. On this chart every fixed derivative of the uncut factors is $\widehat\beta_i^{o(1)}$ in ordinary group coordinates. To see the fixed-order assertion, use the [frame equation](joint-blocks.md#2-local-tests-and-the-small-chart) in the centered chart. Differentiating the implicit equation at any fixed order uses the same bounded inverse on the mean-zero space and finitely many products of lower derivatives. Path product derivatives cost fixed powers of the patch side and the equations average with weights of sum one. The bond projection is in a fixed-dimensional tube. Fixed powers from counting slots, $L_i^3$ and the transport paths are allowed. The cutoff derivatives obey the same subpower bounds in normalized directions of size $t_i$ on input and $t_{i-1}$ on output, with all needed fixed position powers. For the noise test use the first derivative of the squared chord of size $O(t_i)$ in its transition region. These are simultaneous chart estimates at the given fields with the gauge held fixed.
 
 Take $E=\mathfrak{su}(3)^{\otimes4}$ with its real product metric, $\Pi$ the orthogonal projection onto the **whole** invariant subspace of the diagonal adjoint action, and $Q=I-\Pi$. The symbols $Q$ and $Q_b$ have different roles. With multi-indices $\mathbf b,\mathbf e$ of length four set
+
 $$
   M^{[4]}_{\mathbf b\mathbf e}=\bigotimes_{\nu=1}^4
                   \widetilde M_{b_\nu e_\nu},\qquad
@@ -36,12 +41,15 @@ $$
   L_{\mathbf b\mathbf e}=\prod_\nu p_{b_\nu e_\nu},\qquad
   D_{\mathbf b\mathbf e}=M^{[4]}_{\mathbf b\mathbf e}-L_{\mathbf b\mathbf e}P^{[4]} .
 $$
+
 For each block, in the normalized local derivative norms just described,
+
 $$
        \|D_{\mathbf b\mathbf e}\|\le\widehat\beta_i^{-1/2+o(1)},\qquad
        \|\Pi D_{\mathbf b\mathbf e}\Pi\|
                           \le\widehat\beta_i^{-1+o(1)} .           \tag{3}
 $$
+
 The first bound uses the zero constant at the jointly flat field. For the second, each matrix element between invariant vectors of the uncut difference is invariant under **simultaneous constant conjugation**. Its differential at identity vanishes on each Lie algebra slot because there is no nonzero invariant linear functional on $\mathfrak{su}(3)$. This applies also to terms with several cutoff factors after expanding (2) and taking the scalar cutoffs outside. Taylor's inequality proves the second-order value estimate and the first-order bound for its unscaled first derivative. Higher normalized derivatives pay at least two small direction factors. Multiplying back the scalar cutoffs preserves both gains. At points outside the analytic part the difference vanishes. This proof works in arbitrary original frames by covariance and does not assume the perturbation itself is in the invariant subspace.
 
 ## 2. A root with a fixed tensor space
@@ -65,6 +73,7 @@ To check the use of the source calculus with this joint multiplier, the product 
 ## 3. Bounding the matrix product
 
 Let $\eta_i=\widehat\beta_i^{-1/2+\delta}$ for small fixed $\delta>0$. Denote by $c$ the sum of norms of the invariant constants, by $r$ the sum of the invariant remainder norms, and by $b$ the sum of the complementary remainder norms. The transfer in a product step maps these to primed quantities. On a sufficiently high tail, (1)–(3) and §2 give
+
 $$
  \begin{split}
  c'&\le c+C r+\eta_i^2(c+r)+\eta_i b,\\
@@ -72,19 +81,25 @@ $$
  b'&\le b/4+\eta_i(c+r+b).
  \end{split}                                                     \tag{4}
 $$
+
 The sum over outgoing bond tuples of the leading coefficients is at most one by (1). For the correction the number of possible output tuples is subpower and has been included in $\eta_i$. Retaining $b$ separately matters. Applying the scalar remainder estimate blindly to all color components could feed an $O(\eta_i)$ cost back into $c$.
 
 Choose $K$ larger than $4(1+C)$, then $B$ larger than $8(1+K)$. Since $\eta_{i-1}/\eta_i\to1$, the weighted size
+
 $$
                    c+K r+B\eta_i b
 $$
+
 increases by a factor at most $1+C'\eta_i^2$ per step. This follows by collecting the three coefficients in (4), absorbing the $r,b$ terms by the displayed strict contractions. Neither $K$ nor $B$ depends on the interval length. Thus for every $\epsilon>0$ the product of increases up to level $n$ is at most
+
 $$
                C_\epsilon\exp(C_\epsilon\widehat\beta_n^\epsilon)             \tag{5}
 $$
+
 by taking $0<2\delta<\epsilon$ and summing $\widehat\beta_i^{-1+2\delta}$.
 
 In particular, for disjoint integer intervals $I=[l,r]\subset[m+1,n]$ and products $J_I=\widetilde M_l\cdots\widetilde M_r$ in level order, with the arrival at $l-1$ on the left,
+
 $$
  \boxed{\quad
    \mathbb E\prod_I\|J_I\|_{1\to1}^4
@@ -92,6 +107,7 @@ $$
                               \prod_I \widehat\beta_r^{C_0}.
  \quad}                                                         \tag{6}
 $$
+
 Here the sum norm on an array adds its Lie norms over the indices of its box. The size of an empty product is one. The local boxes and all gauge transports are fixed before the calculation. The law inside the expectation is the **one** original joint history.
 
 To see (6), bound a fourth power of the operator norm by a fixed polynomial in the endpoint box sizes times the sum over input and output bonds $e,b$ of $\|(J_I)_{be}\|_{\rm HS}^4$. At each input put the invariant tensor
