@@ -10,7 +10,12 @@ import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
-WEB = "https://github.com/arivero/ym-gap/blob/main/"
+# Keep ordinary stems relative to ym-gap. Companion calculations live next
+# to their controls and use the owning repository for every relative link.
+COMPANIONS = {
+    "dualsm": ("master", "papers"),
+    "qcdstring": ("main", "outputs/2025-where-the-flux-lives"),
+}
 PREAMBLE = r"""
 \documentclass[11pt,a4paper]{article}
 \usepackage[margin=23mm,top=24mm,bottom=24mm,headheight=14pt]{geometry}
@@ -48,7 +53,14 @@ PREAMBLE = r"""
 
 
 def render(name):
-    src = ROOT / "notes" / (name + ".md")
+    if "/" in name:
+        project, name = name.split("/", 1)
+        branch, directory = COMPANIONS[project]
+        root = ROOT.parent / project
+    else:
+        project, branch, directory, root = "ym-gap", "main", "notes", ROOT
+    web = f"https://github.com/arivero/{project}/blob/{branch}/"
+    src = root / directory / (name + ".md")
     title, text = src.read_text().split("\n\n", 1)
     assert title.startswith("# ")
     title = title[2:]
@@ -61,14 +73,16 @@ def render(name):
         url = m[1]
         if url.startswith(("https://", "http://", r"\#")):
             return m[0]
-        dest = (src.parent / url).resolve().relative_to(ROOT)
-        return r"\href{" + WEB + dest.as_posix() + "}"
+        dest = (src.parent / url).resolve().relative_to(root)
+        return r"\href{" + web + dest.as_posix() + "}"
 
     body = re.sub(r"\\href\{([^}]+)\}", external, latex)
     byline = re.search(r"\*\*Research note · ([^·]+) ·", text)
     author = byline[1].strip() if byline else "Codex"
-    source = (PREAMBLE.replace("@TITLE@", title).replace("@AUTHOR@", author)
-              .replace("@LINK@", WEB+"notes/"+src.name)
+    source = (PREAMBLE.replace("YM-GAP", project.upper())
+              .replace("arivero/ym-gap", "arivero/"+project)
+              .replace("@TITLE@", title).replace("@AUTHOR@", author)
+              .replace("@LINK@", web+src.relative_to(root).as_posix())
               + body + "\n" + r"\end{document}" + "\n")
     env = dict(os.environ, SOURCE_DATE_EPOCH="1797379200", FORCE_SOURCE_DATE="1", TZ="UTC")
     with tempfile.TemporaryDirectory() as work:
