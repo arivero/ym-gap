@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """A4 reading copies of the charge notes. Requires Pandoc and pdfLaTeX."""
 
+from datetime import datetime, timezone
 import os
 from pathlib import Path
 import re
@@ -40,7 +41,7 @@ PREAMBLE = r"""
 \setlist{leftmargin=1.6em}
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small\sffamily\color{ink}YM-GAP\enspace/\enspace RESEARCH NOTE}
-\fancyhead[R]{\small\sffamily\color{teal}16 DECEMBER 2026}
+\fancyhead[R]{\small\sffamily\color{teal}@DATE@}
 \fancyfoot[L]{\small\sffamily\color{teal}\href{@LINK@}{arivero/ym-gap}}
 \fancyfoot[R]{\small\sffamily\color{ink}\thepage}
 \renewcommand{\headrule}{\color{stone}\hrule width \headwidth height .4pt}
@@ -78,14 +79,19 @@ def render(name):
         return r"\href{" + web + dest.as_posix() + "}"
 
     body = re.sub(r"\\href\{([^}]+)\}", external, latex)
-    byline = re.search(r"\*\*Research note · ([^·]+) ·", text)
+    byline = re.search(r"\*\*(?:Research note · )?([^·*]+) · [^*]*\*\*", text.split("\n\n", 1)[0])
     author = byline[1].strip() if byline else "Codex"
+    # The first date of the opening paragraph; notes without one keep the date of the first series.
+    dated = re.search(r"\b\d{1,2} [A-Z][a-z]+ 20\d\d\b", text.split("\n\n", 1)[0])
+    date = dated[0] if dated else "16 December 2026"
+    epoch = int(datetime.strptime(date, "%d %B %Y").replace(tzinfo=timezone.utc).timestamp())
     source = (PREAMBLE.replace("YM-GAP", project.upper())
               .replace("arivero/ym-gap", "arivero/"+project)
               .replace("@TITLE@", title).replace("@AUTHOR@", author)
+              .replace("@DATE@", date.upper())
               .replace("@LINK@", web+src.relative_to(root).as_posix())
               + body + "\n" + r"\end{document}" + "\n")
-    env = dict(os.environ, SOURCE_DATE_EPOCH="1797379200", FORCE_SOURCE_DATE="1", TZ="UTC")
+    env = dict(os.environ, SOURCE_DATE_EPOCH=str(epoch), FORCE_SOURCE_DATE="1", TZ="UTC")
     with tempfile.TemporaryDirectory() as work:
         path = Path(work) / (name+".tex")
         path.write_text(source)
