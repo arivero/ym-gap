@@ -1,6 +1,6 @@
 PYTHON ?= python3
 
-.PHONY: check wilson gpu piongap two-norm charge-pdfs baryon-charge gluon-threshold boosted-stress lepton-frame
+.PHONY: check wilson gpu piongap two-norm charge-pdfs baryon-charge gluon-threshold boosted-stress lepton-frame gauge-probe
 check:
 	$(PYTHON) controls/spectrum.py
 	$(PYTHON) controls/pion_frame.py
@@ -95,9 +95,12 @@ boosted-stress:
 lepton-frame:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/lepton_frame.py
 
+gauge-probe:
+	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/gauge_probe.py
+
 charge-pdfs:
 	$(PYTHON) controls/render_charge_note.py composite-charge fourth-color baryon-charge
-	$(PYTHON) controls/render_charge_note.py gluon-threshold gluon-trigger framed-gluons gap-response lepton-frame light-spinor gluon-cause
+	$(PYTHON) controls/render_charge_note.py gluon-threshold gluon-trigger framed-gluons gap-response lepton-frame light-spinor gluon-cause gauge-probe low-energy-extension
 	$(PYTHON) controls/render_charge_note.py oriented-transport flux-splitting crossed-threshold odd-edge boosted-stress stress-pair ward-windows current-support null-virial
 
 PIONGAP ?= ../piongap
