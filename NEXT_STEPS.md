@@ -187,6 +187,8 @@ The last two use the phase average, so they refute only the common bound. A sing
 
 The longer-term question is whether an iron–nickel crystal ever minimizes the energy per baryon of neutral matter. [Issue 16](https://github.com/arivero/ym-gap/issues/16) separates the ordinary low-pressure problem from dense matter in weak equilibrium, specifies the competing phases and gives the source tables. Both applications require matter-sector inputs beyond a pure-glue mass gap.
 
+[Helium-4 and iron–nickel matter](notes/iron-nickel.md) answers both comparisons with measured masses and published few-body calculations. At zero pressure pure iron-56 wins. At finite pressure the 56Fe+62Ni crystal is the ground state in one narrow interval, and the two compounds with 58Fe are undecided at the present mass accuracy. The derivation of the few-nucleon inputs from the gauge theory remains the open part.
+
 ## Earlier approaches and finite evidence
 
 ### What conditioning on all spatial links gives

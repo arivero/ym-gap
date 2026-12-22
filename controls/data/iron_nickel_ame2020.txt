@@ -1,0 +1,9 @@
+# AME2020 (mass_1.mas20, sha256 e8599c6d...2a3307), rows without estimated values
+# that come within 10 keV/baryon of the best pure crystal for P < 6e-8 MeV fm^-3.
+# Written by iron_nickel.py --select.
+# name Z A mass_excess_keV error_keV
+56Fe 26 56 -60607.16300 0.26800
+58Fe 26 58 -62155.27100 0.31600
+60Ni 28 60 -64473.24300 0.35300
+62Ni 28 62 -66746.44000 0.42500
+64Ni 28 64 -67099.03400 0.46300

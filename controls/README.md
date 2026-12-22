@@ -10,6 +10,10 @@ Run `make baryon-charge` with NumPy and SciPy for [the graded box](../notes/bary
 
 Run `make lepton-frame` with NumPy for [the lepton candidate](../notes/lepton-frame.md). The [exterior-algebra calculation](lepton_frame.py) checks the exchange coefficients and the square for mixed anti-up modes, both repairs, all six left-handed weak blocks and their adjoint actions. It checks the color kinetic identity and uses rational logarithm bounds for the two interacting lattice examples of (23). The finite spinor calculation includes no elementary lepton modes.
 
+## Nuclei and crystals
+
+Run `make iron-nickel` with NumPy for [helium-4 and iron–nickel matter](../notes/iron-nickel.md). The [script](iron_nickel.py) evaluates the published helium-4 double difference and compares pure and binary crystals at given pressure on a [short AME2020 table](data/iron_nickel_ame2020.txt); `--ame mass_1.mas20` repeats the search over the full table. It also estimates the screening and zero-point shifts of the compound margins.
+
 ## Creation thresholds and the current
 
 Run `make gauge-probe` with NumPy for [the electric term of a charge](../notes/gauge-probe.md). The [check](gauge_probe.py) compares the brackets of a canonical adjoint mode and of a three-quark octet, and tests the energy-weighted sum on one link.

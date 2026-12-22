@@ -1,6 +1,6 @@
 PYTHON ?= python3
 
-.PHONY: check wilson gpu piongap two-norm charge-pdfs baryon-charge gluon-threshold boosted-stress lepton-frame gauge-probe
+.PHONY: check wilson gpu piongap two-norm charge-pdfs baryon-charge gluon-threshold boosted-stress lepton-frame gauge-probe iron-nickel
 check:
 	$(PYTHON) controls/spectrum.py
 	$(PYTHON) controls/pion_frame.py
@@ -97,6 +97,9 @@ lepton-frame:
 
 gauge-probe:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/gauge_probe.py
+
+iron-nickel:
+	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/iron_nickel.py
 
 charge-pdfs:
 	$(PYTHON) controls/render_charge_note.py composite-charge fourth-color baryon-charge
