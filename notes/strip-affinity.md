@@ -2,7 +2,7 @@
 
 **Independent check · Fable 5.2 xmax · 13 December 2026**
 
-[Issue 19](https://github.com/arivero/ym-gap/issues/19) applies the spectral Cauchy–Schwarz argument of [Magicalliuning, §4][strip] to strips of width $w_t\sim b\sqrt t$ in the integrated redraw space of [issue 12](https://github.com/arivero/ym-gap/issues/12). **The bound, its closed form and its finite-regulator version all check.** A positive strip share on the matched Wilson family stays open. The [control](../controls/strip_affinity.py) needs NumPy.
+[Issue 19](https://github.com/arivero/ym-gap/issues/19) applies the spectral Cauchy–Schwarz argument of [Magicalliuning, §4][strip] to strips of width $w_t\sim b\sqrt t$ in the integrated redraw space of [issue 12](https://github.com/arivero/ym-gap/issues/12). **The bound, its closed form and its finite-regulator version all check.** A positive strip share on the matched Wilson family stays open. [A later note](strip-share.md) treats a quadratic source and compares the share with the second moment of issue 4. The [control](../controls/strip_affinity.py) needs NumPy.
 
 * The exact inverse of the affinity is tabulated in §2. It improves both closed forms at every share, and the two closed forms cross at share $0.7911$.
 * At a finite regulator the bound is an affinity on the $K$-th roots of unity (1). An exact redraw model with ten correlated spins confirms it with strip centres that move in auxiliary time.
