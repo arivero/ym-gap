@@ -140,6 +140,8 @@ $$
      \lambda=c a_n^2 B^{-\nu},\qquad \tau=\beta_{n,R}\lambda .
 $$
 
+The other notes pair the shifts by $\tau=\beta\lambda/3$. The constant $c$ absorbs the factor.
+
 For each $0<d<(17/44-\nu)/6$ the argument gives, at fixed $R,j,k$,
 
 $$

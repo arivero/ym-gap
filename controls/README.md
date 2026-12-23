@@ -223,6 +223,8 @@ The CPU target includes [projected_loss.py](projected_loss.py). It embeds nine e
 
 [redraw_angle.py](redraw_angle.py) checks the [angle between the two families of kept bands](../notes/redraw-angle.md) of issue 10 and needs NumPy. For a stationary Gaussian Markov process the largest cosine agrees with $\cosh(Ew)/\cosh(E(h/2-w))$ in nine cases. At a distance of 3.35 spacings a polynomial in the redraw operator changes a correlation first at degree eight. The bound on the energy returns the exact value for thin bands, 0.577 of it for bands of half width $h/6$ at small $Eh$, and between $\sqrt2$ and 2 masses for two quanta. This is a free control.
 
+[clock_and_gap.py](clock_and_gap.py) checks the [comparison of the update clock with the gap](../notes/clock-and-gap.md) of issue 8 and needs NumPy. It runs in ten seconds.
+
 ## Alternating slices and transfer ratios
 
 [far_information.py](far_information.py) uses a positive three-state transfer on a ring of 40 slices. It evaluates the conditional information and its increments from joint tables, checks the [unequal-arc bound](../notes/far-information.md#4-a-one-sided-test-at-the-antipodes) and compares the relative entropy of sharing the earlier slice with the information budget. At a shift of three the squared prediction gains about $0.000547$ toward the source and loses about $0.000324$ away from it. The finite loss is nonzero. The volume estimate uses the written Wilson pressure argument.

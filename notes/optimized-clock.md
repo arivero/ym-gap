@@ -9,7 +9,7 @@ $$
         \qquad 0\le\nu<13/22,\qquad c>0 .                         \tag{1}
 $$
 
-As before $B_n=\widehat\beta_n$, $\lambda$ is the shift for rate-one link draws and $\tau$ the shift for diffusion. No lower bound on the response at the endpoint $13/22$ or beyond is proved. We use only the optimization of one Taylor coefficient. We do not assume any scaling law for stochastic time.
+As before $B_n=\widehat\beta_n$, $\lambda$ is the shift for rate-one link draws and $\tau$ the shift for diffusion. No lower bound on the response at the endpoint $13/22$ or beyond is proved. We use only the optimization of one Taylor coefficient. We do not assume any scaling law for stochastic time. The endpoint [coincides](clock-and-gap.md#3-the-minimizer-and-the-exponent) with the one-loop law of Baulieu and Zwanziger, and the target is the second-order kernel of the gradient flow, cut off to the shell.
 
 ## 1. A local bilinear target
 
