@@ -148,7 +148,7 @@ $$
            \qquad}                                                \tag{4}
 $$
 
-Use the infinite first entry at $\rho=1$. The last step is [the energy-density charge estimate](charge.md). The construction therefore has exact propagation on nonlinear iterates, a positive uniform response on all the initial translations, and one specific estimate still to prove. It is the persistence of the loss on $S^i d$ as $i$ grows. The lower bound (2) alone asserts it at $i=0$.
+Use the infinite first entry at $\rho=1$. A [later note](redraw-angle.md) improves the first entry by a factor four, relates $\rho$ to an angle and solves the free field. The last step is [the energy-density charge estimate](charge.md). The construction therefore has exact propagation on nonlinear iterates, a positive uniform response on all the initial translations, and one specific estimate still to prove. It is the persistence of the loss on $S^i d$ as $i$ grows. The lower bound (2) alone asserts it at $i=0$.
 
 ## 5. A positive contribution that survives every finite sweep depth
 

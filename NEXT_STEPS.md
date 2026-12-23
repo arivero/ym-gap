@@ -232,7 +232,7 @@ $$
        \qquad \mathcal L=\liminf_R\liminf_{a\downarrow0}.
 $$
 
-Each finite list is taken through the physical limits before increasing its length. At a zero vector use loss one. The quotient is nonincreasing along a nonzero orbit. By [joint sweep (4)](notes/joint-sweep.md#4-a-sharper-rate-for-the-same-target) the estimate would imply a common positive physical gap.
+Each finite list is taken through the physical limits before increasing its length. At a zero vector use loss one. The quotient is nonincreasing along a nonzero orbit. By [joint sweep (4)](notes/joint-sweep.md#4-a-sharper-rate-for-the-same-target) the estimate would imply a common positive physical gap. The limiting loss measures the [angle between two families of time bands](notes/redraw-angle.md), and a finite number of sweeps cannot certify it.
 
 * [The initial bound](notes/joint-sweep.md#2-positive-initial-loss-with-arbitrary-translates) is uniform for all finite spacetime sums of translated stress differences. The sum of the two variances retains terms that can cancel between conditional means.
 * At one sufficiently large fixed slab spacing [an exact component](notes/joint-sweep.md#5-a-positive-contribution-that-survives-every-finite-sweep-depth) gives $r_i\ge c_{m,h}4^{-i}$ at all finite depths in lower limit. The question is whether more of the **surviving norm** can be reached.
