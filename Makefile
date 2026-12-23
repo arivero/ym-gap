@@ -50,6 +50,7 @@ wilson:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/spatial_spectrum.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/magnetic_weight.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/electric_weight.py
+	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/shear_weight.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/log_clock.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/response_aliases.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/projected_loss.py
