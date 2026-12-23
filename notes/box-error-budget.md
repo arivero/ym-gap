@@ -105,4 +105,4 @@ The criterion is $D(T)\le\log\frac{20}{19}=0.0513$. Published data place the fir
 | Row certificates (5) | **Elementary consequence.** |
 | Monotonicity of $D$ under a sign of the interaction measure | **New here to our knowledge.** The identity (6) was known in the repository. |
 
-**What stays open.** The estimate of section 4, by the integral of the plaquette difference or by a table with the budget of section 2. The uniformity in the cutoff of [the comparison of the two cubes](finite-period.md#4-stopping-before-the-two-calibrations-can-separate) was taken as an input.
+**What stays open.** The estimate of section 4, by the integral of the plaquette difference or by a table with the budget of section 2. The uniformity in the cutoff of [the comparison of the two cubes](finite-period.md#4-stopping-before-the-two-calibrations-can-separate) was read on 24 December 2026. It follows from the component estimates of the November construction, which nobody here has checked.
