@@ -223,6 +223,8 @@ The CPU target includes [projected_loss.py](projected_loss.py). It embeds nine e
 
 [box_error_budget.py](box_error_budget.py) checks the [error budget of the one-box criterion](../notes/box-error-budget.md) of issue 6 and needs NumPy. Random tables confirm the bounds between the deficit and the distance to product laws, the cost of discarded cells, the certificates from rows and from mutual information, and the behaviour under channels and refinement. The script prints the threshold $\sqrt t=0.1591$, the errors allowed for an observed deficit of 0.02 and the rate constant 0.2069 of the one-box argument. It takes about ten seconds. It contains no Wilson data.
 
+[z2_torus_count.py](z2_torus_count.py) enumerates the three-dimensional $\mathbb Z_2$ gauge theory on the torus of side two and shows that the difference of mean plaquettes in the same note has the opposite sign there.
+
 [redraw_angle.py](redraw_angle.py) checks the [angle between the two families of kept bands](../notes/redraw-angle.md) of issue 10 and needs NumPy. For a stationary Gaussian Markov process the largest cosine agrees with $\cosh(Ew)/\cosh(E(h/2-w))$ in nine cases. At a distance of 3.35 spacings a polynomial in the redraw operator changes a correlation first at degree eight. The bound on the energy returns the exact value for thin bands, 0.577 of it for bands of half width $h/6$ at small $Eh$, and between $\sqrt2$ and 2 masses for two quanta. This is a free control.
 
 [clock_and_gap.py](clock_and_gap.py) checks the [comparison of the update clock with the gap](../notes/clock-and-gap.md) of issue 8 and needs NumPy. It runs in ten seconds.

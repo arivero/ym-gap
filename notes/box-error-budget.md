@@ -94,6 +94,18 @@ The criterion is $D(T)\le\log\frac{20}{19}=0.0513$. Published data place the fir
 
 **A sign makes the criterion permanent.** At fixed $n$ a larger period means a larger lattice spacing and a smaller $\beta$. Suppose that $\beta$ is monotone in the spacing along the family and that the family contains the rows with equal $n$ that are compared. If $P_n\ge P_{2n}$ on them, (6) shows that $D$ decreases when $T$ grows at fixed $n$. One period with the criterion then gives it at all larger periods of the family. The difference $P_n-P_{2n}$ is the interaction measure of the thermal box. It vanishes in the limit for free massless fields, is positive for free massive fields and at strong coupling, and is positive in [published data](https://arxiv.org/abs/1204.6184) for boxes of larger aspect ratio. The same sign bounds the trace ratio that a [one-slice source](https://github.com/arivero/navstokgap/blob/main/notes/mass-gap-obligations-lattice.md#a-one-slice-source-from-a-thermal-trace-bound) needs.
 
+**The sign needs more than positivity.** It fails for the three-dimensional $\mathbb Z_2$ gauge theory at strong enough coupling $K$, as a [study on Hexagon](https://hexagonmath.org/abs/2612.01028) of the three-dimensional theory points out. The reason is a count. On the torus of side two the cheapest excitations frustrate four plaquettes, and there are 42 of them: 24 flips of one link and 18 pairs of winding flux lines ([control](../controls/z2_torus_count.py)). A large volume has three per site, which gives 24 for the same number of sites. So the small box has the smaller mean plaquette. In that theory the gap to local excitations rises with the coupling, and four nearly degenerate states on each slice make the excited weights add to about three. The same study gives a sufficient condition for the sign, proved there and not reviewed: the excited weights of each slice add to at most one, and no gap in lattice units rises with $\beta$.
+
+For $SU(3)$ the sign is right at weak coupling and fixed lattice size. By equipartition, with the four constant modes of each colour entering at fourth order, a box with $V$ sites has
+
+$$
+ 1-P=\frac2\beta\Bigl(1-\frac1{3V}\Bigr)+\dots ,
+$$
+
+so the box with fewer sites has the larger mean plaquette, and $P_n-P_{2n}\simeq1/(24\beta n^4)$. This is the known [contribution of the constant modes](https://inspirehep.net/literature/17050) in a periodic box (abstract read).
+
+**The three-dimensional case.** For $SU(2)$ in three dimensions the analogous criterion, with the same threshold $1/20$, has been certified by computer at every coupling $0<\beta\le1.80$ on a box of side four ([hexagon:2612.00919](https://hexagonmath.org/abs/2612.00919), with stated hypotheses on the arithmetic and the implementation, and without review by a person). It gives a gap uniform in the volume at each of these couplings. The continuum limit needs the criterion at a fixed physical size for all larger $\beta$, which is the open estimate of this section again.
+
 **What failure would mean.** If $D(T)\gt0.0513$ for every $T$, a box of side $2T$ keeps a fixed excitation weight at time length $T$ for every $T$. In units of the fourth power of the temperature the box pressure is then above $0.0032$. For scale, this is $1/34$ of the pressure of one massless scalar in a large volume. The missing estimate is a bound on the thermal content of one box of about one fermi. Neither the sign nor the number is proved for the returning family.
 
 ## 5. Novelty
@@ -103,6 +115,6 @@ The criterion is $D(T)\le\log\frac{20}{19}=0.0513$. Published data place the fir
 | Hellinger distance to product laws as a singular value | **Standard linear algebra**, applied here. |
 | The bounds (1), (3) and (4) as an error budget | **New for this criterion.** They replace a loss of $4\sqrt{\epsilon_m}$ in $d$. |
 | Row certificates (5) | **Elementary consequence.** |
-| Monotonicity of $D$ under a sign of the interaction measure | **New here to our knowledge.** The identity (6) was known in the repository. |
+| Monotonicity of $D$ under a sign of the interaction measure | The same question is posed for three-dimensional $SU(2)$ in [hexagon:2612.01028](https://hexagonmath.org/abs/2612.01028), with the $\mathbb Z_2$ counterexample. The identity (6) was known in the repository. |
 
 **What stays open.** The estimate of section 4, by the integral of the plaquette difference or by a table with the budget of section 2. The uniformity in the cutoff of [the comparison of the two cubes](finite-period.md#4-stopping-before-the-two-calibrations-can-separate) was read on 24 December 2026. It follows from the component estimates of the November construction, which nobody here has checked.
