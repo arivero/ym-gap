@@ -47,6 +47,8 @@ The programs run without external ensembles. They give no numerical estimate of 
 
 ## Two cubes
 
+Run `python3 controls/cube_zeros.py` with mpmath for the [zero-sum formula](../notes/cube-zeros.md). The control is an independent family of two-state rings. The exact answer on either side of the pressure threshold is compared with the signed sum and the analytic tail at two precisions.
+
 Run `python3 controls/cube_pressure.py` for the [two-cube argument](../notes/cube-pressure.md). It checks the four doubling weights, encloses the growth constants with the rational logarithm bounds from [box_purity.py](box_purity.py), and checks the tangential wall assignments on cells of sides two and three. It uses no link samples. The interacting log integral is still unknown. The [planar trial comparison](../notes/planar-trials.md) uses an analytic Gaussian integral.
 
 ## Spectral controls
