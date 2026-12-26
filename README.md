@@ -160,12 +160,11 @@ under (W) for fundamental $SU(N)$. This quadruples the conditional one-label rat
 
 ## Reproduce the checks
 
-For the [cube comparison](notes/cube-pressure.md), run `python3 controls/cube_pressure.py` to check the constants by exact arithmetic and the placement of wall links. This needs only the Python standard library. The following broader targets reproduce earlier calculations.
+For the [cube comparison](notes/cube-pressure.md), run `python3 controls/cube_pressure.py` to check the constants by exact arithmetic and the placement of wall links. This needs only the Python standard library. The broader replay below already includes this check.
 
 ```sh
 make check
 make two-norm
-make boosted-stress
 make gluon-threshold
 make baryon-charge
 make lepton-frame

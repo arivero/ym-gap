@@ -72,7 +72,7 @@ two-norm:
 baryon-charge:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/baryon_charge.py
 
-gluon-threshold:
+gluon-threshold: boosted-stress
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/gluon_threshold.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/gluon_trigger.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/framed_gluons.py
@@ -84,7 +84,6 @@ gluon-threshold:
 	$(PYTHON) -B controls/flux_splitting.py
 	$(PYTHON) -B controls/crossed_threshold.py
 	$(PYTHON) -B controls/odd_edge.py
-	$(MAKE) boosted-stress
 
 boosted-stress:
 	$(PYTHON) -B controls/boosted_stress.py

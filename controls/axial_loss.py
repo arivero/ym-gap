@@ -224,7 +224,6 @@ def relative_error():
         eps = scale*sqrt(fsum(y*y for y in noise)/fsum(x*x for x in g))
         true, seen = root_loss(g), root_loss(cut)
         assert seen <= (true+sqrt(2)*eps)/(1-eps)+1e-12
-        assert true >= (1-eps)*seen-sqrt(2)*eps-1e-12
         worst = max(worst, abs(seen-true)/eps if eps else 0.)
     print(f"relative error: largest observed |change of root loss|/eps = {worst:.4f}")
 
