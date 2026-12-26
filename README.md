@@ -68,6 +68,8 @@ would give $\Delta_\alpha\ge1/(5U)$ in every selected phase. [Four side doubling
 
 [Grouping the zeros of two Wilson cubes](notes/grouped-zeros.md) ([PDF](notes/grouped-zeros.pdf)) expresses the full difference to accuracy $1/n$ through $O(\log^2 n)$ signed contour moments on the bare coupling plane. One circular moment suffices for both [ring tests](controls/grouped_zeros.py). The interacting moments still need bounds.
 
+[A contour with bounded cancellation](notes/cube-contour.md) ([PDF](notes/cube-contour.pdf)) gives a stability criterion for the signed moments and controls the cost of the soluble ring comparison as its size grows. The Wilson derivative outside the small disk still needs a bound. [Quadrature check](controls/cube_contour.py)
+
 The [independent planar test](NEXT_STEPS.md#independent-planar-test) asks how much of a late stress prediction is lost under one axial shift. Try [two readings](notes/axial-loss.md) or an [odd trial on one time slice](notes/planar-trials.md). Both routes start with analytic bounds. The [numerical evidence](NEXT_STEPS.md#when-numerical-work-would-help) helps choose trial shapes. The [13 December checkpoint](NEXT_STEPS.md#what-this-pass-established), [research discussions](NEXT_STEPS.md#research-discussions) and [source map](reference/README.md) record earlier work.
 
 * **One finite table would suffice.** [The two-band experiment](notes/stopped-purity.md) approximates every thermal probability in a fixed comparison box, including [the spatial momentum classes and 27 electric-flux sectors](notes/twisted-purity.md). A bound on the change under exchanging two observations would give a [positive loss at every depth](notes/box-purity.md). The required smallness on the interacting law remains open.
