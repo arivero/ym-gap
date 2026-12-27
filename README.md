@@ -12,6 +12,12 @@ $$
 
 This project takes up [PionGap's open Wilson estimate](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/NEXT.md#can-an-energy-density-estimate-give-the-pure-yangmills-gap). The pure Wilson law contains only gauge links. **A positive rate uniform in growing spatial volume remains unproved.** The calculations below are working derivations. External review of the new deductions is still needed.
 
+## How much of a Higgs loop can a gap constrain?
+
+[A gap and six Euclidean readings for a Higgs loop](notes/higgs-loop.md) ([PDF](notes/higgs-loop.pdf) · [TeX](notes/higgs-loop.tex)) bounds a radial Higgs loop in a weak scalar portal. After accounting for the light channels, suppose the remaining spectral measure is positive and starts at mass at least $G$. On $0\le p_E^2\le G^2$, at most six readings give two quadrature estimates. The five-point estimate misses the integral by at most $1/288$ of their difference.
+
+The full loop contribution requires matched contact terms. Light matter can lower the source threshold, and the bound on a positive channel alone cannot establish cancellation between bosons and fermions.
+
 ## How much of a distant stress signal must one box detect?
 
 [A local detector for the second stress mass scale](notes/local-detector.md) ([PDF](notes/local-detector.pdf) · [TeX](notes/local-detector.tex)) combines the energy density with a reading weighted by invariant mass squared. Under the local charge and spectral hypotheses, a normalized squared overlap of at least $c\,t^{-3/2}$ for some $c>0$ at arbitrarily late times can certify a positive gap even when one lighter shell dominates. The normalization uses a Gram bound for spatial translates over a cube growing faster than $\sqrt t$ in fixed units. The sharp constant allows trials whose support grows with time.
