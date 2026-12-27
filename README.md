@@ -12,6 +12,10 @@ $$
 
 This project takes up [PionGap's open Wilson estimate](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/NEXT.md#can-an-energy-density-estimate-give-the-pure-yangmills-gap). The pure Wilson law contains only gauge links. **A positive rate uniform in growing spatial volume remains unproved.** The calculations below are working derivations. External review of the new deductions is still needed.
 
+## Can finitely many tensor poles exhaust the low stress spectrum?
+
+[The first accumulation of spin-two masses and the Yang–Mills gap](notes/spin-accumulation.md) ([PDF](notes/spin-accumulation.pdf) · [TeX](notes/spin-accumulation.tex)) shows that under the local translation-charge hypotheses, infinitely many distinct masses occur in the spin-two stress spectrum below every $M>2\Delta$. Their first accumulation point lies in $[\Delta,2\Delta]$. A matrix of local energy-density and trace readings probes this point at late times. The result allows discrete accumulation and leaves the positivity of $\Delta$ open.
+
 ## How much spin-two absorption must occur below twice a proposed gap?
 
 [A finite-energy test with two weak dilaton probes](notes/dilaton-spin-window.md) uses the Euler anomaly to normalize the scattering amplitude. Assume the states reached by the pair have mass at least $G$ and the amplitude obeys crossing and the stated fixed-transfer dispersion relation. If the measured combination $D=3C/2-B$ of its six- and eight-derivative coefficients exceeds $1.41271$, the pair must excite total angular momentum two below $2G$. At $D=2$ this channel carries at least 7.63% of the anomaly weight in that interval.
