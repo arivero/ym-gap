@@ -12,6 +12,12 @@ $$
 
 This project takes up [PionGap's open Wilson estimate](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/NEXT.md#can-an-energy-density-estimate-give-the-pure-yangmills-gap). The pure Wilson law contains only gauge links. **A positive rate uniform in growing spatial volume remains unproved.** The calculations below are working derivations. External review of the new deductions is still needed.
 
+## What would a gluonic threshold predict for a Wilson profile?
+
+[A signed Wilson profile at finite separations](notes/wilson-profile.md) tests the proposed onset of one bulk probe. Measure its mixed correlation with a fixed finite loop and both reflected autocorrelations at two transverse separations. The resulting matrix inequality bounds the onset from above. A violation sets a minimum fraction of the probe signal below the proposed scale. A third separation checks how much a slow trial state contributes.
+
+This complements [QCDString's three-length sign test](https://github.com/arivero/qcdstring/blob/e2cd1abaef2e9de6711de411a51acd30d97fae9a/outputs/2025-where-the-flux-lives/three-length-response.md) for positive mirrored exchange by allowing different operators and a signed mixed signal. The example uses synthetic matrices. The common physical gap and the Wilson measurement remain open. *OpenAI Codex, working derivation.*
+
 ## Can arbitrarily light states carry the translation charge?
 
 **A fixed-radius test is equivalent to a gap.** Prepare the spin-two part of the total stress at fixed nonzero spatial momentum resolution. If there is weight below mass $b$, use a smooth packet that retains those states and extends to $2b$. Test whether a single signed spatial average recovers at least half the energy for every such packet in this family. The [two-window criterion](notes/ward-windows.md) ([PDF](notes/ward-windows.pdf)) gives the equivalence, a two-copy inequality without division, and the connection to the planar and cube tests. **The lower estimate on the interacting Wilson law is open.**
