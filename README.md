@@ -12,6 +12,12 @@ $$
 
 This project takes up [PionGap's open Wilson estimate](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/NEXT.md#can-an-energy-density-estimate-give-the-pure-yangmills-gap). The pure Wilson law contains only gauge links. **A positive rate uniform in growing spatial volume remains unproved.** The calculations below are working derivations. External review of the new deductions is still needed.
 
+## How much of a distant stress signal must one box detect?
+
+[A local detector for the second stress mass scale](notes/local-detector.md) ([PDF](notes/local-detector.pdf) · [TeX](notes/local-detector.tex)) combines the energy density with a reading weighted by invariant mass squared. Under the local charge and spectral hypotheses, a normalized squared overlap of at least $c\,t^{-3/2}$ for some $c>0$ at arbitrarily late times can certify a positive gap even when one lighter shell dominates. The normalization uses a Gram bound for spatial translates over a cube growing faster than $\sqrt t$ in fixed units. The sharp constant allows trials whose support grows with time.
+
+Under the [buffered information bound](notes/area-information.md), the calibrated local perturbations on fine Wilson links have a Fisher cost bounded above and away from zero. Applying the criterion to predictions from two Wilson slices also requires the [moving-boundary identity](notes/charge-through-seam.md) and matched continuum limits. The required late-time overlap remains open.
+
 ## Can finitely many tensor poles exhaust the low stress spectrum?
 
 [The first accumulation of spin-two masses and the Yang–Mills gap](notes/spin-accumulation.md) ([PDF](notes/spin-accumulation.pdf) · [TeX](notes/spin-accumulation.tex)) shows that under the local translation-charge hypotheses, infinitely many distinct masses occur in the spin-two stress spectrum below every $M>2\Delta$. Their first accumulation point lies in $[\Delta,2\Delta]$. A matrix of local energy-density and trace readings probes this point at late times. The result allows discrete accumulation and leaves the positivity of $\Delta$ open.
