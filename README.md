@@ -12,6 +12,10 @@ $$
 
 This project takes up [PionGap's open Wilson estimate](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/NEXT.md#can-an-energy-density-estimate-give-the-pure-yangmills-gap). The pure Wilson law contains only gauge links. **A positive rate uniform in growing spatial volume remains unproved.** The calculations below are working derivations. External review of the new deductions is still needed.
 
+## Can a finite Wilson box certify a gap?
+
+[Two antipodal layers of Wilson plaquettes](notes/antipodal-layers.md) ([PDF](notes/antipodal-layers.pdf) · [TeX](notes/antipodal-layers.tex)) gives a sufficient bound in terms of connected plaquette correlations on two opposite layers. A second test compares ordinary partition functions at different time periods on the same spatial box. Both use the [one-box theorem](notes/box-purity.md). The needed estimates on the continuum Wilson trajectory remain open.
+
 ## Can a local stress measurement certify a gap?
 
 [Preparing a stress state and measuring its energy halfway through propagation](notes/stress-preparation.md) ([PDF](notes/stress-preparation.pdf) · [TeX](notes/stress-preparation.tex)) gives a lower bound on the physical gap from one sufficiently small two-point reading and upper bounds on the spatial variation of a three-point reading at successive doubled times. A curl sum rule also allows a logarithmic loss in the normalized three-point estimate, with an explicit scale budget from one finite-time density curvature. A massive scalar pair demonstrates the role of spatial averaging. An exactly solvable gauge transfer model has a moving plaquette and a calculable width. The required upper bounds on the interacting Wilson theory remain open.
