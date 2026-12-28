@@ -12,6 +12,10 @@ $$
 
 This project takes up [PionGap's open Wilson estimate](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/NEXT.md#can-an-energy-density-estimate-give-the-pure-yangmills-gap). The pure Wilson law contains only gauge links. **A positive rate uniform in growing spatial volume remains unproved.** The calculations below are working derivations. External review of the new deductions is still needed.
 
+## How precisely can a continuous threshold be located?
+
+[Mass ratios and spectral thresholds](notes/thresholds.md) compares QCD mass ratios, bounds finite-period contamination and gives pole estimates on a fixed time grid. For a positive continuum onset with two-sided power bounds on a common interval, the sharp mass ambiguity is of order $1/\log^2(1/\varepsilon)$ at uniform absolute error $\varepsilon$. A quantitative bound on the next term improves the rate. These precision estimates require independent information about the spectral channel.
+
 ## How accurately can Euclidean readings locate an isolated glueball?
 
 [Locating one pole under an arbitrary positive tail](notes/isolated-pole.md) ([PDF](notes/isolated-pole.pdf) · [TeX](notes/isolated-pole.tex)) gives a sharp error rate when a pole of mass $m$ lies below an independently established threshold $b$ for all remaining weight. A zero-spatial-momentum shear correlator at positive time is one possible input. The rate depends on $m/b$ and on whether the residue is known. The estimate cannot certify the assumed separation or exclude states invisible to the probe.
