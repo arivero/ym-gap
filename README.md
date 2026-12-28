@@ -12,6 +12,16 @@ $$
 
 This project takes up [PionGap's open Wilson estimate](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/NEXT.md#can-an-energy-density-estimate-give-the-pure-yangmills-gap). The pure Wilson law contains only gauge links. **A positive rate uniform in growing spatial volume remains unproved.** The calculations below are working derivations. External review of the new deductions is still needed.
 
+## Can light electric flux coexist with a local gap?
+
+[The neutral Wilson transfer and soft electric flux](notes/neutral-flux.md) ([PDF](notes/neutral-flux.pdf) · [TeX](notes/neutral-flux.tex)) shows that if one nonzero flux sector becomes soft relative to the neutral gap on a cubic torus, all 27 sectors have low states. We construct a center label whose limiting joint distributions in this regime are those of a cubic random walk. A uniform positive neutral gap and a bound on the growth of the neutral thermal trace would suffice for the local physical gap, even if charged states retain thermal weight. The required neutral estimates remain open.
+
+[The fixed-box test with electric and magnetic twists](notes/neutral-bridge.md) ([PDF](notes/neutral-bridge.pdf) · [TeX](notes/neutral-bridge.tex)) pairs each magnetic twist with one electric sector so the [one-box enlargement](notes/box-purity.md) works in every time direction. A sufficiently small deficit at one physical size would imply the neutral estimates above. The phase average is at least $1/27$, but the required deficit bound remains open.
+
+[Flat connections and projected Wilson purities](notes/flat-wilson.md) ([PDF](notes/flat-wilson.pdf) · [TeX](notes/flat-wilson.tex)) computes the leading fixed-lattice coefficients for all 729 twists. The projected purity and matched-flux excess both vanish as $\beta^{-4}$. Their ratio reduces to a rational combination of scalar graph determinants on 117 covers.
+
+[Magnetic dominance at weak coupling](notes/twist-shape.md) ([PDF](notes/twist-shape.pdf) · [TeX](notes/twist-shape.tex)) reduces those covers to ten shapes. At spatial to temporal aspect ratio two, the limiting coefficient ratio is about $3.08\times10^{10}$. In wide boxes the matched-flux coefficient grows as the fourth power of the aspect ratio while the purity coefficient has an extra exponential suppression. Both calculations take weak coupling first at fixed lattice sizes. The physical limit with a running coupling remains open.
+
 ## What can one hotter box tell us about colder boxes?
 
 [One hotter Wilson box and the sharp limits of a thermal measurement](notes/hotter-box.md) ([PDF](notes/hotter-box.pdf) · [TeX](notes/hotter-box.tex)) gives the largest allowed excited-state weight at an earlier time period that guarantees the target purity. At half the target period, an excited-state sum relative to the ground state of at most $\sqrt{10}-3$ also controls every later adjacent-period heat-capacity reading for even target lengths of at least eight lattice steps. A uniform estimate of that weight on the interacting Wilson trajectory remains open.
