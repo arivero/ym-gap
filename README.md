@@ -14,6 +14,8 @@ This project takes up [PionGap's open Wilson estimate](https://github.com/ariver
 
 ## Can light electric flux coexist with a local gap?
 
+[The neutral thermal sector retains the whole local energy spectrum](notes/reflected-flux.md) ([PDF](notes/reflected-flux.pdf) · [TeX](notes/reflected-flux.tex)) shows that on every energy interval the neutral contribution retains at least $1/27$ of the full matched local reading in the physical limits. Both contributions use the same thermal normalization. The result requires no bound on the charged probability and leaves the neutral decay rate open.
+
 [The neutral Wilson transfer and soft electric flux](notes/neutral-flux.md) ([PDF](notes/neutral-flux.pdf) · [TeX](notes/neutral-flux.tex)) shows that if one nonzero flux sector becomes soft relative to the neutral gap on a cubic torus, all 27 sectors have low states. We construct a center label whose limiting joint distributions in this regime are those of a cubic random walk. A uniform positive neutral gap and a bound on the growth of the neutral thermal trace would suffice for the local physical gap, even if charged states retain thermal weight. The required neutral estimates remain open.
 
 [The fixed-box test with electric and magnetic twists](notes/neutral-bridge.md) ([PDF](notes/neutral-bridge.pdf) · [TeX](notes/neutral-bridge.tex)) pairs each magnetic twist with one electric sector so the [one-box enlargement](notes/box-purity.md) works in every time direction. A sufficiently small deficit at one physical size would imply the neutral estimates above. The phase average is at least $1/27$, but the required deficit bound remains open.
