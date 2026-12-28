@@ -12,6 +12,10 @@ $$
 
 This project takes up [PionGap's open Wilson estimate](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/NEXT.md#can-an-energy-density-estimate-give-the-pure-yangmills-gap). The pure Wilson law contains only gauge links. **A positive rate uniform in growing spatial volume remains unproved.** The calculations below are working derivations. External review of the new deductions is still needed.
 
+## What can one hotter box tell us about colder boxes?
+
+[One hotter Wilson box and the sharp limits of a thermal measurement](notes/hotter-box.md) ([PDF](notes/hotter-box.pdf) · [TeX](notes/hotter-box.tex)) gives the largest allowed excited-state weight at an earlier time period that guarantees the target purity. At half the target period, an excited-state sum relative to the ground state of at most $\sqrt{10}-3$ also controls every later adjacent-period heat-capacity reading for even target lengths of at least eight lattice steps. A uniform estimate of that weight on the interacting Wilson trajectory remains open.
+
 ## Can a finite Wilson box certify a gap?
 
 [Two antipodal layers of Wilson plaquettes](notes/antipodal-layers.md) ([PDF](notes/antipodal-layers.pdf) · [TeX](notes/antipodal-layers.tex)) gives a sufficient bound in terms of connected plaquette correlations on two opposite layers. A second test compares ordinary partition functions at different time periods on the same spatial box. Both use the [one-box theorem](notes/box-purity.md). The needed estimates on the continuum Wilson trajectory remain open.
