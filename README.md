@@ -22,6 +22,8 @@ This project takes up [PionGap's open Wilson estimate](https://github.com/ariver
 
 [Magnetic dominance at weak coupling](notes/twist-shape.md) ([PDF](notes/twist-shape.pdf) · [TeX](notes/twist-shape.tex)) reduces those covers to ten shapes. At spatial to temporal aspect ratio two, the limiting coefficient ratio is about $3.08\times10^{10}$. In wide boxes the matched-flux coefficient grows as the fourth power of the aspect ratio while the purity coefficient has an extra exponential suppression. Both calculations take weak coupling first at fixed lattice sizes. The physical limit with a running coupling remains open.
 
+[An all-coupling bound for mixed Wilson twists](notes/mixed-twists.md) ([PDF](notes/mixed-twists.pdf) · [TeX](notes/mixed-twists.tex)) bounds the mixed rank-two sum by eight times the ordinary electric twist sum. Two choices of time axis give a bound on the matched sectors without a temperature interpolation. A separate estimate of the neutral thermal weight is still needed.
+
 ## What can one hotter box tell us about colder boxes?
 
 [One hotter Wilson box and the sharp limits of a thermal measurement](notes/hotter-box.md) ([PDF](notes/hotter-box.pdf) · [TeX](notes/hotter-box.tex)) gives the largest allowed excited-state weight at an earlier time period that guarantees the target purity. At half the target period, an excited-state sum relative to the ground state of at most $\sqrt{10}-3$ also controls every later adjacent-period heat-capacity reading for even target lengths of at least eight lattice steps. A uniform estimate of that weight on the interacting Wilson trajectory remains open.
