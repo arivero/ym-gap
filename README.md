@@ -12,6 +12,10 @@ $$
 
 This project takes up [PionGap's open Wilson estimate](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/NEXT.md#can-an-energy-density-estimate-give-the-pure-yangmills-gap). The pure Wilson law contains only gauge links. **A positive rate uniform in growing spatial volume remains unproved.** The calculations below are working derivations. External review of the new deductions is still needed.
 
+## How accurately can Euclidean readings locate an isolated glueball?
+
+[Locating one pole under an arbitrary positive tail](notes/isolated-pole.md) ([PDF](notes/isolated-pole.pdf) · [TeX](notes/isolated-pole.tex)) gives a sharp error rate when a pole of mass $m$ lies below an independently established threshold $b$ for all remaining weight. A zero-spatial-momentum shear correlator at positive time is one possible input. The rate depends on $m/b$ and on whether the residue is known. The estimate cannot certify the assumed separation or exclude states invisible to the probe.
+
 ## How much of a Higgs loop can a gap constrain?
 
 [A gap and six Euclidean readings for a Higgs loop](notes/higgs-loop.md) ([PDF](notes/higgs-loop.pdf) · [TeX](notes/higgs-loop.tex)) bounds a radial Higgs loop in a weak scalar portal. After accounting for the light channels, suppose the remaining spectral measure is positive and starts at mass at least $G$. On $0\le p_E^2\le G^2$, at most six readings give two quadrature estimates. The five-point estimate misses the integral by at most $1/288$ of their difference.
