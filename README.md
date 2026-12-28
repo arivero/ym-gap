@@ -12,6 +12,10 @@ $$
 
 This project takes up [PionGap's open Wilson estimate](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/NEXT.md#can-an-energy-density-estimate-give-the-pure-yangmills-gap). The pure Wilson law contains only gauge links. **A positive rate uniform in growing spatial volume remains unproved.** The calculations below are working derivations. External review of the new deductions is still needed.
 
+## Can a local stress measurement certify a gap?
+
+[Preparing a stress state and measuring its energy halfway through propagation](notes/stress-preparation.md) ([PDF](notes/stress-preparation.pdf) · [TeX](notes/stress-preparation.tex)) gives a lower bound on the physical gap from one sufficiently small two-point reading and upper bounds on the spatial variation of a three-point reading at successive doubled times. A curl sum rule also allows a logarithmic loss in the normalized three-point estimate, with an explicit scale budget from one finite-time density curvature. A massive scalar pair demonstrates the role of spatial averaging. An exactly solvable gauge transfer model has a moving plaquette and a calculable width. The required upper bounds on the interacting Wilson theory remain open.
+
 ## How precisely can a continuous threshold be located?
 
 [Mass ratios and spectral thresholds](notes/thresholds.md) compares QCD mass ratios, bounds finite-period contamination and gives pole estimates on a fixed time grid. For a positive continuum onset with two-sided power bounds on a common interval, the sharp mass ambiguity is of order $1/\log^2(1/\varepsilon)$ at uniform absolute error $\varepsilon$. A quantitative bound on the next term improves the rate. These precision estimates require independent information about the spectral channel.
