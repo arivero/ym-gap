@@ -22,7 +22,7 @@ $$
 $$
 Here $r_0$ is the fixed reference length and $C_*$ is a pressure. Indeed $g$ decreases and is convex. With $n-2l\ge n/2$, the difference in (1) is bounded by $(8l/n)g(n/4)$, using spectral powers at fractional times. Apply the density bound [diagonal-pressure §§7–8](diagonal-pressure.md). This also permits windows of order $R$ at fixed spatial volume $|\Omega|$, with cost $O(R^{-\alpha})$.
 
-In the shear application, (13) replaces the product of two electric readings by three products, each containing at least one vacuum prediction. Under the normalization and matching hypotheses stated below, clipping the resulting conditional mean recovers the full reflected two-point measurement in (15). Both the drift measurement and the shear replacement have versions using only conditional averages on the finite periodic lattice, with no supplied vacuum wave function.
+In the shear application, (13) replaces the product of two electric readings by three products, each containing at least one vacuum prediction. Under the normalization and matching hypotheses stated below, clipping the resulting conditional mean recovers the full reflected two-point measurement in (15). The one-step estimate (5b) permits one prescribed insertion time. Both the drift measurement and the shear replacement have versions using only conditional averages on the finite periodic lattice, with no supplied vacuum wave function.
 
 The estimate concerns the part of the prediction that changes when the remote end of the Wilson path is prescribed. It allows arbitrary dependence of the ground-state transition on the current spatial configuration. A gap still requires control of that dependence.
 
@@ -89,6 +89,31 @@ $$
                             -\mathbb E_0[Y_e\mid z]\big).            \tag{6}
 $$
 Both continuations use the **same complete surface** $z$. In particular the left side in (5) for this arm is the integrated mean square of the difference of these conditional link predictions, weighted by $b/[2(1-s)^2]$. It is invariant under the common site gauges.
+
+## The estimate on one specified step
+
+A further monotonicity removes the need to average the insertion time. The entropy slope on the time grid is due to Magicalliuning's [WilsonBufferedWalls, derivation of (7)](https://gist.github.com/Magicalliuning/dff569cfaf80332a5502f7fff15ebe2f/dfcc9a7276802db23b268bf2c21585f658e9f0a4#file-wilsonbufferedwalls-zh-md) and [Finite Wilson lattices, 02-wall](https://gist.github.com/Magicalliuning/f996ab8a71e48694d69965e9c893d3f4/b1f1e2d8da6682466272ab29aa35ca744c13216b#file-02-wall-md), which credit OpenAI Codex (GPT-6.3 Astra). See the [earlier use on the exchanged circle](stopped-purity.md#2-thickening-both-slices-costs-little-on-the-exchanged-circle). Here one can see the monotonicity separately at every position inside a Wilson step.
+
+Fix the Gaussian surface $Z$ at fraction $s$ and move the earlier raw cut back by one step. If $x'$ is the farther cut and $x$ the nearer one, then
+$$
+ \nabla_Z\log p_{k+1+s}(x',Z)
+   =\mathbb E_n[\nabla_Z\log p_{k+s}(x,Z)\mid x',Z] .
+$$
+Indeed, the intermediate conditional density is proportional to $p_1(x',x)p_{k+s}(x,Z)\,d\pi(x)$, since the complementary arc cancels. Differentiate the convolution to obtain the displayed identity. Jensen applies also to a fixed component or a rotation chosen from $Z$. In particular the left side of (4), integrated over one step, decreases with the age of the arm. For integers $1\le m<k\le n-m$ in the interior, the secant gives
+$$
+   \Phi(k)-\Phi(k+1)
+     \le\frac{\Phi(m)-\Phi(n-m)}{k-m}
+     \le\frac{g(2m)-g(n)}{k-m}.                                   \tag{5a}
+$$
+
+At one specified spatial site $x$ use the three links out of it. For $d=ak$ at large fixed multiples of $r_0$ up to $R/2$, choose $m=\lfloor k/2\rfloor$. Apply (4), divide by $V/a^3$ by translation invariance and use the density bound at time $2am$. This gives
+$$
+ \limsup_{a\downarrow0}\frac{1}{b a^4}
+    \int_0^1\mathbb E_n\sum_{e\ {\rm out\ of}\ x}
+      \|\nabla_{Z_e}\log p_{k+s}\|^2\,ds
+      \le C C_*(d/r_0)^{-1-\alpha}.                               \tag{5b}
+$$
+Use convergent step lengths if necessary. The fourth power comes from $a^3$ for one site and a further factor $a$ from the secant. For $d$ in a fixed bounded interval with lower end greater than $r_0/2$, a constant on the right suffices. Choose $m$ with $r_0/2\le am<d$ and fixed positive slack to $d$, and apply (3) of the pressure proof. For an older arm use monotonicity from age $\lfloor n/2\rfloor$, as long as both integer arms are present. Reversal gives the same bound on the other side. Equation (5b) averages over the internal Gaussian fraction only. No average over lattice placements is involved.
 
 ## Measurements during a sequence of steps
 
@@ -218,36 +243,25 @@ in place of $I J$. Do this before taking the conditional mean on the two cuts. T
 
 To prove the rule, the difference at the level of readings is $(I-I^0)(J-J^0)$. For a term within one step, condition on that surface and the two outside cuts. For the cross term, condition on both surfaces and the cuts. The outer arms are independent in these conditional laws, with the original middle path integrated between the surfaces in the cross term. Differentiating the two heat amplitudes in (3) shows that the conditional means of $I-I^0$ and $J-J^0$ are precisely the corresponding angular derivatives of the short and long relative log kernels. This is where subtraction of each side's **own** vacuum reading matters. It leaves all linear terms intact even when $s\ne 1/2$.
 
-Consequently (10) bounds the $L^1$ error of the **conditional mean on the cuts** after rescaling, with the normalization hypothesis above. The raw stochastic difference need not be small in absolute value. Time averaging at one spatial point works as well as a space-time packet. For that version use $M=1$ in (5), which gains $a^3$ in each integrated squared estimate, and divide by the number of placements in a fixed physical time interval, which gains another factor of order $a$. The constants may depend on the width of that interval.
+Consequently (10) bounds the $L^1$ error of the **conditional mean on the cuts** after rescaling, with the normalization hypothesis above. The raw stochastic difference need not be small in absolute value. In fact (5b) gives this bound at **one prescribed lattice site and time** inside the physical support. Write $t$ here for the physical time from the first cut. The short and long ages differ from $t$ and $R/2-t$ by at most one step. At fixed physical $t>r_0/2$ with slack, their angular second moments averaged over the Gaussian fractions are bounded on the fine tails by $C_t b a^4$ and $C_t b a^4(R/r_0)^{-1-\alpha}$, respectively. Use the same tail truncation as in (10). Cauchy–Schwarz for the two factors, then multiplication by $|Z_S|/(16b)$, proves (14) below. Only the two marginal bounds are needed when the surfaces are different.
 
 ## Recovering the physical two-point measurement
 
-Let $G(t)$ be the conditional mean of a literal normalized insertion at a fixed interior time $t$ in physical units, under the two-cut probability. The [reflected Gram identity](transfer.md) identifies its squared $L^2$ norm with the normalized squared Hilbert–Schmidt norm of the inserted half-circle kernel. Use the same spatial placement or fixed spatial packet throughout. Take the following matching assumptions explicitly.
+Let $G(t)$ be the conditional mean of a literal normalized insertion at a fixed interior time $t$ in physical units, under the two-cut probability. The [reflected Gram identity](transfer.md) identifies its squared $L^2$ norm with the normalized squared Hilbert–Schmidt norm of the inserted half-circle kernel. Use one specified spatial point or a fixed packet with uniformly bounded sum of absolute weights. Require bounded approximants $G_k$ with $\|G_k\|_\infty\le C_k$ and ordered upper limits of $\|G(t)-G_k\|_2$ bounded by $\eta_k\to0$. Use the matched separated-cell estimates for this same placement and reflection. A bound on the mean alone would not suffice.
 
-1. For some fixed $d>0$ the norms at $t-d,t,t+d$ have finite ordered upper limits and the entire interval lies strictly inside the short-arm time range used in (9).
-2. At $t$ there are bounded approximants $G_k$ with $\|G_k\|_\infty\le C_k$ and ordered upper limits of $\|G(t)-G_k\|_2$ bounded by $\eta_k\to0$. Use the matched separated-cell estimates for this same placement and reflection. A bound on the mean alone would not suffice.
-
-Write $G_\varepsilon$ for the average over native placements within $\varepsilon<d/2$ of $t$, and $U_\varepsilon$ for the conditional mean after the replacement (13) with the same average. Equation (10) gives
+Let $U(t)$ be the conditional mean after the replacement (13). The one-step estimate above yields
 $$
-     \limsup_{a\downarrow0}\|U_\varepsilon-G_\varepsilon\|_1
-           \le C_\varepsilon(R/r_0)^{-(1+\alpha)/2}                 \tag{14}
+     \limsup_{a\downarrow0}\|U(t)-G(t)\|_1
+           \le C_t(R/r_0)^{-(1+\alpha)/2}                          \tag{14}
 $$
 for large $R$ under the uniform coefficient hypothesis. A bound on the coefficient only along a common extraction gives the corresponding conclusion on that extraction.
 
-In the transfer eigenbasis a time translation $\delta$ of the insertion multiplies each nonzero entry by $e^{-\delta(E_i-E_j)}$, where $E$ denotes physical energy. Exterior powers discard zero eigenvalues. The estimate
-$$
- |e^{-\delta x}-1|^2
-       \le C(\delta/d)^2(e^{2dx}+e^{-2dx}),\qquad |\delta|\le d/2
-$$
-therefore bounds the ordered upper limit of $\|G_\varepsilon-G(t)\|_2$ by $C_t\varepsilon$ using the two fixed displaced norms. Use admitted grid placements or the corresponding convergent step lengths with positive slack in $d$.
-
 Let $C_M$ project a scalar to the closed disk of radius $M$ or a real value to $[-M,M]$. By contraction, boundedness and distance to the disk, for $M\ge C_k$,
 $$
- \|C_M U_\varepsilon-G(t)\|_2
- \le (2M\|U_\varepsilon-G_\varepsilon\|_1)^{1/2}
-      +\|G_\varepsilon-G(t)\|_2+\|G(t)-G_k\|_2.                   \tag{15}
+ \|C_M U(t)-G(t)\|_2
+   \le (2M\|U(t)-G(t)\|_1)^{1/2}+\|G(t)-G_k\|_2.                   \tag{15}
 $$
-Indeed, the first term bounds the difference of the two clipped averages. The last bounds the clipping error at $G(t)$. Take the fine limit, then the large-period limit, then let $\varepsilon$ decrease to zero and $M$ grow. Each fixed $k$ eventually qualifies. Finally let $k$ grow. This recovers the normalized shear in reflected norm and, by Cauchy–Schwarz, all fixed finite Gram matrices of such preparations. Clipping is on each **conditional mean**. The argument does not give the second moment of the raw difference or permit clipping the bare plaquette factors independently.
+The first term bounds the difference of the two clipped predictions. The second bounds the clipping error at $G(t)$. Take the fine limit, then the large-period limit, then let $M$ grow. Each fixed $k$ eventually qualifies. Finally let $k$ grow. This recovers the normalized shear in reflected norm and, by Cauchy–Schwarz, all fixed finite Gram matrices of such preparations. Clipping is on each **conditional mean**. The argument does not give the second moment of the raw difference or permit clipping the bare plaquette factors independently.
 
 The construction removes the term with two differentiated relative amplitudes. The remaining dynamical issue is possible cancellation between the magnetic part, the vacuum response and the terms linear in one conditional response at late times. No lower bound uniform in preparation time follows from (15).
 
@@ -268,7 +282,7 @@ $$
 $$
 The first constant depends on the fixed angular cutoff $D$. This uses the same Gaussian tail truncation as (10). The choice $l=1$ in the convexity bound preceding (2) makes the first term of order $b a^4(R/r_0)^{-1-\alpha}$ in the fine upper estimate. More precisely, divide by $b a^4$ before taking the fine upper limit and take $D$ sufficiently large.
 
-After the conditioning used to prove (13), the two factors in the conditional error are now the short and long angular log derivatives minus $I^\circ-I^0$ and $J^\circ-J^0$, respectively. Both subtractions are already measurable on the surfaces. The short factor still has the first bound of (9) after summation. The long factor still has the second. Thus (14) and (15) hold for this rule as well. A product of conditional means can be realized with independent replicates conditional on their respective surfaces. All measurements in this version use the same finite Wilson law.
+After the conditioning used to prove (13), the two factors in the conditional error are now the short and long angular log derivatives minus $I^\circ-I^0$ and $J^\circ-J^0$, respectively. Both subtractions are already measurable on the surfaces. The short and long factors still satisfy the preceding one-site bounds and also (9) after summation. Thus (14) and (15) hold for this rule as well. A product of conditional means can be realized with independent replicates conditional on their respective surfaces. All measurements in this version use the same finite Wilson law.
 
 ## Normalization needed for the shear application
 
