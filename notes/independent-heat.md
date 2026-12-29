@@ -129,3 +129,44 @@ This is conditional Jensen on $\mathcal G$, followed by discarding a nonnegative
 For the physical application use the bounded representatives of a fixed separated stress state first. By [one-slice (1)](one-slice.md), and contraction from the two-cut norm to the one-cut norm, their predictions approach the desired vector in the ordered limits and then as the matching level increases. Apply (4)–(8) before increasing that level. In particular for each fixed level the smoothed response has the same limiting norm and admits the stability (7). No uniform boundedness of the literal clover at coinciding times has been invoked. The distance to the subspace in (8) changes by at most the $L^2$ error of approximation. This permits testing the physical predictions, including the [delayed spatial shear measurement](magnetic-shear.md#resolving-a-small-excess-above-lightlike-propagation), with the matching accuracy chosen for each fixed physical time.
 
 The cost in (7) is a **total** squared-distance budget. It does not permit a fixed-size rotation on every link, nor does it bound the dependence of the smoothed prediction on simultaneous changes at large spatial distances. The latter is the unresolved part of an argument based on (8). No upper estimate on single-link noise alone implies a positive spectral edge.
+
+## The prediction in the underlying law itself
+
+The exact random-time channel also permits a comparison without any discarded clock event. Apply the inverse to just the spatial links at time zero. Equivalently, if all links were deconvolved, restore every other link by its forward heat first. Write $Y_0$ for the slice before its final noise and $X_0$ for the usual raw slice. The entire complement is in the original coordinates.
+
+For a matched stress preparation $F$ at a fixed positive time strictly inside the first half, put
+$$
+     f(X_0)=\mathbb E[F\mid X_0],\qquad
+     v(Y_0)=\mathbb E[F\mid Y_0],\qquad
+     h(Y_0)=\mathbb E[f(X_0)\mid Y_0].
+$$
+Use the joint construction with the full Gamma clocks. In this section $h$ includes the average over the clocks. Then
+$$
+       \|f\|_2^2\le\|v\|_2^2\le
+           \|\mathbb E_n[F\mid X_1,X_{1+n/2}]\|_2^2 .              \tag{9}
+$$
+Indeed, the final heat makes $X_0$ conditionally independent of the complementary variables given $Y_0$. Thus $f=\mathbb E[v\mid X_0]$. For the other side, differentiating the density only in the chosen links leaves unchanged every factor having no plaquette incident to the chosen set. All the modified plaquettes are in the exterior of the open half starting at slice 1, with its bounding slices included. The two displayed cuts therefore still separate $F$ from $Y_0$. The marginal used on the right is the original one since integrating out the selected variables preserves all complementary variables jointly.
+
+Assume the fixed-depth [one-slice estimate](one-slice.md) and bounded separated Gram norms at the insertion time $t$ and two nearby fixed placements $t\pm d$. The right side in (9) is the reflected squared norm at placement $t-a$. Moving the two-cut insertion by one mesh changes its normalized Hilbert–Schmidt kernel by $O(a)$ in norm. Indeed its entries acquire factors $e^{a(E_i-E_j)}$ in the energy basis, and for $a<d/2$ use
+$$
+     |e^{ax}-1|^2\le C (a/d)^2(e^{2dx}+e^{-2dx}).
+$$
+The endpoint norms control the sum and the padding removes null transfer modes. The left side of (9) approaches the same reflected squared norm by (1) of the one-slice proof. We have used no convergence rate for a conditional semigroup at a shrinking time. Consequently
+$$
+ \|v-h\|_2^2+\mathbb E\operatorname{Var}(f\mid Y_0)
+     =\mathbb E|v(Y_0)-f(X_0)|^2
+     =\|v\|_2^2-\|f\|_2^2\ \longrightarrow\ 0                     \tag{10}
+$$
+in the ordered limits. This compares the two **actual conditional predictions**, without a uniform bound on the unpadded lattice observable.
+
+A derivative estimate comes with (10). For a fixed collection of heat times write $T_{\boldsymbol\tau}=\exp(\sum_e\tau_e\Delta_e)$. Commutation of invariant derivatives with heat, interpolation in a common fraction of these times and Jensen give
+$$
+    2\sum_e\tau_e \|\nabla_e T_{\boldsymbol\tau} f\|^2
+       \le T_{\boldsymbol\tau}|f|^2-|T_{\boldsymbol\tau}f|^2 .
+$$
+Indeed, differentiate $T_{u\boldsymbol\tau}|T_{(1-u)\boldsymbol\tau}f|^2$ for $0\le u\le1$. Average the inequality using Cauchy with $\mathbb E[\tau_e^{-1}]=1/((m-1)s)$ on each derivative. It follows that
+$$
+       2(m-1)s\,\mathbb E_\nu\sum_e\|\nabla_e h\|^2
+                   \le\mathbb E\operatorname{Var}(f\mid Y_0).       \tag{11}
+$$
+Smooth approximation suffices at each finite cutoff. The entire sum comes at one cost. This controls the heat average $h$ in the correlated prior. It gives no volume-independent Poincaré inequality there.
