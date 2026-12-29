@@ -1,6 +1,6 @@
 # Physical Wilson box estimate and the tilted trace argument
 
-Research handoff, 29 December 2026. **The pure four-dimensional $SU(3)$ mass gap remains open.** The new step below is an inequality for the actual Wilson transfer with a spatial translation. The proposed use of two orientations together is unfinished. The purpose of this note is to give the precise calculation to resume, including the direction of the inequalities.
+Research handoff, 29 December 2026. **The pure four-dimensional $SU(3)$ mass gap remains open.** This note gives an inequality for the actual Wilson transfer with a spatial translation. The [subsequent proof](diagonal-pressure.md) carries out the proposed comparison of the two orientations and gives a power saving over spatial volume under a fixed reference cube bound. The last section below records the original proposal.
 
 ## Target on the original trajectory
 
