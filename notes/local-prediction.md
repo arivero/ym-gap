@@ -134,7 +134,7 @@ Use (6) on $B=(\Theta_c F_m)F_m$. At a particular packed placement translate its
 $$
           E_{Q_m} B= E_\mu[(\Theta_c V_j)V_j]\le E_\mu|V_j|^2 .
 $$
-Each arm has its ordinary joint law with the overlap and they are conditionally independent given it. Reflection **acts on** that overlap. The inequality is Cauchy. No pointwise reflection invariance of the overlap data is required. Choose a placement whose squared norm is at least the average, translating its block back by the inverse stopped-lattice translation. All possible overlaps lie within spatial radius $D+O(1)$ from the test. Thus (6) and (8) give a $V=V_j$ with $\|V\|_2^2\ge G(c)-C D^{-\theta}$ in the same upper error limit. The placement depends only on the probability law.
+Each arm has its ordinary joint law with the overlap and they are conditionally independent given it. Reflection **acts on** that overlap. The inequality is Cauchy. No pointwise reflection invariance of the overlap data is required. Choose a placement whose squared norm is at least the average, translating its block back by the inverse stopped-lattice translation. All possible overlaps lie within spatial radius $D+O(1)$ from the test. Thus (6) and (8) give a $V=V_j$ with $\|V\|_2^2\ge G(c)-C D^{-\theta}$ in the same upper error limit. The maximizing placement can depend on the test and the regulator. It is chosen from the ordinary probability law before a field is observed.
 
 Use the actual forward kernel to define $Y=E[V\mid U_n]$. This is an ordinary bounded function of raw links in the overlap enlarged by the summed physical radii of the stencils, which are $o(h)$. Thus $Y$ is measurable in $\mathcal P_D$ for large $D$. Also
 $$
@@ -218,6 +218,13 @@ $$
        \le G(0)+C' D^{-\theta}.                                  \tag{14}
 $$
 The last inequality uses (7). In particular no conditional area estimate given arbitrary extensive raw pins is assumed.
+
+The same estimates show how the exponents depend on the geometry. For $h=D^{-b}$ and $H=D^c$ with $b,c>0$ use $a_m^{-1}=D^{b+\sigma+o(1)}$. In (5) the surviving cost is $D^{-1+3b+4\sigma+o(1)}$. In (12) the time length adds a factor $D^c$. The first term in (13) costs $O(D^{-c(1+\alpha)})$ per spatial volume. The final displacement in (7) costs $O(D^{-b})$. Taking the square root of the entropy costs in (3) and allowing an arbitrarily small exponent loss in (4), we may therefore take any
+$$
+      0<\theta<\min\left\{b,\ \frac{c(1+\alpha)}2,\
+                                  \frac{1-c-3b-4\sigma}2\right\}.
+$$
+The choices in §1 use $b=1/7,c=2/7$ and then arbitrarily small fixed $\sigma>0$.
 
 ## 6. Consequences and limits
 
