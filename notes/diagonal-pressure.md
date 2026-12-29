@@ -15,7 +15,7 @@ $$
  \limsup_{a\downarrow0}\log Z_{2n}(n)
        \le C (T/r_0)^{3-\alpha},\qquad T\ge C_0 r_0.                 \tag{1}
 $$
-In particular one can take $\alpha=10^{-5}$ with the choices below. This includes $T=R/2$. Take the fine limit first at fixed $R$. The constants are independent of $R$ and $T$ on the admitted tails. The same estimate with twice the constant holds for the log purity deficit $2\log Z_{2n}(n)-\log Z_{2n}(2n)$. Every electric sector is included. This improves the volume power in the [fixed-time estimate](far-information.md). The bound still grows with $T$. **The absolute smallness for the [one-box gap argument](box-purity.md) remains open.**
+In particular one can take $\alpha=10^{-5}$ with the choices below. Use $R\ge4r_0$ and take the fine limit first at fixed $R$. This includes $T=R/2$ since $R/a$ is even. For prescribed $T$ use admissible meshes with $n=T/a$ integral. The estimate also holds along $an\to T$ with $2an\le R$ by applying §7 at a slightly smaller lower scale and increasing the absolute constant. Any extra parity required in the gap application is imposed there. The constants are independent of $R$ and $T$ on the admitted tails. The same estimate with twice the constant holds for the log purity deficit $2\log Z_{2n}(n)-\log Z_{2n}(2n)$. Every electric sector is included. This improves the volume power in the [fixed-time estimate](far-information.md). The bound still grows with $T$. **The absolute smallness for the [one-box gap argument](box-purity.md) remains open.**
 
 The only uniform input on the pressure is the following. For raw axial cube pressure $p_{\rm cube}$, the log integral divided by physical four-volume, assume
 $$
@@ -50,7 +50,7 @@ $$
  G_i(t,j;L)=g_i(t,j;L)/V_i(L).
  \end{split}
 $$
-We omit $j=0$ in unshifted expressions, writing $g_i(t;L)$ and $G_i(t;L)$. At integer lengths the shifted traces are strictly positive. For complex powers use the log modulus wherever a real estimate is stated, omitting the null space of the positive operator. The real-part power with zero shift bounds the absolute trace by spectral positivity and unitarity. No bound at imaginary spatial translations is required.
+We omit $j=0$ in unshifted expressions, writing $g_i(t;L)$ and $G_i(t;L)$. At integer lengths the shifted traces are strictly positive. For complex powers use the log modulus wherever a real estimate is stated, omitting the null space of the positive operator. The real-part power with zero shift bounds the absolute trace by spectral positivity and unitarity. In particular for real $v$ with $\lfloor v\rfloor\ge1$ the unshifted trace at $v$ is at most that at $\lfloor v\rfloor$, since each normalized eigenvalue lies in $[0,1]$. No bound at imaginary spatial translations is required.
 
 ## 3. Comparing finite periods before taking any limit
 
@@ -121,7 +121,7 @@ $$
  G_i(p,Q;NQ)\le H\left(1-c\,\frac Qp+\frac1N\right)+o(1),
  \qquad c=\frac{2(1-\eta)^2}{\pi^2} .                              \tag{10}
 $$
-Here and below the little-oh is on the fine-mesh tail with the finite choices of the step ratios held fixed.
+Throughout, choose the rational grid, then $M$ and the rounding multiple in §5, independently of $r,R$. Hold $r,R$ fixed as $a\downarrow0$. The little-oh errors are uniform in eligible spectator lengths at that fixed $R$, and can depend on $R$, the grid and $M$. Only the limiting contraction factor is needed uniformly in $R$.
 
 **Proof.** Write $V=V_i(NQ)$ and set
 $$
@@ -145,7 +145,7 @@ $$
 $$
 It is bounded, including at the origin, as follows also from the expression
 $\Re[\lambda\arcsin(\lambda/w)-w+\sqrt{w^2-\lambda^2}]$.
-The subharmonic maximum principle gives $u(z)\le H(1+1/N-\mathcal L(z-\eta))+o(1)$. The finite corner points can be removed by the usual vanishing harmonic-measure limit, or by logarithmic barriers. At $w=p/Q-\eta>\lambda$ the integral is at least $\lambda^2/(2w)\ge c Q/p$. This proves (10).
+The subharmonic maximum principle gives $u(z)\le H(1+1/N-\mathcal L(z-\eta))+o(1)$. For the unbounded domain, first truncate at $|w|=D>2\lambda$. On this new arc $u\le H$ and $|\mathcal L|\le C/D$, so adding $C H/D$ suffices for comparison. Let $D\to\infty$. The finite corner points can be removed by the usual vanishing harmonic-measure limit, or by logarithmic barriers. At $w=p/Q-\eta>\lambda$ the integral is at least $\lambda^2/(2w)\ge c Q/p$. This proves (10).
 
 ## 5. A single analytic function across all required slopes
 
@@ -279,3 +279,5 @@ This bounds the full four-direction cost of enlarging the box, with the original
 **Energy.** At physical time $\tau\ge T$ the mean excitation energy per spatial volume above the Perron energy obeys the same upper bound as in (17). Indeed $f(\tau)=V^{-1}\log\operatorname{Tr}P^{\tau/a}$ is decreasing and convex. Thus $-f'(\tau)\le 2f(\tau/2)/\tau$. Apply (6) with $r=T/(20M)$ and round a noninteger half-time down to the preceding step. Only the finite-lattice trace is differentiated.
 
 The argument still allows a scale-invariant thermal trace of order one on boxes with fixed aspect ratio. The next physical target is a bound below $\log(20/19)$ for the **whole** log purity deficit at one admitted physical size, with the margins in [box-purity](box-purity.md). The present estimate supplies no such size.
+
+**Review scope.** Claude Opus 5.6 reviewed the [conditional proof](https://github.com/arivero/ym-gap/blob/2ae0a1c5f8b6ad5cec8c4f30381bf218cfa576ec/notes/diagonal-pressure.md) and its bridge argument on 29 December 2026, taking (2) as an assumption. Its comments prompted clarifications of the rounding, the maximum principle and the order of limits. This was a model review. The underlying reference estimate and the physical gap were outside its scope.
