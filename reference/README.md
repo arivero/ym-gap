@@ -1,5 +1,7 @@
 # Source map
 
+The [29 December comparison](wilson-provenance.md) traces the Gaussian split, diagonal reflection, translated traces and one-box argument to their sources. It checks which Wilson scale is fixed in the two-torus and Lean claims and identifies the additional estimate proved in this project.
+
 [GitHub search, 10–13 December 2026](github-2026-12-13.md) records the Astra and Claude/Fable searches, the attribution for each reused ingredient, and the links to the resulting derivations. [David Shen's November paper](Shen-Wilson-transfer-24692288.md) is an earlier source for the spin-two displacement and the random reveal of two faces.
 
 The [13 December checkpoint](../NEXT_STEPS.md#what-this-pass-established) separates the remaining physical question from the finite checks. The [planar calculation](../notes/transverse-displacement.md) combines the PionGap charge and displacement arguments below with the transverse polarization. The [temporal-line estimate](../notes/temporal-lines.md) carries the PionGap return-integral calculation through a full period of conditional color predictions. The [Navstokgap calculation of time differences and seams](https://github.com/arivero/navstokgap/blob/3bc80139cb14d0134f68a5f6b8b2da4c12fcbb2e/notes/mass-gap-obligations-lattice.md#time-increments-conditioned-on-the-two-site-seams) supplies earlier context for the two-boundary experiment.

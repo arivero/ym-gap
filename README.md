@@ -34,6 +34,8 @@ This project takes up [PionGap's open Wilson estimate](https://github.com/ariver
 
 The [diagonal transfer proof](notes/diagonal-pressure.md) uses the [tilted trace inequality](notes/tilted-trace.md) to compare two reflection directions on the same Wilson lattice. Under the fixed reference cube bound (2), the full log thermal trace on spatial sides $2T$ at Euclidean time $T$ grows at most as $C(T/r_0)^{3-10^{-5}}$ in the ordered limits. This proves decay per unit spatial volume. The absolute smallness required in [one physical box](notes/box-purity.md) remains open.
 
+The [source comparison](reference/wilson-provenance.md) credits the earlier Gaussian, reflection and purity arguments and checks the physical scale in recent GitHub and Hexagon claims.
+
 [Sparse path products in all four directions](notes/sparse-wilson-separator.md) give an exact conditional separation of a gauge-orbit cut from the far exterior. The random observation uses fewer matrices than one spatial slice by a factor tending to zero, in expectation. Equations (2) and (8) control the **absolute** variance and information errors at fixed physical size. The remaining information in physical units is open. The estimates keep the Wilson law and all winding sectors.
 
 [Two antipodal layers of Wilson plaquettes](notes/antipodal-layers.md) ([PDF](notes/antipodal-layers.pdf) · [TeX](notes/antipodal-layers.tex)) gives a sufficient bound in terms of connected plaquette correlations on two opposite layers. A second test compares ordinary partition functions at different time periods on the same spatial box. Both use the [one-box theorem](notes/box-purity.md). The needed estimates on the continuum Wilson trajectory remain open.

@@ -2,6 +2,8 @@
 
 Research handoff, 29 December 2026. **The pure four-dimensional $SU(3)$ mass gap remains open.** This note gives an inequality for the actual Wilson transfer with a spatial translation. The [subsequent proof](diagonal-pressure.md) carries out the proposed comparison of the two orientations and gives a power saving over spatial volume under a fixed reference cube bound. The last section below records the original proposal.
 
+The [source comparison](../reference/wilson-provenance.md#where-the-diagonal-argument-comes-from) gives the earlier shifted-trace, Gaussian and reflection constructions. The calculation in (1)–(3) uses a relative entropy difference along the actual translated bridge.
+
 ## Target on the original trajectory
 
 Use the positive Wilson law with action $\beta\sum_p(1-\operatorname{ReTr}U_p/3)$ and the same returning coupling $\beta_{a,R}$ on every comparison box at a given cutoff. Set $b=\beta/3$. For one admissible physical T, take even $n=T/a$, spatial sides $2n$, time length n or $2n$. Let P denote the transfer divided by its Perron value and $Z_n=\operatorname{Tr}P^n$. A ground state transform to a Markov operator gives identical traces. The [one-box calculation](box-purity.md) needs

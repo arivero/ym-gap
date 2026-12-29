@@ -22,6 +22,8 @@ Here $h$ is the fixed physical spacing of the original stress test. The derivati
 
 **Sources of the construction.** The exchange identity is from Ernest Yeung's mathphysics project, [YM-R13, “Endpoint exchange”][swap]. The small-box strategy and its extensions were found via the Claude Fable 5.2 notes [YM-R112, §3][r112] and [YM-R119, Lemmas 1–2 and Theorem 5][r119]. The one-site enlargement, the transverse estimate and the differentiated short side below follow [YM-R134, (3)–(9)][r134]. Compare [YM-R134L, wider row][r134l] for a bound in the logarithmic cost, and [YM-R127][r127] for handling unrestricted periods. We credit these latter notes to the project. We do not infer their model from the credits on YM-R119. Here we retain the inverse function in the short-side differential inequality through the entire iteration, derive the resulting rate, and apply it directly to the matched moving experiment. All estimates used in this application are derived below.
 
+For the wider history of the purity argument, including the periodic Haldane proof, Grover's higher-dimensional extension, and the closely related two-torus criterion of Bhattacharjee and collaborators, see the [comparison of hypotheses and conclusions](../reference/wilson-provenance.md#the-two-torus-question).
+
 ## 1. What the swap measures
 
 Fix a regulator. For a joint probability $P$ with density $p(x,y)$ in product coordinates, put
