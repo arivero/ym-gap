@@ -78,20 +78,66 @@ trajectory}\label{a-lower-bound-on-topological-fluctuations-along-a-wilson-traje
 \subsection{1. Which curvature is
 needed?}\label{which-curvature-is-needed}
 
-A microscopic model with an anomalous axial phase needs an answer to a
-quantitative question. Once the coloured particles become heavy, is the
-pure gauge vacuum stiff enough to resist a small additional potential
-for that phase? At zero angle, in finite volume, the relevant stiffness
-is an integrated fluctuation. Its normalization includes coincident
-insertions. Short-distance normalization at separated points cannot fix
-it.
+\subsubsection{The starting theory and the
+observable}\label{the-starting-theory-and-the-observable}
 
-We study the ordinary four-dimensional periodic \(SU(3)\) Wilson
-measure. We specify a fine-resolution integer index \(Q_N\) by first
-repairing a bounded neighborhood of rough links \textbf{in the
-observable} and then using a fundamental overlap operator. The original
-gauge integral has neither an admissibility cut nor a fermion
-determinant at zero angle. Let \[
+Four-dimensional pure Yang--Mills theory describes a colour gauge field
+with no dynamical quarks. With Hermitian generators normalized by
+\(\operatorname{tr} T^aT^b=\delta^{ab}/2\), absorb the coupling into the
+connection and put \(D_\mu=\partial_\mu-iA_\mu\),
+\([D_\mu,D_\nu]=-iF_{\mu\nu}\). In Euclidean signature the classical
+action and the topological charge on a smooth \(SU(3)\) bundle are \[
+ S_{\rm YM}=\frac1{2g^2}\int d^4x\,\operatorname{tr} F_{\mu\nu}F_{\mu\nu},
+ \qquad
+ Q=\frac1{16\pi^2}\int d^4x\,\operatorname{tr}F_{\mu\nu}\widetilde F_{\mu\nu},
+ \quad \widetilde F_{\mu\nu}=\tfrac12\epsilon_{\mu\nu\rho\sigma} F_{\rho\sigma}.
+\] The orientation sets the sign of the integer Q. In
+\href{https://doi.org/10.1103/PhysRevD.10.2445}{Wilson's lattice
+regularization} the variables are parallel transports \(U_e\in SU(3)\)
+along edges. The ordered product \(U_p\) around a square measures its
+curvature. In the
+\href{https://arxiv.org/pdf/hep-lat/0509075\#page=5}{usual
+normalization} the plaquette weight uses the action
+\(\beta\sum_p(1-\operatorname{Re}\operatorname{tr}U_p/3)\) with
+\(\beta=6/g_0^2\). Expanding a smooth plaquette to second order in its
+area gives the normalization above.
+
+The angle \(\theta\) weights a sector by \(e^{i\theta Q}\). Two
+derivatives of the negative log partition function per unit volume at
+zero give the
+\href{https://arxiv.org/pdf/hep-th/0204125\#page=3}{topological
+susceptibility}. It measures the curvature of the vacuum energy. If a
+canonically normalized axion field \(a\) enters only through
+\(\theta+a/f_a\), the
+\href{https://pdg.lbl.gov/2024/reviews/rpp2024-rev-axions.pdf\#page=2}{curvature
+of the axion potential} at a regular CP-preserving minimum is
+\(\chi/f_a^2\). The physical QCD axion involves the susceptibility with
+dynamical quarks. Applying a pure-gauge bound to a theory in which all
+coloured matter is heavy requires matching both the charge and the gauge
+law after decoupling that matter. A bound on \(\chi\) by itself gives no
+decay rate for gauge-invariant correlations at long Euclidean times.
+
+\subsubsection{The additional step}\label{the-additional-step}
+
+The smooth formula for Q does not specify a charge on the rough fields
+sampled by the Wilson integral. We choose a particular local
+modification of the links \textbf{inside the charge measurement} and
+take the integer index of the resulting overlap operator. The
+integration weight stays Wilson. The modification can be discontinuous.
+Agreement with the smooth classical formula cannot ensure agreement of
+integrated fluctuations, since coincident insertions contribute. To
+control this chosen measurement through refinement we assume the
+multiscale estimates in §2. Establishing agreement with a conventional
+continuum charge would require a separate comparison, for example a
+proof that the variance of their difference per physical volume tends to
+zero on the same sequence.
+
+\subsubsection{The question and bound}\label{the-question-and-bound}
+
+Can these fluctuations stay bounded below in physical units as the
+lattice is refined and the volume is enlarged? Write \(Q_N\) for the
+index just described, defined precisely in §3 on the ordinary periodic
+Wilson ensemble. Let \[
  \chi_{N,R}=-\frac1{V_{\rm phys}}\left.
        \frac{d^2}{d\theta^2}\log\mathbb E_{N,R} e^{i\theta Q_N}
                          \right|_{\theta=0}
