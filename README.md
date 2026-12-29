@@ -36,6 +36,10 @@ The [diagonal transfer proof](notes/diagonal-pressure.md) uses the [tilted trace
 
 The [source comparison](reference/wilson-provenance.md) credits the earlier Gaussian, reflection and purity arguments and checks the physical scale in recent GitHub and Hexagon claims.
 
+The [one-slice proof](notes/one-slice.md) uses that power saving to remove the opposite spatial boundary from the prediction of a fixed separated stress state under the matching and charge hypotheses. The actual periodic conditional operators then compose on these propagated states in the ordered limits. This still leaves the contraction rate at late times open.
+
+The [magnetic shear calculation](notes/magnetic-shear.md) asks what can be measured on that slice. Under the strengthened Wilson transfer and normalization assumptions, twice the spatial part recovers the shear in reflected norm at fixed positive time separation. The error falls as a power of the logarithm with exponent $7/11$. The estimate concerns separated correlations and allows a large coincident variance.
+
 The [local effect of closing the time direction](notes/thermal-closure.md) is bounded by the spatial fraction of the observed links times a difference of log traces. On a fixed physical patch this controls the change of a conditional prediction due to the distant time boundary. With the stated shear normalization and matching bounds, (13)–(15) remove a product of two response terms from the reflected stress measurement. Possible cancellation among the remaining terms still prevents a gap conclusion.
 
 [Sparse path products in all four directions](notes/sparse-wilson-separator.md) give an exact conditional separation of a gauge-orbit cut from the far exterior. The random observation uses fewer matrices than one spatial slice by a factor tending to zero, in expectation. Equations (2) and (8) control the **absolute** variance and information errors at fixed physical size. The remaining information in physical units is open. The estimates keep the Wilson law and all winding sectors.

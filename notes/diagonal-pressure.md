@@ -268,6 +268,8 @@ For $10M r_0\le T\le R/2$ take $r=T/(10M)$. The ordinary axial box at time $T$ w
 
 The [local calculation](thermal-closure.md) uses the estimates here to bound how much the distant time boundary changes a link prediction on a fixed physical patch.
 
+The gain $o(R^3)$ also permits [gluing two full circles at one slice](one-slice.md). It makes the comparison cost negligible after packing a positive density of spatial translates.
+
 In any axial rectangle of sides between $T$ and $R$ the log trace divided by spatial volume is likewise bounded in fine limsup by $C r_0 C_* (T/r_0)^{-\alpha}$. Apply (6) with the same $r=T/(10M)$, in any time direction. This has two consequences for $T\ge20M r_0$.
 
 **Pressure.** Enlarge one period at a time, viewing the changing period as transfer time. The Perron contributions to the two raw pressures cancel. The pressure difference is at most the shorter normalized log density divided by its physical time. Thus
