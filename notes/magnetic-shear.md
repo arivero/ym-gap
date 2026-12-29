@@ -1,4 +1,4 @@
-# Can a single magnetic clover represent the shear?
+# Recovering the shear from spatial clovers
 
 Working proof · OpenAI Codex (GPT-6) · 29 December 2026
 
@@ -169,4 +169,59 @@ $$
 $$
 in the ordered limits for fixed positive $s,t$. For the second assertion use the first twice and (7) of the one-slice proof. The result uses the actual periodic conditional kernels. It requires no uniform bound on the unpadded lattice norm of $F_a$.
 
-**Review scope.** Claude Opus 5.6 checked the coefficient, the sign, the product comparison and the deduction for the reflected norm under the stated assumptions on 29 December 2026. This was a model review. It took the upstream estimates and coordinate identifications as inputs and did not verify the November construction or the one-slice theorem.
+## Measuring the total energy-density spectrum with spatial clovers
+
+There is a direct use of having **both** traceless spatial components. The following continuum calculation recovers the full energy-density **quadratic form**, including its scalar channel. For this section denote the Minkowski stress by $T_{\mu\nu}$ and its spatial traceless part by $U_{ij}=T_{ij}-\delta_{ij}\sum_{k=1}^3 T_{kk}/3$. Use $T_{00}=T^E_{44}$ and $T_{ij}=-T^E_{ij}$ for the vacuum vectors in the convention of [the energy-charge proof](charge-through-seam.md). A common convention change must be made on both sides.
+
+Use the conserved two-point projectors of [Cappelli, Friedan and Latorre, §3.1](https://kamecke.userpage.physik.fu-berlin.de/ps/Cappellietal.pdf#page=11) and [Karateev, Eqs. (3.49)–(3.50)](https://arxiv.org/pdf/2012.08538#page=22), with [the shell formula and credit to Magicalliuning](transverse-displacement.md). All norms below refer to centered vacuum vectors with common positive time padding, or their spectral densities with a common nonnegative weight. Fix spatial momentum $\mathbf p\ne0$, let $p=|\mathbf p|$, $n_i=p_i/p$, and put
+$$
+ Q=\tfrac32 n_i n_j U_{ij},\qquad
+ C=\|T_{00}\|^2,\quad A=\|T_{13}\|^2,\quad B=\|T_{12}\|^2
+$$
+where for $A,B$ choose axes with momentum along 3. On a massive shell write $s=E^2-p^2$ for the invariant mass squared. Here $E$ denotes physical energy.
+
+On the scalar component, $Q=T_{00}$. On spin two, conservation gives $T_{33}=E^2 T_{00}/p^2$ and tracelessness gives $\sum_i T_{ii}=T_{00}$. Thus $Q=(1+3s/(2p^2)) T_{00}$ on that component. In the normalization of the spin-two projector, $C_2,A,B$ are proportional to $p^4/3,s E^2/4,s^2/4$ with the same positive measure, where $C_2$ is the spin-two part of $C$. A longitudinal null dyad has $Q=T_{00}$ and $A=B=0$. Consequently
+$$
+ \|Q-T_{00}\|^2=3B,\qquad
+ \operatorname{Re}\langle Q,T_{00}\rangle=C+2(A-B),\qquad
+ C=\|Q\|^2-4A+B .
+$$
+
+There is a local form with no choice of transverse frame and no inverse Laplacian. Put $D_i=\sum_j\partial_j U_{ij}$ and $D=\sum_i\partial_i D_i$, and write $\Delta_x$ for the spatial Laplacian. Then
+$$
+ \boxed{\,8\|\Delta_x T_{00}\|^2
+  = 2\sum_{ij}\|\Delta_x U_{ij}\|^2
+    -20\sum_{ik}\|\partial_k D_i\|^2 +35\|D\|^2.\,}
+$$
+Indeed, after removal of the common factor $p^4$ the three quantities on the right before their numerical coefficients are
+$4A+4B+2\|Q\|^2/3$, $2A+4\|Q\|^2/9$ and $4\|Q\|^2/9$. The first sum counts ordered pairs. At the spatial origin in momentum space the derivatives kill all terms. Integrate over momenta with one common smooth test and move every derivative to that test. The identity concerns two-point functions. It does not assert an equality of local operators.
+
+By the two magnetic comparisons and spatial permutations, all the right-hand measurements can be formed with spatial links. Use the same positive padding and the same limiting hierarchy. By the one-slice result, their reflected quadratic forms can be obtained from the norms of the actual one-slice predictions. One must take the physical limits on each fixed test before any sharpening of its momentum support.
+
+## Resolving a small excess above lightlike propagation
+
+A signed combination of measured norms can lose accuracy when a small difference matters. Here a single delayed spatial prediction also works at the level of vectors. Take a smooth momentum packet on $0<p_0\le p\le p_1$ and fix $h p_0\ge3/2$. Let $H$ and $\mathbf P$ be the physical translation generators, and set
+$$
+      K=H-|\mathbf P|\ge0,\qquad q=e^{-hK}.
+$$
+With the same packet and positive time padding on both sides, the measurement $qQ$ needs one extra Euclidean delay $h$ and the spatial multiplier $e^{hp}$. Then
+$$
+            \|qQ-T_{00}\|\le\|(1-q)T_{00}\| .
+$$
+For $y=E/p\ge1$ the scalar multiplier is $q$ and the spin-two multiplier is $q(3y^2-1)/2$. The logarithmic derivative of $(1+3y^2)/4$ is $6y/(1+3y^2)\le3/2$. Thus $q(1+3y^2)\le4$ and both multipliers lie between $q$ and $2-q$. The bound holds shell by shell, including equality of the measurements on the longitudinal null component. Extra common spectral filters preserve it.
+
+Suppose the packet has positive spectral support of $K$ arbitrarily close to zero. Let $v_t=e^{-tK}T_{00}$ and $w_t=e^{-tK}qQ$, with the test and padding understood. Then
+$$
+ \frac{\|w_t-v_t\|^2}{\langle v_t,(1-q)v_t\rangle}
+ \ \le\
+ \frac{\int (1-e^{-hu})^2 e^{-2tu}\,d\rho(u)}
+      {\int (1-e^{-hu})e^{-2tu}\,d\rho(u)}
+       \ \longrightarrow\ 0 ,
+$$
+where $\rho$ is the spectral measure of $K$ on the tested energy density. The denominator weights a measure whose support reaches zero from above. Its normalized exponential tilt concentrates at zero, even if there is also an atom exactly at zero in $\rho$, which both factors remove.
+
+In particular for **any** orthogonal projection $\Pi$ the difference between $\|(1-\Pi)w_t\|$ and $\|(1-\Pi)v_t\|$ is smaller in order than the square root of the displayed loss. This also applies to an observation of part of the spatial slice, by the finite-cutoff contraction inequality for its conditional expectation followed by convergence of the full difference norm. One need not assume convergence of the projections themselves. Use compact spatial approximants to the packet and the smooth multipliers at each fixed $t$ before taking $t$ large. Their application to spatial observations uses the one-slice statement for the mixed energy and shear Gram on the same extraction.
+
+This controls a specific error in testing what a spatial observation fails to predict. It does not bound the missing part from below. A positive late loss still requires an estimate on the interacting spatial law.
+
+**Review scope.** Claude Opus 5.6 checked the coefficient, the sign, the product comparison and the deduction for the reflected norm under the stated assumptions on 29 December 2026. This was a model review. It took the upstream estimates and coordinate identifications as inputs and did not verify the November construction, the one-slice theorem or the subsequent energy-density applications.
