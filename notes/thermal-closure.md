@@ -22,7 +22,7 @@ $$
 $$
 Here $r_0$ is the fixed reference length and $C_*$ is a pressure. Indeed $g$ decreases and is convex. With $n-2l\ge n/2$, the difference in (1) is bounded by $(8l/n)g(n/4)$, using spectral powers at fractional times. Apply the density bound [diagonal-pressure §§7–8](diagonal-pressure.md). This also permits windows of order $R$ at fixed spatial volume $|\Omega|$, with cost $O(R^{-\alpha})$.
 
-In the shear application, (13) replaces the product of two electric readings by three products, each containing at least one vacuum prediction. Under the normalization and matching hypotheses stated below, clipping the resulting conditional mean recovers the full reflected two-point measurement in (15).
+In the shear application, (13) replaces the product of two electric readings by three products, each containing at least one vacuum prediction. Under the normalization and matching hypotheses stated below, clipping the resulting conditional mean recovers the full reflected two-point measurement in (15). Both the drift measurement and the shear replacement have versions using only conditional averages on the finite periodic lattice, with no supplied vacuum wave function.
 
 The estimate concerns the part of the prediction that changes when the remote end of the Wilson path is prescribed. It allows arbitrary dependence of the ground-state transition on the current spatial configuration. A gap still requires control of that dependence.
 
@@ -113,6 +113,23 @@ $$
 This is an average over the actual history law. Indeed, condition on the past, stop the selected drift when its accumulated square reaches a finite level and change Brownian drift on those coordinates only. Under the changed law the stopped-drift reading, continued with just $dW$ after stopping, is Brownian and independent of the past. The entropy of the original path law relative to the changed law is half the original expected stopped quadratic cost. Project to the history and the indicated readings, then remove the stopping by lower semicontinuity and (5). This proof requires no independence of link drifts. Also, for any predictable matrix array $v_e$ on the selected links with $\mathbb E\sum_e\int\|v_e\|^2\,dt\le1$, the magnitude of the mean of $\sum_e\int v_e\cdot dW^0_e$ is bounded by the square root of twice the right side of (8), directly from (7).
 
 The readings subtract a vacuum drift computed on the full slice. Equation (8) does not give total variation control of the unmodified fields in a patch. Propagation of the vacuum drift from the other links is precisely an issue in trying to use it for the mass gap.
+
+## Measuring the effect using the periodic law alone
+
+The subtraction in (7) can also be made on the original finite circle. At each step and fraction $s$ put
+$$
+ u_s=\frac1b\nabla\log D_{1-s},\qquad
+ u_s^\circ=\mathbb E_n[u_s\mid Z_s]
+     =\frac{\mathbb E_n[Y\mid Z_s]-Z_s}{1-s}.
+$$
+Here $Z_s$ denotes the **complete** current Gaussian surface in the transported frame, with no information from the distant cut specified in the conditioning. The expectation is taken under the original periodic Wilson law with its Gaussian interpolation. Use a frame obtained by causal temporal transport, or equivalently align the adjacent endpoint with the surface before taking the conditional mean. The last equality is the convolution derivative in (6) before subtracting the vacuum mean.
+
+Replace the reading in (7) by $dW^\circ=\sqrt b\,(dZ_s-u_s^\circ ds)$. Bound (8) holds unchanged. Indeed $b^{-1}\nabla\log R_{1-s}$ is a function of $Z_s$. Orthogonal projection gives on every set of links
+$$
+ \mathbb E_n\|(u_s-u_s^\circ)_\Omega\|^2
+       \le \mathbb E_n\|(u_s-b^{-1}\nabla\log R_{1-s})_\Omega\|^2.
+$$
+One may apply the identity on interior fractions first and integrate by monotone exhaustion. The extra drift of the new reading under the actual law is $\sqrt b\,(u_s-u_s^\circ)$, so exactly the same stopped change of drift proves the bound. The Perron function has disappeared from the definition of the measurement. The estimate still averages over histories. It does not show that the full surface can be reduced to the measured patch.
 
 ## The term with two differentiated arms
 
@@ -233,6 +250,25 @@ $$
 Indeed, the first term bounds the difference of the two clipped averages. The last bounds the clipping error at $G(t)$. Take the fine limit, then the large-period limit, then let $\varepsilon$ decrease to zero and $M$ grow. Each fixed $k$ eventually qualifies. Finally let $k$ grow. This recovers the normalized shear in reflected norm and, by Cauchy–Schwarz, all fixed finite Gram matrices of such preparations. Clipping is on each **conditional mean**. The argument does not give the second moment of the raw difference or permit clipping the bare plaquette factors independently.
 
 The construction removes the term with two differentiated relative amplitudes. The remaining dynamical issue is possible cancellation between the magnetic part, the vacuum response and the terms linear in one conditional response at late times. No lower bound uniform in preparation time follows from (15).
+
+## A replacement requiring no vacuum wave function
+
+There is a version of (13) using only the ordinary periodic measurement law. For each of the two steps use its own surface $Z$ and put
+$$
+          I^\circ=\mathbb E_n[I\mid Z],\qquad
+          J^\circ=\mathbb E_n[J\mid Z].
+$$
+In (13) replace every superscript $0$ by $\circ$. The centering is on one full surface, even for the cross term. Do not fix the two distant cuts in forming these means.
+
+To see the precision, put a raw anchor $n/2$ steps from the start of the selected step. Conditional on $Z$ and the anchor, the expectation of $I-I^0$ is the corresponding angular log derivative on one arm. The expectation of $J-J^0$ is the derivative on the reverse arm. Project again onto $Z$ alone. Applying Jensen and (5) with $j=n/2-1$ gives for a fixed link, with the indicated fraction average,
+$$
+ \int_{1/4}^{3/4}\mathbb E_n
+   (|I^\circ-I^0|^2+|J^\circ-J^0|^2)\,ds
+ \ \le\ C b\frac{a^3}{V}\,[g(n-2)-g(n)]+C b^2e^{-c b D^2}.
+$$
+The first constant depends on the fixed angular cutoff $D$. This uses the same Gaussian tail truncation as (10). The choice $l=1$ in the convexity bound preceding (2) makes the first term of order $b a^4(R/r_0)^{-1-\alpha}$ in the fine upper estimate. More precisely, divide by $b a^4$ before taking the fine upper limit and take $D$ sufficiently large.
+
+After the conditioning used to prove (13), the two factors in the conditional error are now the short and long angular log derivatives minus $I^\circ-I^0$ and $J^\circ-J^0$, respectively. Both subtractions are already measurable on the surfaces. The short factor still has the first bound of (9) after summation. The long factor still has the second. Thus (14) and (15) hold for this rule as well. A product of conditional means can be realized with independent replicates conditional on their respective surfaces. All measurements in this version use the same finite Wilson law.
 
 ## Normalization needed for the shear application
 
