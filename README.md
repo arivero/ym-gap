@@ -38,6 +38,10 @@ The [source comparison](reference/wilson-provenance.md) credits the earlier Gaus
 
 The [one-slice proof](notes/one-slice.md) uses that power saving to remove the opposite spatial boundary from the prediction of a fixed separated stress state under the matching and charge hypotheses. The actual periodic conditional operators then compose on these propagated states in the ordered limits. This still leaves the contraction rate at late times open.
 
+[Local prediction on a shorter Wilson bridge](notes/bridge-locality.md) bounds what a distant second layer adds for any bounded reading in a fixed physical region. The proof uses the reference pressure bound, an entropy estimate on the actual bands and three diagonal translations on a finite comparison cube. The comparison includes arbitrary nonlinear functions of the raw links.
+
+[Prediction from a thin, bounded slab](notes/local-prediction.md) compares that slab with all the data outside an expanding positive-time box. Under the additional measurement and [effective-density estimates](notes/local-action.md), a patch of spatial radius $2D$ in a time interval of width $D^{-1/7}/2$ recovers the prediction up to squared error $O(D^{-\theta})$ for each $\theta<1/7$ with $\theta>0$. The fine mesh and returning-volume limits precede growth of $D$. This localizes each fixed preparation. A bound relative to the surviving signal at arbitrarily late times remains open.
+
 The [magnetic shear calculation](notes/magnetic-shear.md) asks what can be measured on that slice. Under the strengthened Wilson transfer and normalization assumptions, twice the spatial part recovers the shear in reflected norm at fixed positive time separation. The error falls as a power of the logarithm with exponent $7/11$. The estimate concerns separated correlations and allows a large coincident variance.
 
 The [independent heat increments](notes/independent-heat.md) give an exact way to separate random rotations of the links from their joint distribution. The proof shows which microscopic perturbations the propagated stress prediction can tolerate and leaves the collective response of the underlying field open.

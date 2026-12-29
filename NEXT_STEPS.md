@@ -1,8 +1,10 @@
 # Next steps for the Yang–Mills gap
 
-**16 December 2026 · Research plan** · [13 December checkpoint](#what-this-pass-established)
+**29 December 2026 · Research plan** · [13 December checkpoint](#what-this-pass-established)
 
-**The common physical gap remains open.** Work on pure four-dimensional $SU(3)$ on the [specified November history](notes/matching.md). Start with an analytical bound on the change of free energy when all four sides double. This uses the existing comparison of ordinary cubes. The independent physical tests use the late spin-two signal and a fixed-radius translation charge. All three start with analytical estimates.
+**The common physical gap remains open.** Work on pure four-dimensional $SU(3)$ on the [specified November history](notes/matching.md). Keep the same returning coupling and take the mesh limit before increasing physical volume.
+
+**29 December 2026.** The [diagonal pressure estimate](notes/diagonal-pressure.md) controls the thermal log trace per spatial volume. The [shorter bridge](notes/bridge-locality.md) and [thin-slab comparison](notes/local-prediction.md) now give, under their respective hypotheses, a local description of each fixed bounded prediction, with a separate [log-density estimate](notes/local-action.md) for the observation chain. The next physical problem is to control the required spatial radius and the prediction error **relative to the surviving norm** as the delay grows. Include measurements using both sides of a spatial cut together. On the finite-box route one still needs absolute control of the retained interacting contribution, including neutral states.
 
 | Priority | Question | What would change the result? |
 |---|---|---|
@@ -269,6 +271,8 @@ $$
 
 The interval containing the source grows at both ends. By [the nested calculation, (1)–(4)](notes/directional.md), $A_j-A_{j+1}=\|G_j-G_{j+1}\|^2$ and both ordered asymptotic values of $-\log A_j/(2jh)$ equal $M_{\ast}=\inf_\alpha M_{00,\alpha}$. The normalized vector exists on the tails at each fixed depth. The means of $D_k$ approximate these means in norm. The ordinary variance of the literal cutoff reading is never used as a uniform bound.
 
+**Localized prediction.** At each fixed depth the bounded predicted readings can be recovered in a bounded part of an arbitrarily thin open time collar under [the spatial comparison hypotheses](notes/local-prediction.md#1-statement-and-inputs). For the stress vector take the bounded representatives first. To use this at unbounded depth one needs an error small relative to $\sqrt{A_j}$, together with a positive lower bound on variation of the surviving measurement under the physical shift. A single uniform fraction on an unbounded sequence would suffice.
+
 **Original sufficient target.** Set $\tau=3\beta\pi^2a^2/(8Nh^2)$ for diffusion and $\widehat G_j=G_j/\|G_j\|$. The proposed estimate was
 
 $$
@@ -341,9 +345,9 @@ The earlier sufficient condition can also use **one spatial momentum band**. [Pi
 
 **Ordinary single steps.** [The charge proof (9)–(11)](notes/charge-through-seam.md#5-the-exact-moving-loss) gives the common limit of individual and average physical loss. [Equal-weight windows](notes/window-loss.md), [translated projections](notes/ordinary-loss.md) and [the half-derivative estimate](notes/half-derivative.md) give earlier tests using fewer physical inputs.
 
-**The distant boundary.** Shifting only the far end of a slab by a fixed distance loses at most order $R^2$ of [conditional mutual information](notes/far-information.md#2-a-difference-of-conditional-informations) about an entire near slab with spatial volume $R^3$. The [two-copy estimate](notes/seam-regularity.md) instead controls the longer arc by the original reflection cells. The [energy charge](notes/charge-through-seam.md) identifies the squared prediction without needing either of the older sufficient tests in far information.
+**The distant boundary.** The [earlier information bound](notes/far-information.md#2-a-difference-of-conditional-informations) compares nearby far endpoints. The [longer-arc proof](notes/seam-regularity.md) uses domination by the original reflected norm. For shorter arcs that norm ordering reverses. The [shorter-bridge estimate](notes/bridge-locality.md) gives a power bound for the extra squared prediction of bounded compact readings using the true raw far layer. Its total variation statement includes local tests at contact. Its conditional information statement requires positive clearance from the near layer.
 
-**Earlier local test.** The [comparison by redrawing a box](notes/local-redraw.md) controls every bounded local test of the change in law by $O(R^{-1/2})$, uniformly in the mesh. The new argument avoids the inversion of individual time layers in (4) there.
+**Spatial exhaustion.** The [bounded-slab and expanding-exterior comparison](notes/local-prediction.md) controls both the loss on restricting observations to a finite patch in a thin time interval and the gain from seeing all lateral and remote data. The [log-density estimate](notes/local-action.md) controls the entropy cost of the restriction. Whether a bounded part of the exact time-zero layer alone suffices remains a separate question.
 
 The best test depends on which quantity can be controlled on the actual measure.
 
