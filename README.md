@@ -32,6 +32,8 @@ This project takes up [PionGap's open Wilson estimate](https://github.com/ariver
 
 ## Can a finite Wilson box certify a gap?
 
+[Sparse path products in all four directions](notes/sparse-wilson-separator.md) give an exact conditional separation of a gauge-orbit cut from the far exterior. The random observation uses fewer matrices than one spatial slice by a factor tending to zero, in expectation. Equations (2) and (8) control the **absolute** variance and information errors at fixed physical size. The remaining information in physical units is open. The estimates keep the Wilson law and all winding sectors.
+
 [Two antipodal layers of Wilson plaquettes](notes/antipodal-layers.md) ([PDF](notes/antipodal-layers.pdf) · [TeX](notes/antipodal-layers.tex)) gives a sufficient bound in terms of connected plaquette correlations on two opposite layers. A second test compares ordinary partition functions at different time periods on the same spatial box. Both use the [one-box theorem](notes/box-purity.md). The needed estimates on the continuum Wilson trajectory remain open.
 
 [Two spatial directions in the Wilson box estimate](notes/two-direction-screening.md) bounds how much of the **full thermal purity deficit** is lost on integrating out the interiors of squares in directions 1 and 2. Only their perimeter links and the direction 3 and time links in a vanishing physical collar remain. The error in (1) goes to zero at fixed physical size under the fixed-time trace bound. The square side can be any fixed power of three on the stated meshes. The positive conditional coefficient comes from the remaining 34 plaquettes. **The nonlinear variance carried by the retained data still needs an upper bound.**
