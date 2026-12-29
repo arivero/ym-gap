@@ -32,6 +32,8 @@ This project takes up [PionGap's open Wilson estimate](https://github.com/ariver
 
 ## Can a finite Wilson box certify a gap?
 
+The [tilted trace handoff](notes/tilted-trace.md) gives a finite-cutoff bound for a translated Wilson trace by telescoping relative entropies along a bridge. It records the outstanding step in comparing the two transfer orientations. The proposed physical-volume improvement remains open.
+
 [Sparse path products in all four directions](notes/sparse-wilson-separator.md) give an exact conditional separation of a gauge-orbit cut from the far exterior. The random observation uses fewer matrices than one spatial slice by a factor tending to zero, in expectation. Equations (2) and (8) control the **absolute** variance and information errors at fixed physical size. The remaining information in physical units is open. The estimates keep the Wilson law and all winding sectors.
 
 [Two antipodal layers of Wilson plaquettes](notes/antipodal-layers.md) ([PDF](notes/antipodal-layers.pdf) · [TeX](notes/antipodal-layers.tex)) gives a sufficient bound in terms of connected plaquette correlations on two opposite layers. A second test compares ordinary partition functions at different time periods on the same spatial box. Both use the [one-box theorem](notes/box-purity.md). The needed estimates on the continuum Wilson trajectory remain open.
