@@ -18,11 +18,13 @@ For any fixed $\epsilon>0$ and any predetermined set of at most $s^{-P}$ spatial
 
 $$
       \boxed{\quad
-        3\sum_y |w_y|^2+\nabla_V^2 S(w,w)
-                      \ge(12c_4-\epsilon)\sum_y|w_y|^2
+        \tfrac32\sum_y |w_y|^2+\nabla_V^2 S(w,w)
+                      \ge(12c_4-\tfrac32-\epsilon)\sum_y|w_y|^2
               \quad\text{for every }w\text{ supported there} .
                  \quad}                                          \tag{1}
 $$
+
+The [Ricci normalization](spin-curvature.md) for the link metric $-\operatorname{tr}(XY)$ subtracts $3/2$ from both sides of the previous form of (1). The bound on the action Hessian is unchanged. The coefficient in the Bochner estimate (6) below uses the corrected left side.
 
 Include bonds crossing the rim in the Hessian. One may use different cubes in different temporal layers. The statement concerns the actual field on this region. The proof also gives local estimates used below for perturbations of that field.
 
@@ -142,7 +144,7 @@ There is a direct implication for any bounded $f$ depending on the temporal link
 
 $$
        \|A_V T_r f\|^2
-         \ \ge\ (12c_4-\epsilon)\|d_V T_r f\|^2
+         \ \ge\ (12c_4-\tfrac32-\epsilon)\|d_V T_r f\|^2
                               -O_k(s^k)\|f\|_\infty^2             \tag{6}
 $$
 
@@ -167,7 +169,7 @@ $$
 
 Indeed $W(z-\mathcal B)^{-1}d_V f$ solves the perturbed resolvent equation with unchanged source. Integration with $e^{-rz}$ on that contour gives $\|W d_Vu\|\le C r^{-1/2}\|f\|$ by the scalar spectral theorem and the absolutely convergent bounds. Smooth only in the active inputs and pass by $L^2$ continuity. Beyond radius $s^{-p-4}$ the norm is negligible. Extend the predetermined cube list to cover this enlargement, still of polynomial size. The deterministic norm bound $C/s^2$ on the curvature pays for the discarded part and its mixed term. Apply (1) on the list, use the fourth-moment estimate on its complement in probability and the nonnegative squared Hessian term in the integrated Bochner identity. This proves (6).
 
-In particular for $0<a<12c_4$ and fixed $p>0$ the spectral weight of $f$ for $A_V$ on $[s^p,a]$ tends to zero **faster than any prescribed power of $s$**. In detail let $E(r)=\|d_V T_r f\|^2$. Then $E'=-2\|A_V T_r f\|^2$. Choose $a<\kappa<12c_4$ in (6) and integrate from $r=1$ to $r=C\log(1/s)$. This gives
+In particular for $0<a<12c_4-3/2$ and fixed $p>0$ the spectral weight of $f$ for $A_V$ on $[s^p,a]$ tends to zero **faster than any prescribed power of $s$**. In detail let $E(r)=\|d_V T_r f\|^2$. Then $E'=-2\|A_V T_r f\|^2$. Choose $a<\kappa<12c_4-3/2$ in (6) and integrate from $r=1$ to $r=C\log(1/s)$. This gives
 
 $$
                      E(r)\le C' e^{-2\kappa r}+O_k(s^k)

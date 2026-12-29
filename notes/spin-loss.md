@@ -8,7 +8,7 @@ We return to the **full conditional probability** on a temporal layer of the pur
 
 Let $\mathcal X$ contain the spatial fields of the two consecutive layers, which may be enlarged to all spatial links. Let $A_V$ be the positive conditional diffusion in the intervening links $V$, in metric $-\operatorname{tr}(XY)$ and with the true Wilson divergence. Let $f$ be bounded and invariant under multiplying every temporal link of the layer by the same element of the center. It may depend arbitrarily on $\mathcal X$. Its active arguments fit in a predetermined spatial cube of native side at most $s^{-P}$ for any fixed $P$. The number of these arguments may grow. Put $f_0=f-\mathbb E[f\mid\mathcal X]$.
 
-For every fixed $0<\lambda<12 c_4$, where $c_4$ is the [four-dimensional return integral](spin-curvature.md), and every fixed $k>0$,
+For every fixed $0<\lambda<12c_4-3/2$, where $c_4$ is the [four-dimensional return integral](spin-curvature.md), and every fixed $k>0$,
 
 $$
         \boxed{\quad
@@ -108,11 +108,13 @@ $$
 
 The test on the left of (5) stays local even if the evolved function reaches the entire torus. This avoids a spatial approximation of that evolved function at very long times.
 
-For a prescribed error power $k$, take a fixed $p>2k$ and $r=s^{-p}$. On the interval $[0,s^p]$ the multiplier in (6) is at least $e^{-1}$. This proves the required bound there. On $[s^p,\lambda]$ use [the simultaneous patch estimate following (6)](spin-patches.md#5-applying-the-estimate-to-actual-conditional-evolution). The subtracted spatial mean has no positive spectral component, so that estimate for $f$ suffices. This proves (1), and integration of the positive spectral weights gives (2). The improvement from $\kappa$ to every $\lambda<12c_4$ comes from using the convex region only to reach the very low band.
+For a prescribed error power $k$, take a fixed $p>2k$ and $r=s^{-p}$. On the interval $[0,s^p]$ the multiplier in (6) is at least $e^{-1}$. This proves the required bound there. On $[s^p,\lambda]$ use [the simultaneous patch estimate following (6)](spin-patches.md#5-applying-the-estimate-to-actual-conditional-evolution). The subtracted spatial mean has no positive spectral component, so that estimate for $f$ suffices. This proves (1), and integration of the positive spectral weights gives (2).
+
+The [Ricci correction](spin-curvature.md) lowers the upper endpoint of the patch argument to $12c_4-3/2$. The convex region estimate used for the very low band and the screening estimate (3) are unchanged.
 
 ## 4. Simultaneous temporal layers and what survives
 
-A useful consequence is an estimate on the actual full Wilson generator. Let $\mathcal P$ condition on all spatial links, so the layers of $V$ are conditionally independent. Let $A$ be the full link diffusion and $f$ bounded, invariant under an independent common center change in every temporal layer. Suppose its temporal arguments occupy at most $s^{-P}$ layers, in each of which they fit a spatial cube as above. Its spatial arguments can be unrestricted. Then for fixed $0<\lambda<12 c_4$ and every $\tau>0$,
+A useful consequence is an estimate on the actual full Wilson generator. Let $\mathcal P$ condition on all spatial links, so the layers of $V$ are conditionally independent. Let $A$ be the full link diffusion and $f$ bounded, invariant under an independent common center change in every temporal layer. Suppose its temporal arguments occupy at most $s^{-P}$ layers, in each of which they fit a spatial cube as above. Its spatial arguments can be unrestricted. Then for fixed $0<\lambda<12c_4-3/2$ and every $\tau>0$,
 
 $$
  \boxed{\quad \left\langle f,\frac{A}{A+\tau}f\right\rangle
@@ -123,4 +125,4 @@ $$
 
 Indeed first sum only the temporal generators. Their conditional spectral projections commute by product structure. Any nonconstant component of total rate at most $\lambda$ has a layer with positive rate at most $\lambda$. Sum (1) over the possible layers, increasing the error order to cover the polynomial count. In applying (1), hold the other layers as parameters. The proof permits them in the exterior test, since the event and constants use only the two spatial slices and the chosen active layer and the additional parameters are independent of that layer conditionally on the spatial links. Components at rate zero for the sum are precisely the functions of all spatial links by positivity and compactness of the fibres. Use operator monotonicity of $A/(A+\tau)$ to restore the spatial gradients. This gives (7).
 
-The estimate controls the part left after subtracting the spatial mean. The actual moving prediction $G_j$ is a function of spatial links. Its conditional variance on $V$ alone vanishes. To use the result for a positive late loss one needs the change of those spatial observations or the interaction they acquire upon integrating out the spins. The coefficient $12c_4$ applies to the conditional relaxation in (1). It is not a proposed value of the physical mass.
+The estimate controls the part left after subtracting the spatial mean. The actual moving prediction $G_j$ is a function of spatial links. Its conditional variance on $V$ alone vanishes. To use the result for a positive late loss one needs the change of those spatial observations or the interaction they acquire upon integrating out the spins. The coefficient $12c_4-3/2$ bounds the conditional relaxation in (1). The physical mass gap remains open.

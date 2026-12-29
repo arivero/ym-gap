@@ -9,13 +9,22 @@ The [PionGap mass calculation (M1), (M4)–(M6)][pion] extracts a positive const
 Write $V_y$ for the upward temporal links, $A_{yz},B_{yz}$ for the two spatial connections and $s^2=3/\beta$ as in [the local limit](local-wilson-limit.md). Tangents $w_y$ are in left-variation coordinates $\dot V_y=w_y V_y$ with metric $-\operatorname{tr}(XY)$. They may depend on the entire field. Define
 
 $$
-      \mathcal K(w)=\mathbb E\left[3\sum_y |w_y|^2+
+      \mathcal K(w)=\mathbb E\left[\tfrac32\sum_y |w_y|^2+
                                      \nabla_V^2 S(w,w)\right],\qquad
           c_4=\int_{[-\pi,\pi]^4}
                     \frac{d^4k}{(2\pi)^4}\frac1{4\sum_i\sin^2(k_i/2)} .
 $$
 
-Here $3I$ is the Ricci tensor of $SU(3)$ in this metric. All expectations use the original probability, also over the spatial slices. In particular we impose no pointwise lower curvature bound at arbitrary exteriors.
+**Metric correction, 29 December 2026.** The previous calculation used $3I$ for the Ricci tensor. For the bi-invariant metric $g(X,Y)=-\operatorname{tr}(XY)$ and an orthonormal basis $T_a$, the sectional curvature formula gives
+
+$$
+ \operatorname{Ric}(X,X)=\tfrac14\sum_a\|[T_a,X]\|^2
+       =-\tfrac14 B(X,X)=\tfrac32\|X\|^2,
+$$
+
+since the Killing form of $\mathfrak{su}(3)$ is $B(X,Y)=6\operatorname{tr}(XY)$. The product metric contributes this term once per temporal link. The electric and magnetic estimates below are unchanged. The resulting conditional rate bound in (9), [the patch estimate](spin-patches.md) and [the center-invariant estimate](spin-loss.md) decreases by $3/2$ and remains positive. The [convex region argument](spin-chamber.md) already gives the same positive margin by a separate calculation in real coordinates.
+
+All expectations use the original probability, also over the spatial slices. In particular we impose no pointwise lower curvature bound at arbitrary exteriors.
 
 Suppose along the fine Wilson histories
 
@@ -28,8 +37,8 @@ $$
 for some fixed $\delta>0$. The sites and the fields can change with the cutoff and period. Then
 
 $$
-        \boxed{\quad \liminf \mathcal K(w)\ge 12c_4
-                                      =1.8592\ldots .\quad}        \tag{2}
+        \boxed{\quad \liminf \mathcal K(w)\ge 12c_4-\tfrac32
+                                      =0.3592\ldots .\quad}        \tag{2}
 $$
 
 Condition (1) allows spatial concentration, including support at a single site. It restricts concentration in **probability**. We use no independence between $w$ and the links. The same assertion holds on all temporal layers together, with the normalization and moment sum over all their sites, since the temporal Hessian has no interaction between different layers.
@@ -65,7 +74,7 @@ $$
 Here and below $r=r(W)$. For instance the term linear in $d$ and $[k(W),d]$ in the squared norm vanishes by skew symmetry. Apply Young's inequality with coefficient $s^{1/2}$ to the mixed error. The remaining costs after division by $s^2$ are bounded in expectation by $C_\delta(s^{3/2}+s)$ summed over all bonds. This uses (1) and the uniform moments of $r/s$ from [local Wilson (4)](local-wilson-limit.md#2-uniform-moments). Thus
 
 $$
-       \mathcal K(w)\ge 3+(1-o(1))s^{-2}\mathbb E\|D_C w\|^2
+       \mathcal K(w)\ge \tfrac32+(1-o(1))s^{-2}\mathbb E\|D_C w\|^2
                      -\tfrac14\sum_{\langle yz\rangle}
                                 \mathbb E |[E_{yz},w_y]|^2-o(1).  \tag{3}
 $$
@@ -139,7 +148,7 @@ $$
                          \mathbb E |[E_{yz},w_y]|^2\to 9/4 .       \tag{7}
 $$
 
-This already leaves a positive $3/4$ before using the magnetic term. The replacement by a local average is valid because a field that could cancel the Ricci term must first meet (4).
+The Ricci term and the electric subtraction together give $3/2-9/4=-3/4$. The magnetic lower bound in §4 is essential for positivity. The replacement by a local average is valid because a field that could cancel the Ricci term must first meet (4).
 
 ## 4. The magnetic part which a gradient cannot remove
 
@@ -177,18 +186,25 @@ Here $p_\mu=2\sin(k_\mu/2)$. For clarity, the covariance of the Gaussian curl is
 Finally let $n\to\infty$. The integrand converges away from the zero spatial mode and is bounded by an integrable multiple of the four-dimensional Green multiplier. Symmetry gives $\int p_4^2/(\sum p_\mu^2)=1/4$ in normalized measure. Thus (8) gives $6(2c_4-1/8)$. Combining (3), (7) and (8) yields
 
 $$
-                        3-\frac94 +6(2c_4-1/8)=12c_4
+                        \frac32-\frac94 +6(2c_4-1/8)=12c_4-\frac32
 $$
 
 as claimed. The order of the three operations is the fine limit, increasing the averaging cube, and increasing the finite Green stencil. All estimates on the actual tangent in §2 were made before either of the last two operations.
 
 ## 5. A positive estimate for conditional redraws
 
-Let $A_V$ be the sum of the positive Wilson diffusions on the chosen temporal links with all the spatial links fixed. For smooth scalar $f$ let $w=d_V f/\|d_V f\|_2$ with nonzero denominator. If (1) holds along the sequence, the integrated Bochner identity and (2) give
+Let $A_V$ be the sum of the positive Wilson diffusions on the chosen temporal links with all the spatial links fixed. For smooth scalar $f$ let $w=d_V f/\|d_V f\|_2$ with nonzero denominator. The integrated Bochner identity for the conditional density proportional to $e^{-S}$ gives
+
+$$
+ \frac{\|A_V f\|_2^2}{\|d_V f\|_2^2}
+   =\frac{\|\nabla_V^2 f\|_2^2}{\|d_V f\|_2^2}+\mathcal K(w).
+$$
+
+If (1) holds along the sequence, (2) therefore gives
 
 $$
              \liminf\frac{\|A_V f\|_2^2}{\|d_V f\|_2^2}
-                                                     \ge12c_4 .   \tag{9}
+                                             \ge12c_4-\tfrac32 .   \tag{9}
 $$
 
 The covariant second derivative square in that identity is nonnegative. For example, take any sequence of centered conditional readings $g$ and solve $A_V f=g$ on their conditional mean-zero fibres. If the normalized solution gradients obey (1), then
@@ -196,7 +212,7 @@ The covariant second derivative square in that identity is nonnegative. For exam
 $$
             \limsup
              \frac{\langle g,A_V^{-1}g\rangle}{\|g\|^2}
-                                                 \le(12c_4)^{-1}.
+                                      \le(12c_4-\tfrac32)^{-1}.
 $$
 
 By duality this also bounds the conditional Poincaré quotient on such readings in the form domain. On a finite torus with positive smooth density the fibre inverse exists on the orthogonal complement of the conditional constants. The implication uses the normalized directions of the solution, not only those of its source.
