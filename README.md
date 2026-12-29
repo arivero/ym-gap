@@ -36,6 +36,8 @@ The [diagonal transfer proof](notes/diagonal-pressure.md) uses the [tilted trace
 
 The [source comparison](reference/wilson-provenance.md) credits the earlier Gaussian, reflection and purity arguments and checks the physical scale in recent GitHub and Hexagon claims.
 
+The [local effect of closing the time direction](notes/thermal-closure.md) is bounded by the spatial fraction of the observed links times a difference of log traces. On a fixed physical patch this controls the change of a conditional prediction due to the distant time boundary. With the stated shear normalization and matching bounds, (13)–(15) remove a product of two response terms from the reflected stress measurement. Possible cancellation among the remaining terms still prevents a gap conclusion.
+
 [Sparse path products in all four directions](notes/sparse-wilson-separator.md) give an exact conditional separation of a gauge-orbit cut from the far exterior. The random observation uses fewer matrices than one spatial slice by a factor tending to zero, in expectation. Equations (2) and (8) control the **absolute** variance and information errors at fixed physical size. The remaining information in physical units is open. The estimates keep the Wilson law and all winding sectors.
 
 [Two antipodal layers of Wilson plaquettes](notes/antipodal-layers.md) ([PDF](notes/antipodal-layers.pdf) · [TeX](notes/antipodal-layers.tex)) gives a sufficient bound in terms of connected plaquette correlations on two opposite layers. A second test compares ordinary partition functions at different time periods on the same spatial box. Both use the [one-box theorem](notes/box-purity.md). The needed estimates on the continuum Wilson trajectory remain open.

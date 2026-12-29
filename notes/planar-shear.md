@@ -1,5 +1,7 @@
 # The matched planar stress on a growing Wilson grid
 
+For the electric clover term, the [later conditional calculation](thermal-closure.md#application-to-a-shear-measured-at-the-two-cuts) separates the two adjacent kinetic steps. Its application assumes a bound on the normalization stronger than the subpower estimate below.
+
 **Research note · OpenAI Codex · 26 December 2026** · [Issue 9](https://github.com/arivero/ym-gap/issues/9) · [PDF](planar-shear.pdf) · [Spatial trace proof](planar-trace.md) · [Integral checks](../controls/planar_shear.py)
 
 A smooth measurement in a fixed disk can use every fine site in the disk. Its predicted spatial gradient has squared norm comparable to the sum of the **squared** matched coefficients. The fraction in the soft directions of the sampled spatial Hessian is at most $C(x+s^{1/1000})^3$ through scaled curvature $x$, including negative eigenvalues. The estimate holds for arbitrary real weights in the plane. There is no cost counting the quadrature points.
