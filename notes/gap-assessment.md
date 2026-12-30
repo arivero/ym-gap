@@ -183,6 +183,29 @@ $$
 
 Here $M$ is an adjoint threshold, $M_3$ a gluino mass and $K$ a scheme factor. When the soft thresholds move together as $|s|$, the right side varies as $M^3|s|^4$ at leading order. The neutron response ratio for varying $|s|$ and $M$ separately is $4:3$ after the common quark sigma-term factor, provided it is nonzero. Dominant squark masses independent of $s$ change this to $2:3$. In the affine realization $s=yF_X/M$ the auxiliary source is an input. Holding it fixed while varying $M$ gives a net scale derivative $(3-4)/7=-1/7$ in the linked case. This gives a test of transmission. The origin of $F_X$ remains a separate question.
 
+### Role D. Close the feedback through the mediator
+
+[DualSM issue 30](https://github.com/arivero/dualsm/issues/30) is the sharper test of the proposed direction of causation. The [chiral-vacuum parameter branch](https://github.com/arivero/dualsm/blob/d17fee3fb0b9daa50982ab98830f0578edeb7a9c/papers/CHIRAL-VACUUM.md#L195-L266) has $L=\log(s/\Lambda)$, $t=sL^7$, $m_S=\Lambda e^{-6L}$ and $S_3=8\pi^2/g_3^2(t)\propto L^2$. The new confining sectors set $\Lambda$. With the stated subleading colored threshold logarithms the separate color scale obeys $\Lambda_c/t=\exp[-S_3/11+o(S_3)]$. Thus $m_S/t=e^{-7L}L^{-7}$, and $m_S/\Delta_g$ diverges if $\Delta_g/\Lambda_c$ tends to a finite positive constant.
+
+There is a second, independent obstruction on this branch. With nonsingular kinetic normalization the auxiliary contribution $|F_{A_T}|=|\mu|t$ implies $\mathcal F\gtrsim m_S t$ at leading order. Keeping $\sqrt{\mathcal F}=O(\Delta_g)$ then forces $m_S/\Delta_g=O(\Delta_g/t)$. At large $t/\Delta_g$, this soft unit could not also be the heavy threshold integrated out above a comparable color gap. The visible masses probe $F_{\mathcal M}/\mathcal M$ separately. A hierarchy could work, but its transmission law must be derived.
+
+For comparison suppose another stable model produces $\mathcal F=c^2\Delta_g^2$, messenger auxiliary $F_{\rm mess}=\eta\mathcal F$ and messenger mass $M_{\rm mess}=d\Delta_g$. With perturbative vectorlike messengers of total index $N_{\rm mess}$, the [leading gauge-mediation formula](https://arxiv.org/pdf/hep-ph/9801271#page=14) would give
+
+$$
+ \frac{|M_3|}{\Delta_g}\simeq
+     \frac{\alpha_3 N_{\rm mess}}{4\pi}\frac{|\eta|c^2}{d},
+ \qquad \frac{|\eta|c^2}{d^2}\ll1 .
+$$
+
+This is a conditional consistency equation. The small parameter also keeps the scalar messenger masses squared positive in the minimal model. If the same messenger is a sharp colored threshold, one-loop matching with $\Lambda_c$ below it gives
+
+$$
+ b_{\rm lo}\log(t/\Lambda_c)
+    = S_3+(b_{\rm lo}-b_{\rm hi})\log(t/M_{\rm mess}).
+$$
+
+For $\Delta_g=c_g\Lambda_c$ with fixed $c_g>0$ this requires $b_{\rm hi}\log(t/M_{\rm mess})=S_3-b_{\rm lo}\log(d c_g)$. This calculation needs $d c_g$ large enough for perturbative matching, fixed active species on either side and independent control of other thresholds. Neither the messenger nor the constants $c,d,\eta,c_g$ have been derived by the pure calculation. Determining them from one stable vacuum while withholding a second observable would turn the proposed feedback into a prediction.
+
 ## 5. Final assessment
 
 The projective reconstruction and local center sum remove a concrete uncertainty about what non-Abelian measurements retain. They give a controlled reduction of the original thermal calculation without replacing the theory by a different gauge group. They leave the infrared distribution of the continuous fields uncontrolled. A proof for $SU(2)$ would be a valuable reference, but one still needs the two-time comparison in §3 or another dynamical bound that pays for the extra modes.
