@@ -1,6 +1,6 @@
 # Next steps for the Yang–Mills gap
 
-**29 December 2026 · Research plan** · [13 December checkpoint](#what-this-pass-established)
+**30 December 2026 · Research plan** · [13 December checkpoint](#what-this-pass-established) · [Assessment, subgroup induction and DualSM](notes/gap-assessment.md)
 
 **The common physical gap remains open.** Work on pure four-dimensional $SU(3)$ on the [specified November history](notes/matching.md). Keep the same returning coupling and take the mesh limit before increasing physical volume.
 
