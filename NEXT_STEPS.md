@@ -8,6 +8,8 @@
 
 The [projective transport estimate (17)](notes/projective-transport.md#6-an-alternating-estimate-for-measured-scalar-loss) bounds the measured loss on consecutive Wilson layers with both exterior amplitudes eliminated. Test a spatial variation supported on interior bonds against the normalized joint reading of the two halves. It must have a response squared comparable with the right-hand sum over a fixed physical time interval as the preparation grows. The order-one improvement of the kinetic coefficient in lattice units gives no such comparison on its own.
 
+**30 December 2026.** [Recovering Wilson plaquettes](notes/center-reconstruction.md) reduces the full and matched purities to projective integrals in (31)–(32), with improved errors in (33)–(42). The factor $N^{-3}$ in the ordinary purity comes from the multiplicity of flat lifts. It cancels after electric projection. Use the same returning coupling on both tori. The remaining estimate is the smallness of the deficit on a fixed physical box under the induced interacting weight. A mass gap for an independently sampled subgroup would still require a dynamical comparison.
+
 | Priority | Question | What would change the result? |
 |---|---|---|
 | 1 · [One physical box, #6](https://github.com/arivero/ym-gap/issues/6) | What remains after cancelling the common local contributions on two cubes? | A small upper bound on the [remaining interacting integral](notes/cube-pressure.md#2-isolate-the-interacting-remainder) at one size, or a decay estimate without fitted constants. A finite table has to stay inside the [error budget](notes/box-error-budget.md). |
