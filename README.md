@@ -6,13 +6,13 @@
 
 The [distinction between three and four colors](notes/sphere-rank.md) suggests an order in which to compare the groups. The [conditional induction theorem](notes/group-induction.md) says how much decay the comparison must preserve. The guide works through one route from an assumed two-color gap to four colors and back to three, including the interaction estimate still missing.
 
-**[From four colors down to three](notes/four-to-three.md)** · [PDF](notes/four-to-three.pdf) · Assuming a physical four-color gap, the seven-sphere controls the beginning of the comparison. A shifted phase controls the frozen end. The physical estimates use the stated Wilson blocking bounds. Equation (5) identifies the remaining response on a common local measurement.
+**[Primary question · Upward induction](NEXT_STEPS.md#upward-induction-on-the-wilson-trajectory)** · Can a gap survive the release of additional gluon directions? Start with the two-to-three color step and test the better angular estimate on the three-to-four color step. Both need a bound on the collective response. The [reverse comparison](notes/four-to-three.md) ([PDF](notes/four-to-three.pdf)) supplies a common measurement and estimates at both ends. The upward step requires control of the opposite sign in equation (5).
 
 [30 December assessment](notes/gap-assessment.md) evaluates the contribution of the reconstruction theorem, the proposed subgroup induction and the possible role of a gluonic scale in DualSM supersymmetry breaking.
 
 [Supporting Wilson calculations](notes/wilson/README.md) include the finite-box, subgroup and conditional stress derivations. The index identifies their hypotheses and the estimates that remain open.
 
-[Next steps](NEXT_STEPS.md) · [Results inherited from PionGap](reference/README.md#what-came-from-piongap) · [Recent GitHub results](reference/github-2026-12-13.md) · [Checks and CUDA runs](controls/README.md) · [Sources](reference/README.md) · [Resources](RESOURCES.md)
+[Next steps](NEXT_STEPS.md) · [Results inherited from PionGap](reference/README.md#what-came-from-piongap) · [Recent results and research issues](reference/week-2026-12-31.md) · [Checks and CUDA runs](controls/README.md) · [Sources](reference/README.md) · [Resources](RESOURCES.md)
 
 [PionGap](https://github.com/arivero/piongap/tree/1f33aa8057d54252f1672ebddbc41d43b553d0cf) asked when a restricted family of measurements can see every low-energy excitation that matters for a gap. Its [Schwinger example](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/papers/schwinger-pions/paper.md#6-a-positive-pion-threshold-hiding-a-gapless-theory) shows how a single massive reading can coexist with a gapless pair. Its [energy-density theorem](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/papers/energy-density-gap/paper.md) identifies an exception. The charge obtained by integrating the **total local energy density** generates time translations of every local field. If its connected correlation at one spatial point has exponential rate $M_{00}$, the physical gap obeys
 

@@ -23,15 +23,28 @@ The [projective transport estimate (17)](notes/projective-transport.md#6-an-alte
 
 **Decision, 31 December.** Start with any one finite unitary seed of at least two colors. The [directed comparison](notes/group-induction.md#3-a-finite-force-bound-suffices) propagates the measured quantity $1-e^{-h M_{00}}$ by a factor at least $e^{-B}$ per step. The [adjoint construction](notes/bracket-induction.md#1-one-family-of-paths) reduces coverage of all compact connected simple types to block maps and equal orthogonal doublings. Keep existence, calibrated physical units, the stress and each global form explicit. A product gives the worse of its two estimates only at an independent endpoint. The two-color gap is an assumption and the force estimate below is open.
 
-### From four colors down to three
+### Upward induction on the Wilson trajectory
 
-**Current priority.** Assume $\Delta_4\ge\delta>0$ for the pure four-color theory. Use the [single measurement (2) and the signed response (3)–(5)](notes/four-to-three.md#3-the-force-left-to-estimate). The measured attenuation is $U_j=1+\log(A_j/A_{2j})$. On the interval between the two calculated ends, write $S$ for the four-color plaquette defect sum and $V$ for the sum of fourth-vector misalignments. The unnormalized exponent derivative is
+**Current priority.** Propagate a lower bound from $SU(n)$ to $SU(n+1)$ as the extra directions are released. For the [first step from two colors](#induction-through-the-line-stabilizer), the phase force vanishes on each old configuration but the unit-hopping angular estimate fails. For the next step from three colors the angular estimate reaches unit hopping and a phase force appears. Test both steps with their own calibrated Wilson endpoints. The [orthogonal doubling](#orthogonal-doubling-on-the-wilson-trajectory) is a second upward route. A descent can help reach a smaller target after a successful ascent.
+
+**The sign to estimate on the seven-sphere.** Assume a three-color gap $\Delta_3\ge\delta>0$ for this step. Retain the [fixed measurement, parameter and response of (2)–(4)](notes/four-to-three.md#3-the-force-left-to-estimate) so $s=0$ is on the four-color side and $s=1$ on the three-color side. Traverse the interval from $1$ to $0$. The attenuation is $U_j=1+\log(A_j/A_{2j})$. Write $S$ for the four-color plaquette defect sum and $V$ for the sum of fourth-vector misalignments. The log weight derivative in the original coordinate is
 
 $$
-                    (b_L-b_R)S-(\kappa_R-\kappa_L)V .
+              B X=(b_L-b_R)S-(\kappa_R-\kappa_L)V,\qquad
+              X_j=\frac{\mathbb E_s(F_j X)}{\mathbb E_s F_j}.
 $$
 
-Bound only the increase of the longer-delay reading relative to the shorter one, divided by $U_j$, integrated before taking the ordered limits. Keep the two extensive terms together and include both time arcs. With finite cost $C$ on an unbounded sequence the output gap would be at least $e^{-C}\delta/2$. Reversing the path changes the sign to control.
+Here $B=B_3$ and $F_j$ is the product of the two marks at delay $jh$. For positive readings the two directional costs on exactly the same finite comparison satisfy
+
+$$
+ \begin{split}
+ C_{\rm up}(j)&=\int_0^1\frac{B[X_j-X_{2j}]_+}{U_j}\,ds,\\
+ C_{\rm down}(j)&=\int_0^1\frac{B[X_{2j}-X_j]_+}{U_j}\,ds,\\
+ C_{\rm up}(j)-C_{\rm down}(j)&=\log\frac{U_j(1)}{U_j(0)} .
+ \end{split}
+$$
+
+The last equality follows by integrating $\partial_s\log U_j$. It provides a sign check. Keep the two extensive terms together and include both time arcs. Under the endpoint and charge hypotheses a finite bound $C$ on the upward cost along an unbounded sequence of delays would imply $\Delta_4\ge e^{-C}\delta/2$. Integrate before taking the ordered limits at each fixed delay. The absolute estimates at the two ends apply in either direction. A one-sided downward bound alone gives no upper bound on the upward cost.
 
 1. Use [the four-step estimate (4)](notes/seven-bridge.md#3-what-the-bound-controls-at-a-physical-lag) to remove a quaternion rotation conditioned on its surroundings. Estimate the second term of [the exact variance split (6)](notes/seven-bridge.md#5-the-part-still-carried-by-the-environment) for the signed response. Account for joint fluctuations of many links. The power in (5) cannot absorb a count of the whole slice.
 2. Keep the vector or its line visible in the middle. [The mixed derivative lower bound (4)](notes/seven-order.md#2-a-test-on-weak-wilson-fields) rules out extending a uniform absolute expansion of the integrated gauge action to every fixed hopping. Test whether a growing native observation region suffices before passing to the physical lag.
