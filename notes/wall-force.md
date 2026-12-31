@@ -43,7 +43,7 @@ The exponent is a convenient choice. The corresponding whole-field estimate has 
 
 ## 2. A comparison on one factor-of-two interval
 
-Write $\tau=\kappa/K$, $b_*=b_0+\alpha K$ and $H_\tau=b(\tau K)S+\tau K V$. When a dyadic interval is truncated and $b_*$ is outside the comparison range, use any value of $b$ in the actual interval for $b_*$. Extend the line by a fixed small distance on either side in $\tau$. The hypotheses still hold there with enlarged constants, $\tau$ bounded away from zero and $b(\tau K)\asymp B$. This follows from $K\le C B$ and the slope bound. Set
+Write $\tau=\kappa/K$, $b_{\ast}=b_0+\alpha K$ and $H_\tau=b(\tau K)S+\tau K V$. When a dyadic interval is truncated and $b_{\ast}$ is outside the comparison range, use any value of $b$ in the actual interval for $b_{\ast}$. Extend the line by a fixed small distance on either side in $\tau$. The hypotheses still hold there with enlarged constants, $\tau$ bounded away from zero and $b(\tau K)\asymp B$. This follows from $K\le C B$ and the slope bound. Set
 
 $$
   P(\tau)=\mathcal V^{-1}\log Z(\tau),\qquad
@@ -63,7 +63,7 @@ For clarity, fix a maximal gauge tree in the partition lower bound. Keep the $3\
 
 ### Joint Gaussian in an open box
 
-Fix a coordinate tree with root a corner. Rotate the spin at the root to $e_N$ by the residual common rotation. The eliminated gauge choices, including the rotation at the root, can be kept as additional variables. In the open integral all are normalized probabilities. Use the exponential coordinates $U_e=\exp(A_e/\sqrt{b_*})$ off the tree, with $A=0$ on it. Use unit sphere coordinates
+Fix a coordinate tree with root a corner. Rotate the spin at the root to $e_N$ by the residual common rotation. The eliminated gauge choices, including the rotation at the root, can be kept as additional variables. In the open integral all are normalized probabilities. Use the exponential coordinates $U_e=\exp(A_e/\sqrt{b_{\ast}})$ off the tree, with $A=0$ on it. Use unit sphere coordinates
 
 $$
  z_x=e_N\sqrt{1-|u_x|^2/K}+u_x/\sqrt K,\qquad
@@ -73,8 +73,8 @@ $$
 The tangent is real and includes the imaginary last direction. Write $du_e=u_y-u_x$, and $dA$ for the oriented plaquette curl. With the Frobenius metric for the Lie algebra the open quadratic action is
 
 $$
-   Q_\tau=\frac{b(\tau K)}{2b_*}\Vert dA\Vert^2
-       +\frac{\tau}{2}\Vert du+\sqrt{K/b_*}\, A e_N\Vert^2
+   Q_\tau=\frac{b(\tau K)}{2b_{\ast}}\Vert dA\Vert^2
+       +\frac{\tau}{2}\Vert du+\sqrt{K/b_{\ast}}\, A e_N\Vert^2
        =\tfrac12 w^\top M_\tau w,\qquad w=(A,u).                  \tag{3}
 $$
 
@@ -87,7 +87,7 @@ $$
    \Vert M_\tau^{-1/2}M_\tau' M_\tau^{-1/2}\Vert\le C_3 .          \tag{4}
 $$
 
-Each tree-gauge bond is a sum of at most $C\ell^2$ curls around its tree loop. This gives $\Vert A\Vert^2\le C\ell^8\Vert dA\Vert^2$ as in [the local Wilson calculation](local-wilson-limit.md#1-the-energy-per-plaquette). Along tree paths $A=0$, so $\Vert u\Vert^2\le C\ell^5\Vert du+\sqrt{K/b_*}A e_N\Vert^2$. The upper bound follows from bounded incidence, the relative derivative bound from comparing the two positive terms separately. In particular it has no inverse power of the lowest eigenvalue.
+Each tree-gauge bond is a sum of at most $C\ell^2$ curls around its tree loop. This gives $\Vert A\Vert^2\le C\ell^8\Vert dA\Vert^2$ as in [the local Wilson calculation](local-wilson-limit.md#1-the-energy-per-plaquette). Along tree paths $A=0$, so $\Vert u\Vert^2\le C\ell^5\Vert du+\sqrt{K/b_{\ast}}A e_N\Vert^2$. The upper bound follows from bounded incidence, the relative derivative bound from comparing the two positive terms separately. In particular it has no inverse power of the lowest eigenvalue.
 
 With each coordinate vector bounded by $\ell^{12}$, Taylor expansion bounds the error in the whole open log density after removing the constant prefactors, and the error in its $\tau$ derivative, by
 
@@ -108,7 +108,7 @@ $$
 
 First take $K\ge B^{1/6}$. In the unrestricted open integral, leaving the chart of (5) costs at least $c\ell^{20}$ in action. For a large link use the multiplicative chord bound around its tree loop. For a spin outside the north chart or too far from the pole, use a tree path of length $O(\ell)$. This cost beats the open normalization $e^{-O(\ell^4\log K)}$ since $\log B=O(\log K)$. The Gaussian tail is at most $C\ell^4 e^{-c\ell^{16}}$ by (4).
 
-Dropping all crossing terms gives the product upper bound. For a lower bound constrain the boundary gauge rotations, including the root orientation, and the bonds joining boxes to be within $O(b_*^{-1/2})$ of identity. For example keep a free Haar rotation at the root and use its images for the pole and the gauge links. Require all boundary spin coordinates and non-tree links with both endpoints on the boundary to have norm at most one in the scaled chart. This makes every crossing action bounded. There are $O(\ell^3)$ constrained variables per box. The Gaussian marginal on the restricted coordinates has covariance between $cI$ and $C\ell^8 I$, so the fixed cube costs at most $O(\ell^3\log\ell)$ in negative log probability. Removing the chart tail still leaves this bound. The additional Haar restrictions cost $O(\ell^3\log K)$. This proves (6).
+Dropping all crossing terms gives the product upper bound. For a lower bound constrain the boundary gauge rotations, including the root orientation, and the bonds joining boxes to be within $O(b_{\ast}^{-1/2})$ of identity. For example keep a free Haar rotation at the root and use its images for the pole and the gauge links. Require all boundary spin coordinates and non-tree links with both endpoints on the boundary to have norm at most one in the scaled chart. This makes every crossing action bounded. There are $O(\ell^3)$ constrained variables per box. The Gaussian marginal on the restricted coordinates has covariance between $cI$ and $C\ell^8 I$, so the fixed cube costs at most $O(\ell^3\log\ell)$ in negative log probability. Removing the chart tail still leaves this bound. The additional Haar restrictions cost $O(\ell^3\log K)$. This proves (6).
 
 For $K<B^{1/6}$ one must avoid a boundary price proportional to $\log B$ on boxes of side $\ell$. Compare first to the product of the pure gauge partition and the flat-link spin partition. The spin integral at fixed gauge field is at most the flat one. For example, expand the real bilinear interactions, pair the uniform sphere moments and bound each orthogonal loop trace by the real dimension, as in [the diamagnetic comparison](sphere-rank.md#3-comparing-with-the-ordinary-spin-model-on-weak-wilson-boxes). For a lower bound fix coordinate trees in separate boxes of side of order $B^{1/3}$ under the pure gauge law. The expected squared link chord averaged over all edges in this gauge is $O(B^{-1/3})$. Indeed each interior tree loop needs $O(B^{1/3})$ faces by moving one edge past coordinate runs. Apply (2), Cauchy–Schwarz and the boundary fraction. Jensen in the flat spin law costs at most $C\kappa$ times the sum of the squared chords by rotation invariance of the two-site tensor. Averaging the log thus costs $O(K B^{-1/3})=O(K^{-1})$ per site.
 
@@ -127,9 +127,9 @@ $$
 
 There is no uniform Gaussian comparison under arbitrary exterior data in this claim.
 
-**Typical fixed coordinates.** In any one box the probability of some internal link defect chord scaled by $\sqrt{b_*}$ around a *face*, or some spin mismatch chord scaled by $\sqrt K$ on a bond, exceeding $\ell^3$ is $O(\ell^{-2})$ by (2), a union bound and Markov. On the complementary event all tree-gauge link coordinates have norm at most $C\ell^5$ and all spin coordinates at most $C\ell^4$, by the same loops and tree paths as before. Thus with probability $1-O(\ell^{-2})$ all the fixed box coordinates that enter the comparison are bounded by $C\ell^5$. This includes every tree-gauge link in the spin-only regime. Also, the mean probability that the free coordinates leave the larger chart of radius $\ell^{12}$ is $O(\ell^{-2})$. These statements are per box. No union bound over the torus is taken.
+**Typical fixed coordinates.** In any one box the probability of some internal link defect chord scaled by $\sqrt{b_{\ast}}$ around a *face*, or some spin mismatch chord scaled by $\sqrt K$ on a bond, exceeding $\ell^3$ is $O(\ell^{-2})$ by (2), a union bound and Markov. On the complementary event all tree-gauge link coordinates have norm at most $C\ell^5$ and all spin coordinates at most $C\ell^4$, by the same loops and tree paths as before. Thus with probability $1-O(\ell^{-2})$ all the fixed box coordinates that enter the comparison are bounded by $C\ell^5$. This includes every tree-gauge link in the spin-only regime. Also, the mean probability that the free coordinates leave the larger chart of radius $\ell^{12}$ is $O(\ell^{-2})$. These statements are per box. No union bound over the torus is taken.
 
-**Conditional density inside the large chart.** In the joint regime use (5) with the fixed coordinates unchanged. In the spin-only regime the fixed gauge action contributes just a constant. Relative to flat links, a scaled mismatch changes by at most $C\sqrt{K/b_*}\,\ell^5$. Summing the changes of its square over the box costs at most $C\ell^{21}\sqrt{K/b_*}$ for the log weight and its derivative, smaller than the error in (5) since $B>K^6$. Ignore additive constants in the score that depend only on the fixed data.
+**Conditional density inside the large chart.** In the joint regime use (5) with the fixed coordinates unchanged. In the spin-only regime the fixed gauge action contributes just a constant. Relative to flat links, a scaled mismatch changes by at most $C\sqrt{K/b_{\ast}}\,\ell^5$. Summing the changes of its square over the box costs at most $C\ell^{21}\sqrt{K/b_{\ast}}$ for the log weight and its derivative, smaller than the error in (5) since $B>K^6$. Ignore additive constants in the score that depend only on the fixed data.
 
 The conditional Gaussian center minimizes the quadratic action subject to the fixed entries. Trying zero for all free entries costs $O(\ell^{14})$ because the fixed entries have norm at most $C\ell^5$ per vector. By (4) the minimizing vector has total norm $O(\ell^{11})$, strictly inside the large chart at large $\ell$. Conditional covariance is bounded by $C\ell^8 I$. Thus the conditional Gaussian tail there is $O(\ell^4 e^{-c\ell^{16}})$. Its omitted moments of any fixed polynomial degree are smaller than any inverse power since the dimensions and coefficient bounds here are polynomial in $\ell$.
 
@@ -202,7 +202,12 @@ $$
                          \qquad \delta<1/120 .                    \tag{11}
 $$
 
-Require the coefficient uniform through the ordered limits and an unbounded sequence of delays. The independent-pair formula in (10) bounds the adverse derivative by $C_6(1+\kappa)^{1+\delta}\mathcal V\operatorname{Var}X_{\mathcal W}$. Thus the entire part with $\kappa\ge K\ge1$ has integrated loss at most $C_7 K^{\delta-1/120}$ by (1) and dyadic summation. The bounded-hopping part costs a constant. One may replace (11) by the same bound on the negative regression coefficient $[-\operatorname{Cov}(X_{\mathcal W},H_j)]_+/\operatorname{Var}X_{\mathcal W}$, set to zero at zero variance.
+Require the coefficient uniform through the ordered limits and an unbounded sequence of delays. The independent-pair formula in (10) bounds the adverse derivative by $C_6(1+\kappa)^{1+\delta}\mathcal V\operatorname{Var}X_{\mathcal W}$. Thus the entire part with $\kappa\ge K\ge1$ has integrated loss at most $C_7 K^{\delta-1/120}$ by (1) and dyadic summation. The bounded-hopping part costs a constant. One may replace (11) by the same bound on the negative regression coefficient, set to zero at zero variance,
+
+$$
+      \frac{[-\operatorname{Cov}(X_{\mathcal W},H_j)]_+}
+           {\operatorname{Var}X_{\mathcal W}} .
+$$
 
 **Jumps are still allowed.** Add $\lambda([x,y))$ to the right of (11) for a positive finite measure independent of $t$. This costs at most $\lambda(\mathbb R)$ in total, even though the score is moving. At fixed wall data $w$, differentiating the conditional integral gives
 
