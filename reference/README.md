@@ -1,5 +1,7 @@
 # Source map
 
+The [rank calibration note](../notes/rank-calibration.md) links the [PionGap charge theorem](https://github.com/arivero/piongap/blob/62038d8c276ed454983fb1ce588c0a4696e46c92/papers/energy-density-gap/paper.md), [NewtonLean's second force](https://github.com/arivero/newtonlean/blob/531fe222fc9acd0b979d943f97117091b5f6eed8/research/action-arguments/261201gptcodexv1Arg012.md#which-second-force-determines-the-matrix) and [Navstokgap's two choices of scale](https://github.com/arivero/navstokgap/blob/a97f13cf144f569d3c1e6506c00f004891f6a0cb/notes/three-continuum-limits.md#63-varying-plancks-constant-on-the-four-dimensional-wilson-theory). The mechanics supplies the question about identifiability. The spectral calculation uses the relativistic stress representation at both endpoints.
+
 The [seven-day review ending 31 December](week-2026-12-31.md) covers Hexagon, GitHub, Shoal, arXiv and related releases. It separates the new fixed-box and conditional claims and links to [the application to orthogonal doubling](../notes/doubling-local.md).
 
 The [29 December comparison](wilson-provenance.md) traces the Gaussian split, diagonal reflection, translated traces and one-box argument to their sources. It checks which Wilson scale is fixed in the two-torus and Lean claims and identifies the additional estimate proved in this project.

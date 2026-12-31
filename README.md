@@ -8,6 +8,8 @@ The [distinction between three and four colors](notes/sphere-rank.md) suggests a
 
 **[Primary question · Upward induction](NEXT_STEPS.md#upward-induction-on-the-wilson-trajectory)** · Can a gap survive the release of additional gluon directions? Start with the two-to-three color step and test the better angular estimate on the three-to-four color step. Both need a bound on the collective response. The [reverse comparison](notes/four-to-three.md) ([PDF](notes/four-to-three.pdf)) supplies a common measurement and estimates at both ends. The upward step requires control of the opposite sign in equation (5).
 
+**[What the other projects contribute](notes/rank-calibration.md)** · [PDF](notes/rank-calibration.pdf) · PionGap explains which observable can detect the full gap. NewtonLean asks when a second response removes a calibration ambiguity. Navstokgap separates the unit of action from the physical length scale. Combining these questions gives an upward test at two nonzero momenta. It cancels a common time calibration and leaves a specific difference of Wilson responses to bound.
+
 [30 December assessment](notes/gap-assessment.md) evaluates the contribution of the reconstruction theorem, the proposed subgroup induction and the possible role of a gluonic scale in DualSM supersymmetry breaking.
 
 [Supporting Wilson calculations](notes/wilson/README.md) include the finite-box, subgroup and conditional stress derivations. The index identifies their hypotheses and the estimates that remain open.
