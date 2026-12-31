@@ -19,7 +19,26 @@ The [projective transport estimate (17)](notes/projective-transport.md#6-an-alte
 
 ## Induction through the line stabilizer
 
-**Current research priority, 31 December.** Carry a lower bound $\delta_n$ on the measured non-Abelian energy-density edge through $SU(n)$, the intermediate circle and $SU(n+1)$. An ordinary physical gap at the seed would suffice for the starting bound. The pure two-color seed and the interacting release estimate both remain open.
+**Current research priority, 31 December.** Assume the ordinary $SU(2)$ physical gap for the purpose of induction. Carry a lower bound $\delta_n$ on the measured non-Abelian energy-density edge through $SU(n)$, the intermediate circle and $SU(n+1)$. The two-color gap itself is outside this assumption-based calculation.
+
+### What the interacting sphere leaves to prove
+
+**First target.** Bound the second line of [the conditional force identity (8)](notes/sphere-conditioning.md#5-the-interaction-left-in-the-physical-time-test) on the normalized scalar time measurements. After integrating the spheres this is a covariance on the gauge marginal with
+
+$$
+              \sum_e f_e(U)+ b'(\kappa)\sum_p\Re\operatorname{tr} U_p,
+        \qquad f_e=\mathbb E[\Re(z_x^\dagger U_e z_y)\mid U] .
+$$
+
+Retain the two derivatives of the conditional marks as well. Choose the coefficient adjustment independently of the measured gap. The angular connected error tends to zero at positive physical separations throughout $0\le\kappa\le3/4$ for the three-color parent, and up to one for four or more colors. Each bond force there can be truncated to a logarithmic native radius for any fixed power accuracy. One must still estimate its **summed** effect in the changed gauge law. A fixed-background bound on the angular response does not imply it.
+
+**Minimum rank.** At unit hopping the [open path and weak Wilson estimates](notes/sphere-rank.md) put the minimum parent rank for uniform conditional angular decay at four, so the first such step starts at three. The $S^5$ lower bound uses native distances tending to infinity with vanishing physical length. The corresponding [collective projector test](notes/sphere-rank.md#5-a-phase-independent-test-of-the-old-gluon-directions) survives removal of the common block phase. Check whether a path that changes the hopping and gauge coefficient together can bypass the loss of this bound at three colors. No minimum rank has been proved for physical gap inheritance.
+
+**Which comparison to use.** The [projected two-color action (8)](notes/sphere-force.md#4-the-first-two-interaction-coefficients-for-the-sphere-of-dimension-five) has no linear transverse force. At higher starting rank a phase force appears. [The complete probability comparison](notes/sphere-overlap.md) controls a shrinking interval with sharp volume powers under the stated cell hypotheses. The [affinity obstruction (5)](notes/sphere-windows.md#4-why-a-comparison-of-the-whole-density-stops-working) rules out extending that method to small fixed hopping. Prioritize a bound on separated singlet measurements over bounds on all ultraviolet fluctuations.
+
+**Independent check.** Review the open-cylinder extraction of the [physical level matrices (8)–(9)](notes/sphere-levels.md#4-why-these-are-coefficients-of-the-actual-energy-matrices) and the [weighted sum of grouped pairs (7)](notes/sphere-pairs.md#3-matching-and-summing-the-near-contacts). The latter uses exact singlet and unit matching, offset control and a common strengthened Wilson schedule. Degree eighteen first needs nested collision estimates. Even if extended to more fixed orders, a radius of control uniform in the cutoff would still be needed to reach finite hopping.
+
+### Rank comparison and normalization
 
 1. Use [the block return (2)–(5)](notes/hopf-gluons.md#2-a-photon-independent-observable) to eliminate the intermediate photon on the product law. In a kinetic experiment compare the two reset rates in (10) with the two projective harmonics in (12). At the first step use the color component of Craig's product orbit. The weak $S^3$ alone gives no two-color Yang–Mills gap.
 2. Measure the old directions on joined loops in a common frame. [The calibration estimate (6)](notes/rank-holonomy.md#3-conditioning-on-the-actual-wilson-lattice) works at shrinking physical radius. Keep the angular directions revealed on release. The rank jump makes the **whole** Gram laws singular. For the physical stress use the bounded neutral approximation and the single-layer recovery (7).

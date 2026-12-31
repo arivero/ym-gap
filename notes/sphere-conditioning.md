@@ -127,7 +127,7 @@ We give the finite arithmetic for the small margin. Use $A b/q<24/25$, $q^2<y=21
 
 $$
        D_K=\sum_{j=1}^K
-          \left[\frac1{3(j+1)}-j p_{2j}\right](21/22)^j.
+          \left[\frac1{3(j+1)}-j p_{2j}\right]\, (21/22)^j.
 $$
 
 The following integers are lower checks by clearing denominators. They are the floors of $10^4 D_K$.
