@@ -11,6 +11,8 @@ The construction below covers every compact connected simple Lie type, including
 
 The group construction is exact. The force estimate is an additional hypothesis. The seed gap alone has not been shown to imply it.
 
+The starting rank here keeps the first orthogonal block simple. [The adjoint construction](bracket-induction.md) permits any seed with at least two colors. The small ranks also have short routes using the covering groups in §4.
+
 ## 1. What is propagated
 
 The [Jaffe–Witten problem](https://arthurjaffe.com/Assets/pdf/QuantumYangMillsWebRevised.pdf#page=6) concerns each compact simple gauge group. We work with connected groups and their ordinary local vacuum sectors. A pure direct product is useful as an intermediate theory. A compact group with an independent Maxwell factor does not in general have a positive full gap. Disconnected extensions and nonlocal line sectors are outside the statement.
@@ -144,6 +146,8 @@ For classical simple types the following additional maps suffice. $Sp(k)$ denote
 | Simply connected types $B,D$ | The orthogonal construction and the indicated cover |
 
 An isomorphism is free only with the identified actions and units. For $SU(2)$ one may take its defining action on the $\operatorname{Spin}(3)$ endpoint. The adjoint Wilson action would need a separate comparison. See the [classification of compact simply connected groups](https://www.ime.usp.br/~gorodski/ps/symmetric-spaces.pdf#page=67), [Conrad on their centers](https://math.stanford.edu/~conrad/210CPage/handouts/centers.pdf) and [Slansky, Tables 15–17](https://www.iitg.ac.in/cet/gian/2017/ppoulose/gian_ksb/Slansky_GT.pdf#page=88) for the embeddings and representations.
+
+**Starting below five.** A two-color seed can first cover $SO(3)$ and then enter $SU(3)$ through the real matrices, with a five-dimensional symmetric complement. The first step has discrete fibers. The second has a vanishing transverse derivative by conjugation. This avoids an independent circle and changes the embedding of the old gluons. A three-color seed can instead descend to $SO(3)$. In either case doubling from dimension three first gives $SO(6)$ and then continues as before. A four-color seed can cover $SO(6)$ directly. Each indicated direction, including a covering, needs its own (4). In particular the composite two-to-three map kills the center of the seed, which explains the need for its independent faithful coordinates in (3).
 
 **Exceptional types.** One can take the upward maps in this table. The image of each map in the last two rows is a finite central quotient. The second layer of (3) keeps the entire specified seed at its endpoint.
 
