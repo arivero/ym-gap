@@ -1,6 +1,6 @@
 # Next steps for the Yang–Mills gap
 
-**31 December 2026 · Research plan** · [Rank induction](#induction-through-the-line-stabilizer) · [Matter and supersymmetry](#the-role-of-a-gluonic-threshold) · [13 December checkpoint](#what-this-pass-established) · [Assessment, subgroup induction and DualSM](notes/gap-assessment.md)
+**31 December 2026 · Research plan** · [Group induction](#induction-across-compact-groups) · [Rank induction](#induction-through-the-line-stabilizer) · [Matter and supersymmetry](#the-role-of-a-gluonic-threshold) · [13 December checkpoint](#what-this-pass-established) · [Assessment, subgroup induction and DualSM](notes/gap-assessment.md)
 
 **The common physical gap remains open.** Work on pure four-dimensional $SU(3)$ on the [specified November history](notes/matching.md). Keep the same returning coupling and take the mesh limit before increasing physical volume.
 
@@ -17,9 +17,25 @@ The [projective transport estimate (17)](notes/projective-transport.md#6-an-alte
 | 3 · [Translation charge at fixed radius](#the-translation-charge-at-fixed-radius) | Can a fixed spatial measurement recover a uniform fraction of the energy on the specified spin-two packets? | A lower bound in (3a) of the two-window test, allowing error below the squared inner norm in the units given there. Alternatively a positive lower bound on the averaged null-plane trace in [(6) of the virial note](notes/null-virial.md#3-three-consequences). |
 | Independent review | Which conclusions survive the ordered limits and passage to every phase? | The [charge at the moving plane](notes/charge-through-seam.md) was reviewed in [#5](https://github.com/arivero/ym-gap/issues/5) and follows from its inputs. Check the [two-cube comparison](notes/finite-period.md#3-comparing-one-step-on-two-cubes) those inputs rest on, and the [transfer and phase argument](notes/box-purity.md#3-returning-to-the-original-experiment) for the box test. |
 
+## Induction across compact groups
+
+**Decision, 31 December.** Start with any one finite unitary seed of at least two colors. The [directed comparison](notes/group-induction.md#3-a-finite-force-bound-suffices) propagates the measured quantity $1-e^{-h M_{00}}$ by a factor at least $e^{-B}$ per step. The [adjoint construction](notes/bracket-induction.md#1-one-family-of-paths) reduces coverage of all compact connected simple types to block maps and equal orthogonal doublings. Keep existence, calibrated physical units, the stress and each global form explicit. A product gives the worse of its two estimates only at an independent endpoint. The two-color gap is an assumption and the force estimate below is open.
+
+**First physical target.** On an equal orthogonal doubling, bound the signed derivative of the positive two-mark reading at lag $jh$ by
+
+$$
+           a A_{j-1}+j b(A_{j-1}-A_j)+e_j .
+$$
+
+Control the integrals of the nonnegative coefficients independently of the cutoff and length of the list of lags. The integrated error must vanish at each fixed lag in the physical order of limits. Include the subtraction of the vacuum, both differentiated marks and the variation of the opposite arc. Start with the [surviving mixed neighboring term (6)](notes/exceptional-steps.md#4-the-interaction-left-by-a-vanishing-linear-term) after a common single-plaquette retuning. The block involution cancels odd transverse terms. For the shorter two-to-three route compare the center-sensitive cover and then the real inclusion separately. The [exceptional routes](notes/exceptional-steps.md#3-exceptional-entrances-and-their-alternatives) give other comparisons with zero linear term. The order-three routes allow cubics.
+
+**Why keep the observable local?** In the [orbit overlap test](notes/orbit-overlap.md) no fixed large rank repairs the loss of affinity. Sufficiently rapid joint growth of rank and volume can suppress it. Changing that order of limits would leave the original finite-group question unanswered.
+
+**Rank-sixteen control.** The [common triality subgroup](notes/triality-bridge.md) gives identical restricted Wilson weights. For the full release the [log integrals change ordering](notes/triality-response.md#7-the-pure-endpoints-have-the-opposite-ordering). The [connected derivative (5)](notes/triality-marks.md#2-a-finite-formula-for-connected-measurements) keeps the terms from the two marks. Its first relative coefficient is bounded at long delays and cancels in the ratio of two such delays. Test the remainder with positive physical padding and separately calibrated Wilson coefficients. This requires uniform estimates before increasing the physical box, since the current coefficient takes weak coupling at fixed native size first. A proof for the difference of the two slopes at a join would still need control along the rest of the directed path. The independent $E_8$ product has the single-factor gap. Transferring a vector-group $SO(32)$ bound to the projective endpoint requires an additional comparison.
+
 ## Induction through the line stabilizer
 
-**Current research priority, 31 December.** Assume the ordinary $SU(2)$ physical gap for the purpose of induction. Carry a lower bound $\delta_n$ on the measured non-Abelian energy-density edge through $SU(n)$, the intermediate circle and $SU(n+1)$. The two-color gap itself is outside this assumption-based calculation.
+**The defining inclusion.** Assume the ordinary $SU(2)$ physical gap for the purpose of induction. Carry a lower bound $\delta_n$ on the measured non-Abelian energy-density edge through $SU(n)$, the intermediate circle and $SU(n+1)$. The two-color gap itself is outside this assumption-based calculation.
 
 ### What the interacting sphere leaves to prove
 

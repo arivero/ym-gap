@@ -16,6 +16,20 @@ $$
 
 This project takes up [PionGap's open Wilson estimate](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/NEXT.md#can-an-energy-density-estimate-give-the-pure-yangmills-gap). The pure Wilson law contains only gauge links. **A positive rate uniform in growing spatial volume remains unproved.** The calculations below are working derivations. External review of the new deductions is still needed.
 
+## How many groups could inherit one gap?
+
+**Conditional theorem.** Start with a gap at least $\delta>0$ for one $SU(r)$ with $r\ge2$. The [comparison of separated energy-density measurements](notes/group-induction.md) ([PDF](notes/group-induction.pdf)) and [orthogonal construction](notes/bracket-induction.md) ([PDF](notes/bracket-induction.pdf)) reach every compact connected simple group $H$ if the matched endpoint theories and local charge hypotheses hold and the directed force bounds along the chosen path are finite. For physical lag $h$ and sum $B$ of the integrated loss coefficients they give
+
+$$
+       \Delta_H\ge -\frac1{2h}\log\left[1-e^{-B}(1-e^{-h\delta})\right].
+$$
+
+The force bounds remain open. The construction uses the real adjoint representation, doubling by independent orthogonal copies and extraction of a block. It distinguishes covers and central quotients. The [classical and exceptional alternatives](notes/exceptional-steps.md) ([PDF](notes/exceptional-steps.pdf)) often remove the entire linear transverse response by symmetry. For example, two colors can cover $SO(3)$ and then enter $SU(3)$ through its real matrices.
+
+**Does large rank help?** The [overlap calculation](notes/orbit-overlap.md) ([PDF](notes/orbit-overlap.pdf)) proves separation of the full laws for every fixed simple group in the specified small-hopping orbit test. Letting rank grow with the number of sites changes the answer. Neither result decides the relative response of a separated singlet measurement.
+
+**The two rank-sixteen theories.** [Triality](notes/triality-bridge.md) ([PDF](notes/triality-bridge.pdf)) gives three projective orthogonal copies and six exceptional copies with the same restricted action. Their [interacting Wilson log integrals](notes/triality-response.md) ([PDF](notes/triality-response.pdf)) change ordering along heat release. For [two connected stress measurements](notes/triality-marks.md) ([PDF](notes/triality-marks.pdf)) the first relative force difference survives at large delay as a change of amplitude and cancels in a ratio of two long delays. These calculations take weak coupling in a fixed open box first. They leave the physical Wilson limit open.
+
 ## Can one follow the old gluons as a color is added?
 
 **A minimum rank for angular decay.** Assume the two-color physical gap for this investigation. Use the unit-vector interaction $\kappa\Re(z_x^\dagger U_e z_y)$ once per bond on the four-dimensional Wilson boxes. The [rank comparison](notes/sphere-rank.md) ([PDF](notes/sphere-rank.pdf)) gives a distinction at $\kappa=1$. The transported $S^5$ vector at three colors retains a correlation of at least $1/64$ in the lower limit on growing native separations $1\ll r\ll B^{1/6}$, with $B=\beta/3$. Those distances vanish in physical units. At four or more colors its correlation decays exponentially even at fixed arbitrary links. The [conditional force estimate](notes/sphere-conditioning.md) ([PDF](notes/sphere-conditioning.pdf)) extends exponential decay to fixed-degree angular polynomials for $\kappa\le3/4$ at three colors and $\kappa\le1$ at four or more. Equation (8) isolates the gauge-singlet response still required to transfer a physical gap.

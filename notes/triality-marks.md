@@ -105,7 +105,13 @@ $$
                        =-P(\lambda)e_u e_u^*P(\lambda).
 $$
 
-Putting the derivatives on two different covariance factors gives the first term of (5). Putting them on the same one gives $6P_{uv}(PWP)_{uv}$. Hitting one explicit weight gives $-6P_{uv}(WP+PW)_{uv}$. Hitting both weights would require $H_{uv}\ne0$. Combining the three contributions proves (5). This subtraction is essential for the response of the **parent** measurements.
+Putting the derivatives on two different covariance factors gives the first term of (5). Differentiating the same covariance factor twice and differentiating one covariance factor and one explicit weight give, respectively,
+
+$$
+           6P_{uv}(PWP)_{uv},\qquad -6P_{uv}(WP+PW)_{uv}.
+$$
+
+The term with both explicit weights differentiated vanishes because the faces share no edge. Combining the three contributions proves (5). This subtraction is essential for the response of the **parent** measurements.
 
 At fixed $n$, take open boxes to the whole lattice. The [strong convergence of the projections](triality-response.md#5-the-bulk-value-of-the-coefficient) gives convergence of both columns and their product in square norm. The finite-range matrices $R,W$ have bounded entries and bounded row counts, so they also converge strongly by testing finitely supported columns. Formula (5) passes to the bulk in this order.
 

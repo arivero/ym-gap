@@ -34,6 +34,8 @@ The first three notes study the finite-size test from the long direction, the sh
 
 ## The rank step and the projective field
 
+The [directed force comparison](../group-induction.md) and [orthogonal construction](../bracket-induction.md) give a conditional route from one unitary seed to every connected simple type. Compare [the classical and exceptional inclusions](../exceptional-steps.md) and [the obstruction for full probability laws](../orbit-overlap.md). A separate [triality identity](../triality-bridge.md) leads to a [sign change in interacting boxes](../triality-response.md) and a [connected calculation at large delay](../triality-marks.md). The last two take weak coupling at fixed box first.
+
 The interacting continuation finds [a minimum rank for uniform angular decay at unit hopping](../sphere-rank.md) and [the remaining gauge force](../sphere-conditioning.md). Compare [the exact end interactions](../sphere-force.md), [the two windows](../sphere-windows.md) and [the volume exponents](../sphere-overlap.md) with the response of [the actual Wilson levels](../sphere-levels.md) and [the first pair contacts](../sphere-pairs.md). The uniform estimate on the induced singlet dynamics is open.
 
 The 31 December continuation uses [a Hopf rotor](../hopf-gluons.md) and [the measured block return](../rank-holonomy.md) to track the old gluon directions at both endpoints. [The spectral comparison](../rank-spectrum.md) gives a sufficient bound on the number of amplified time combinations and a test using the release force on the positive interval.
