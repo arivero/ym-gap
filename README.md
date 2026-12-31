@@ -36,6 +36,7 @@ The force bounds remain open. The construction uses the real adjoint representat
 
 ### How far can one freeze the fourth color?
 
+* [A sharp transition on the Wilson path](notes/wilson-transition.md) ([PDF](notes/wilson-transition.pdf)) can have a large instantaneous force variance. Its integral per site above hopping $K$ costs at most $C/(1+K)$ on the straight segment. A conditional test compares the two long-delay readings at fixed force and permits a bounded jump. This also removes the logarithm from the plaquette increment bound below on the isotropic path.
 * [The change of a whole Wilson slice in one step](notes/wilson-step.md) ([PDF](notes/wilson-step.pdf)) has a volume-independent bound after division of the squared change by spatial volume, at every hopping strength. This controls the fast part of the plaquette susceptibility and leaves the static response in the induction force open.
 * [The gauge action at unit hopping](notes/seven-sphere.md) ([PDF](notes/seven-sphere.pdf)) has a convergent expansion on connected sets with an exponential bound in their size. With the local coupling adjustment and the stated Wilson step inputs, the limiting change of the two-delay ratio vanishes up to and slightly beyond one.
 * [Loss of locality in the four-color variables](notes/seven-order.md) ([PDF](notes/seven-order.pdf)) occurs even in expectation on weak Wilson backgrounds at sufficiently large fixed hopping. The distances in this obstruction shrink in physical units.
