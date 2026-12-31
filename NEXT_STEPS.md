@@ -25,6 +25,8 @@ The [projective transport estimate (17)](notes/projective-transport.md#6-an-alte
 
 ### Upward induction on the Wilson trajectory
 
+**The bounded-hopping end.** On the [convergent angular interval](notes/bounded-force.md) one can retain all gauge links and unit vectors on the measuring planes. A regression coefficient growing as $O(B)$ would still give a vanishing cost here. The interval between angular convergence and large hopping needs separate control.
+
 **1 January 2027 · Retain the measuring planes.** [The conditional force estimate (1)](notes/wall-force.md) saves a power on each growing hopping scale. Replace the marks once by their endpoint strip expectations on bounding planes. Use the derivative (10) with the projected force, including both arcs. Bound the adverse regression in (11) by $C(1+\kappa)$, allowing a fixed finite measure of jumps. This would give finite total loss, including the region of intermediate hopping. The variance estimate is unconditional for the finite law. The normalized regression bound is open.
 
 **Static force, 31 December.** [Condition on the signed force per site (1)](notes/wilson-transition.md) on the actual straight segment, including all temporal plaquettes and hopping terms. Its integrated variance after multiplication by the site count is $O(1/(1+K))$ above hopping $K$. Estimate the adverse change of the difference of the two conditional readings (4) on each factor-of-two interval. Sublinear power growth of its slope suffices by (5). For a sharp change test the common jump bound (6) including the exceptional pairs. The conditional readings are signed. The bound on the unmarked pressure alone cannot pay for their small denominators.
