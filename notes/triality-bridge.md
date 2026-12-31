@@ -46,7 +46,17 @@ $$
  \end{split}                                                     \tag{2}
 $$
 
-Indeed the vector pair gives the fourth binomial expansion on a tensor product. For vector eigenvalues $\pm x_i$, $1\le i\le8$, a chiral spinor has weights $\tfrac12\sum\pm x_i$ at fixed sign parity. All sign moments involving fewer than eight distinct slots agree with independent signs. This gives $\operatorname{Tr}_{128} A^2=16\operatorname{tr} A^2$ and $\operatorname{Tr}_{128} A^4=6(\operatorname{tr}A^2)^2-8\operatorname{tr}A^4$. It also checks the exceptional identity $\operatorname{Tr}_{248} A^4=(\operatorname{Tr}_{248} A^2)^2/100$ after adding the $120$. Compare [van Ritbergen, Schellekens and Vermaseren, (176)](https://arxiv.org/pdf/hep-ph/9802376#page=35). In particular there is no equality of single-copy gauge kinetic characters implied by the common quadratic index.
+Indeed the vector pair gives the fourth binomial expansion on a tensor product. For vector eigenvalues $\pm x_i$, $1\le i\le8$, a chiral spinor has weights $\tfrac12\sum\pm x_i$ at fixed sign parity. All sign moments involving fewer than eight distinct slots agree with independent signs. This gives
+
+$$
+ \begin{split}
+ \operatorname{Tr}_{128} A^2&=16\operatorname{tr} A^2,\\
+ \operatorname{Tr}_{128} A^4&=6(\operatorname{tr}A^2)^2-8\operatorname{tr}A^4,\\
+ \operatorname{Tr}_{248} A^4&=(\operatorname{Tr}_{248} A^2)^2/100 .
+ \end{split}
+$$
+
+The last line follows after adding the $120$. Compare [van Ritbergen, Schellekens and Vermaseren, (176)](https://arxiv.org/pdf/hep-ph/9802376#page=35). In particular there is no equality of single-copy gauge kinetic characters implied by the common quadratic index.
 
 ## 2. Four blocks and three copies
 
@@ -120,7 +130,7 @@ $$
 
 Indeed the two source derivatives give the covariance. At time zero all terms involving Laplacians of the separate functions cancel and only a common-edge gradient contraction survives. There is no factor two since the heat generator is $\Delta/2$.
 
-Use Cartan angles for the four $\operatorname{Spin}(8)$ blocks with unit rotation in one plane of norm one in the basic metric. The embeddings in each simple parent have index one. For example $\operatorname{tr}_{8_r} F^2$ is the same for all three eights. A given old $28$ has index 12 and each of the three tensor pairs involving it in a simple parent adds $8\cdot2$, giving $12+48=60$. The four block Cartans together form a maximal torus in each $D_{16}$ copy. The two paired Cartans form one in each $E_8$. A character gradient on a torus lies in that torus, even at singular torus elements by invariance under the whole torus. Thus computing (7) requires summing the separate gradient squares **before** identifying the three copies of any old Cartan.
+Use Cartan angles for the four $\operatorname{Spin}(8)$ blocks with unit rotation in one plane of norm one in the basic metric. The embeddings in each simple parent have index one. For example the quadratic index is two for each of the three eights. A given old $28$ has index 12 and each of the three tensor pairs involving it in a simple parent adds $8\cdot2$, giving $12+48=60$. The four block Cartans together form a maximal torus in each $D_{16}$ copy. The two paired Cartans form one in each $E_8$. A character gradient on a torus lies in that torus, even at singular torus elements by invariance under the whole torus. Thus computing (7) requires summing the separate gradient squares **before** identifying the three copies of any old Cartan.
 
 Write $g_i^r=\nabla_i x_i^r$. In the three copies through vertex $i$ the common $\nabla_i a_i$ cancels in the difference of squared norms because the sums of gradients agree. The exact difference, orthogonal minus exceptional, is
 
@@ -175,4 +185,4 @@ $$
 
 The same argument in reverse needs the reverse bounds. For a starting **vector** $SO(32)$ gap, one can first compare to $PSO(32)$ by a separate finite-kernel step and include its cost. There is also a way to avoid comparing the global forms as an independent theorem. Start with three genuine vector-group copies and use the simply connected source $P_4$ in the two-layer interpolation. At the join keep a common specified $P_4$ action. On the orthogonal side interpolate from vector plaquettes to an adjoint term, retaining the central variables in the independent coordinates. The exceptional map then kills the diagonal center. The associated change of action and center sensitivity must be included in the force bound. The same qualification applies to semispin. No single vector trace is equated to an adjoint trace in this argument.
 
-The gain is an exact common restricted action and a common background fluctuation operator. A comparison starting from dimension 496 alone would have neither. The next force to test is the signed covariance represented at first order by (8), using the mixed marks of the actual Wilson intervals. Equal determinants on a prescribed background do not show that the remaining interacting singlets have comparable propagation.
+The gain is an exact common restricted action and a common background fluctuation operator. A comparison starting from dimension 496 alone would have neither. The [interacting Wilson calculation](triality-response.md) averages the polarized form of (8) and finds a sign change during release. Equal determinants on a prescribed background do not show that the remaining interacting singlets have comparable propagation.
