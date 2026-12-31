@@ -25,6 +25,8 @@ The [projective transport estimate (17)](notes/projective-transport.md#6-an-alte
 
 ### Upward induction on the Wilson trajectory
 
+**Avoid division by tiny correlations.** Use the [positive weighted ladder (1)](notes/stress-ladder.md) and its separated products on the same returning torus. The external one-scale stress criterion is rederived in Sections 3–6 with explicit assumptions. Check the compressed-domain Ward argument independently. A sublogarithmic variation in (4) for a fixed exponent above eight would suffice for the common gap.
+
 **The bounded-hopping end.** On the [convergent angular interval](notes/bounded-force.md) one can retain all gauge links and unit vectors on the measuring planes. A regression coefficient growing as $O(B)$ would still give a vanishing cost here. The interval between angular convergence and large hopping needs separate control.
 
 **1 January 2027 · Retain the measuring planes.** [The conditional force estimate (1)](notes/wall-force.md) saves a power on each growing hopping scale. Replace the marks once by their endpoint strip expectations on bounding planes. Use the derivative (10) with the projected force, including both arcs. Bound the adverse regression in (11) by $C(1+\kappa)$, allowing a fixed finite measure of jumps. This would give finite total loss, including the region of intermediate hopping. The variance estimate is unconditional for the finite law. The normalized regression bound is open.

@@ -109,7 +109,7 @@ Here are the needed details of uniformity. That expansion uses $m=8$. In its pat
 
 Subtract each term's value at identity. For a nonwrapping connected term of size $n$ take a coordinate hull of radius $C n$ and tree gauge inside this hull. Every link displacement in the term is bounded by a fixed polynomial in $n$ times the maximum face chord in the hull. Global color conjugation and simplicity imply that the Taylor coefficient of degree one at identity vanishes on the link Lie algebras. Thus the term is bounded by its analytic norm times a fixed polynomial in $n$ times the sum of the plaquette defects in the hull. Outside the chart use that a displacement is bounded away from zero and apply the sup norm. Each face can occur in at most polynomially many translated hulls of a given shape. Winding terms and terms too large for such a hull cost the exponential tail. This proves (5) as in [the short-box comparison](seven-sphere.md#3-the-direction-and-size-of-the-coupling-adjustment). The same estimates apply to a sublist of terms, retaining only the faces in their hulls.
 
-The gauge marginal $Q_\kappa$ has weight proportional to $\exp(-b S+D_\kappa)$. Let primes denote hopping derivatives and write $R_\kappa=D'_\kappa-\alpha S$. The conditional expected force times $\mathcal V$ is $-R_\kappa$ up to a constant independent of the links. Differentiating the normalized gauge integral gives
+The gauge marginal $Q_\kappa$ has weight proportional to $\exp(-b S+D_\kappa)$. Let primes denote hopping derivatives and write $R_\kappa=D_{\kappa}'-\alpha S$. The conditional expected force times $\mathcal V$ is $-R_\kappa$ up to a constant independent of the links. Differentiating the normalized gauge integral gives
 
 $$
  \frac{d}{d\kappa}\mathbb E_{Q_\kappa} R_\kappa
@@ -134,7 +134,7 @@ $$
                  \le C_N B^{-1-1/210}.                            \tag{7}
 $$
 
-Using (7) to replace all gauge laws in (6) by $Q_u$ leaves zero up to the displayed error because $R'_\lambda=D''_\lambda$. The additional variance from observing spins on $T$ is bounded by the conditional estimate (4) integrated over $Q_\kappa$ and divided by $\mathcal V$ in the normalization of (1). This proves (1) once (7) is established.
+Using (7) to replace all gauge laws in (6) by $Q_u$ leaves zero up to the displayed error because $R_{\lambda}'=D_{\lambda}''$. The additional variance from observing spins on $T$ is bounded by the conditional estimate (4) integrated over $Q_\kappa$ and divided by $\mathcal V$ in the normalization of (1). This proves (1) once (7) is established.
 
 ## 4. A common pressure for the three expectations
 
