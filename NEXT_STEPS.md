@@ -92,6 +92,8 @@ Control the integrals of the nonnegative coefficients independently of the cutof
 
 ### What the interacting sphere leaves to prove
 
+**1 January · Which scale tests the fluctuations?** The [joint projection theorem](notes/joint-curvature.md#1-the-joint-projection) controls finite patches as $\kappa\to\infty$ with $\kappa/b$ bounded. Test the vector length $\sqrt{b/\kappa}$ in the mesoscopic window of (9) separately from the competition of projected curvature and the squared angular gradient at $\kappa\asymp\sqrt b$. Neither native experiment establishes a physical gap.
+
 **First target.** Bound the second line of [the conditional force identity (8)](notes/sphere-conditioning.md#5-the-interaction-left-in-the-physical-time-test) on the normalized scalar time measurements. After integrating the spheres this is a covariance on the gauge marginal with
 
 $$
