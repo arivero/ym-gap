@@ -23,6 +23,8 @@ The [projective transport estimate (17)](notes/projective-transport.md#6-an-alte
 
 ### Orthogonal doubling on the Wilson trajectory
 
+**New leads from the [seven-day search](reference/week-2026-12-31.md).** For the first orthogonal doubling compare the two cut losses in [the finite-return identity (6)](notes/doubling-local.md#3-time-averaging-on-the-returning-wilson-torus). The estimate for one hidden plane holds throughout the comparison. The open task is to combine many planes and control the opposite cut. Independently audit the external sparse-vacuum hypothesis (7) and its local algebra and point-field inputs. If it holds, the [moving-delay criterion (10)](notes/doubling-local.md#5-what-can-be-lost-along-a-doubling) permits a growing relative cost for positivity in one selected sector. Keep the finite-cost criterion below for a quantitative bound.
+
 **Current target.** Use the [local interpolation (8)](notes/doubling-ratio.md#4-an-exact-polynomial-comparison-on-the-remaining-segment) from two independent $SO(m)$ copies to $SO(2m)$ with the actual returning coefficients at the two ends. On the same lattice measure $U_j=1+\log(A_j/A_{2j})$ at physical lag $h$. Keep the mesh limit first and the delay limit last. A finite bound, independent of the growing delay list, on either right side in [the real susceptibility test (11b)](notes/doubling-ratio.md#a-real-test-with-two-local-replacements) would propagate a gap. In the second line it is the factor multiplying the final reading that must be bounded. In particular with $s=(1-\cos\theta)/2$ the outstanding estimate is
 
 $$
