@@ -84,7 +84,7 @@ $$
                               \sum_p(1+X_p^3)\right]<\infty       \tag{4}
 $$
 
-on the large-$L$ tail. Indeed $X_p\le2kB$, so the single-face exponential minus one is bounded by $C_\lambda e^{c X_p}/V$ there. Expand the product of one plus these differences and use (2) for every subset. The sum is bounded by $(1+C'_\lambda/V)^{6V}$. The cubic also controls all the smaller powers in (3). This proves uniform integrability of the required powers of the ratios and their derivatives. Differentiating a normalized exponential subtracts the tilted mean of $\dot F_t$. Hölder, (2) and (4) now prove (1).
+for sufficiently large $L$. Indeed $X_p\le2kB$, so the single-face exponential minus one is bounded by $C_\lambda e^{c X_p}/V$ there. Expand the product of one plus these differences and use (2) for every subset. The sum is bounded by $(1+C'_\lambda/V)^{6V}$. The cubic also controls all the smaller powers in (3). This proves uniform integrability of the required powers of the ratios and their derivatives. Differentiating a normalized exponential subtracts the tilted mean of $\dot F_t$. Hölder, (2) and (4) now prove (1).
 
 The $O(1)$ degrees of freedom in (3) are intensive ultraviolet averages, so at this scale their deterministic parts cancel in the normalized law. A pointwise estimate before normalization generally misses that cancellation. For example $V r_b^2$ at the two-color window can grow as $B^2$.
 
