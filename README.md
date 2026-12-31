@@ -6,6 +6,8 @@
 
 The [distinction between three and four colors](notes/sphere-rank.md) suggests an order in which to compare the groups. The [conditional induction theorem](notes/group-induction.md) says how much decay the comparison must preserve. The guide works through one route from an assumed two-color gap to four colors and back to three, including the interaction estimate still missing.
 
+**[From four colors down to three](notes/four-to-three.md)** · [PDF](notes/four-to-three.pdf) · Assuming a physical four-color gap, the seven-sphere controls the beginning of the comparison. A shifted phase controls the frozen end. The physical estimates use the stated Wilson blocking bounds. Equation (5) identifies the remaining response on a common local measurement.
+
 [30 December assessment](notes/gap-assessment.md) evaluates the contribution of the reconstruction theorem, the proposed subgroup induction and the possible role of a gluonic scale in DualSM supersymmetry breaking.
 
 [Supporting Wilson calculations](notes/wilson/README.md) include the finite-box, subgroup and conditional stress derivations. The index identifies their hypotheses and the estimates that remain open.
@@ -29,6 +31,13 @@ $$
 $$
 
 The force bounds remain open. The construction uses the real adjoint representation, doubling by independent orthogonal copies and extraction of a block. It distinguishes covers and central quotients. The [classical and exceptional alternatives](notes/exceptional-steps.md) ([PDF](notes/exceptional-steps.pdf)) often remove the entire linear transverse response by symmetry. For example, two colors can cover $SO(3)$ and then enter $SU(3)$ through its real matrices.
+
+### How far can one freeze the fourth color?
+
+* [The gauge action at unit hopping](notes/seven-sphere.md) ([PDF](notes/seven-sphere.pdf)) has a convergent expansion on connected sets with an exponential bound in their size. With the local coupling adjustment and the stated Wilson step inputs, the limiting change of the two-delay ratio vanishes up to and slightly beyond one.
+* [Loss of locality in the four-color variables](notes/seven-order.md) ([PDF](notes/seven-order.pdf)) occurs even in expectation on weak Wilson backgrounds at sufficiently large fixed hopping. The distances in this obstruction shrink in physical units.
+* [The frozen three-color action](notes/seven-freeze.md) ([PDF](notes/seven-freeze.pdf)) admits a stationary expansion when the ratio of plaquette coefficient to hopping is small. [The charged-vector determinant](notes/seven-determinant.md) ([PDF](notes/seven-determinant.pdf)) gives its own scale correction, too small by itself to match the two pure trajectories.
+* [Four time steps](notes/seven-bridge.md) ([PDF](notes/seven-bridge.pdf)) give a uniform estimate on one hidden rotation along the entire path at the four-color Wilson coefficient. The fields surrounding the rotation can still transmit a collective signal.
 
 ### Can two long delays control orthogonal doubling?
 

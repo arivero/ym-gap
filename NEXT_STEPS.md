@@ -23,11 +23,25 @@ The [projective transport estimate (17)](notes/projective-transport.md#6-an-alte
 
 **Decision, 31 December.** Start with any one finite unitary seed of at least two colors. The [directed comparison](notes/group-induction.md#3-a-finite-force-bound-suffices) propagates the measured quantity $1-e^{-h M_{00}}$ by a factor at least $e^{-B}$ per step. The [adjoint construction](notes/bracket-induction.md#1-one-family-of-paths) reduces coverage of all compact connected simple types to block maps and equal orthogonal doublings. Keep existence, calibrated physical units, the stress and each global form explicit. A product gives the worse of its two estimates only at an independent endpoint. The two-color gap is an assumption and the force estimate below is open.
 
+### From four colors down to three
+
+**Current priority.** Assume $\Delta_4\ge\delta>0$ for the pure four-color theory. Use the [single measurement (2) and the signed response (3)–(5)](notes/four-to-three.md#3-the-force-left-to-estimate). The measured attenuation is $U_j=1+\log(A_j/A_{2j})$. On the interval between the two calculated ends, write $S$ for the four-color plaquette defect sum and $V$ for the sum of fourth-vector misalignments. The unnormalized exponent derivative is
+
+$$
+                    (b_L-b_R)S-(\kappa_R-\kappa_L)V .
+$$
+
+Bound only the increase of the longer-delay reading relative to the shorter one, divided by $U_j$, integrated before taking the ordered limits. Keep the two extensive terms together and include both time arcs. With finite cost $C$ on an unbounded sequence the output gap would be at least $e^{-C}\delta/2$. Reversing the path changes the sign to control.
+
+1. Use [the four-step estimate (4)](notes/seven-bridge.md#3-what-the-bound-controls-at-a-physical-lag) to remove a quaternion rotation conditioned on its surroundings. Estimate the second term of [the exact variance split (6)](notes/seven-bridge.md#5-the-part-still-carried-by-the-environment) for the signed response. Account for joint fluctuations of many links. The power in (5) cannot absorb a count of the whole slice.
+2. Keep the vector or its line visible in the middle. [The mixed derivative lower bound (4)](notes/seven-order.md#2-a-test-on-weak-wilson-fields) rules out extending a uniform absolute expansion of the integrated gauge action to every fixed hopping. Test whether a growing native observation region suffices before passing to the physical lag.
+3. Check independently the [connected expansion through unit hopping](notes/seven-sphere.md#2-a-connected-expansion-at-unit-hopping) and [the displaced stationary calculation](notes/seven-freeze.md#2-a-stationary-value-plus-bounded-fluctuations), especially their uses of the Wilson loop and flag reserves. These results leave the interval between fixed hopping and hopping of order $B_3$ open. The [determinant calculation](notes/seven-determinant.md#5-checks-and-the-scale-problem) quantifies the failure of bare-scale matching by massive quadratic fields alone.
+
 ### Orthogonal doubling on the Wilson trajectory
 
 **New leads from the [seven-day search](reference/week-2026-12-31.md).** For the first orthogonal doubling compare the two cut losses in [the finite-return identity (6)](notes/doubling-local.md#3-time-averaging-on-the-returning-wilson-torus). The estimate for one hidden plane holds throughout the comparison. The open task is to combine many planes and control the opposite cut. Independently audit the external sparse-vacuum hypothesis (7) and its local algebra and point-field inputs. If it holds, the [moving-delay criterion (10)](notes/doubling-local.md#5-what-can-be-lost-along-a-doubling) permits a growing relative cost for positivity in one selected sector. Keep the finite-cost criterion below for a quantitative bound.
 
-**Current target.** Use the [local interpolation (8)](notes/doubling-ratio.md#4-an-exact-polynomial-comparison-on-the-remaining-segment) from two independent $SO(m)$ copies to $SO(2m)$ with the actual returning coefficients at the two ends. On the same lattice measure $U_j=1+\log(A_j/A_{2j})$ at physical lag $h$. Keep the mesh limit first and the delay limit last. A finite bound, independent of the growing delay list, on either right side in [the real susceptibility test (11b)](notes/doubling-ratio.md#a-real-test-with-two-local-replacements) would propagate a gap. In the second line it is the factor multiplying the final reading that must be bounded. In particular with $s=(1-\cos\theta)/2$ the outstanding estimate is
+**Doubling target.** Use the [local interpolation (8)](notes/doubling-ratio.md#4-an-exact-polynomial-comparison-on-the-remaining-segment) from two independent $SO(m)$ copies to $SO(2m)$ with the actual returning coefficients at the two ends. On the same lattice measure $U_j=1+\log(A_j/A_{2j})$ at physical lag $h$. Keep the mesh limit first and the delay limit last. A finite bound, independent of the growing delay list, on either right side in [the real susceptibility test (11b)](notes/doubling-ratio.md#a-real-test-with-two-local-replacements) would propagate a gap. In the second line it is the factor multiplying the final reading that must be bounded. In particular with $s=(1-\cos\theta)/2$ the outstanding estimate is
 
 $$
        \int_0^\pi\frac{\theta}{U_j}

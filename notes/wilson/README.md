@@ -34,6 +34,8 @@ The first three notes study the finite-size test from the long direction, the sh
 
 ## The rank step and the projective field
 
+For the [downward comparison from four colors](../four-to-three.md), the [summable angular interaction](../seven-sphere.md) and [frozen-side expansion](../seven-freeze.md) control the two ends under explicit Wilson inputs. [The ordered response](../seven-order.md) and [the massive determinant](../seven-determinant.md) explain why two simple continuations fail. [The four-step calculation](../seven-bridge.md) concerns one rotation throughout the joint comparison.
+
 For orthogonal doubling, start with the [two-delay ratio and the remaining response](../doubling-ratio.md), then see the [first interaction on two Wilson copies](../doubling-force.md) and [the comparison over finite intervals](../doubling-intervals.md). The physical estimates use the mesh limit at fixed return size before increasing that size.
 
 The [directed force comparison](../group-induction.md) and [orthogonal construction](../bracket-induction.md) give a conditional route from one unitary seed to every connected simple type. Compare [the classical and exceptional inclusions](../exceptional-steps.md) and [the obstruction for full probability laws](../orbit-overlap.md). A separate [triality identity](../triality-bridge.md) leads to a [sign change in interacting boxes](../triality-response.md) and a [connected calculation at large delay](../triality-marks.md). The last two take weak coupling at fixed box first.

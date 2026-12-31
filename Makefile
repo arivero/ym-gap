@@ -102,6 +102,7 @@ iron-nickel:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/iron_nickel.py
 
 charge-pdfs:
+	$(PYTHON) controls/render_charge_note.py four-to-three seven-sphere seven-order seven-freeze seven-determinant seven-bridge
 	$(PYTHON) controls/render_charge_note.py doubling-force doubling-intervals doubling-ratio doubling-local
 	$(PYTHON) controls/render_charge_note.py rank-guide group-induction bracket-induction exceptional-steps orbit-overlap
 	$(PYTHON) controls/render_charge_note.py triality-bridge triality-response triality-marks
