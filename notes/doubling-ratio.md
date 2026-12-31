@@ -208,6 +208,45 @@ $$
 
 This proves (4) with a finite cost even if a large fraction of the raw action derivatives are extensive. The stronger absolute sums in (11) can be replaced by suprema of the respective signed series. The test makes no a priori assertion that such control holds as $a$ tends to zero. A finite list of low Fourier moments can miss a root very close to the boundary.
 
+### A real test with two local replacements
+
+The same polynomial interpolation gives a sufficient bound involving only measurements at real parameters. It does not need any zero locations, a complex disk or a bound on the derivative of an extensive vacuum pressure.
+
+Give each link, each face and each of the two marks in (8) its own binary choice of endpoint factor. Let $K$ count the choices of the second factor, on a list of total size $n$. Keep both time placements on the same lattice. At $0<s<1$ each term has the coefficient $s^K(1-s)^{n-K}$. Divide the terms of the marked integral at delay $\ell$ by their sum. Denote the resulting first moment of $K$ by $m_\ell$ and its second cumulant by $v_\ell$. These are **signed** expectations, since insertions can have either sign. Reflection positivity gives a positive denominator and does not make the separate terms positive. If adding a constant regulator, expand that constant using $1=(s+1-s)^n$ too.
+
+Use $\Delta m=m_j-m_{2j}$ and $\Delta v=v_j-v_{2j}$. With a prime now denoting $\theta$ differentiation,
+
+$$
+       U_j'=\frac{\Delta m}{\sqrt{s(1-s)}},\qquad
+       U_j''=\frac{\Delta v+(s-1/2)\Delta m}{s(1-s)} .           \tag{11a}
+$$
+
+Indeed in the coordinate $\log(s/(1-s))$ the first two derivatives of the log sum are $m_\ell-ns$ and $v_\ell-ns(1-s)$. Subtract the two delays before changing coordinates. Both extensive universal terms disappear. At the ends the apparent singularity in the second formula is removable by analyticity of the positive regularized integrals there. In particular $U_j'(0)=U_j'(\pi)=0$.
+
+These are local insertion sums. For example $m_\ell$ is the sum of the normalized integrals with one indicated factor fixed to the second alternative including its coefficient $s$. In $v_\ell$ sum the connected two-factor readings, retaining the single-choice diagonal since each binary indicator squares to itself. Subtract the two delays **before** bounding any of the sums. Even the term for two variations on opposite sides of a time cut belongs to this difference.
+
+Define the real susceptibility difference $Q_j(\theta)$ by the right side of the second identity in (11a). Two useful estimates are
+
+$$
+ \begin{split}
+     \int_0^\pi |(\log U_j)'|\,d\theta
+        &\le \left(\pi\int_0^\pi Q_j/U_j\,d\theta\right)^{1/2},\\
+      \sup_{0\le x\le\pi} U_j(x)
+        &\le U_j(\pi)\exp\left(
+           \int_0^\pi\theta\, [Q_j]_+/U_j\,d\theta\right).
+ \end{split}                                                     \tag{11b}
+$$
+
+For the first line integrate $(\log U_j)''$ using zero endpoint derivatives. The integral under the square root is nonnegative even though its integrand need not be. Apply Cauchy. For the second, integrate twice from the right to obtain
+
+$$
+             U_j(x)=U_j(\pi)+\int_x^\pi (t-x) Q_j(t)\,dt .
+$$
+
+Bound the integrand above by $t [Q_j(t)]_+ U_j(t)/U_j(t)$ and iterate the resulting integral inequality in reverse order. Thus a finite upper limit $B$ of the exponent in the second line gives $\Delta_{2m}\ge e^{-B}\delta/2$, with no smallness threshold. The first line allows cancellations between positive and negative curvature and controls the unsigned relative variation over the entire interval.
+
+For an alternative with **no normalizing loss in the integrand**, a weighted absolute error smaller than the seed suffices. If the nested upper limit of $j^{-1}\int_0^\pi \theta[Q_j]_+\,d\theta$ along some unbounded sequence is $\xi<h\delta$, the same twice-integrated formula gives $\Delta_{2m}\ge(\delta-\xi/h)/2$. The new datum in each version is the difference of two connected responses. A bound on either unmarked selector variance in isolation does not supply it.
+
 ## 5. A moving narrow region can carry the whole loss
 
 Take a positive spectral signal with a gapped mode and a continuum reaching zero. In units of the lag set $m_0=hM>0$ and choose $p>0$. Use
@@ -239,4 +278,4 @@ Since $|1-w|^2=4|\zeta||w|$, one pair of zeros moving at different exponential r
 
 ## 6. Decision
 
-Use the **real** test (4) or the signed endpoint sums (9) on the same pair of marked integrals. The broad part of the logarithmic response is uniformly controlled by (6). For the polynomial choice of interpolation there is no need to estimate all complex zeros separately, and even a very inaccurate common vacuum factor is harmless if retained identically. The missing input is a bound excluding a sufficiently large unmatched contribution to (9), or sufficient control of the signed variation in (4). No result here identifies the two physical gaps or proves the full interaction estimate. The two-delay cancellation makes the required comparison more selective and also specifies the type of nonuniformity that can destroy it.
+Use the real tests (4) or (11b), or the signed endpoint sums (9) on the same pair of marked integrals. The broad part of the logarithmic response is uniformly controlled by (6). For the polynomial choice of interpolation there is no need to estimate all complex zeros separately, and even a very inaccurate common vacuum factor is harmless if retained identically. The missing input is a bound excluding a sufficiently large unmatched contribution to (9), or sufficient control of the real connected responses. No result here identifies the two physical gaps or proves the full interaction estimate. The two-delay cancellation makes the required comparison more selective and also specifies the type of nonuniformity that can destroy it.
