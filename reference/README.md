@@ -1,5 +1,7 @@
 # Source map
 
+The [seven-day review ending 31 December](week-2026-12-31.md) covers Hexagon, GitHub, Shoal, arXiv and related releases. It separates the new fixed-box and conditional claims and links to [the application to orthogonal doubling](../notes/doubling-local.md).
+
 The [29 December comparison](wilson-provenance.md) traces the Gaussian split, diagonal reflection, translated traces and one-box argument to their sources. It checks which Wilson scale is fixed in the two-torus and Lean claims and identifies the additional estimate proved in this project.
 
 [GitHub search, 10–13 December 2026](github-2026-12-13.md) records the Astra and Claude/Fable searches, the attribution for each reused ingredient, and the links to the resulting derivations. [David Shen's November paper](Shen-Wilson-transfer-24692288.md) is an earlier source for the spin-two displacement and the random reveal of two faces.
