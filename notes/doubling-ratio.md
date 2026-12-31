@@ -243,9 +243,30 @@ $$
              U_j(x)=U_j(\pi)+\int_x^\pi (t-x) Q_j(t)\,dt .
 $$
 
-Bound the integrand above by $t [Q_j(t)]_+ U_j(t)/U_j(t)$ and iterate the resulting integral inequality in reverse order. Thus a finite upper limit $B$ of the exponent in the second line gives $\Delta_{2m}\ge e^{-B}\delta/2$, with no smallness threshold. The first line allows cancellations between positive and negative curvature and controls the unsigned relative variation over the entire interval.
+Replace the integrand by the upper bound
 
-For an alternative with **no normalizing loss in the integrand**, a weighted absolute error smaller than the seed suffices. If the nested upper limit of $j^{-1}\int_0^\pi \theta[Q_j]_+\,d\theta$ along some unbounded sequence is $\xi<h\delta$, the same twice-integrated formula gives $\Delta_{2m}\ge(\delta-\xi/h)/2$. The new datum in each version is the difference of two connected responses. A bound on either unmarked selector variance in isolation does not supply it.
+$$
+                   \frac{t [Q_j(t)]_+}{U_j(t)}\,U_j(t)
+$$
+
+and iterate the resulting integral inequality in reverse order. Thus a finite upper limit $B$ of the exponent in the second line gives
+
+$$
+                    \Delta_{2m}\ge e^{-B}\delta/2
+$$
+
+with no smallness threshold. The first line allows cancellations between positive and negative curvature and controls the unsigned relative variation over the entire interval.
+
+For an alternative with **no normalizing loss in the integrand**, a weighted absolute error smaller than the seed suffices. Along any unbounded sequence of delays the same twice-integrated formula gives
+
+$$
+     \xi=\limsup_{j\to\infty}\mathcal L\,
+         \frac1j\int_0^\pi \theta[Q_j]_+\,d\theta<h\delta
+       \quad\Longrightarrow\quad
+                  \Delta_{2m}\ge(\delta-\xi/h)/2 .
+$$
+
+The new datum in each version is the difference of two connected responses. A bound on either unmarked selector variance in isolation does not supply it.
 
 ## 5. A moving narrow region can carry the whole loss
 
