@@ -1,6 +1,6 @@
 # Next steps for the Yang–Mills gap
 
-**31 December 2026 · Research plan** · [Matter and supersymmetry](#the-role-of-a-gluonic-threshold) · [13 December checkpoint](#what-this-pass-established) · [Assessment, subgroup induction and DualSM](notes/gap-assessment.md)
+**31 December 2026 · Research plan** · [Rank induction](#induction-through-the-line-stabilizer) · [Matter and supersymmetry](#the-role-of-a-gluonic-threshold) · [13 December checkpoint](#what-this-pass-established) · [Assessment, subgroup induction and DualSM](notes/gap-assessment.md)
 
 **The common physical gap remains open.** Work on pure four-dimensional $SU(3)$ on the [specified November history](notes/matching.md). Keep the same returning coupling and take the mesh limit before increasing physical volume.
 
@@ -17,6 +17,15 @@ The [projective transport estimate (17)](notes/projective-transport.md#6-an-alte
 | 3 · [Translation charge at fixed radius](#the-translation-charge-at-fixed-radius) | Can a fixed spatial measurement recover a uniform fraction of the energy on the specified spin-two packets? | A lower bound in (3a) of the two-window test, allowing error below the squared inner norm in the units given there. Alternatively a positive lower bound on the averaged null-plane trace in [(6) of the virial note](notes/null-virial.md#3-three-consequences). |
 | Independent review | Which conclusions survive the ordered limits and passage to every phase? | The [charge at the moving plane](notes/charge-through-seam.md) was reviewed in [#5](https://github.com/arivero/ym-gap/issues/5) and follows from its inputs. Check the [two-cube comparison](notes/finite-period.md#3-comparing-one-step-on-two-cubes) those inputs rest on, and the [transfer and phase argument](notes/box-purity.md#3-returning-to-the-original-experiment) for the box test. |
 
+## Induction through the line stabilizer
+
+**Current research priority, 31 December.** Carry a lower bound $\delta_n$ on the measured non-Abelian energy-density edge through $SU(n)$, the intermediate circle and $SU(n+1)$. An ordinary physical gap at the seed would suffice for the starting bound. The pure two-color seed and the interacting release estimate both remain open.
+
+1. Use [the block return (2)–(5)](notes/hopf-gluons.md#2-a-photon-independent-observable) to eliminate the intermediate photon on the product law. In a kinetic experiment compare the two reset rates in (10) with the two projective harmonics in (12). At the first step use the color component of Craig's product orbit. The weak $S^3$ alone gives no two-color Yang–Mills gap.
+2. Measure the old directions on joined loops in a common frame. [The calibration estimate (6)](notes/rank-holonomy.md#3-conditioning-on-the-actual-wilson-lattice) works at shrinking physical radius. Keep the angular directions revealed on release. The rank jump makes the **whole** Gram laws singular. For the physical stress use the bounded neutral approximation and the single-layer recovery (7).
+3. At $h=\log(2)/\delta_n$ compare the physical time Grams of [the energy-density increment (2)](notes/rank-spectrum.md#1-choosing-a-common-experiment). Bound the dimension on which $G_{n+1}-(5/2)^m G_n$ is positive by $(1/10+o(1))m$ on an unbounded sequence. This would give $\delta_{n+1}=\delta_n\log(4/3)/\log 2$. Retain this **measured** bound for iteration. Convert to the full physical gap with the factor two only at the desired rank.
+4. Attack [the marked release force (11)–(12)](notes/rank-spectrum.md#5-a-test-directly-on-the-release-interaction) on the positive gauge interval. Separate deformations of normalization and basis, then bound the remaining positive trace cost below $h\delta_n m^2$ by a fixed fractional margin. Use the actual separately matched couplings at the two ends. Take the mesh and large-volume limits at fixed $m$ before increasing it. The finite angular calibration alone does not control this cost.
+
 ## The translation charge at fixed radius
 
 **Decision, 16 December.** [The angular calculation](notes/boosted-stress.md) proves a necessary delocalization in the signed stress response if arbitrarily light timelike spin-two weight exists. It uses a fixed momentum cap, either single extremal spin and a bounded stress insertion on finite-energy bands. The original guess of a mass-independent modulus of forward continuity fails for [free scalar and Maxwell pairs](notes/stress-pair.md). Even a gapped massive pair can spread under excessively narrow filtering. Use the [two-window criterion](notes/ward-windows.md) for a converse. A spin-two pole is unnecessary.
@@ -30,6 +39,8 @@ The [projective transport estimate (17)](notes/projective-transport.md#6-an-alte
 Run `make boosted-stress` for the five finite controls. The analytical propagation, angular multiplier and replicated slab arguments need independent proof review.
 
 ## The role of a gluonic threshold
+
+**Hadronic SUSY hypothesis.** The expected “supresive SUSY” pairings are pion with muon and (anti)quark with diquark, with conjugation chosen to match the color representation. In particular $[ud]\to\bar s$, $[ds]\to\bar u$ and $[su]\to\bar d$ pair color antitriplets. Keep the corresponding conjugate channels. These are candidate actions of the current. Test their normalized strengths and the suppression required in pion decay independently of any mass coincidence.
 
 **Decision for the matter theory, 31 December.** Pursue the gap as a measurement of breaking in a protected channel. A positive threshold alone does not force supersymmetry breaking. In [the two-sector model](notes/exchange-gap.md) the quantum gauge constraint forces an auxiliary shift. A [supersymmetric heavy threshold](notes/induced-odd-mass.md) transmits it to the odd fermion at one loop. Its mass is parametrically below $\sqrt{\mathcal F}$ in this regime. The central open physical question is whether a single three-color theory can do this with a baryon of order $\sqrt{\mathcal F}$ and the measured lepton amplitudes. Keep the pure Wilson estimate independent.
 

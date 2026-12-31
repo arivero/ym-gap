@@ -16,6 +16,14 @@ $$
 
 This project takes up [PionGap's open Wilson estimate](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/NEXT.md#can-an-energy-density-estimate-give-the-pure-yangmills-gap). The pure Wilson law contains only gauge links. **A positive rate uniform in growing spatial volume remains unproved.** The calculations below are working derivations. External review of the new deductions is still needed.
 
+## Can one follow the old gluons as a color is added?
+
+**31 December · Rank induction.** Follow $SU(n)$ through the line stabilizer $S(U(n)\times U(1))$ to $SU(n+1)$. The intermediate product can have a massless photon while retaining the original non-Abelian gap in the specified measurement. The dynamical estimate for the final step remains open.
+
+* [Following the gluons from one color rank to the next](notes/hopf-gluons.md) ([PDF](notes/hopf-gluons.pdf)) uses the Hopf sphere and a Craig-type rotor to select the original traceless color directions. Two rotor rates recover the full adjoint correlation on interacting Wilson links. The geometric Kaluza–Klein rotor gives two distinct angular shifts.
+* [What the old gluon directions recover](notes/rank-holonomy.md) ([PDF](notes/rank-holonomy.pdf)) reconstructs the even projective measurements from scalar returns on joined paths. The number of independent transported directions jumps from 9 to 24 in the first rank step.
+* [A spectral test for induction in the number of colors](notes/rank-spectrum.md) ([PDF](notes/rank-spectrum.pdf)) determines how much the energy-density edge falls by counting the time combinations that gain exponentially in norm. Equation (9) is a sufficient interaction test for carrying a positive lower bound to the next rank. [Next calculation](NEXT_STEPS.md#induction-through-the-line-stabilizer)
+
 ## Can light electric flux coexist with a local gap?
 
 [The neutral thermal sector retains the whole local energy spectrum](notes/reflected-flux.md) ([PDF](notes/reflected-flux.pdf) · [TeX](notes/reflected-flux.tex)) shows that on every energy interval the neutral contribution retains at least $1/27$ of the full matched local reading in the physical limits. Both contributions use the same thermal normalization. The result requires no bound on the charged probability and leaves the neutral decay rate open.

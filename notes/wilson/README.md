@@ -34,6 +34,8 @@ The first three notes study the finite-size test from the long direction, the sh
 
 ## The rank step and the projective field
 
+The 31 December continuation uses [a Hopf rotor](../hopf-gluons.md) and [the measured block return](../rank-holonomy.md) to track the old gluon directions at both endpoints. [The spectral comparison](../rank-spectrum.md) gives a sufficient bound on the number of amplified time combinations and a test using the release force on the positive interval.
+
 The independent product and the embedded subgroup have different dynamics. A two-color gap is an input to the comparisons. The estimates on the induced higher-rank law are extra hypotheses unless explicitly proved. The three-color reconstruction theorem is available in its [reviewed scope](../center-reconstruction.md#sources-related-results-and-checks).
 
 * [What an embedded circle measures in an isotropic Wilson box](embedded-circle.md)
