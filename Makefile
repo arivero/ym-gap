@@ -103,7 +103,7 @@ iron-nickel:
 
 charge-pdfs:
 	$(PYTHON) controls/render_charge_note.py doubling-force doubling-intervals doubling-ratio doubling-local
-	$(PYTHON) controls/render_charge_note.py group-induction bracket-induction exceptional-steps orbit-overlap
+	$(PYTHON) controls/render_charge_note.py rank-guide group-induction bracket-induction exceptional-steps orbit-overlap
 	$(PYTHON) controls/render_charge_note.py triality-bridge triality-response triality-marks
 	$(PYTHON) controls/render_charge_note.py sphere-force sphere-windows sphere-levels sphere-pairs
 	$(PYTHON) controls/render_charge_note.py sphere-overlap sphere-rank sphere-conditioning

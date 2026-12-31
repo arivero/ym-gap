@@ -2,6 +2,10 @@
 
 **Four dimensions · $SU(3)$ · the pure Yang–Mills gap remains open**
 
+**[Why try four colors before three?](notes/rank-guide.md)** · [PDF](notes/rank-guide.pdf)
+
+The [distinction between three and four colors](notes/sphere-rank.md) suggests an order in which to compare the groups. The [conditional induction theorem](notes/group-induction.md) says how much decay the comparison must preserve. The guide works through one route from an assumed two-color gap to four colors and back to three, including the interaction estimate still missing.
+
 [30 December assessment](notes/gap-assessment.md) evaluates the contribution of the reconstruction theorem, the proposed subgroup induction and the possible role of a gluonic scale in DualSM supersymmetry breaking.
 
 [Supporting Wilson calculations](notes/wilson/README.md) include the finite-box, subgroup and conditional stress derivations. The index identifies their hypotheses and the estimates that remain open.

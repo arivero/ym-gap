@@ -19,6 +19,8 @@ The [projective transport estimate (17)](notes/projective-transport.md#6-an-alte
 
 ## Induction across compact groups
 
+**Two questions for understanding the proof.** [Why does the angular estimate change between three and four colors?](notes/rank-guide.md#1-what-changes-between-three-and-four-colors) [Which bound carries a physical gap across a change of group?](notes/rank-guide.md#3-a-conditional-induction-in-three-lines) For an explicit test of how the answers fit together, take two independent orthogonal triplets, compare their product with $SO(6)$, compare its cover with the faithful $SU(4)$ theory, then descend through $SU(4)/SU(3)=S^7$. Track the cost of the cover separately. Compare the total required losses with the shorter real inclusion $SO(3)\subset SU(3)$. Both paths still need physical estimates.
+
 **Decision, 31 December.** Start with any one finite unitary seed of at least two colors. The [directed comparison](notes/group-induction.md#3-a-finite-force-bound-suffices) propagates the measured quantity $1-e^{-h M_{00}}$ by a factor at least $e^{-B}$ per step. The [adjoint construction](notes/bracket-induction.md#1-one-family-of-paths) reduces coverage of all compact connected simple types to block maps and equal orthogonal doublings. Keep existence, calibrated physical units, the stress and each global form explicit. A product gives the worse of its two estimates only at an independent endpoint. The two-color gap is an assumption and the force estimate below is open.
 
 ### Orthogonal doubling on the Wilson trajectory
