@@ -18,7 +18,7 @@ $$
 
 Here $B=\beta_{a,R}/3$ is the original returning coefficient. The $o(1)$ in the sixth coefficient is fixed by scalar source matching, independently of any measured gap.
 
-These are results for derivatives at zero hopping. They do **not** give a uniform analyticity disk for the physical energies as the mesh $a$ tends to zero. At degree twelve the product of two sixth-order insertions first enters and has a coincident region. Its thermal contribution is treated separately in [the pair calculation](sphere-pairs.md). The ordinary two-color gap is assumed for the proposed induction, but is unnecessary for this estimate at the other end.
+These are results for derivatives at zero hopping. They do **not** give a uniform analyticity disk for the physical energies as the mesh $a$ tends to zero. At degree twelve the product of two sixth-order insertions first enters and has a coincident region. Its thermal contribution and the two other pairs up to degree sixteen are treated separately in [the pair calculation](sphere-pairs.md). The ordinary two-color gap is assumed for the proposed induction, but is unnecessary for this estimate at the other end.
 
 ## 1. Physical inputs and what is varied
 
@@ -92,7 +92,7 @@ $$
                         =\lambda^{-M/2}P K_q P .                  \tag{6}
 $$
 
-All labels in (6) refer to the same spatial box. One may change the time placement of the stencil in the shorter interval since the two external eigenvalues coincide. For $-a^{-1}\log\lambda\le E_*$ the operator norm of (6) is bounded by $e^{R E_*/2}\sqrt{Z(R)}\,\epsilon_a$. Summing the original unscaled mark over a spatial slice and converting a one-step eigenvalue variation to physical energy costs
+All labels in (6) refer to the same spatial box. One may change the time placement of the stencil in the shorter interval since the two external eigenvalues coincide. For $-a^{-1}\log\lambda\le E_{\ast}$ the operator norm of (6) is bounded by $e^{R E_{\ast}/2}\sqrt{Z(R)}\,\epsilon_a$. Summing the original unscaled mark over a spatial slice and converting a one-step eigenvalue variation to physical energy costs
 
 $$
       a^{-1} a^4(R/a)^3=R^3 .
@@ -101,10 +101,10 @@ $$
 Therefore the integrated dimensionless defect from (3) per unit physical time, on **every** such eigenspace, is bounded by
 
 $$
-          R^3 e^{R E_*/2}\sqrt{Z(R)}\,\epsilon_a .                 \tag{7}
+          R^3 e^{R E_{\ast}/2}\sqrt{Z(R)}\,\epsilon_a .                 \tag{7}
 $$
 
-This tends to zero at fixed $R,E_*$. Even without the trace bound (5) controls the thermal average of the squared normalized diagonal blocks. The proof has not divided by an excited-state spacing.
+This tends to zero at fixed $R,E_{\ast}$. Even without the trace bound (5) controls the thermal average of the squared normalized diagonal blocks. The proof has not divided by an excited-state spacing.
 
 ## 4. Why these are coefficients of the actual energy matrices
 
@@ -169,7 +169,7 @@ For $q=6,8,10$ the constant $c_q$ cancels and (7) gives
 $$
        \boxed{\quad
        \Vert[\kappa^q]\mathcal E_\kappa\Vert_{\rm op}
-                  \le 2R^3 e^{R E_*/2}\sqrt{Z(R)}\,\epsilon_a .
+                  \le 2R^3 e^{R E_{\ast}/2}\sqrt{Z(R)}\,\epsilon_a .
                 \quad}                                           \tag{9}
 $$
 
