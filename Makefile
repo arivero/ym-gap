@@ -102,6 +102,7 @@ iron-nickel:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/iron_nickel.py
 
 charge-pdfs:
+	$(PYTHON) controls/render_charge_note.py ward-edge exchange-gap induced-odd-mass electric-ward wilson-partner hadronic-test
 	$(PYTHON) controls/render_charge_note.py composite-charge fourth-color baryon-charge
 	$(PYTHON) controls/render_charge_note.py gluon-threshold gluon-trigger framed-gluons gap-response lepton-frame light-spinor gluon-cause gauge-probe low-energy-extension
 	$(PYTHON) controls/render_charge_note.py oriented-transport flux-splitting crossed-threshold odd-edge boosted-stress stress-pair ward-windows current-support null-virial
