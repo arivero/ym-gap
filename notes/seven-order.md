@@ -162,7 +162,7 @@ $$
                                                                     \tag{9}
 $$
 
-The second conditional mean $F_q$ is bounded by $C_\kappa$ even pointwise. Combining both parts gives, for some $c>0$ on the large-$B$ tails,
+The second conditional mean $F_q$ is bounded by $C_\kappa$ even pointwise. Combining both parts gives, for some $c>0$ for sufficiently large $B$,
 
 $$
         c\le \mathbb E[Y_p\cdot R_{xy}Y_q]
