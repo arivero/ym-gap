@@ -36,6 +36,7 @@ The force bounds remain open. The construction uses the real adjoint representat
 
 ### How far can one freeze the fourth color?
 
+* [The change of a whole Wilson slice in one step](notes/wilson-step.md) ([PDF](notes/wilson-step.pdf)) has a volume-independent bound after division of the squared change by spatial volume, at every hopping strength. This controls the fast part of the plaquette susceptibility and leaves the static response in the induction force open.
 * [The gauge action at unit hopping](notes/seven-sphere.md) ([PDF](notes/seven-sphere.pdf)) has a convergent expansion on connected sets with an exponential bound in their size. With the local coupling adjustment and the stated Wilson step inputs, the limiting change of the two-delay ratio vanishes up to and slightly beyond one.
 * [Loss of locality in the four-color variables](notes/seven-order.md) ([PDF](notes/seven-order.pdf)) occurs even in expectation on weak Wilson backgrounds at sufficiently large fixed hopping. The distances in this obstruction shrink in physical units.
 * [The frozen three-color action](notes/seven-freeze.md) ([PDF](notes/seven-freeze.pdf)) admits a stationary expansion when the ratio of plaquette coefficient to hopping is small. [The charged-vector determinant](notes/seven-determinant.md) ([PDF](notes/seven-determinant.pdf)) gives its own scale correction, too small by itself to match the two pure trajectories.
