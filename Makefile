@@ -102,6 +102,7 @@ iron-nickel:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/iron_nickel.py
 
 charge-pdfs:
+	$(PYTHON) controls/render_charge_note.py stress-ray
 	$(PYTHON) controls/render_charge_note.py stress-ladder
 	$(PYTHON) controls/render_charge_note.py bounded-force
 	$(PYTHON) controls/render_charge_note.py wall-force joint-curvature projected-curvature

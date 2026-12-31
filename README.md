@@ -28,6 +28,8 @@ This project takes up [PionGap's open Wilson estimate](https://github.com/ariver
 
 ## How many groups could inherit one gap?
 
+**[A gap test at fixed time separation](notes/stress-ray.md)** · [PDF](notes/stress-ray.pdf) · Under the same assumptions, a dyadic sum of energy-density differences along one spatial ray stays bounded precisely for a positive gap. With no common gap at least one phase forces growth linear in the number of radii. Two reflection boundaries suffice to represent the sum and its separated products by a pointwise positive reading at the two interfaces.
+
 **[A polynomial stress test for a common gap across phases](notes/stress-ladder.md)** · [PDF](notes/stress-ladder.pdf) · Under the stated slab and Ward assumptions, a gapless phase forces a weighted sum of separated stress correlations to grow at least logarithmically. The argument adapts a one-scale estimate from DrEli7 and uses separated products to retain even a phase of zero probability in the comparison.
 
 **Conditional theorem.** Start with a gap at least $\delta>0$ for one $SU(r)$ with $r\ge2$. The [comparison of separated energy-density measurements](notes/group-induction.md) ([PDF](notes/group-induction.pdf)) and [orthogonal construction](notes/bracket-induction.md) ([PDF](notes/bracket-induction.pdf)) reach every compact connected simple group $H$ if the matched endpoint theories and local charge hypotheses hold and the directed force bounds along the chosen path are finite. For physical lag $h$ and sum $B$ of the integrated loss coefficients they give
