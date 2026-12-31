@@ -122,7 +122,7 @@ $$
  \frac{n_T}{n_z}=-\frac{d m M_T}{e^2 M_T^2-m^2}.
 $$
 
-The exact algebraic equation in this block and (7) give (1) at $d=1,e=2,g_x^2=2g_z^2$. Equivalently the leading small-$\mu$ result is $m\simeq(2/5)m_0 m_x^2/(g_x f)$. The scalar mass in this formula is the curvature in canonical coordinates, or a separately matched narrow resonance to this accuracy. The latter can decay to Goldstinos. Terms of order $\mu^2/M_T^2$ in the implicit mass equation demand comparable control of the matching.
+The exact algebraic equation in this block and (7) give (1) at $d=1,e=2,g_x^2=2g_z^2$. Equivalently the leading result for small $\mu$ is $m\simeq(2/5)m_0 m_x^2/(g_x f)$. The scalar mass in this formula is the curvature in canonical coordinates, or a separately matched narrow resonance to this accuracy. The latter can decay to Goldstinos. Terms of order $\mu^2/M_T^2$ in the implicit mass equation demand comparable control of the matching.
 
 The lower bound [on the odd scalar matrices](exchange-gap.md#3-which-state-comes-first) is $\min(a_z/(1+2d^2/e^2), e^2 M_T^2/2,e^2 M_T^2-B_{33})$. With (7), fixed interior $\alpha,\beta$, $M_H\gg v$, weak couplings and $h\sim\gamma\gg\lambda$, this is much larger than $m^2$. Both $m$ and $m_x$ vanish if the auxiliary shift is removed. An independent deformation $m_0\to0$ removes $\mu$ without removing $f$ or the leading scalar curvature. This distinguishes the origin of the odd fermion mass from the origin of supersymmetry breaking.
 
@@ -140,7 +140,13 @@ $$
      s^t(A+B)n-i p^t(A-B)n\right]\Psi\eta+{\rm h.c.} .           \tag{9}
 $$
 
-In detail $W_{xi}$ linear in $w$ is $(B w)_i/f$ from the $x T_-^2$ term. The connection contributes $-\Gamma^x_{xi} f=(A\bar w)_i/f$ since $g_{x\bar x}=1-\bar w^t A w/f^2+\cdots$ on these directions. The normal coordinates remove first metric derivatives that would otherwise also give kinetic vertices. This proves (9) including the relative phase. It is the matrix form of a Goldberger–Treiman coupling. The proportionality to the mass-squared difference follows here from the action.
+In detail the superpotential term $x T_-^2$ and the kinetic curvature give, at linear order,
+
+$$
+ W_{xi}=(B w)_i/f,\qquad -\Gamma^x_{xi} f=(A\bar w)_i/f .
+$$
+
+The second identity follows from $g_{x\bar x}=1-\bar w^t A w/f^2+\cdots$ on these directions. The normal coordinates remove first metric derivatives that would otherwise also give kinetic vertices. This proves (9) including the relative phase. It is the matrix form of a Goldberger–Treiman coupling. The proportionality to the mass-squared difference follows here from the action.
 
 Put $S=(p_\Psi+p_\eta)^2$. Replacing the scalar leg by the two-particle state via the $s,p$ propagators gives the coefficients
 

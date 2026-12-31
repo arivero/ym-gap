@@ -62,7 +62,13 @@ The change in the crossing kernel is important. Before dressing, rotate the ferm
 
 At fixed spatial volume $W$ and $\varepsilon>0$ use the compact positive transfer $\mathcal T$ and $e^{-H}=\mathcal T/\Vert\mathcal T\Vert$. Use the normalized top trace if degenerate. Take time extent $N$ to infinity first, then spatial volume, then $\varepsilon\downarrow0$, with common subsequences of the local readings. For the limits of transfer measures compactify with $e^{-E}\in[0,1]$. Uniform support bounds persist on open excluded intervals.
 
-**An orientation check.** At identity links vary a spatial direction uniformly by the diagonal rotation with generator $\operatorname{diag}(1,0,-1)$ on two slices separated by $n>0$. The ordinary free Fourier matrix at this background has diagonal masses $K-4,K^4-4$. The mixed log determinant derivative is strictly positive in unlimited time at fixed spatial volume by the argument of [oriented transport (6)](oriented-transport.md#2-a-test-that-the-determinant-sees-orientation), with unit hopping. Indeed the free temporal kernels $S_p(n)\gamma_0,-S_p(-n)\gamma_0$ are positive semidefinite and $\gamma_0 D'$ is Hermitian, making the mixed trace nonnegative mode by mode. At zero momentum the contribution is $2\sum_{ij}|R'_{ij}|^2(B_{0i}B_{0j})^{-n-1}>0$. Independent link conjugation would give zero. In (2) even the temporal hop has off-diagonal blocks $\pm\Im V_0$.
+**An orientation check.** At identity links vary a spatial direction uniformly by the diagonal rotation with generator $\operatorname{diag}(1,0,-1)$ on two slices separated by $n>0$. The ordinary free Fourier matrix at this background has diagonal masses $K-4,K^4-4$. The mixed log determinant derivative is strictly positive in unlimited time at fixed spatial volume by the argument of [oriented transport (6)](oriented-transport.md#2-a-test-that-the-determinant-sees-orientation), with unit hopping. Indeed the free temporal kernels $S_p(n)\gamma_0,-S_p(-n)\gamma_0$ are positive semidefinite and $\gamma_0 D'$ is Hermitian, making the mixed trace nonnegative mode by mode. At zero momentum the contribution is
+
+$$
+ 2\sum_{ij}|R'_{ij}|^2(B_{0i}B_{0j})^{-n-1}>0 .
+$$
+
+Independent link conjugation would give zero. In (2) even the temporal hop has off-diagonal blocks $\pm\Im V_0$.
 
 ## 2. A lower bound against all odd states
 
@@ -105,7 +111,7 @@ $$
  \qquad H|_{\mathcal C=-1}\ge 2\log K-\log 2048 .                  \tag{6}
 $$
 
-Take $N$th roots **before** growing $W$. Every vacuum is even.
+Raise the trace ratio to power $1/N$ **before** growing $W$. Every vacuum is even.
 
 A second twist by fermion parity alone changes the time sign on paths of winding number odd and leaves every bosonic weight unchanged. Compare the log determinants before and after the twist by the unprojected expansion. Their absolute difference is at most $48 WN\sum_{j\ge N}(8/K)^j/j$, uniformly in the links since each hop including the inverse diagonal costs at most $1/K$. Both determinants are positive. Exponentiating and again taking roots gives
 
