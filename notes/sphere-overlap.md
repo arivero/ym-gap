@@ -35,7 +35,13 @@ $$
                     C_{J_u,L_u}(1+\log\widehat\beta_u)(d/a_u)^4\right]
 $$
 
-for $a^{-4}X_x$. The last exponent is $o(s_M)$ by the cell gates of [W (23.13)–(23.14)](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=263). For varying $u$, minimality gives $d/a_u\le C'_\eta L_u M_u^2=e^{o(s_M)}$; a bounded stopping level gives a fixed cost. Multiply back by $a^4$. If the separation threshold is never reached before the cutoff, $l\le C_\eta M_M^2=V^{o(1)}$ and the ordinary supremum bound suffices. This proves (1) on the specified schedules. This use of the Wilson source bounds has not been independently reviewed. The probability argument in §§2–3 below needs just (1) and the chessboard inequalities.
+for $a^{-4}X_x$. The last exponent is $o(s_M)$ by the cell gates of [W (23.13)–(23.14)](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=263). For varying $u$, minimality gives
+
+$$
+            d/a_u\le C_{1} L_u M_u^2=e^{o(s_M)} .
+$$
+
+A bounded stopping level gives a fixed cost. Multiply back by $a^4$. If the separation threshold is never reached before the cutoff, $l\le C_{2} M_M^2=V^{o(1)}$ and the ordinary supremum bound suffices. This proves (1) on the specified schedules. This use of the Wilson source bounds has not been independently reviewed. The probability argument in §§2–3 below needs just (1) and the chessboard inequalities.
 
 ## 2. Simultaneous moments with different cell sizes
 
