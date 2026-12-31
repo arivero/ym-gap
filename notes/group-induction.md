@@ -102,9 +102,9 @@ $$
                          [1-e^{-B}(1-r)]^j .
 $$
 
-Taking $j$th roots identifies the top of the positive transfer measure and proves (6). A finite initial segment is handled by shifting the index, increasing $a$ by a fixed multiple of $b$ using positivity. $\square$
+Raising both sides to power $1/j$ identifies the top of the positive transfer measure and proves (6). A finite initial segment is handled by shifting the index, increasing $a$ by a fixed multiple of $b$ using positivity. $\square$
 
-The factor in (6) is sharp for this differential comparison. Take a single transfer value $q(s)$ with $a=0$. Its $j$th moment can be written as the average of $r^k$ for a binomial variable with $j$ trials and survival probability $\exp(-\int_0^s b)$. Equivalently a channel replaces the old transfer by $(1-p)I+pT$. This is an equality check on the comparison, not a Yang–Mills model.
+The factor in (6) is sharp for this differential comparison. Take a single transfer value $q(s)$ with $a=0$. Its moment of order $j$ can be written as the average of $r^k$ for a binomial variable with $j$ trials and survival probability $\exp(-\int_0^s b)$. Equivalently a channel replaces the old transfer by $(1-p)I+pT$. This is an equality check on the comparison, not a Yang–Mills model.
 
 **What (4) would have to exclude.** A continuum check uses an old measure supported on $[0,r]$ and a second measure filling $[0,1]$. Mix their moments with weights $1-s^2,s^2$. The derivative vanishes at zero and the new overlap can be as small as desired. Nevertheless for every $s>0$ the endpoint of the mixture is one. No integrable bound as in (4) can hold from zero even on a short interval, by (6). Infinitesimal matching to any fixed Taylor order can fail in the same way by using a higher even power. This distinguishes the hypothesis from a perturbative identity.
 
