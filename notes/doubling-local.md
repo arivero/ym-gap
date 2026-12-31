@@ -18,7 +18,7 @@ $$
 
 One-sided weights cancel. Each conditional channel has oscillation contraction at most $\tanh b$. In fact the log likelihood ratio between any two output laws has range at most $4b$. For the event attaining their total variation, the difference of the two log odds is at most that range, by taking the means of the likelihood ratio on the event and its complement. Maximizing the probability difference at that fixed log-odds distance gives $\tanh b$.
 
-The conditional expectation $A$ from functions of $x$ to functions of $y$ has the inverse conditional channel as adjoint. The positive self-adjoint operator $A^*A$ contracts oscillation by $\tanh^2 b$. On bounded centered functions the square norm of its $k$th iterate is bounded by the initial squared oscillation times $\tanh^{4k} b$. The spectral theorem and density exclude centered spectrum above $\tanh^2 b$. By total variance,
+The conditional expectation $A$ from functions of $x$ to functions of $y$ has the inverse conditional channel as adjoint. The positive self-adjoint operator $A^*A$ contracts oscillation by $\tanh^2 b$. On bounded centered functions the squared norm after $k$ iterations is bounded by the initial squared oscillation times $\tanh^{4k} b$. The spectral theorem and density exclude centered spectrum above $\tanh^2 b$. By total variance,
 
 $$
            \mathbb E\operatorname{Var}(f(x)\mid y)
@@ -138,7 +138,7 @@ $$
                   \le A(t)\le C\,t^{-6-q}                       \tag{8}
 $$
 
-at large $t$, enlarging constants if necessary. The upper bound follows from $(uE)^q e^{-tE/2}\le C_q t^{-q}$ and $G(t/2)\le C t^{-6}$. For the lower bound tilt $d\mu$ by $e^{-TE}/G(T)$ with $T=t+b$. The mean of $1-e^{-TE}$ is at least $1-2^{-6}$ by the shell inequality. For $T\ge u$ one has $1-e^{-uE}\ge(u/T)(1-e^{-TE})$. Jensen for the $q$th power and (7) prove the assertion for $q\ge1$. The case $q=0$ is immediate. The filter thus costs the same power on both sides.
+at large $t$, enlarging constants if necessary. The upper bound follows from $(uE)^q e^{-tE/2}\le C_q t^{-q}$ and $G(t/2)\le C t^{-6}$. For the lower bound tilt $d\mu$ by $e^{-TE}/G(T)$ with $T=t+b$. The mean of $1-e^{-TE}$ is at least $1-2^{-6}$ by the shell inequality. For $T\ge u$ one has $1-e^{-uE}\ge(u/T)(1-e^{-TE})$. Jensen’s inequality for the power function followed by (7) proves the assertion for $q\ge1$. The case $q=0$ is immediate. The filter thus costs the same power on both sides.
 
 **Moving-delay consequence.** Still in the gapless case,
 
