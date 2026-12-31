@@ -21,13 +21,27 @@ The [projective transport estimate (17)](notes/projective-transport.md#6-an-alte
 
 **Decision, 31 December.** Start with any one finite unitary seed of at least two colors. The [directed comparison](notes/group-induction.md#3-a-finite-force-bound-suffices) propagates the measured quantity $1-e^{-h M_{00}}$ by a factor at least $e^{-B}$ per step. The [adjoint construction](notes/bracket-induction.md#1-one-family-of-paths) reduces coverage of all compact connected simple types to block maps and equal orthogonal doublings. Keep existence, calibrated physical units, the stress and each global form explicit. A product gives the worse of its two estimates only at an independent endpoint. The two-color gap is an assumption and the force estimate below is open.
 
-**First physical target.** On an equal orthogonal doubling, bound the signed derivative of the positive two-mark reading at lag $jh$ by
+### Orthogonal doubling on the Wilson trajectory
+
+**Current target.** Use the [local interpolation (8)](notes/doubling-ratio.md#4-an-exact-polynomial-comparison-on-the-remaining-segment) from two independent $SO(m)$ copies to $SO(2m)$ with the actual returning coefficients at the two ends. On the same lattice measure $U_j=1+\log(A_j/A_{2j})$ at physical lag $h$. Keep the mesh limit first and the delay limit last. A finite bound, independent of the growing delay list, on either right side in [the real susceptibility test (11b)](notes/doubling-ratio.md#a-real-test-with-two-local-replacements) would propagate a gap. In the second line it is the factor multiplying the final reading that must be bounded. In particular with $s=(1-\cos\theta)/2$ the outstanding estimate is
+
+$$
+       \int_0^\pi\frac{\theta}{U_j}
+       \left[\frac{\Delta v+(s-1/2)\Delta m}{s(1-s)}\right]_+
+                                            d\theta \le B<\infty .
+$$
+
+Here $\Delta m,\Delta v$ are the differences between the two delays of the signed mean and second cumulant of the number of local choices of the parent factor. Separate a pair of well separated replacements from those sharing a cell. In both cases combine the two delays before estimating absolute values, keeping the diagonal terms, the two marks and the other time arc. The [parameter average (6)](notes/doubling-ratio.md#3-a-uniform-estimate-for-the-averaged-response) is already uniform. Alternatively control just the two errors (9) through the signed zeros of the marked integrals. Pointwise decay of the force misses the [narrow crossover in (12)](notes/doubling-ratio.md#5-a-moving-narrow-region-can-carry-the-whole-loss).
+
+**What is covered.** The [first mixed contribution (9)](notes/doubling-force.md#4-a-quantitative-estimate-on-the-mixed-response) vanishes under the specified single-group source estimates on the actual cube. The same-copy terms require the described change of marks and scalar matching. [Finite intervals (8)–(10)](notes/doubling-intervals.md#4-a-stability-estimate-with-the-starting-wilson-coupling-held-fixed) use unmarked step estimates with loop perturbations and the affine coupling prescription. Check the additional exchange-invariant product step on jointly flagged configurations before using this result at the lower end. The lower interval keeps the rotation variance relative to Wilson variance fixed, while the parent interval has fixed bare width. They leave the interior uncovered.
+
+**Alternative physical target.** On an equal orthogonal doubling, bound the signed derivative of the positive two-mark reading at lag $jh$ by
 
 $$
            a A_{j-1}+j b(A_{j-1}-A_j)+e_j .
 $$
 
-Control the integrals of the nonnegative coefficients independently of the cutoff and length of the list of lags. The integrated error must vanish at each fixed lag in the physical order of limits. Include the subtraction of the vacuum, both differentiated marks and the variation of the opposite arc. Start with the [surviving mixed neighboring term (6)](notes/exceptional-steps.md#4-the-interaction-left-by-a-vanishing-linear-term) after a common single-plaquette retuning. The block involution cancels odd transverse terms. For the shorter two-to-three route compare the center-sensitive cover and then the real inclusion separately. The [exceptional routes](notes/exceptional-steps.md#3-exceptional-entrances-and-their-alternatives) give other comparisons with zero linear term. The order-three routes allow cubics.
+Control the integrals of the nonnegative coefficients independently of the cutoff and length of the list of lags. The integrated error must vanish at each fixed lag in the physical order of limits. Include the subtraction of the vacuum, both differentiated marks and the variation of the opposite arc. The block involution cancels odd transverse terms. For the shorter two-to-three route compare the center-sensitive cover and then the real inclusion separately. The [exceptional routes](notes/exceptional-steps.md#3-exceptional-entrances-and-their-alternatives) give other comparisons with zero linear term. The order-three routes allow cubics.
 
 **Why keep the observable local?** In the [orbit overlap test](notes/orbit-overlap.md) no fixed large rank repairs the loss of affinity. Sufficiently rapid joint growth of rank and volume can suppress it. Changing that order of limits would leave the original finite-group question unanswered.
 

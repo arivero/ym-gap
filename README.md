@@ -26,6 +26,14 @@ $$
 
 The force bounds remain open. The construction uses the real adjoint representation, doubling by independent orthogonal copies and extraction of a block. It distinguishes covers and central quotients. The [classical and exceptional alternatives](notes/exceptional-steps.md) ([PDF](notes/exceptional-steps.pdf)) often remove the entire linear transverse response by symmetry. For example, two colors can cover $SO(3)$ and then enter $SU(3)$ through its real matrices.
 
+### Can two long delays control orthogonal doubling?
+
+Follow two independent copies of $SO(m)$ into $SO(2m)$. Use the same energy reading at delays $jh$ and $2jh$. Their ratio cancels the vacuum normalization and any common change in amplitude.
+
+* [The first mixed interaction](notes/doubling-force.md) ([PDF](notes/doubling-force.pdf)) has kernel $6I+J^t J/2$ with $J$ the unsigned link-face incidence. Its contribution to separated bounded readings vanishes on the returning Wilson trajectory under the stated single-group source bounds.
+* [Finite comparison intervals](notes/doubling-intervals.md) ([PDF](notes/doubling-intervals.pdf)) follow the perturbation through the Wilson blocking maps. The derivative of the log ratio of two fixed-level readings vanishes on a small fixed interval at the parent end under the indicated step estimates. At the two-copy end this argument needs additional bounds for exchange-symmetric product histories.
+* [The full two-delay test](notes/doubling-ratio.md) ([PDF](notes/doubling-ratio.pdf)) controls the interpolation-parameter average uniformly. An unsmoothed bound would follow from a finite integral of a difference of two connected responses. A spectral example shows how an exponentially narrow interval can carry the whole loss of a gap.
+
 **Does large rank help?** The [overlap calculation](notes/orbit-overlap.md) ([PDF](notes/orbit-overlap.pdf)) proves separation of the full laws for every fixed simple group in the specified small-hopping orbit test. Letting rank grow with the number of sites changes the answer. Neither result decides the relative response of a separated singlet measurement.
 
 **The two rank-sixteen theories.** [Triality](notes/triality-bridge.md) ([PDF](notes/triality-bridge.pdf)) gives three projective orthogonal copies and six exceptional copies with the same restricted action. Their [interacting Wilson log integrals](notes/triality-response.md) ([PDF](notes/triality-response.pdf)) change ordering along heat release. For [two connected stress measurements](notes/triality-marks.md) ([PDF](notes/triality-marks.pdf)) the first relative force difference survives at large delay as a change of amplitude and cancels in a ratio of two long delays. These calculations take weak coupling in a fixed open box first. They leave the physical Wilson limit open.

@@ -34,6 +34,8 @@ The first three notes study the finite-size test from the long direction, the sh
 
 ## The rank step and the projective field
 
+For orthogonal doubling, start with the [two-delay ratio and the remaining response](../doubling-ratio.md), then see the [first interaction on two Wilson copies](../doubling-force.md) and [the comparison over finite intervals](../doubling-intervals.md). The physical estimates use the mesh limit at fixed return size before increasing that size.
+
 The [directed force comparison](../group-induction.md) and [orthogonal construction](../bracket-induction.md) give a conditional route from one unitary seed to every connected simple type. Compare [the classical and exceptional inclusions](../exceptional-steps.md) and [the obstruction for full probability laws](../orbit-overlap.md). A separate [triality identity](../triality-bridge.md) leads to a [sign change in interacting boxes](../triality-response.md) and a [connected calculation at large delay](../triality-marks.md). The last two take weak coupling at fixed box first.
 
 The interacting continuation finds [a minimum rank for uniform angular decay at unit hopping](../sphere-rank.md) and [the remaining gauge force](../sphere-conditioning.md). Compare [the exact end interactions](../sphere-force.md), [the two windows](../sphere-windows.md) and [the volume exponents](../sphere-overlap.md) with the response of [the actual Wilson levels](../sphere-levels.md) and [the first pair contacts](../sphere-pairs.md). The uniform estimate on the induced singlet dynamics is open.
