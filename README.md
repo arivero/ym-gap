@@ -44,6 +44,7 @@ The force bounds remain open. The construction uses the real adjoint representat
 
 ### How far can one freeze the fourth color?
 
+* [One clover reading for both groups](notes/clover-transfer.md) ([PDF](notes/clover-transfer.pdf)) works on the two pure endpoints without a rank selector. The off-block measurement restores the independent normalizations of the total energy density. A different coefficient cancels the leading angular sensitivity through degree seven in hopping.
 * [How much angular force can the gauge field see?](notes/bounded-force.md) ([PDF](notes/bounded-force.pdf)) Even retaining all gauge links and a fixed number of vector planes, the integrated variance per site is $o(B^{-1})$ through unit hopping at four colors and through $3/4$ at three.
 * [Two scales in the joint Wilson and vector law](notes/joint-curvature.md) ([PDF](notes/joint-curvature.pdf)) give independent Gaussian curls and gradients for $1\ll\kappa\ll b$. In a growing range of native distances the vector covariance has a Proca limit with distinct phase and off-block parameters. The physical distances shrink to zero.
 * [How much of the force reaches the measuring planes?](notes/wall-force.md) ([PDF](notes/wall-force.pdf)) Conditioning the two endpoint marks on time planes preserves their correlations. The integrated force variance per site seen by those planes on hopping $[K,2K]$ is $O(K^{-1-1/120})$. The corresponding unconditioned quantity is of order $1/K$ in the range of (9). The gain makes a linear growth allowance summable in the conditional induction test.

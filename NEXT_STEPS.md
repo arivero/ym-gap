@@ -27,6 +27,8 @@ The [projective transport estimate (17)](notes/projective-transport.md#6-an-alte
 
 ### Upward induction on the Wilson trajectory
 
+**A fixed measurement on the whole path.** [The projected clover (2)](notes/clover-transfer.md) works directly between infinite and zero hopping, with the two pure stress normalizations. Use the three-layer force bound (9) and test the covariance (10). A separate clover combination sees the same stress edge with no relative calibration in a two-delay ratio. Its first possible explicit angular correction is degree eight. Keep the induced gauge-law response as well.
+
 **One spatial ray at fixed time separation.** [The two-plane test (1)–(5)](notes/stress-ray.md) measures the finiteness of the fourth-order static response of the full energy density. Bound the mean cost per dyadic radius, or use (9) with the two conditioning planes and a pointwise positive observable even for multiple replicas. The inverse moment of the trace alone leaves spin two open.
 
 **Avoid division by tiny correlations.** Use the [positive weighted ladder (1)](notes/stress-ladder.md) and its separated products on the same returning torus. The external one-scale stress criterion is rederived in Sections 3–6 with explicit assumptions. Check the compressed-domain Ward argument independently. A sublogarithmic variation in (4) for a fixed exponent above eight would suffice for the common gap.

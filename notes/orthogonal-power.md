@@ -74,7 +74,7 @@ $$
 
 Here $a$ is the mesh. For one-cell faces use the fourth times $p$ chord moment of an internal bond in tree gauge, bounded by $C_p(\ell/B)^{2p}$ by [the width-one rectangle estimate (4)](orthogonal-transfer.md#2-a-thin-rectangle-on-the-returning-torus). This suffices because $1-f(g)\le C\Vert g-I\Vert_{\rm F}^2$. For two-cell faces compare the two crossing bonds by the full face and the adjacent two internal bonds. Their chord moments of order $2p$ and the bounded first derivatives of $f$ give the second term with the interface fraction. Remaining costs come from the selected bonds and time cuts.
 
-At fixed $b$, $\mathbb E_\lambda V$ is nonincreasing with $\lambda$. Its derivative is $-\operatorname{Var}_\lambda V$. The second line of (1) follows immediately. For $0\le\lambda\le B$ set $\tau=\lambda/B$ and use the law $P_\lambda$ with the actual coefficient $b=b(B\tau)$. Write $P_b$ with subscript $b$ for the pure comparison, even though its coefficient changes with $\tau$. For clarity put $\varepsilon_B=B^{1-q}$. Jensen and (2) give
+At fixed $b$, $\mathbb E_\lambda V$ is nonincreasing with $\lambda$. Its derivative is the negative of the variance of $V$. The second line of (1) follows immediately. For $0\le\lambda\le B$ set $\tau=\lambda/B$ and use the law $P_\lambda$ with the actual coefficient $b=b(B\tau)$. Write $P_b$ with subscript $b$ for the pure comparison, even though its coefficient changes with $\tau$. For clarity put $\varepsilon_B=B^{1-q}$. Jensen and (2) give
 
 $$
    \frac{B}{\mathcal V}\mathbb E_\lambda V\le C\varepsilon_B,
