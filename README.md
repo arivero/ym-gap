@@ -176,6 +176,8 @@ These are analytical working results by GPT-6 Codex, with GPT-6.2 Sol on the ang
 
 ## What would a gluonic gap do in the theory with matter?
 
+**[When nuclear matter puts sound into a gluonic correlator](notes/soft-glue.md)** · [PDF](notes/soft-glue.pdf) · A mixed static response bounds the low-energy weight of a neutral probe in a compressible phase. In the two-color superfluid the leading chiral prediction at the minimum of the gluonic expectation is a pair of sound waves with a calculable $t^{-5}$ tail at zero spatial momentum. Higher colors remain below onset in the specified comparison.
+
 **[Can adding a color change the onset of nuclear matter?](notes/rank-onset.md)** · [PDF](notes/rank-onset.pdf) · In units of the actual isospin onset, the baryon onset is one at two colors and at least $N/2$ at higher colors for the two-flavor comparison. The fixed-charge bound with opposite plaquette sources tests when approaching equality forces small transfer energies in the comparison sectors. It distinguishes a crossing of nuclear energies from a change of a measured gluonic gap.
 
 **31 December · Does the gap trigger hadronic supersymmetry breaking?** A protected threshold can measure the breaking. In the four-dimensional construction the gauge constraint forces the order parameter first. The odd fermion mass and the gluonic edge follow. The [hadronic test](notes/hadronic-test.md) ([PDF](notes/hadronic-test.pdf)) explains why ordinary isoscalar $J^{PC}$ cannot by itself protect a glue channel against soft pions, and what a baryon-only interpretation of the current divergence misses.
