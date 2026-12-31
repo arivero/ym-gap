@@ -84,19 +84,19 @@ The ordered upper limit $\mathcal L$ uses the mesh at fixed physical return size
 **Conditional rank step.** If $\Delta_n\ge\delta>0$, put
 
 $$
-             R_*= e^{B(p)}
+             R_{\ast}= e^{B(p)}
                     \sqrt{\frac{4p^2+\delta^2}{p^2+\delta^2}} .
 $$
 
 Then
 
 $$
-          \boxed{\quad R_*<2\quad\Longrightarrow\quad
+          \boxed{\quad R_{\ast}<2\quad\Longrightarrow\quad
             \Delta_{n+1}\ge\frac p2
-              \sqrt{\frac{4-R_*^2}{R_*^2-1}}>0 .\quad}             \tag{5}
+              \sqrt{\frac{4-R_{\ast}^2}{R_{\ast}^2-1}}>0 .\quad}             \tag{5}
 $$
 
-Indeed the net increase in $W_j$ cannot exceed the integrated positive derivative. Take the endpoint limits and then a subsequence realizing the lower limit in (4). Since $R_p$ decreases with $M$ and $M_n\ge\delta$, the output ratio is at most $R_*$. Apply (2) and the charge theorem at the target. For example $p=\delta/2$ and $B(p)\le\tfrac12\log(5/4)$ give $R_*^2\le2$ and $\Delta_{n+1}\ge\delta/(2\sqrt2)$.
+Indeed the net increase in $W_j$ cannot exceed the integrated positive derivative. Take the endpoint limits and then a subsequence realizing the lower limit in (4). Since $R_p$ decreases with $M$ and $M_n\ge\delta$, the output ratio is at most $R_{\ast}$. Apply (2) and the charge theorem at the target. For example $p=\delta/2$ and $B(p)\le\tfrac12\log(5/4)$ give $R_{\ast}^2\le2$ and $\Delta_{n+1}\ge\delta/(2\sqrt2)$.
 
 Even **without a numerical value** for a positive seed gap, it suffices to prove
 
@@ -172,7 +172,7 @@ $$
        4-R_{p,k}^2=\frac{3 M_k^2}{p^2+M_k^2}.
 $$
 
-Thus for the equal-$u$ family with both gaps positive,
+With both gaps positive and the same coupling $u$ at both ranks, we obtain
 
 $$
        \lim_{u\downarrow0}u\log
@@ -182,7 +182,7 @@ $$
 
 For three colors going to four the right side is $4\pi^2/11$. Take the physical limits and extract the two long-time rates at each fixed $u$ before decreasing $u$. Both ratios approach two exponentially closely even for positive gaps. The distinction between an exact zero and an extremely small deficit remains essential. Nothing here supplies an error bound at finite delay.
 
-This is why the calibration matters for induction. Even assuming two positive gaps, a symmetric multiplicative comparison of their physical energies cannot have bounded cost across the entire equal-$u$ family as $u\to0$. The leading effect favors the upward direction. It does not imply that the higher-rank gap is positive. If $d_{n+1}=0$, the numerator vanishes identically and (8) is inapplicable. A lower bound on the allowed unit of action alone does not remove that possibility.
+This is why the calibration matters for induction. Even assuming two positive gaps, a symmetric multiplicative comparison of their physical energies cannot have bounded cost across the entire family at matching couplings as $u\to0$. The leading effect favors the upward direction. It does not imply that the higher-rank gap is positive. If $d_{n+1}=0$, the numerator vanishes identically and (8) is inapplicable. A lower bound on the allowed unit of action alone does not remove that possibility.
 
 ## 6. Decision
 
