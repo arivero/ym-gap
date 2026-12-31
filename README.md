@@ -4,6 +4,8 @@
 
 **[Why try four colors before three?](notes/rank-guide.md)** · [PDF](notes/rank-guide.pdf)
 
+**[What changes again at five colors?](notes/projected-curvature.md)** · [PDF](notes/projected-curvature.pdf) · When projecting a flat plaquette down one color, the wandering color line changes at most two eigenvalues up to a common phase. For a five-color parent the remaining pair splits in the weak Wilson law on a calculable scale. At three and four colors a multi-plaquette measurement can still isolate that scale. This effect concerns local curvature. The physical transfer gap needs a long-distance estimate.
+
 The [distinction between three and four colors](notes/sphere-rank.md) suggests an order in which to compare the groups. The [conditional induction theorem](notes/group-induction.md) says how much decay the comparison must preserve. The guide works through one route from an assumed two-color gap to four colors and back to three, including the interaction estimate still missing.
 
 **[Primary question · Upward induction](NEXT_STEPS.md#upward-induction-on-the-wilson-trajectory)** · Can a gap survive the release of additional gluon directions? Start with the two-to-three color step and test the better angular estimate on the three-to-four color step. Both need a bound on the collective response. The [reverse comparison](notes/four-to-three.md) ([PDF](notes/four-to-three.pdf)) supplies a common measurement and estimates at both ends. The upward step requires control of the opposite sign in equation (5).

@@ -102,7 +102,7 @@ iron-nickel:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/iron_nickel.py
 
 charge-pdfs:
-	$(PYTHON) controls/render_charge_note.py wall-force joint-curvature
+	$(PYTHON) controls/render_charge_note.py wall-force joint-curvature projected-curvature
 	$(PYTHON) controls/render_charge_note.py wilson-step rank-onset soft-glue wilson-transition
 	$(PYTHON) controls/render_charge_note.py four-to-three seven-sphere seven-order seven-freeze seven-determinant seven-bridge
 	$(PYTHON) controls/render_charge_note.py doubling-force doubling-intervals doubling-ratio doubling-local
