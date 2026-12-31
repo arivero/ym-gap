@@ -113,7 +113,14 @@ $$
        \le\lambda_j(\mathbb R).\quad}                             \tag{6}
 $$
 
-Indeed $q_t'(r)=\mathcal V\operatorname{Cov}_t(X,\mathbf1_{X>r})\ge0$, where the prime is in $t$. For each $x<y$ the difference of the two indicators is one precisely for $x\le r<y$. Use the independent pair formula in (4), integrate the resulting positive majorant over $r$ and then over $t$. This proves (6). A jump located at a different force at every parameter requires a common majorant or subdivision. Its cost cannot simply be counted once by declaring it a single phase change.
+Indeed the derivative with respect to the upward parameter satisfies
+
+$$
+       \partial_t q_t(r)=\mathcal V\operatorname{Cov}_t
+                                 (X,\mathbf1_{\{X>r\}})\ge0 .
+$$
+
+For each $x<y$ the difference of the two indicators is one precisely for $x\le r<y$. Use the independent pair formula in (4), integrate the resulting positive majorant over $r$ and then over $t$. This proves (6). A jump located at a different force at every parameter requires a common majorant or subdivision. Its cost cannot simply be counted once by declaring it a single phase change.
 
 The two bounds can be added if the sum of their right-hand majorants is needed for the same pair. One may also allow a positive residual $R_t(x,y)$ for $x<y$. It costs at most
 
