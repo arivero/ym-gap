@@ -8,6 +8,8 @@ Measure two thin bands half a period apart. How much does seeing part of each ba
 
 At a fixed level of the measurement hierarchy, write $t$ for the physical period in units of that level's spacing. Under the stated screening and matching assumptions, a root mean square smaller than $1/(t^3\log t)$ by a factor tending to zero along an unbounded sequence would imply a common physical gap. The [available estimate (20)](notes/stopped-purity.md#7-a-dichotomy-at-one-fixed-resolution) still falls short. The [finite-box proof](notes/box-purity.md#2a-half-period-translations-and-the-multiplicity-of-reflected-momenta) uses Boston's spatial reflections and keeps the signs shared across successive doublings.
 
+The same sampled fields also [recover the bounded cylinder reading](notes/stopped-purity.md#8-recovering-the-bounded-cylinder-reading-on-the-same-draws) in mean square at one of two neighboring dyadic sizes under the stated assumptions. This estimates the error of the measurement. The value that would certify a gap still needs a bound.
+
 [Other approaches by group and rank](#how-many-groups-could-inherit-one-gap) · [Test to attack next](NEXT_STEPS.md#the-estimate-to-attack-now)
 
 **[What the other projects contribute](notes/rank-calibration.md)** · [PDF](notes/rank-calibration.pdf) · PionGap explains which observable can detect the full gap. NewtonLean asks when a second response removes a calibration ambiguity. Navstokgap separates the unit of action from the physical length scale. Combining these questions gives an upward test at two nonzero momenta. It cancels a common time calibration and leaves a specific difference of Wilson responses to bound.

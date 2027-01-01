@@ -368,6 +368,74 @@ For the unweighted information itself the extra observed thickness costs at most
 
 Exponential decrease in the first alternative, or even a zero lower limit on the left of (16), is equivalent to existence of a small **full thermal** box under the stated assumptions. By the matching hypotheses that is sufficient for a common physical gap. A converse for the local vacuum gap would need additional control of the finite-volume sectors. This argument does not assert such a converse. The lower limits in the first alternative need not be upper limits on other extractions.
 
+## 8. Recovering the bounded cylinder reading on the same draws
+
+The average of a score square is useful for estimating the test. There is also a way to recover the **random variable** in [box purity (16)](box-purity.md#2b-fixed-end-cylinders-averaged-in-the-actual-slice-law) at one fixed resolution. Keep the actual coupling in both draws, including when comparing two different test periods. The pair law of the two bands is denoted by $Q$, with positive density $q$. Put
+
+$$
+ A_Q=\tfrac12\log\frac{q(u,y)q(\tilde u,\tilde y)}{q(u,\tilde y)q(\tilde u,y)},\qquad
+ v(z)=(\tanh z,\operatorname{sech} z).
+$$
+
+For the raw pair law $P$ this gives $A_P=A$ of the cylinder because the slice density contains the **square** of the half transfer. In what follows two original Wilson histories are drawn independently, and both the slices and the band readings are retained from these very same histories. No independent decoding of the slices is done in this comparison.
+
+With the assumptions on the forward and reverse channels of §5, one has
+
+$$
+ \boxed{\quad
+ B(T):=\mathbb E\Vert v(A_P)-v(A_Q)\Vert^2
+       \le 8\delta_T+16\sqrt\epsilon,\qquad
+ \delta_T=64(r/\ell)\, e^{-P(T)}\log Z(\ell).
+ \quad}                                                           \tag{21}
+$$
+
+The symbol $P(T)$ is the log cost of §7, whereas $P$ alone is the pair law. Neither a uniform bound on the unbounded log odds nor a lower bound for every endpoint density enters.
+
+**An exact conditional identity.** Before revealing anything, choose a fair sign for direct or exchanged pairing of the two second observations. For any recorded pair of lists $\mathcal F$ let $m_{\mathcal F}$ be the conditional mean of that sign. Put $h_{\mathcal F}=\sqrt{1-m_{\mathcal F}^2}$. These are precisely the two coordinates of $v(A)$ for the corresponding pair law, using the density ratio or its measure version. In the equal mixture $\mathbb E h_{\mathcal F}=H_2(\mathcal F)$ by the geometric mean identity. If $\mathcal F$ is part of $\mathcal G$, then
+
+$$
+ \mathbb E[\Vert v_{\mathcal G}-v_{\mathcal F}\Vert^2\mid\mathcal F]
+   =2h_{\mathcal F}(h_{\mathcal F}-\mathbb E[h_{\mathcal G}\mid\mathcal F]).
+                                                                    \tag{22}
+$$
+
+Expand the unit vectors and use $\mathbb E[m_{\mathcal G}\mid\mathcal F]=m_{\mathcal F}$. The bracket is nonnegative by concavity. Thus the mean squared error is at most twice the affinity drop. Its value is unchanged if we average in the direct law alone, since simultaneously exchanging the second observations reverses both first coordinates and leaves both second coordinates unchanged.
+
+Use $\mathcal G$ consisting of both kinds of observations, and compare it to each of the two lists separately. They are nested in $\mathcal G$ with the same sign. The joint reading is a product-channel image of the raw bands of radius $2r$, because the forward choices on the two sides are local and disjoint. The reverse channels and the square-root estimate of §3 give $H_2(Q)\le H_2(P)+4\sqrt\epsilon$.
+
+**Keeping the hot trace at half time.** In (5) with $D=2T$, the convexity argument needs only an upper bound on $f_D(\ell/2)-f_D(\ell)$. For $s=\ell/2$, relative entropy of the circular two-point density $p_s p_{D-s}/Z(D)$ against $p_s^2/Z(2s)$ gives
+
+$$
+       f_D(s)-f_D(\ell)
+          \le f_D(s)-f_D(D-s)\le\log[Z(2s)/Z(D)]\le\log Z(\ell).
+$$
+
+This is [the thermal closure comparison before (5)](thermal-closure.md#a-local-estimate-on-the-actual-circle). Consequently (4) with cycle length two and band radius $2r$ gives $H_2(P)-H_2(\mathcal G)\le\delta_T$, keeping the original factor $H_2(P)=e^{-P(T)}$. Apply (22) twice and use the squared triangle inequality. This proves (21).
+
+### Two neighboring physical sizes
+
+Take $T_j=2^j T_0$, keeping $m$ fixed high and $r$ as in §7 with $\epsilon=O_m(t^{-6})$. Require all comparisons on the same fine grids and at the same coupling, with physical returns large enough for each finite list. Suppose only that the starting log cost $P(T_0)$ has a finite ordered upper bound, for example by (6). At fixed regulator (18) in §7 gives
+
+$$
+   \log Z(T_j/2)\le27 P(T_{j-1}),\qquad
+   P(T_j)\le27P(T_{j-1}).
+$$
+
+The first estimate uses three spatial doublings and the second also uses time monotonicity. Write $p_i=P(T_i)$ on this one regulator. The initial bound gives $p_i\le C27^i$ on the ordered tails. Thus for $t=T_j/a_m$ sufficiently large,
+
+$$
+ \boxed{\qquad
+ \limsup_R\limsup_{a\downarrow0}\min\{B(T_j),B(T_{j-1})\}
+                \le C_m\,\frac{\log^2(2+t)}{t}.
+ \qquad}                                                          \tag{23}
+$$
+
+If $p_{j-1}\le 6\log(2+t)$, apply (21) at $T_j$. Otherwise apply it at $T_{j-1}$, using $p_{j-2}e^{-p_{j-1}}\le C27^{j-2}(2+t)^{-6}$ and $27<2^5$. This proves (23) before choosing a common extraction. The better member can depend on the regulator. Taking a minimum after the upper limits separately would be unjustified.
+
+The stronger single-size estimate (21) also gives an error tending to zero at a set of indices of density one on every simultaneous limiting extraction of these scalar data. Indeed put $a_j=\log(1+p_j)$ for the limiting costs. Each increase is at most $\log 27$, so the sum of all positive drops up to index $J$ is at most $a_0+J\log 27$. Only $O(\log(2+J))$ indices can have a drop greater than $j(\log 2)/2$, by counting separately on dyadic blocks of indices. Elsewhere $p_{j-1}e^{-p_j}\le 2^{j/2}(1+p_j)e^{-p_j}\le 2^{j/2}$. This suffices in (21). On any fixed range of finite physical sizes, taking $m$ increasingly fine instead recovers the reading at each size under (6).
+
+**Use and limitation.** Every Lipschitz function on the bounded semicircle is recovered with mean absolute error at most its Lipschitz constant times $\sqrt{B(T)}$. For example, a tail bound at $|\tanh A_Q|\ge u$ transfers to $|\tanh A_P|\ge u+\eta$ at an additional probability cost at most $B(T)/\eta^2$. A small discrepancy also occurs when both measurements distinguish the pairing almost perfectly. It is the smallness of the response itself, or of (15), that the physical gap test still requires.
+
 [r13]: https://github.com/ernestyalumni/mathphysics/blob/76aec828cbe46f45acd05829c79aa6d6d733a4a2/docs/plans/yang-mills-mass-gap/notes/YM-R13-replica-swap.md#endpoint-exchange
 [r135]: https://github.com/ernestyalumni/mathphysics/blob/76aec828cbe46f45acd05829c79aa6d6d733a4a2/docs/plans/yang-mills-mass-gap/notes/YM-R135-unweighted-entropy.md
 [r177]: https://github.com/ernestyalumni/mathphysics/blob/76aec828cbe46f45acd05829c79aa6d6d733a4a2/docs/plans/yang-mills-mass-gap/notes/YM-R177-wall-histories.md

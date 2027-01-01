@@ -382,6 +382,40 @@ This construction does not use a separately tuned theory with a disconnected gau
 
 An upper bound on the exact expectation of (16) at the displayed allowance is precisely the exchange test. The two moment conditions are sufficient alternatives. Their necessity would require additional control on the tail of $A$. The missing physical estimate is a bound on the distribution of this integrated cylinder covariance for endpoints drawn from the actual interacting law. An estimate at fixed strong coupling or on a selected smooth endpoint family gives no such control by itself.
 
+### A conditional comparison for all compatible sheet labels
+
+For the **separate** disconnected-group experiment of [YM-R110x, Proposition 5 and Theorem 9](https://github.com/ernestyalumni/mathphysics/blob/91fb454bcce90b06c5e2bba01c9656401ded103a/docs/plans/yang-mills-mass-gap/notes/YM-R110x-one-cube.md#L100-L108), there is a way to avoid charging a full absolute error against each individual sector. Use specifically the untwisted construction of [§9](https://github.com/ernestyalumni/mathphysics/blob/91fb454bcce90b06c5e2bba01c9656401ded103a/docs/plans/yang-mills-mass-gap/notes/YM-R110x-one-cube.md#L172-L198) with component group $\mathbb F_2^4$ translating the sixteen sheets. Use ordinary isotropic Wilson weights in the finest cover and a common sheet normalization.
+
+The four holonomies of a flat component field form the columns of a binary matrix. Write $\mathcal D$ for the invertible matrices and $\mathcal B$ for those with one zero column and three independent remaining columns. At the finest level $N$, with $\mathbb P_i$ the unconditional probabilities of flat sectors at level $i$,
+
+$$
+ \begin{split}
+ |\mathcal D|&=15\cdot14\cdot12\cdot8=20160,\qquad
+ |\mathcal B|=4\cdot15\cdot14\cdot12=10080,\\
+ \frac{2\mathbb P_N(\mathcal B)}{\mathbb P_N(\mathcal D)}&=\exp(P_n).
+ \end{split}                                                       \tag{17a}
+$$
+
+Here $P_n$ in the exponential is the log deficit in (4) at the resulting single-copy coupling. Every basis gives the same double by a permutation of the sheets. Every independent triple extends to a basis and gives two identical tori with one short direction. Isotropy permits all four choices. The uniform factor from counting flat representatives cancels. Arbitrary rank-three maps with a relation among nonzero columns can instead give skew tori.
+
+The [YM-R110xy discussion of sets of holonomies](https://github.com/ernestyalumni/mathphysics/blob/91fb454bcce90b06c5e2bba01c9656401ded103a/docs/plans/yang-mills-mass-gap/notes/YM-R110xy-pair-group.md#L24) already allows aggregate events in the good step. We need the following one-sided form. Assume that, conditional on **each** flat fine input, the probability of retaining the same flat label at level zero is at least $p>0$. Suppose also that the fine probability of nonflatness is at most $\delta$. For example, take $p$ to be a lower bound for the probability that all intervening bond noises stay in the identity component under the flat-input predictor statement of YM-R110x. Use the actual uniform bounds on the steps if available. Then on the finite set of flat labels,
+
+$$
+            \mathbb P_0=p\mathbb P_N+E,\qquad E\ge0,\qquad
+               \sum_h E(h)\le \eta=1-p(1-\delta).
+$$
+
+Indeed condition on the finest configuration for the lower bound and sum the remaining positive measure. There is no assumption of independence between sectors. Consequently a single sufficient test for the enlarged allowance of (11) is
+
+$$
+             2\mathbb P_0(\mathcal B)\le
+              \frac{7569}{6449}\,[\mathbb P_0(\mathcal D)-\eta] .           \tag{17b}
+$$
+
+Both one-sided errors use the **same** retained fraction $p$, which cancels. If working in mean probabilities per label this spends at most $\eta/20160$ on the double and zero on the separate side. It requires the uniform retention and nonflatness inputs, which are stronger information than a bare list of absolute deviations. Even using just a coupling of the two label laws failing with probability $\eta$, the sufficient comparison is $2[\mathbb P_0(\mathcal B)+\eta]\le(7569/6449)[\mathbb P_0(\mathcal D)-\eta]$. This follows by applying the failure bound once per set.
+
+Neither formula proves that the ratio is small or that $\mathbb P_0(\mathcal D)$ clears the error. A separately selected disconnected-group coupling sequence still needs identification with the desired physical trajectory. The direct construction (17) avoids this identification by using the prescribed single-copy coupling throughout.
+
 ## 2C. A square of local force covariances on one ordinary box
 
 **1 January 2027 · OpenAI Codex.** There is another average of the cylinder response, with no interpolation through prescribed intermediate boundary configurations. Keep the two actual slices of (16) and evolve each link by independent group heat, for time $s$ on the first slice and $t$ on the second. Use the bi-invariant metric and generator $\Delta/2$ on each group. Here $s,t$ measure observation noise, independently of Euclidean separation.
