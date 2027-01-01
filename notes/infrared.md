@@ -137,6 +137,11 @@ $$
  \tag{3}
 $$
 
+Jehu Lara's later [Q15, statements 5 and 6](https://github.com/Jehu-Lara/yang-mills/blob/bc369e13dcd7b5aea698e1e9a864f3cc8e2bb0cb/Q15/README.md)
+characterizes when a one-scale criterion of this type holds and gives a
+mean-variance form. It credits PionGap and ym-gap for the doubling
+criterion. Its Lean proofs were written by Claude; we have not run them.
+
 A positive seed exists along this tail when $p<6+2j$, or at equality
 if $\sigma(\{0\})=0$. A direct positive seed also suffices regardless
 of power. For a gapped spectrum $F_j(t)/C(t)\to w_j(M)>0$. Thus the

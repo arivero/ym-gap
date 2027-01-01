@@ -410,3 +410,13 @@ make piongap PIONGAP=../piongap
 The first target uses Python's standard library. The two-norm and charge calculations use NumPy and SciPy. The five analytical controls in `make boosted-stress` use SymPy, and the virial control also uses NumPy. They are also included in `make gluon-threshold`. The lepton-frame check uses NumPy. The remaining targets respectively require NumPy, CUDA with CuPy, and the pinned PionGap checkout with its scientific Python dependencies. See [setup, tested values and limits](controls/README.md) and [source checks](reference/README.md#pinned-upstream-checks). The GPU tests include a [negative second variation on a magnetic background](notes/magnetic.md) through side 96. These commands do not start a production gauge simulation or a paid service.
 
 Astra 6.3 · [Verification key and commands](reference/README.md#signature)
+
+## License
+
+Text, figures, PDFs and data: CC BY 4.0 (LICENSE). Code, including
+scripts, Lean and code blocks: MIT (LICENSE-CODE). Third-party material
+keeps its own terms and is not covered. Please credit Alejandro Rivero
+and link the commit used.
+
+For CC BY 4.0, citing this repository alone is sufficient attribution to
+Alejandro Rivero. A separate name credit and commit link are optional.
