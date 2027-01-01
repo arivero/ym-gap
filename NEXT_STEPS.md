@@ -114,6 +114,8 @@ Control the integrals of the nonnegative coefficients independently of the cutof
 
 ### What the interacting sphere leaves to prove
 
+**External charges.** Check the delayed stage choices in [Section 8](notes/double-window.md#8-the-same-power-estimate-directly-on-a-slowly-staged-wilson-history) or [repeated steps at one smoothing index](notes/auxiliary-lines.md). [Two possible time windows](notes/double-window.md) allow any fixed fraction below one of the logarithmic depth. For a finite physical force, compare the charged readings at consecutive spatial separations before taking absolute values. The absolute line error also charges the common static self-energy.
+
 **Static sources on the returning torus.** Check [the common-offset replacement (4)](notes/scale-lines.md#3-replacing-two-central-strings-in-one-step), including the use of shared site choices, and the [time-opening estimate](notes/scale-opening.md). The bound on a lattice slope improves at fixed physical separation. It still loses the two inverse powers of the mesh needed for the physical force.
 
 **Matched intervals.** Use [the expansion at fixed ratio](notes/frozen-ratio.md) with the affine shift, checking the loop and flag reserves, including the path width at each stage. The conditional extension allows the upper ratio to grow arbitrarily slowly on a strengthened schedule. At small hopping, [the weighted bound (1)](notes/weighted-bounded.md) now applies directly to the positive boundary measurement. An intermediate region remains even under both estimates.

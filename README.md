@@ -28,6 +28,8 @@ This project takes up [PionGap's open Wilson estimate](https://github.com/ariver
 
 ## How many groups could inherit one gap?
 
+**[Two possible cuts on a static line](notes/double-window.md)** · [PDF](notes/double-window.pdf) · On one history with additional schedule bounds or given [uniform auxiliary blocking estimates](notes/auxiliary-lines.md), the force in lattice units at a fixed physical separation has an upper bound of order $T^{-1+o(1)}$ on a lattice of side $T$. The proof works with any fixed external representation of the group on admitted grids. A finite physical bound needs another power of the mesh.
+
 **[A paired test for any two faithful groups](notes/paired-release.md)** · [PDF](notes/paired-release.pdf) · Match the two arms by the fraction of the constraint energy left, and subtract their responses before estimating losses. The integrated force variance has a sharp power even after weighting the two planes. Equation (6) gives the remaining conditional test.
 
 **[A force bound through many Wilson levels](notes/scale-lines.md)** · [PDF](notes/scale-lines.pdf) · Sharing the smoothing offset between two charged lines permits a separation larger than any fixed power of the logarithmic coupling under the stated Wilson assumptions. [Keeping a longer time interval](notes/scale-opening.md) ([PDF](notes/scale-opening.pdf)) improves the prefactor. The force is still in lattice units.
