@@ -56,6 +56,7 @@ The force bounds remain open. The construction uses the real adjoint representat
 
 ### How far can one freeze the fourth color?
 
+* [Arbitrary fixed ratio of Wilson coupling to hopping](notes/frozen-ratio.md) ([PDF](notes/frozen-ratio.pdf)) gives a local expansion with the full transverse Hessian integrated first. The physical comparison requires compatible blocking reserves. At the opposite end [the angular variance estimate with arbitrary collar weights](notes/weighted-bounded.md) ([PDF](notes/weighted-bounded.pdf)) gives a separate bound even after weighting by the measurement.
 **[A sharp spatial filter for the induction step](notes/optimal-shift.md)** · [PDF](notes/optimal-shift.pdf) · Given equally spaced stress measurements along a finite line, (9) gives the largest exponential separation between a positive edge and zero at fixed spacing. The same choice of coefficients attains it for every input mass. A wider pass band retains a positive fraction at spacings of order the square root of the delay.
 
 * [The Hopf phase can be eliminated deeper into the release](notes/phase-exchange.md) ([PDF](notes/phase-exchange.pdf)). The one-coordinate estimate reaches hopping of order $b^{1/3}(\log b)^{2/3}$. It also works for a single aligned charged direction from three old colors upward. With two old colors a construction with separated defects reaches $b^{2/5}\log b$.
