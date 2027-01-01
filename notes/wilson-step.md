@@ -23,6 +23,8 @@ This controls the **square after summing**. There is no independent-link hypothe
 
 ## 1. A positive kernel at one time cut
 
+**Source added 1 January 2027.** The Gaussian commutator inequality for a Wilson crossing already appears in [SYLforge, equation (24) and its proof](https://github.com/SYLforge/yang-mills-spectral-tests/blob/d6c710ac80a43cc15820d66b11ce3c38b34ee17b/papers/perimeter.tex#L413-L449), which credits [the earlier neutral calculation, Sections 17–18 and 29](https://github.com/SYLforge/yang-mills-spectral-tests/blob/d595894bc6e0e1d14437aca89ebb46a95dc68a05/papers/neutral.pdf). The derivation below uses the same lowering and raising algebra. The applications here concern the full plaquette sum, the additional fundamental sphere with its own coefficient, and the static and nonzero-frequency tests. For a related radial cancellation see [Lara and Reperta, Section 7](https://hexagonmath.org/pdf/2612.10764v1#page=8).
+
 In temporal gauge at a cut, put $x_e=U_e/\sqrt N$ in real and imaginary matrix coordinates and retain a unit vector $z_x$ at each site when present. Suppress the spatial factors on the two sides. With $X$ collecting these real coordinates and $Y$ the opposite slice, the remaining crossing kernel is
 
 $$

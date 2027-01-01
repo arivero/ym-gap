@@ -102,6 +102,10 @@ Control the integrals of the nonnegative coefficients independently of the cutof
 
 ### What the interacting sphere leaves to prove
 
+**1 January · Old-link action.** [The conditional construction (6)](notes/old-action.md#3-converting-the-conditional-estimate-to-a-normalized-law) gives a positive finite-range weight on the old group alone, with control of the partition integral and path derivatives. Use it above the scale of the exchange theorem. The next comparison needs the size and signs of these local terms in the actual measured gauge marginal. The kernels still use true local marginal densities.
+
+**1 January · Transmission through the extra color.** For $\kappa\ge C\sqrt{b\log b}$ with $b$ per real trace, [the exchange estimate (1)](notes/angular-exchange.md) gives exponential decay after conditioning on the old links, in mean over their true law. Use (12a) with a buffer and (14) for the residual response. The exponential controls all distant angular terms even after the spacetime sum at fixed physical separation. Estimate the short terms together with the local response of the old marginal.
+
 **1 January · A second distinction between ranks.** [The quadrilateral identity (3)](notes/projected-curvature.md#1-an-exact-quadrilateral-identity) gives a repeated eigenvalue at flat parent holonomy starting at five parent colors. At lower colors test the spatial multi-face reading (10). Compare its signed covariance with the old energy density on a blocked level before inferring any overlap at physical distances. The one-face result (7) concerns the splitting of holonomy eigenvalues, with no transfer gap assumed.
 
 **1 January · Which scale tests the fluctuations?** The [joint projection theorem](notes/joint-curvature.md#1-the-joint-projection) controls finite patches as $\kappa\to\infty$ with $\kappa/b$ bounded. Test the vector length $\sqrt{b/\kappa}$ in the mesoscopic window of (9) separately from the competition of projected curvature and the squared angular gradient at $\kappa\asymp\sqrt b$. Neither native experiment establishes a physical gap.

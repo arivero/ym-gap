@@ -29,7 +29,7 @@ $$
 
 **Endpoint inputs.** We use the pure one-coupling theory, the literal clover choice of [the November construction, Section 21.1, pp. 223–225][W21], its signed-coordinate equivariant normalization at the origin [Lemma 22.2, pp. 247–248][W22], the weight-four tensor identification [Theorem 30.1 and Corollary 31.1, pp. 328–332][W31], and the flux-normalized stress [Section 3.6 and Theorem 36.1][W3]. Require those inputs separately at both ranks, including compatible regulator grids, admitted schedules, separated convergence and a phase with the local charge and relativistic stress hypotheses of [the gap argument](charge.md). A construction or review at one group does not supply these hypotheses at the other group. The result here does not extend the weight-four classification to a theory with dynamical matter.
 
-Let $\mathcal T^{(k)}_{\mu\nu}$ denote the literal cutoff representative of that Euclidean stress. For each fixed mesh and period there are real coefficients $c_{k,0},c_{k,E},c_{k,B},Z_k$ with $Z_k\ne0$ such that
+Let $\mathcal T_{\mu\nu}^{(k)}$ denote the literal cutoff representative of that Euclidean stress. For each fixed mesh and period there are real coefficients $c_{k,0},c_{k,E},c_{k,B},Z_k$ with $Z_k\ne0$ such that
 
 $$
  \begin{split}
@@ -75,13 +75,13 @@ $$
        \mathbb E[M_z\mid U]=(2n/D_N)I .
 $$
 
-Use $\Vert\Pi_z X\Vert^2=\langle X,\Pi_z X\rangle$, and similarly for $M_z$. Thus the conditional $Y$ is $(d/D_N)D(C^{(N)})$ and the conditional $Y_T$ is exactly $\mathcal T^{(N)}_{44}-c_{N,0}$. These identities hold for products of marks at distinct roots after conditioning on the links, since each root uses only its own vector. This conditional calculation requires neither independent gauge plaquettes nor factorization of the Wilson law in space.
+Use $\Vert\Pi_z X\Vert^2=\langle X,\Pi_z X\rangle$, and similarly for $M_z$. Thus the conditional $Y$ is $(d/D_N)D(C^{(N)})$ and the conditional $Y_T$ is exactly $\mathcal T_{44}^{(N)}-c_{N,0}$. These identities hold for products of marks at distinct roots after conditioning on the links, since each root uses only its own vector. This conditional calculation requires neither independent gauge plaquettes nor factorization of the Wilson law in space.
 
 In particular, after a common time difference killing the unit, all separated pair readings of $Y_T$ are the calibrated energy-density readings at the two endpoints. The corresponding readings of $Y$ are those of the **diagonal traceless component**, multiplied by $Z_n^{-2}$ and $(d/D_N)^2 Z_N^{-2}$ respectively. Each multiplicative factor cancels exactly between two delays on the same lattice. One must take this ratio or restore the normalizations before the mesh limit. A vanishing unnormalized continuum signal would not determine its decay rate.
 
 ## 3. Which spectral edge does the simpler mark see?
 
-Use signature $(+---)$ and the normalized physical stress. With the Euclidean continuation of [the stress calculation](infrared.md#what-follows-from-the-stress-identities) the traceless component corresponds to $Q_{00}=T_{00}-T^\mu{}_\mu/4$. We claim that $Q_{00}$ and $T_{00}$ have the same energy-momentum support away from the vacuum, including the same lower edge on every open nonzero spatial momentum band.
+Use signature $(+---)$ and the normalized physical stress. With the Euclidean continuation of [the stress calculation](infrared.md#what-follows-from-the-stress-identities) the traceless component corresponds to $Q_{00}=T_{00}-\operatorname{tr}(T)/4$. We claim that $Q_{00}$ and $T_{00}$ have the same energy-momentum support away from the vacuum, including the same lower edge on every open nonzero spatial momentum band.
 
 On a massive shell of mass $m$, conservation at rest leaves only the spatial symmetric tensor. Rotation invariance splits its positive two-point measure into orthogonal spin-zero and spin-two contributions. For spin two, the trace vanishes and the two readings agree. For spin zero write the rest tensor amplitude as $a\delta_{ij}$. At spatial momentum of magnitude $r$ the two amplitudes are
 

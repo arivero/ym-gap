@@ -102,6 +102,7 @@ iron-nickel:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/iron_nickel.py
 
 charge-pdfs:
+	$(PYTHON) controls/render_charge_note.py angular-exchange old-action
 	$(PYTHON) controls/render_charge_note.py clover-transfer
 	$(PYTHON) controls/render_charge_note.py orthogonal-transfer orthogonal-power
 	$(PYTHON) controls/render_charge_note.py stress-ray
