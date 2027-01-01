@@ -382,6 +382,35 @@ This construction does not use a separately tuned theory with a disconnected gau
 
 An upper bound on the exact expectation of (16) at the displayed allowance is precisely the exchange test. The two moment conditions are sufficient alternatives. Their necessity would require additional control on the tail of $A$. The missing physical estimate is a bound on the distribution of this integrated cylinder covariance for endpoints drawn from the actual interacting law. An estimate at fixed strong coupling or on a selected smooth endpoint family gives no such control by itself.
 
+## 2C. A square of local force covariances on one ordinary box
+
+**1 January 2027 · OpenAI Codex.** There is another average of the cylinder response, with no interpolation through prescribed intermediate boundary configurations. Keep the two actual slices of (16) and evolve each link by independent group heat, for time $s$ on the first slice and $t$ on the second. Use the bi-invariant metric and generator $\Delta/2$ on each group. Here $s,t$ measure observation noise, independently of Euclidean separation.
+
+Let $F_i$ be the vector of left derivatives of the **log Boltzmann weight of the whole circle** in an orthonormal Lie basis at link $i$ of the first slice, and $G_j$ the corresponding vector at link $j$ of the second. Each uses only the incident plaquettes. Write $Z_{s,t}$ for all the noisy observations of the two slices. For $n/2\ge2$,
+
+$$
+ \boxed{\quad I(X;Y)=\frac12\int_0^\infty\!\int_0^\infty
+      \sum_{i,j}\mathbb E
+      \left\Vert \operatorname{Cov}(F_i,G_j\mid Z_{s,t})\right\Vert_{\rm HS}^2
+                      \,ds\,dt .\quad}                             \tag{18}
+$$
+
+The outer average uses the Wilson field and the actual noises. The inner covariance is taken before squaring. At zero noise the matrix inside is twice the mixed derivative of $\log K$ in (16), since both complementary arcs contribute. Positive noise softens both endpoints, with the original coupling on all plaquettes.
+
+**Proof.** This takes a second derivative in the opposite observation in [SYLforge's one-sided heat formula, §7][sylheat], with half its generator convention. Let $p_{s,t}$ be the heated joint density and $I(s,t)$ its mutual information. For the Euclidean analogue, contract the [Gaussian Fisher matrix derivative of Payaró and Palomar, Theorem 1 (24)](https://arxiv.org/pdf/0903.1945#page=6) against the two coordinate projections. We use group heat directly. Compactness, strict positivity and smoothness justify the following finite-cutoff differentiations. Integrate the heat equation by parts in the first factor to obtain
+
+$$
+ -2\partial_s I(s,t)=
+   \int p_{s,t}|\nabla_x\log p_{s,t}|^2
+       -\int p_s^X|\nabla_x\log p_s^X|^2 .
+$$
+
+For a single left derivative in $x$ put $h=\partial_x p_{s,t}$, $f=p_{s,t}$. Both solve the heat equation in the second coordinate. Thus $\partial_t\int h^2/f=-\int f|\nabla_y(h/f)|^2$. The marginal term is independent of $t$. This proves $2\partial_s\partial_t I=\int f\Vert\nabla_y\nabla_x\log f\Vert_{\rm HS}^2$. Each group heat operator commutes with the left derivatives. Move the two derivatives to the Wilson integral before adding noise. No plaquette meets both links, so the mixed derivative of the log weight is zero. Differentiating the logarithm of the integral gives exactly the conditional covariance in (18), including the posterior reweighting by the two heat likelihoods. Integrate over a finite rectangle. The corner values of $I$ with either time tending to infinity go to zero by convergence to Haar and data processing at fixed regulator. This proves (18).
+
+**Numerical allowance.** By the one-sided entropy inequality of [SYLforge, §5][sylinfo], also proved in §2B, $\log(1+W_n)\le I(X;Y)$. A sufficient ordered upper budget for the double integral **without** its prefactor is therefore $2\log(87/80)$. It is enough on the ordered lower limits along the common history. This does not require the reverse divergence $D_{\rm KL}(\pi\otimes\pi\Vert p)$ from the signed mean in §2B. The ordinary information can differ from the log cost $P_n$. In the finite table version the latter is the order-two cycle mutual information of [Cullina, Mittal and Kiyavash, Definition 1](https://arxiv.org/pdf/1805.03829#page=2).
+
+The identity avoids taking any supremum over endpoint fields. It still involves all the fine sites and observation times. [The fixed-resolution comparison](stopped-purity.md#5-how-much-of-the-cylinder-information-is-visible-at-one-fixed-resolution) bounds the loss in replacing this test by one at a fixed physical resolution. [A two-link formula](stopped-purity.md#6-the-response-of-two-links-after-random-observations) then uses bounded local functions with all other pins drawn from their true distribution.
+
 ## 3. Returning to the original experiment
 
 Take a subsequence realizing the ordered lower limit in (5), keeping the chosen continuum hierarchy. At equality first enlarge $w_0$ slightly. We can choose the approximating regulators for any fixed finite list of converging Gram entries on that same subsequence. Use (8) at $N=R/(2a)$ on this regulator. The spatial torus now has exactly its original side $R$. For the Perron-normalized **one-mesh** eigenvalues $\lambda_0=1,\lambda_i$ we have
@@ -419,6 +448,8 @@ Only the finite-volume implication and its use after matching are established he
 [boston-law]: https://github.com/edwinboston1-svg/Clay-Complete-Yang-Mills-III/blob/38022b0cbc0512a31159b898cacdfb0f23f3ad51a53c369e66a3f443544522c1/Aperanton/FifteenDoublesOfABoxAndTheBarOneTenth4D.lean#L2133-L2156
 [nessie]: https://github.com/Nessie-peach/PC-141-YM-E8-E9/blob/7f40e31cd3d8189ff00f60e2a850d13e601cfea9/YM-E8-seams/proof.md#L37-L83
 [rect]: https://github.com/SYLforge/yang-mills-spectral-tests/blob/6235f22c667409ccbd7d6c3c248d966cd707714b/papers/one-box.tex#L146-L175
+[sylinfo]: https://github.com/SYLforge/yang-mills-spectral-tests/blob/6235f22c667409ccbd7d6c3c248d966cd707714b/papers/one-box.tex#L181-L205
+[sylheat]: https://github.com/SYLforge/yang-mills-spectral-tests/blob/6235f22c667409ccbd7d6c3c248d966cd707714b/papers/one-box.tex#L227-L255
 [sylbox]: https://github.com/SYLforge/yang-mills-spectral-tests/blob/6235f22c667409ccbd7d6c3c248d966cd707714b/papers/one-box.tex#L43-L75
 [josebox]: https://github.com/JoseClaudioSJr/yang-mills-mass-gap-lean/blob/544e991e921880952c8d2d54adfd466ca7349a5b/docs/SEED_CHALLENGE.md#L25-L36
 [blaisebox]: https://github.com/BlaiseBaptist/millennium-problem/blob/f57a787dafaba2b0557e875a44e37348334a5dc2/yang-mills/MassGap/Threshold.md#L5-L35

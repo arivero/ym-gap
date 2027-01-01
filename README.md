@@ -2,17 +2,13 @@
 
 **Four dimensions · $SU(3)$ · the pure Yang–Mills gap remains open**
 
-**[What changes with color number, and what would transfer a gap?](reference/induction-2027-01-01.md)** · 1 January 2027
+**[A cylinder test at one fixed resolution](notes/stopped-purity.md#7-a-dichotomy-at-one-fixed-resolution)** · 1 January 2027
 
-The [transported vector](notes/angular-time.md) has long memory in lattice steps at three colors and short memory at four **at unit hopping**. At the [same hopping per color](notes/sphere-rank.md#comparing-at-the-same-hopping-per-color), both groups have short memory at $1/4$ and long memory at $1/3$. Both physical lengths vanish. The [conditional probability test](notes/rank-event.md) ([PDF](notes/rank-event.pdf)) uses the smaller group's gap only to supply a zero at one endpoint. The missing step is to bound the change using its dynamics.
+Measure two thin bands half a period apart. How much does seeing part of each band change the correlation between one remaining link on each side? [Two exact experiments](notes/stopped-purity.md#6-the-response-of-two-links-after-random-observations) express this question in terms of bounded local functions. One reveals a random subset of the links. The other adds independent noise to both observations. Each uses the actual Wilson law.
 
-**[Why try four colors before three?](notes/rank-guide.md)** · [PDF](notes/rank-guide.pdf)
+At a fixed level of the measurement hierarchy, write $t$ for the physical period in units of that level's spacing. Under the stated screening and matching assumptions, a root mean square smaller than $1/(t^3\log t)$ by a factor tending to zero along an unbounded sequence would imply a common physical gap. The [available estimate (20)](notes/stopped-purity.md#7-a-dichotomy-at-one-fixed-resolution) still falls short. The [finite-box proof](notes/box-purity.md#2a-half-period-translations-and-the-multiplicity-of-reflected-momenta) uses Boston's spatial reflections and keeps the signs shared across successive doublings.
 
-**[What changes again at five colors?](notes/projected-curvature.md)** · [PDF](notes/projected-curvature.pdf) · When projecting a flat plaquette down one color, the wandering color line changes at most two eigenvalues up to a common phase. For a five-color parent the remaining pair splits in the weak Wilson law on a calculable scale. At three and four colors a multi-plaquette measurement can still isolate that scale. This effect concerns local curvature. The physical transfer gap needs a long-distance estimate.
-
-The [distinction between three and four colors](notes/sphere-rank.md) suggests an order in which to compare the groups. The [conditional induction theorem](notes/group-induction.md) says how much decay the comparison must preserve. The guide works through one route from an assumed two-color gap to four colors and back to three, including the interaction estimate still missing.
-
-**[Primary question · Upward induction](NEXT_STEPS.md#upward-induction-on-the-wilson-trajectory)** · Can a gap survive the release of additional gluon directions? Compare the two-to-three and three-to-four steps at equal hopping per color. Test [the integrated change and the separate plaquette response](notes/rank-event.md#allowing-an-integrable-change-of-scale) through the crossover. The [reverse comparison](notes/four-to-three.md) ([PDF](notes/four-to-three.pdf)) supplies a common measurement and estimates at both ends. The upward step requires control of the opposite sign in equation (5).
+[Other approaches by group and rank](#how-many-groups-could-inherit-one-gap) · [Test to attack next](NEXT_STEPS.md#the-estimate-to-attack-now)
 
 **[What the other projects contribute](notes/rank-calibration.md)** · [PDF](notes/rank-calibration.pdf) · PionGap explains which observable can detect the full gap. NewtonLean asks when a second response removes a calibration ambiguity. Navstokgap separates the unit of action from the physical length scale. Combining these questions gives an upward test at two nonzero momenta. It cancels a common time calibration and leaves a specific difference of Wilson responses to bound.
 
@@ -31,6 +27,18 @@ $$
 This project takes up [PionGap's open Wilson estimate](https://github.com/arivero/piongap/blob/63ed309dd7c79991957c80f6ceb1225f48de8d3e/NEXT.md#can-an-energy-density-estimate-give-the-pure-yangmills-gap). The pure Wilson law contains only gauge links. **A positive rate uniform in growing spatial volume remains unproved.** The calculations below are working derivations. External review of the new deductions is still needed.
 
 ## How many groups could inherit one gap?
+
+**[What changes with color number, and what would transfer a gap?](reference/induction-2027-01-01.md)** · 1 January 2027
+
+The [transported vector](notes/angular-time.md) has long memory in lattice steps at three colors and short memory at four **at unit hopping**. At the [same hopping per color](notes/sphere-rank.md#comparing-at-the-same-hopping-per-color), both groups have short memory at $1/4$ and long memory at $1/3$. Both physical lengths vanish. The [conditional probability test](notes/rank-event.md) ([PDF](notes/rank-event.pdf)) uses the smaller group's gap only to supply a zero at one endpoint. The missing step is to bound the change using its dynamics.
+
+**[Why try four colors before three?](notes/rank-guide.md)** · [PDF](notes/rank-guide.pdf)
+
+**[What changes again at five colors?](notes/projected-curvature.md)** · [PDF](notes/projected-curvature.pdf) · When projecting a flat plaquette down one color, the wandering color line changes at most two eigenvalues up to a common phase. For a five-color parent the remaining pair splits in the weak Wilson law on a calculable scale. At three and four colors a multi-plaquette measurement can still isolate that scale. This effect concerns local curvature. The physical transfer gap needs a long-distance estimate.
+
+The [distinction between three and four colors](notes/sphere-rank.md) suggests an order in which to compare the groups. The [conditional induction theorem](notes/group-induction.md) says how much decay the comparison must preserve. The guide works through one route from an assumed two-color gap to four colors and back to three, including the interaction estimate still missing.
+
+**[Upward induction](NEXT_STEPS.md#upward-induction-on-the-wilson-trajectory)** · Can a gap survive the release of additional gluon directions? Compare the two-to-three and three-to-four steps at equal hopping per color. Test [the integrated change and the separate plaquette response](notes/rank-event.md#allowing-an-integrable-change-of-scale) through the crossover. The [reverse comparison](notes/four-to-three.md) ([PDF](notes/four-to-three.pdf)) supplies a common measurement and estimates at both ends. The upward step requires control of the opposite sign in equation (5).
 
 **Conditional theorem.** Start with a gap at least $\delta>0$ for one $SU(r)$ with $r\ge2$. The [comparison of separated energy-density measurements](notes/group-induction.md) ([PDF](notes/group-induction.pdf)) and [orthogonal construction](notes/bracket-induction.md) ([PDF](notes/bracket-induction.pdf)) reach every compact connected simple group $H$ if the matched endpoint theories and local charge hypotheses hold and the directed force bounds along the chosen path are finite. For physical lag $h$ and sum $B$ of the integrated loss coefficients they give
 
