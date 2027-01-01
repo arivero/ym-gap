@@ -19,6 +19,8 @@ $$
 
 Every monomial is a pair at distinct sites. In a phase $\alpha$ put $b_m(\alpha)=\langle A_m\rangle_\alpha$. The additive vacuum term cancels from the expectation. By [the shell and one-scale argument (2)–(5)](stress-ray.md#1-the-test), $b_m$ is continuous and nonnegative. A common positive gap gives a uniform bound in $m,\alpha$. Failure of the common gap gives $\max_\alpha b_m(\alpha)\ge c m-C$ with $c>0$. These conclusions involve the full stress and the charge argument. A chosen scalar glueball channel would require its own justification.
 
+The underlying eighth-power spatial test with fixed positive time separation is already in [Nazeeh Abdul-Hadi's radial stress calculation](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/1d838cdec650b59ee19ecae79d3801788505bf37/paper/radial-stress.tex#L896-L976), which also considers smeared differences of scales. We use the point difference and quantitative dyadic estimate of [the ray calculation](stress-ray.md) and convert the phase comparison into an event.
+
 Use $J$ copies translated along $\mathbf e_2$. At each distinct center put a small four-cube of the same fixed physical side less than $h/2$, rounding on the native grids if necessary. Keep all cubes disjoint. For each endpoint $i=H,G$ and approximation level $k$ use its bounded local Wilson representative $Y_{i,k}$, with support strictly inside its cube for $k$ large enough. Let
 
 $$
@@ -156,6 +158,51 @@ At the last endpoint extend the affine coefficient over the short comparison col
 
 The factor in (7) permits the excess conditional mean of the force on a rare outcome to grow like the logarithm of its inverse probability. The much weaker square-root dependence from Cauchy does not suffice. For instance a scalar trajectory $p(t)=t^2$ leaves zero with $p'=2\sqrt p$. Equation (7) concerns the response of the measured event under the **actual** law. No such inequality is obtained here from angular decay alone.
 
+### Allowing an integrable change of scale
+
+**Revised target.** Use the signed integral test (6). A sufficient local version, weaker than (7), replaces its right side by
+
+$$
+ \left(K_m w\operatorname{Var}_t X_{\mathcal C}
+                      +\frac{\rho_m(t)}{\mathcal V}\right)
+                 p(1+\log(1/p)),\qquad
+                  \rho_m\ge0,\quad\int\rho_m\,dt\le C_m^{\rm add}.
+                                                                    \tag{7a}
+$$
+
+The integral bound must survive all inner limits and may depend on $m$. The volume denominator matters because $X$ is intensive. The denominator in (5) dominates $p(1+\log(1/p))$. Thus (8) bounds the integrated positive fall by $C K_m+C_m^{\rm add}$, enough for (6). As before one can stop at first passage on the rare range.
+
+There is a specific reason to allow the extra term. On a fixed interval covered by [the weighted angular bound (1)](weighted-bounded.md#1-statement) the integrated variance budget for a fixed list of boxes is $O(B^{-1-1/210})$. Hence (7), imposed there, would allow **no limiting positive fall at fixed floor**. A finite change in the physical calibration could still be compatible with preserving a zero probability. The [frozen-side example](scale-shoot.md) concerns different marks and extra assumptions. It does not show that the present probability actually changes. In particular a finite change of units alone need not make a rare event typical.
+
+**Separate the plaquette response without a fitted mass.** At fixed cutoff let $S_{\mathcal C}=\mathbb E_t[S/\mathcal V\mid\mathcal C]$. In the unweighted law set
+
+$$
+ \lambda=\frac{\operatorname{Cov}(X_{\mathcal C},S_{\mathcal C})}
+                     {\operatorname{Var} S_{\mathcal C}},
+ \qquad X^\perp=X_{\mathcal C}-\lambda S_{\mathcal C},
+                                                                    \tag{7b}
+$$
+
+taking $\lambda=0$ at zero variance. Hold the functions in (2) fixed also when differentiating in the bare coefficient $b$ at fixed $\kappa$. Then, exactly,
+
+$$
+ \dot p=\mathcal V\operatorname{Cov}(X^\perp,Y^{\rm test})
+                     -\lambda\,\partial_b p,\qquad
+ \operatorname{Var}X^\perp+
+      \lambda^2\operatorname{Var}S_{\mathcal C}
+                         =\operatorname{Var}X_{\mathcal C}.         \tag{7c}
+$$
+
+This follows by conditioning the two derivatives separately. In particular the residual inherits (8) with unit weight. At $\kappa=0$ the recorded spins are independent of all links. Given all links, the conditional vector energy averaged over those recorded spins is constant, since every vector bond has zero mean alignment. Here $S_{\mathcal C}$ is a function only of recorded links. Hence $\lambda=b'(0)$ if the denominator is nonzero. This is the unmarked plaquette direction of the path at the parent endpoint, irrespective of the mass spectrum.
+
+One option is now to prove (7) for the residual with its own variance and bound the integral of $[-\lambda\partial_b p]_+/[p(1+\log(1/p))]$ on the rare range. Where $p=0$ the derivative of this fixed nonnegative mark is zero. Another option retains the signed response in (7c) across a finite excursion before applying (6). Projection isolates a measurable direction. It does not identify a renormalized coupling or bound the new susceptibility. Both estimates remain open.
+
+### What would constitute inheritance?
+
+Equation (4) uses the smaller theory's gap only to give the initial zero. Under the physical endpoint assumptions, existence of unboundedly many tests with limiting probability zero at the **target** is already equivalent to its having a common gap. If one charges only the net change over the entire path in (6), the resulting criterion with a gapped seed is also equivalent to the target gap. Indeed a gapped target gives zero net limiting change for all sufficiently large $m$ at every fixed floor. The interval and pointwise bounds add independent requirements. We have no converse for them.
+
+A genuinely dynamical induction would estimate (7c) using an independently controlled response of the smaller theory, with quantified errors as the new degrees of freedom are released. For example, a trivial starting group with a zero mark would also supply the initial zero in the scalar comparison. It would supply no such estimate. This example does not extend the endpoint hypotheses to $n=1$. A further check on any proposed argument is a path with a massive start and a gapless Coulomb endpoint. Wherever (4) and the response identity apply, its cost must diverge as in (6). A proof from positivity and angular damping alone must explain why it would fail this check.
+
 ## 5. How wide must the failure be?
 
 Write $d\tau=d\kappa/w$ for a positive width, independent of orientation. The same force estimate gives two bounds without assuming (7). For any $0\le a<b\le D_\epsilon$,
@@ -195,10 +242,21 @@ Indeed the integral of $|\partial_t z|$ on that set is at least $b-a$ by truncat
 
 More generally, (7) may fail on sets of total width $O_m(1/\mathcal V)$ wherever they occur. By the second inequality of (9) their entire contribution to (5) in absolute value is bounded by a constant depending on $m$ alone. Even $o_m(\log^2(1+D_\epsilon)/\mathcal V)$ suffices with the little-oh taken as the floor is removed. Thus a single sharp jump of bounded width in inverse-volume units cannot by itself destroy this comparison. The critical question is the wider evolution of rare probabilities. The mesh limit comes first, so (10) gives no positive lower bound in physical units.
 
+**Where the rank distinction enters the probability test.** On the bounded hopping interval of [the weighted angular estimate (1)](weighted-bounded.md#1-statement) one can replace the variance budget in the mixture proof of (9) by $C_P B^{-1-1/210}$. Each fixed list of cube boundaries and extra bonds fits in a finite union of $P$ thin coordinate collars. The same proof applies with different normal directions since the volume of every enlarged union is bounded by the sum of the individual volumes. For a traversal of the rescaled probability $(p+\epsilon)/(1+\epsilon)$ from $e^{-2a}$ to $e^{-a}$ entirely inside that interval, $a\ge1$, the ordinary hopping width must therefore be at least
+
+$$
+                 c_P\,a\,B^{1+1/210}/\mathcal V ,
+                 \qquad B\asymp\log L,\quad \mathcal V=L^4.
+$$
+
+Indeed the integral of the squared log derivative in the band is at most $C_P\mathcal V(2+a)B^{-1-1/210}$, and the total log change is $a$. The constant can depend on the fixed list. In particular any sets there of total width $O(B/\mathcal V)$ contribute vanishing variation of the double logarithm by Cauchy and the second estimate of (9), already in the mesh limit. **This stronger exclusion covers unit hopping at four colors and above. At three colors the proven interval reaches just beyond three quarters.** Both bounds shrink in coupling units as the mesh goes to zero. At three colors the loss of this stronger estimate at one does not prove a transition.
+
+**A larger exceptional set when the remaining cost is bounded.** Write $D=D_\epsilon$ and let $E$ be the exceptional part of the path. Suppose the integrated positive fall of $\log(1+z)$ off $E$ is at most $C_m$ independently of the floor. On $E$, the first bound of (9) on the full band and Cauchy give total variation of $z$ at most $[C\mathcal V(2+D)\tau(E)]^{1/2}$. Integrate the differential inequality for $1+z$ with this additive error on $E$ and the multiplicative loss elsewhere. The final value is at least the initial value times $e^{-C_m}$ minus that error. Since the initial value tends to $1+D$ at a gapped seed, even $\mathcal V\tau(E)=o(D)$ suffices as the floor is removed after the inner limits. This still requires the bound away from the exceptional set.
+
 ## 6. Other pairs of groups
 
 The same experiment applies to [the common product law](paired-release.md#1-one-common-law-and-two-readings-of-the-same-data) for any two groups admitted there. One simple implementation uses only the boundary links of each fixed cube. Choose the nearer embedded group at one boundary bond, separately in each cube, and evaluate the corresponding pure interior function on the projected links. Use a spatial boundary bond for the choice, since a temporal bond may be fixed. At a frozen endpoint the spatial bond is Haar in the selected subgroup even in column gauge. Independent subgroup transformations at the two spatial vertices remain free, constant down their respective columns within that interval. Ties then have probability zero. The subgroup links converge in total variation after projection at fixed regulator, and convergence of the choice follows by first excluding a neighborhood of the intersection. The pure boundary functions are gauge invariant under the selected group. Their products thus have the same expectation as before fixing the columns. Apply the interior integral identity in the original ungauged pure law. This gives (3) at both endpoints.
 
 For this version only the **full** force is needed. The unweighted integral on each arm of $\mathcal V\operatorname{Var}X_i$ is $O(B^{-p_0})$ by [the power constraint estimate](paired-release.md#2-a-sharp-variance-estimate-even-with-weights), with power $p_0$. The same bound holds for fixed weights on any fixed finite list of native planes. Indeed in (2)–(3) there, delete the terms meeting all these planes, at cost $O(P B L^3)$ in log density. In column coordinates deleting the local action terms suffices for comparison with the unweighted law in the same coordinates. Discard the incident faces at cost $O(P/L)$ per site. The remaining gauge-invariant face defects in the unweighted law have the original probabilities. The mean at infinite multiplier can be dropped for the upper bound. So (8)–(10) apply to the two arms together with $w=B^{p_0}$ and full force, changing the sign of the force on the freezing arm. Here (9)–(10) use the original widths $d\lambda/B^{p_0}$ on each arm. Separately one can pair the signed log changes at equal fractions of the unweighted mean constraint as in the paired comparison. The same conditional test (6) results. No intermediate continuum theory is needed.
 
-This extension and the single harmonic in the unitary comparison identify different ways to measure the same limiting alternatives. Equation (7) or an integrated substitute is still open, even between two and three colors.
+This extension and the single harmonic in the unitary comparison identify different ways to measure the same limiting alternatives. The integrated bound in (6) is still open, even between two and three colors.

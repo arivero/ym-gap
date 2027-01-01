@@ -51,7 +51,7 @@ $$
                        \frac{63}{64}<\kappa<\frac{40}{39}.
 $$
 
-These are sufficient bounds. The true critical couplings are unknown here. Reducing the hopping to $3/4$ already restores an [angular decay estimate](sphere-conditioning.md) for three colors.
+These are sufficient bounds. The true critical couplings are unknown here. Reducing the hopping to $3/4$ already restores an [angular decay estimate](sphere-conditioning.md) for three colors. To compare different ranks use [equal hopping per color](sphere-rank.md#comparing-at-the-same-hopping-per-color). At $\kappa/N=1/4$ every fixed rank here has short memory, and at $\kappa/N=1/3$ every rank has persistence on growing native separations. No critical color number for the vacuum spectrum follows.
 
 The distances $r$ grow in lattice steps while the physical distance $ar$ tends to zero. The result rules out a uniform exponential estimate in lattice steps for this variable at three colors. It says nothing about a massless particle. Here $N$ counts colors. The Lie rank of $SU(N)$ is $N-1$.
 
@@ -148,7 +148,7 @@ $$
 
 The sum in the exponent allows independent weights on the two blocks. The product couples them. In addition $-I_4$ is invisible in the six and visible in the four. The cover therefore needs a comparison that retains the central variables and the faithful actions at both ends.
 
-To reach three colors from four, use the defining inclusion $SU(3)\subset SU(4)$ in the downward direction. Its sphere is $S^7$. At each higher step the sphere is larger. This avoids ever needing the failed unit-hopping estimate on $S^5$. It still requires a bound on the gauge response and on the rest of the hopping interval.
+To reach three colors from four, use the defining inclusion $SU(3)\subset SU(4)$ in the downward direction. Its sphere is $S^7$. At each higher step the sphere is larger. This bypasses the specific obstruction at unit hopping on $S^5$. The descent still crosses the persistent region on $S^7$, and requires control of the collective gauge response throughout the path.
 
 Larger groups can also introduce a difficulty. The [linear force in the phase direction](sphere-force.md#2-a-section-adapted-to-two-colors) is proportional to the imaginary part of the old trace. Every two-color trace is real. Already in three colors $\operatorname{diag}(i,i,-1)$ has determinant one and trace $-1+2i$. Faster angular decay and a stronger coupling to the gauge field can coexist.
 

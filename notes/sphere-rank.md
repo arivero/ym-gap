@@ -181,6 +181,35 @@ $$
 
 Summing yields $8G_4\le1+1/8+1/6+1/48=21/16$. For $m=6$, $\kappa=1$, the right side of (9) is at least $1-6(21/128)=1/64$. This proves (2). In the comparison with phase persistence at fixed native separation followed by large distance the two rank tests overlap for $6G_4<\kappa<40/39$, including unit hopping. Neither endpoint of this interval is claimed to be a critical coupling.
 
+### Comparing at the same hopping per color
+
+Set $\xi=\kappa/N$. At fixed $N$ equations (5) and (9) give two sufficient intervals,
+
+$$
+ \xi<\frac{2(N+1)}{8N+7}\quad\text{for exponential decay},\qquad
+ \xi>2G_4\quad\text{for persistence}.
+$$
+
+The first is uniform in the gauge background. The second refers to growing native distances in the stated weak-coupling range. In the coupled law the [frame estimate](frame-pressure.md) and [charged-line calculation (1)–(2)](angular-coulomb.md#1-statement) give the more precise decay scale proportional to $B$ above the second bound.
+
+| Larger group | Decay for hopping below | Persistence for hopping above |
+|---|---:|---:|
+| $SU(3)$ | $24/31$ | $6G_4$ |
+| $SU(4)$ | $40/39$ | $8G_4$ |
+| $SU(5)$ | $60/47$ | $10G_4$ |
+
+The first two return terms and the bound above imply $9/32<2G_4\le21/64$. At $\xi=1/4$ every fixed color number has the path bound $\theta=1-1/[8(N+1)]<1$. At $\xi=1/3$ every fixed color number has the persistence estimate. Thus unit hopping puts three colors on one side and four colors on the other by sampling **different** $\xi$. At equal $\xi$ the proof leaves a common undecided interval, including $8/31\le\xi\le9/32$ for every $N\ge3$. The full path also encounters the persistent region in the downward four-to-three comparison.
+
+There is a quantitative comparison on the persistent side. Assume the [returning Wilson normalization](orthogonal-product.md#1-the-calibration-obstruction), $B/\log L\to11N/(12\pi^2)$ per unnormalized real trace. This follows for the defining action from $-K(X,X)=2N\operatorname{tr}(X^\dagger X)$, and is unchanged by a bounded bare shift at fixed hopping. With $w_N(r)$ the straight coupled reading, the charged-line limit gives
+
+$$
+ -\frac{\log L}{r}\log w_N(r)
+      \longrightarrow \frac{6\pi^2 G_3}{11}(1-N^{-2}),
+          \qquad r/B\longrightarrow\infty .
+$$
+
+At equal $\xi>2G_4$ the four-color coefficient divided by the three-color coefficient is $135/128$. This compares static line rates in native units. The [five-color eigenvalue repetition](projected-curvature.md#3-a-distinction-at-five-parent-colors) is a separate rank restriction in a different regime.
+
 ## 5. A phase-independent test of the old gluon directions
 
 The fundamental two-point function has a phase on each of its ends. There is also a test made out of the projector on the old color generators. Use a normalized average over a four-dimensional block of side $l'$ in lattice units,

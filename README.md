@@ -4,7 +4,7 @@
 
 **[What changes with color number, and what would transfer a gap?](reference/induction-2027-01-01.md)** · 1 January 2027
 
-At unit hopping the [transported vector](notes/angular-time.md) remembers its direction for a growing number of lattice steps at three colors and a bounded number at four. Both lengths vanish in physical units. The [conditional induction test](notes/rank-event.md) ([PDF](notes/rank-event.pdf)) asks a different question. Can releasing one color turn a vanishing probability for a spatially averaged energy measurement into a positive one? A bound at each fixed physical distance would suffice. The required control of rare outcomes remains open.
+The [transported vector](notes/angular-time.md) has long memory in lattice steps at three colors and short memory at four **at unit hopping**. At the [same hopping per color](notes/sphere-rank.md#comparing-at-the-same-hopping-per-color), both groups have short memory at $1/4$ and long memory at $1/3$. Both physical lengths vanish. The [conditional probability test](notes/rank-event.md) ([PDF](notes/rank-event.pdf)) uses the smaller group's gap only to supply a zero at one endpoint. The missing step is to bound the change using its dynamics.
 
 **[Why try four colors before three?](notes/rank-guide.md)** · [PDF](notes/rank-guide.pdf)
 
@@ -12,7 +12,7 @@ At unit hopping the [transported vector](notes/angular-time.md) remembers its di
 
 The [distinction between three and four colors](notes/sphere-rank.md) suggests an order in which to compare the groups. The [conditional induction theorem](notes/group-induction.md) says how much decay the comparison must preserve. The guide works through one route from an assumed two-color gap to four colors and back to three, including the interaction estimate still missing.
 
-**[Primary question · Upward induction](NEXT_STEPS.md#upward-induction-on-the-wilson-trajectory)** · Can a gap survive the release of additional gluon directions? Start with the two-to-three color step and test the better angular estimate on the three-to-four color step. Both need a bound on the collective response. The [reverse comparison](notes/four-to-three.md) ([PDF](notes/four-to-three.pdf)) supplies a common measurement and estimates at both ends. The upward step requires control of the opposite sign in equation (5).
+**[Primary question · Upward induction](NEXT_STEPS.md#upward-induction-on-the-wilson-trajectory)** · Can a gap survive the release of additional gluon directions? Compare the two-to-three and three-to-four steps at equal hopping per color. Test [the integrated change and the separate plaquette response](notes/rank-event.md#allowing-an-integrable-change-of-scale) through the crossover. The [reverse comparison](notes/four-to-three.md) ([PDF](notes/four-to-three.pdf)) supplies a common measurement and estimates at both ends. The upward step requires control of the opposite sign in equation (5).
 
 **[What the other projects contribute](notes/rank-calibration.md)** · [PDF](notes/rank-calibration.pdf) · PionGap explains which observable can detect the full gap. NewtonLean asks when a second response removes a calibration ambiguity. Navstokgap separates the unit of action from the physical length scale. Combining these questions gives an upward test at two nonzero momenta. It cancels a common time calibration and leaves a specific difference of Wilson responses to bound.
 
