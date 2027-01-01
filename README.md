@@ -28,6 +28,8 @@ This project takes up [PionGap's open Wilson estimate](https://github.com/ariver
 
 ## How many groups could inherit one gap?
 
+**[A paired test for any two faithful groups](notes/paired-release.md)** · [PDF](notes/paired-release.pdf) · Match the two arms by the fraction of the constraint energy left, and subtract their responses before estimating losses. The integrated force variance has a sharp power even after weighting the two planes. Equation (6) gives the remaining conditional test.
+
 **[A force bound through many Wilson levels](notes/scale-lines.md)** · [PDF](notes/scale-lines.pdf) · Sharing the smoothing offset between two charged lines permits a separation larger than any fixed power of the logarithmic coupling under the stated Wilson assumptions. [Keeping a longer time interval](notes/scale-opening.md) ([PDF](notes/scale-opening.pdf)) improves the prefactor. The force is still in lattice units.
 
 **[A rectangle with the common line cost canceled](notes/dipole-force.md)** · [PDF](notes/dipole-force.pdf) · Joint rotations of a dipole and a corrected spatial current improve the Coulomb remainder under SYLforge's Wilson inputs. [Extended internal junctions](notes/static-clouds.md) ([PDF](notes/static-clouds.pdf)) bound the finite-return force in the full static sector at longer distances. Neither static observation measures the neutral vacuum edge.

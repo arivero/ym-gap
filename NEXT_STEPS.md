@@ -19,6 +19,8 @@ The [projective transport estimate (17)](notes/projective-transport.md#6-an-alte
 
 ## Induction across compact groups
 
+**Paired comparison.** [Equation (5)](notes/paired-release.md#3-comparing-the-responses-on-the-same-unit-interval) matches the two constraint energies in fractional units. Compare the signed difference under the same positive reading before bounding any change. An arbitrary choice of a high power in the constraint cannot by itself decrease the normalized cost.
+
 **Separate weak-coupling control.** [The linear scalar comparison](notes/scale-scalar.md) recovers the missing part of the one-loop slope on the other side of a putative transition. Require independent justification of any linear critical regime before applying it to the fixed-length sphere. [The representation test](notes/scale-exceptional.md) rules out a Gaussian elementary Higgs realization of the indicated maximal-rank semisimple breakings of $E_8$. The compactified alternative concerns classical towers.
 
 **1 January · Shorter coverage of compact groups.** [The two-edge path](notes/orthogonal-transfer.md) compares the actual faithful actions in disjoint real blocks, with no passage to an adjoint quotient. The [modified comparison (1)](notes/orthogonal-power.md) estimates the conditional force throughout both edges. Test the adverse regression on the first segment with allowance $O(B^{1+1/220})$, on the constant-coefficient tail with $O(B^q)$ for $q<4$ as specified there. Keep the common ambient reading identical before any limit. These bounds are sufficient and remain open.

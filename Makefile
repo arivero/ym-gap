@@ -102,6 +102,7 @@ iron-nickel:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/iron_nickel.py
 
 charge-pdfs:
+	$(PYTHON) controls/render_charge_note.py paired-release
 	$(PYTHON) controls/render_charge_note.py scale-lines scale-opening
 	$(PYTHON) controls/render_charge_note.py frozen-ratio weighted-bounded
 	$(PYTHON) controls/render_charge_note.py spectral-atom spectral-rows shift-width
