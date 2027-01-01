@@ -31,6 +31,8 @@ The [projective transport estimate (17)](notes/projective-transport.md#6-an-alte
 
 ### Upward induction on the Wilson trajectory
 
+**Test a rare probability first.** [Equation (7) of the local test](notes/rank-event.md#4-a-sufficient-estimate-with-arbitrary-distance-dependence) asks for a logarithmic bound on the conditional force excess on a rare stress outcome. The allowed constant can depend arbitrarily on the chosen physical distance. Keep it uniform in the number of copies, the resolution of the bounded fields and the probability floor. Equation (10) locates the necessary width of failure.
+
 **Optimal finite line.** [The sharp inequality (9)](notes/optimal-shift.md#optimality-for-the-upward-comparison) fixes the maximum tolerable loss of any fixed-spacing linear array in that class. Estimate the covariance (14) of the filtered and unfiltered signals before separating their terms. Use the same physical lag grid and the common clover or matched interface marks.
 
 **All hopping strengths.** [The change of variables (2)](notes/dressed-bridge.md#2-a-change-of-variables-with-product-reference) gives a sparse description across the entire middle segment, including the region of angular order. Use the [positive observation on the two collars](notes/sparse-stress.md#3-a-single-positive-measurement-between-the-pure-endpoints) and the covariance in (7). Verify the common finite-period bounds at both pure endpoints. The retained links still have the full parent group. Their interaction is the main open estimate.

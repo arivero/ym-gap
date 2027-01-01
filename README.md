@@ -28,6 +28,8 @@ This project takes up [PionGap's open Wilson estimate](https://github.com/ariver
 
 ## How many groups could inherit one gap?
 
+**[A probability test for upward induction](notes/rank-event.md)** · [PDF](notes/rank-event.pdf) · At any sufficiently large fixed separation a gapped seed gives a vanishing probability, while a gapless output would give positive probability. The same local measurement works at both ranks. A finite loss in (5) at each such separation suffices, even if it increases arbitrarily with distance.
+
 **[Two possible cuts on a static line](notes/double-window.md)** · [PDF](notes/double-window.pdf) · On one history with additional schedule bounds or given [uniform auxiliary blocking estimates](notes/auxiliary-lines.md), the force in lattice units at a fixed physical separation has an upper bound of order $T^{-1+o(1)}$ on a lattice of side $T$. The proof works with any fixed external representation of the group on admitted grids. A finite physical bound needs another power of the mesh.
 
 **[A paired test for any two faithful groups](notes/paired-release.md)** · [PDF](notes/paired-release.pdf) · Match the two arms by the fraction of the constraint energy left, and subtract their responses before estimating losses. The integrated force variance has a sharp power even after weighting the two planes. Equation (6) gives the remaining conditional test.
