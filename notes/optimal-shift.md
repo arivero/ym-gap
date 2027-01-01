@@ -13,7 +13,7 @@ $$
 
 The normalization for the optimality statement is peak angular gain one. With absolute coefficient sum at most one we can approach this exponent as closely as desired while keeping a pass band of fixed positive width. At positive mass the rate is strictly smaller and determines the mass. Only the stress shell representation is needed for these fixed-spacing facts. No estimate on the amount of weight near the edge is imposed.
 
-If the spacing instead grows like $\sqrt T$, a positive mass retains a strictly positive fraction while a zero edge loses it. Under a further one-scale stress hypothesis the zero-edge loss is still exponential in $n$. This gives a quantitative target for the **shape** of the Wilson momentum response. It does not bound that response.
+For the wider filter of Section 4, if the spacing grows like $\sqrt T$, a positive mass retains a strictly positive fraction while a zero edge loses it. Under a further one-scale stress hypothesis the zero-edge loss is still exponential in $n$. This gives a quantitative target for the **shape** of the Wilson momentum response. It does not bound that response.
 
 ## 1. The finite experiment
 
@@ -257,6 +257,12 @@ $$
 
 Indeed the endpoint increase is bounded by the positive variation and the measured input edge is at least $\delta$. Apply the charge comparison once at the output. For mere positivity, it suffices to obtain $\liminf_{g\to\infty}\liminf_n C_n/n<\Gamma$ on admissible spacings. In (13) with the wider filter, $\liminf_n C_n/n<\Gamma-w$ suffices. For example $g\sim b\sqrt T$ permits a cost strictly below $(\Gamma-w)\sqrt T/b$ by a fixed fractional margin. Only the measurement changes in these comparisons. The two endpoints retain their matched physical scales.
 
-In momentum variables at finite return let $\pi_p$ be the unfiltered squared norm at spatial momentum $p$ divided by $A$, $s_p$ its log derivative before normalization and $D_p$ the squared multiplier. Then $-\partial_t\log Q_n=-\operatorname{Cov}_{\pi}(D_p,s_p)/Q_n$, omitting zero components with zero derivative. Every common log-amplitude change cancels. In particular a bound $s_p-s_{p'}\le H(t)$ for $D_p<D_{p'}$, $H\ge0$, bounds the adverse derivative by $H(t)$. Use the independent-pair formula and $\tfrac12\mathbb E|D_p-D_{p'}|\le Q_n$.
+In momentum variables at finite return let $\pi_p$ be the unfiltered squared norm at spatial momentum $p$ divided by $A$, $s_p$ its log derivative before normalization and $D_p$ the squared multiplier. Omit zero components with zero derivative. Then
+
+$$
+        -\partial_t\log Q_n=-\operatorname{Cov}_{\pi}(D_p,s_p)/Q_n .
+$$
+
+Every common log-amplitude change cancels. In particular a bound $s_p-s_{r}\le H(t)$ for $D_p<D_{r}$, $H\ge0$, bounds the adverse derivative by $H(t)$. Use the independent-pair formula and $\tfrac12\mathbb E|D_p-D_{r}|\le Q_n$.
 
 Equation (9) gives a limit on how much the fixed-spacing experiment can absorb, even after optimizing the spatial coefficients. It supplies no bound on (14) for the actual Wilson law. A path that temporarily loses the physical scale can fail this test even if the output is massive.

@@ -102,6 +102,7 @@ iron-nickel:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/iron_nickel.py
 
 charge-pdfs:
+	$(PYTHON) controls/render_charge_note.py dipole-force static-clouds
 	$(PYTHON) controls/render_charge_note.py optimal-shift
 	$(PYTHON) controls/render_charge_note.py scale-scalar scale-exceptional
 	$(PYTHON) controls/render_charge_note.py phase-exchange

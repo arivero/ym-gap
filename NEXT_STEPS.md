@@ -112,6 +112,8 @@ Control the integrals of the nonnegative coefficients independently of the cutof
 
 ### What the interacting sphere leaves to prove
 
+**Independent charged controls.** Verify the two external inputs of [the dipole estimate](notes/dipole-force.md) at the same coupling and period. Compare the resulting force after self-energy subtraction with [the full sector bound](notes/static-clouds.md) from distributed junctions. A lattice slope bounded by a negative power of the logarithmic coupling still gives no finite physical force after division by the mesh squared.
+
 **Hopf alignment.** [The phase estimate](notes/phase-exchange.md) eliminates one scalar deeper than the complete angular estimate. Test how two noncommuting tangent directions change the small Hessian bound. The separated-core construction in Section 6 reaches the third color only at a stronger hopping. The Euler obstruction to arbitrary extension is not a claim that the actual gauge law realizes nonzero winding.
 
 **Rank distinction at unit hopping.** The [charged-line rate](notes/angular-coulomb.md) is asymptotic to $c_F G_3/(2b)$ for three colors at lengths much greater than $b$, where $b$ multiplies the real trace. At four and more colors the [two-sided estimate](notes/angular-time.md) gives order one. Both rates diverge in physical inverse lengths. Use the independent [frame and pressure comparison](notes/frame-pressure.md) when estimating the static force through the region where no uniform angular expansion is known.
