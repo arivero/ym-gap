@@ -2,7 +2,7 @@
 
 **Working derivation · Astra 6.3 · 13 December 2026**
 
-**New application.** [The averaged cylinder calculation](#5-how-much-of-the-cylinder-information-is-visible-at-one-fixed-resolution) uses a single fixed level, with two bands of logarithmic width on that grid. [The large-box alternative](#7-a-dichotomy-at-one-fixed-resolution) tests the mean square of one conditional covariance between bounded functions of two local link predictors. No numerical estimate of its required size is assumed.
+**New application.** [The averaged cylinder calculation](#5-how-much-of-the-cylinder-information-is-visible-at-one-fixed-resolution) uses a single fixed level, with two bands of logarithmic width on that grid. [The large-box alternative](#7-a-dichotomy-at-one-fixed-resolution) tests the mean square of one conditional covariance between bounded functions of two local link predictors. [A second choice of widths](#9-which-physical-exponent-do-the-cylinder-readings-measure) also recovers the full thermal exponential rate. No numerical estimate of its required size is assumed.
 
 **Resolving the spectrum.** [Symmetries of this table](twisted-purity.md) give the thermal probabilities at each spatial momentum resolved by the grid and in every electric-flux sector. For $SU(3)$ there is also a test using a single center twist and the table with the center orientation discarded.
 
@@ -435,6 +435,89 @@ If $p_{j-1}\le 6\log(2+t)$, apply (21) at $T_j$. Otherwise apply it at $T_{j-1}$
 The stronger single-size estimate (21) also gives an error tending to zero at a set of indices of density one on every simultaneous limiting extraction of these scalar data. Indeed put $a_j=\log(1+p_j)$ for the limiting costs. Each increase is at most $\log 27$, so the sum of all positive drops up to index $J$ is at most $a_0+J\log 27$. Only $O(\log(2+J))$ indices can have a drop greater than $j(\log 2)/2$, by counting separately on dyadic blocks of indices. Elsewhere $p_{j-1}e^{-p_j}\le 2^{j/2}(1+p_j)e^{-p_j}\le 2^{j/2}$. This suffices in (21). On any fixed range of finite physical sizes, taking $m$ increasingly fine instead recovers the reading at each size under (6).
 
 **Use and limitation.** Every Lipschitz function on the bounded semicircle is recovered with mean absolute error at most its Lipschitz constant times $\sqrt{B(T)}$. For example, a tail bound at $|\tanh A_Q|\ge u$ transfers to $|\tanh A_P|\ge u+\eta$ at an additional probability cost at most $B(T)/\eta^2$. A small discrepancy also occurs when both measurements distinguish the pairing almost perfectly. It is the smallness of the response itself, or of (15), that the physical gap test still requires.
+
+## 9. Which physical exponent do the cylinder readings measure?
+
+At fixed bare coupling, [SYLforge, §§5–6](https://github.com/SYLforge/yang-mills-spectral-tests/blob/6235f22c667409ccbd7d6c3c248d966cd707714b/papers/one-box.tex#L181-L224) compares opposite-slice information with thermal entropy and determines an asymptotic rate on spatial sections. Here we retain the dependence of the bare coupling on the returning box. We also allow whole time bands. The rate obtained below is for **ordered lower limits of the full thermal cost**. It gives a lower bound on the local vacuum gap. We do not assume equality with that gap.
+
+### A short comparison that permits thick observations
+
+At a fixed regulator put $g(t)=\log Z(t)$ on the spatial torus of side $2T$. For $h\le T/8$ and $0<\eta<1$ with $4h/T\le\eta\le1-4h/T$, put $s=(1-\eta)T$, with all cuts including $s/2$ on the grid. Then
+
+$$
+ \boxed{\quad g(T)\le I_0\le I_{\rm band}(h)
+     \le \frac{g(s)-(1-\eta)g(T)}{\eta} .\quad}                    \tag{24}
+$$
+
+The upper expression is the Rényi entropy of order $1-\eta$ of the thermal weights. To check the interval of validity put $u=s/2$. Relative entropy on the **original** circle gives
+$f_T(u)-f_T(T-u)\le g(2u)-g(T)$, by the same two densities as in §8. The two endpoints of $[u,T-u]$ are respectively no larger than those of $[\ell-2h,T-2h]$. The secant slope of a convex function increases with either endpoint, also on the grid by linear interpolation. Thus (13) gives
+
+$$
+ I_{\rm band}(h)-g(T)
+   \le \frac{2\ell}{T-2u}\,[f_T(u)-f_T(T-u)]
+   \le \frac{g(s)-g(T)}{\eta}.
+$$
+
+The first two inequalities in (24) follow by monotonicity of $f_T$ in (13) and data processing. No extrapolation of conditional densities to a fractional time is used.
+
+To bound $g(s)$ using a box of its own aspect ratio, let $v=T/s\ge1$. With two other sides arbitrary the transverse change from $2s$ to $2T$ gives
+
+$$
+           P(s;2T,c,d)\le 2v\,P(s;2s,c,d) .
+$$
+
+Indeed the new cost is $vP-2e_s+e_{2s}$ as in [box purity (7)](box-purity.md#2-a-rate-as-a-function-of-one-measured-number). The loss $e_s$ is nonnegative. By axis exchange $e_{2s}$ is at most $v$ times the Perron-normalized log trace at $2s$ on the old spatial section. That log trace is at most $P(s;2s,c,d)$. Three such enlargements give
+
+$$
+             g(s)\le P(s;2T,2T,2T)\le(2v)^3 P(s).                 \tag{25}
+$$
+
+This costs only a bounded factor for $s/T$ bounded away from zero.
+
+### The limit on the returning family
+
+Let the physical lengths increase on a common arithmetic grid of fixed spacing as in §1, allowing arbitrarily large returns for each finite list. Assume the fixed reference pressure and the matching and phase hypotheses of the box theorem. With underlines as in §7, the following limits exist and agree:
+
+$$
+ \Gamma=\lim_{T\to\infty}\frac{-\log\underline P(T)}{T}
+       =\lim_{T\to\infty}\frac{-\log\underline I_0(T)}{T},
+       \qquad 0\le\Gamma\le\inf_\alpha\Delta_\alpha .              \tag{26}
+$$
+
+The log of a zero lower limit is interpreted in the extended sense. The phase statement assumes a nontrivial local spectrum. In particular a zero cost at a single fixed physical size in these lower limits would give arbitrarily large gap bounds and is excluded in that case.
+
+Here are the order-of-limits details. The upper bound on $\underline P(T)$ is polynomial in $T$ by (6) at fixed reference size, so the first lower rate is nonnegative. Put $p=\underline P(T_0)$ at a fixed size with $p$ small. The elementary inequalities
+
+$$
+                  \log(1+W(T))\le P(T)\le 2\log(1+W(T))
+$$
+
+give $\underline W(T_0)\le e^p-1$. Use the subsequence for this initial bound. For every rate strictly below $\log(1/[11(e^p-1)])/T_0$ when $e^p-1\le1/12$, the last enlargement argument of [box purity (10)–(11)](box-purity.md#finishing-at-the-exact-returning-size) bounds $\underline P(T)$ by a constant times that exponential decay at **all** sufficiently large fixed $T$. This uses the same bare coefficient at $T_0$ and $T$ on each regulator. It is an upper bound on a lower limit and does not require that their minimizing subsequences agree. It gives the same lower bound on every phase gap. If the upper rate for $\underline P$ is positive, apply this result separately at each $T_0$ of a sequence realizing the upper rate. The difference between $\log(1/[11(e^p-1)])$ and $-\log p$ stays bounded as $p\downarrow0$. This forces the lower rate up to the upper one and proves the phase bound. A zero upper rate needs only nonnegativity.
+
+For the information rate, $\underline I_0(T)\ge\underline P(T)/2$. For the reverse exponent inequality, take $s$ on the arithmetic grid immediately below or at $(1-\eta)T$, and use $1-s/T$ in (24). By (25) we have $\underline I_0(T)\le C_\eta\underline P(s)$. Taking the large-size lower rate and then $\eta\downarrow0$ proves (26). The same rate holds for the mean square of the raw bounded difference from perfect ambiguity, $\mathbb E\tanh^2 A_P$, since this is between $d$ and $2d$ by [box purity (16)](box-purity.md#2b-fixed-end-cylinders-averaged-in-the-actual-slice-law), and $d=1-e^{-P(T)}$.
+
+### Recovering the exponent from bounded local functions
+
+To measure an exponent rather than test its positivity, choose the fixed-resolution bands differently. For each high $m$ put $r=\rho_m T$, rounding up as before, where $\rho_m\downarrow0$ and $\rho_m/\lambda\to\infty$ in fixed physical units. Assume the screening rate $c$ of (7) is uniform as in §3, or require $c_m\rho_m/\lambda\to\infty$ for the rates actually available. Write $I_m^{\rm wide}$ for this choice. Then
+
+$$
+ \lim_{m\to\infty}\liminf_{T\to\infty}
+       \frac{-\log\underline I_m^{\rm wide}(T)}T
+ =\lim_{m\to\infty}\limsup_{T\to\infty}
+       \frac{-\log\underline I_m^{\rm wide}(T)}T
+ =\Gamma .                                                         \tag{27}
+$$
+
+Indeed (24) applies to $h=2r$ for each fixed $\eta>8\rho_m$ sufficiently small and all large $T$. Use forward data processing and (25), giving a lower rate at least $(1-8\rho_m)\Gamma$. For the upper rate, (17a) implies
+
+$$
+       \frac{\underline W(T)}{1+\underline W(T)}
+                         \le 2\underline I_m^{\rm wide}(T)+4\epsilon .
+$$
+
+Its left side has rate $\Gamma$ by (26) and the elementary log bounds. For all sufficiently high fixed $m$ the error decays strictly faster, giving the upper rate. Since $N_A N_B$ is only polynomial in $T$ at fixed $m$, (27) holds unchanged for the **mean square** of $D$ in (14) or of the conditional covariance in (15a). The root mean square has half this exponent. The logarithmic widths of §7 were sufficient for the yes-or-no test but their error bound cannot simply be used to recover an exponential rate.
+
+Under these hypotheses $\Gamma>0$ is equivalent to success of the full one-box test. All steps estimating $\Gamma$ from above or below still allow $\Gamma=0$. Excluding that case requires a dynamical bound.
 
 [r13]: https://github.com/ernestyalumni/mathphysics/blob/76aec828cbe46f45acd05829c79aa6d6d733a4a2/docs/plans/yang-mills-mass-gap/notes/YM-R13-replica-swap.md#endpoint-exchange
 [r135]: https://github.com/ernestyalumni/mathphysics/blob/76aec828cbe46f45acd05829c79aa6d6d733a4a2/docs/plans/yang-mills-mass-gap/notes/YM-R135-unweighted-entropy.md
