@@ -138,7 +138,7 @@ Follow two independent copies of $SO(m)$ into $SO(2m)$. Use the same energy read
 
 ## Can a finite Wilson box certify a gap?
 
-**[A larger one-box allowance](notes/box-purity.md#2a-half-period-translations-and-the-multiplicity-of-reflected-momenta).** A spatial translation through half a long side separates the levels into even and odd momentum labels. Reflection pairs the odd labels. Using all three reflections in Boston's comparison gives $W_{2n}\le11 W_n^2$ for the excited thermal weight $W_n\le1/12$. At a fixed physical size $T$, an exchange deficit at most $24/169$ in the ordered lower limits would give a gap of at least $\log(12/11)/T$ under the matching hypotheses. Finding such a box on the returning trajectory remains open.
+**[A larger one-box allowance](notes/box-purity.md#2a-half-period-translations-and-the-multiplicity-of-reflected-momenta).** Edwin Boston III's mirror argument pairs the levels with odd momentum labels. Keeping the signs shared between successive enlargements gives a sufficient log cost $\log(7569/6449)>0.16$. At a fixed physical size $T$, a full-slice deficit at most $1120/7569$ in the ordered lower limits would give a gap of at least $\log(875/874)/T$ under the matching hypotheses. The smaller allowance $24/169$ retains the stronger rate $\log(12/11)/T$. Finding such a box on the returning trajectory remains open.
 
 [An average over ordinary opposite slices](notes/box-purity.md#2b-fixed-end-cylinders-averaged-in-the-actual-slice-law) gives a direct target. Integrate the covariance between the two ends of a cylinder as the boundary fields vary between two independent draws. An rms bound of $2/5$ on this integral outside an exceptional set of probability $1/16$ would suffice. The missing estimate concerns the actual endpoint distribution.
 
@@ -280,10 +280,10 @@ The [current plan](NEXT_STEPS.md#the-estimate-to-attack-now) starts with two ord
 $$
  \liminf_R\liminf_{a\downarrow0}
  \left[16\log\mathfrak Z(U^4)-\log\mathfrak Z((2U)^4)\right]
-        \le \log(169/145)
+        \le \log(7569/6449)
 $$
 
-would give $\Delta_\alpha\ge\log(12/11)/U$ by [the reflected momentum estimate](notes/box-purity.md#finishing-at-the-exact-returning-size) in every selected phase. [Four side doublings](notes/cube-pressure.md) relate this test to the original rectangular exchange. The [high-scale comparison](notes/cube-pressure.md#2-isolate-the-interacting-remainder) cancels the common volume term. The open task is to bound the difference of the remaining interacting log integrals. A [decay estimate](notes/cube-pressure.md#3-a-target-without-a-fitted-scale) would avoid fitting the scale or evaluating large constants.
+would give $\Delta_\alpha\ge\log(875/874)/U$ by [the reflected momentum estimate](notes/box-purity.md#finishing-at-the-exact-returning-size) in every selected phase. [Four side doublings](notes/cube-pressure.md) relate this test to the original rectangular exchange. The [high-scale comparison](notes/cube-pressure.md#2-isolate-the-interacting-remainder) cancels the common volume term. The open task is to bound the difference of the remaining interacting log integrals. A [decay estimate](notes/cube-pressure.md#3-a-target-without-a-fitted-scale) would avoid fitting the scale or evaluating large constants.
 
 [The two cubes through their complex zeros](notes/cube-zeros.md) ([PDF](notes/cube-zeros.pdf)) isolates the first neutral tube and gives a vanishing analytic remainder at the physical bare coupling. What remains is a signed sum of contributions from both zero lists. Under the one-box assumptions a finite physical excitation requires at least one unmatched zero in the specified region. The [soluble control](controls/cube_zeros.py) shows why absolute estimates of individual zeros can fail. An upper bound on the signed Wilson sum remains open.
 

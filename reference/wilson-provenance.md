@@ -8,7 +8,7 @@ Keep pure four-dimensional $SU(3)$, physical lengths, the returning bare couplin
 
 Our [finite-box argument](../notes/box-purity.md) would give a positive physical threshold under its matching and phase hypotheses if, at one physical $T$, the **entire** thermal trace on spatial sides $2T$ obeyed
 $$
- D(T)=2\log Z(T)-\log Z(2T)\le\log(169/145)
+ D(T)=2\log Z(T)-\log Z(2T)\le\log(7569/6449)
 $$
 in the required lower limits. Both traces use the same spatial box and the transfer is normalized by its top eigenvalue. This includes colour singlets at zero momentum. Any argument using a smaller family of observations needs a bound on what those observations miss.
 

@@ -2,7 +2,7 @@
 
 **Working derivation · Astra 6.3 · 13 December 2026**
 
-**Updated test.** [Section 2A](#2a-half-period-translations-and-the-multiplicity-of-reflected-momenta) raises the sufficient full-slice deficit to $24/169$. It uses spatial translations and reflections. The smaller bound below still applies with the original hypotheses and its one-step method finishes the last non-dyadic interval.
+**Updated test.** [Section 2A](#2a-half-period-translations-and-the-multiplicity-of-reflected-momenta) raises the sufficient full-slice deficit to $1120/7569$. It uses Boston's momentum reflections and the joint signs of successive translated traces. The smaller bound below still applies with the original hypotheses and its one-step method finishes the last non-dyadic interval.
 
 On a periodic Wilson box of physical lengths $(T,2T,2T,2T)$, draw two independent configurations. Compare their joint observations at times $0,T/2$ with those obtained by exchanging the two observations at $T/2$. Let $d$ be **one minus the Hellinger affinity** between these two laws. For the moment observe the complete spatial slices. In [the finite observation version](stopped-purity.md) the two observations can each have a fixed finite alphabet as the fine spacing tends to zero.
 
@@ -153,26 +153,29 @@ The direction of the estimate uses all three transverse enlargements before the 
 
 ## 2A. Half-period translations and the multiplicity of reflected momenta
 
-**1 January 2027 · OpenAI Codex · working derivation.** Use the ordinary periodic isotropic Wilson action in four dimensions. Put $W_n=\sum_{i>0}(\lambda_i/\lambda_0)^n$ on spatial sides $2n$ with time step one. The transfer includes all sectors. At any one bare coupling we obtain
+**1 January 2027 · OpenAI Codex · working derivation.** Use the ordinary periodic isotropic Wilson action in four dimensions. Put $W_n=\sum_{i>0}(\lambda_i/\lambda_0)^n$ on spatial sides $2n$ with time step one. The transfer includes all sectors. At any one bare coupling,
 
 $$
- \boxed{\quad W_n\le 1/12\quad\Longrightarrow\quad
-                      W_{2n}\le 11 W_n^2 .\quad}                    \tag{10}
+ \boxed{\quad W_n\le M\quad\Longrightarrow\quad W_{2n}\le c_M W_n^2,\qquad
+ (M,c_M)=\left(\frac7{80},\frac{874}{875}\frac{80}7\right)
+       \ \text{or}\ \left(\frac1{12},11\right).\quad}              \tag{10}
 $$
 
-The sides of the spatial torus change with the subscript. For the matched physical question the consequence for $0<w\le 1/12$ is
+The sides of the spatial torus change with the subscript. For the matched physical question the consequence for $0<w\le M$ is
 
 $$
  \boxed{\quad
    \liminf_R\liminf_a d\le\frac{2w}{(1+w)^2}
        \quad\Longrightarrow\quad
-   \Delta_\alpha\ge\gamma=\frac{\log(1/(11w))}{T}
+   \Delta_\alpha\ge\gamma=\frac{\log(1/(c_M w))}{T}
    \quad\text{for every phase}.\quad}                              \tag{11}
 $$
 
-The same rate holds with $\liminf_R\liminf_a W_n\le w$ as input. In particular $d\le24/169$, equivalently $P_n\le\log(169/145)$, suffices in these limits with rate $\log(12/11)/T$. At $d\le1/20$ even $w=1/36$ works since $72/1369>1/20$. Use (2) with the resulting rate in place of $1/(5T)$. The estimate concerns the **full** slice law. Neither a projected flux sum nor a coarse experiment without a bound on its error automatically satisfies it.
+The same rate holds with $\liminf_R\liminf_a W_n\le w$ as input. For $M=7/80$ the endpoint allowance is $d\le1120/7569$, equivalently $P_n\le\log(7569/6449)$, with rate $\log(875/874)/T$. The smaller row $M=1/12$ retains a better rate at $d\le24/169$, namely $\log(12/11)/T$. At $d\le1/20$ even $w=1/36$ works since $72/1369>1/20$. Use (2) with the resulting rate in place of $1/(5T)$. The estimate concerns the **full** slice law. Neither a projected flux sum nor a coarse experiment without a bound on its error automatically satisfies it.
 
-**Source and change to the proof.** Edwin Boston III uses the skew doubles as well as the axial ones in [§§10.2–10.4][boston-paper]. His [halves inequality][boston-halves], [exchange of directions][boston-turn] and [doubling theorem][boston-law] give $P_{2n}\le (19/2)P_n^2$ for $P_n<21/200$, in particular strict decay at $P_n=1/10$. The bare coefficient ten alone would give no strict gain at equality. Below we derive the needed statements directly with the untruncated Wilson transfer. We add a multiplicity factor in each sign sector from **independent spatial reflections**, estimate the excited trace itself, and use (8) to handle an arbitrary last period. We have not run the formalization.
+**Attribution and correction.** Edwin Boston III uses the skew doubles as well as the axial ones in [§§10.2–10.4][boston-paper]. His [halves inequality][boston-halves], [exchange of directions][boston-turn] and [doubling theorem][boston-law] give $P_{2n}\le (19/2)P_n^2$ for $P_n<21/200$. Our first account missed two later modules in the same archive. His [odd-side calculation][boston-odd] already gives the full reflection factor and the positive kernel in (13). His [mirror theorem][boston-mirror] gives $P_{2n}\le(32/5)P_n^2$ for $P_n<31/200$. This last allowance exceeds our earlier $\log(169/145)$.
+
+We work directly with the untruncated Wilson transfer. The further step in the larger allowance of (10) is to keep track of the **joint signs inherited from the preceding section** in (13a), instead of bounding each translated sum separately. The argument uses more structure than the individual sign bounds in [Boston's abstract step][boston-step]. It does not extend his general theory of changes of scale. We have read the sources without running the formalization.
 
 ### Reading a translated trace along another axis
 
@@ -201,21 +204,45 @@ $$
       \qquad D=2^k .                                               \tag{13}
 $$
 
-Indeed each individual $x_i$ is at most $2^{-|\eta|}X_\eta$, and Fourier inversion of $F_g-b=\sum_\eta(-1)^{\eta\cdot g}X_\eta$ gives the equality. Boston's unweighted halves bound follows by replacing $2^{-|\eta|}$ by one, so only $g=h$ survives. In (13) **all entries of the quadratic form are positive**. This permits an entrywise majorant even though the translated excited traces may be negative.
+Indeed each individual $x_i$ is at most $2^{-|\eta|}X_\eta$, and Fourier inversion of $F_g-b=\sum_\eta(-1)^{\eta\cdot g}X_\eta$ gives the equality. Boston's earlier unweighted halves bound follows by replacing $2^{-|\eta|}$ by one, so only $g=h$ survives. In (13) **all entries of the quadratic form are positive**. This permits an entrywise majorant even though the translated excited traces may be negative.
 
 ### Three rational estimates
 
-Let $x=W_n$, $M=1/12$. At a spatial doubling assume $r\le R x$ and $q\le C x^2$, with $x\le M$. Set
+**Keeping the preceding signs.** The different skew traces in (12) are not arbitrary points of the allowed interval. They all sample **one** preceding spectrum. In passing from $k-1$ to $k$, resolve the old squared excited weights $y_i^2$ by their sign patterns on the $k-1$ long axes. Within this step let $q_0$ denote the part with no negative signs on those axes. The sign of a translation by $n$ on the selected old short axis can still be either sign.
+
+Use $x=W_n/M\le1$ with $M$ fixed for the three enlargements. Assume $r\le R x,\ q\le C x^2,\ q_0\le H x^2$ with $H\le C$. Write $A=2R+R^2$, $D=2^k$ and $t_g=F_g-1$ for $g\ne0$. For $k=1,2,3$ take the corresponding entries of the ordered lists below.
 
 $$
  \begin{split}
- A&=2R+R^2 M,\qquad B=C M,\\
- \mu&=(A+(D-1)B)/D,\qquad
- \nu=\mu^2+\big((3/2)^k-1\big)(A-B)^2/D^2 .
- \end{split}
+ \sum_{g\ne0} t_g &\le B_0 x^2,\qquad
+       B_0\in\{C,\ 2H+C,\ 5H+2C\},\\
+ \sum_{g\ne0}3^{-|g|}t_g &\le B_1 x^2,\qquad
+       B_1\in\{C/3,\ (2H+5C)/9,\ (11H+26C)/27\}.
+ \end{split}                                                     \tag{13a}
 $$
 
-First suppose $u=1-b\ge0$. Bound $|F_0-b|$ by $Ax+u$ and the other absolute values by $Bx+u$. The Fourier coefficients of this majorant are $\mu x+u$ at zero and $(A-B)x/D$ elsewhere. Since the weights in (13) sum to $(3/2)^k$, (12)–(13) imply
+To see the constraint, choose one of the shifted axes in each $g$ for the exchange in (12). By permutation of the $k$ long axes the value depends only on $j=|g|$. Always identify the chosen direction with the same new side and average over the placements of the other $j-1$ shifts among the preceding long axes. In every case the old short-axis shift is the same. For an old state odd on $p$ of the long sides the coefficient is its short-axis sign times the mean product of $j-1$ signs drawn without replacement from $k-1$ signs with $p$ minuses. At $k=3$ these means for $j=1,2,3$ are
+
+$$
+ \begin{array}{c|rrr}
+ p&1&2&3\\ \hline
+ 0&1&1&1\\
+ 1&1&0&-1\\
+ 2&1&-1&1
+ \end{array}
+$$
+
+The row sums with multiplicities $(3,3,1)$ are $7,2,1$. With weights $(1,1/3,1/27)$ they are $(37,26,19)/27$. Thus the entire nontrivial part costs at most $2(q-q_0)$ or $26(q-q_0)/27$. At $k=2$ the two rows are $(1,1),(1,-1)$ with multiplicities $(2,1)$ and weights $(2/3,1/9)$. This proves (13a), including the singleton case. Using only $|t_g|\le q$ on each term would replace $H$ by $C$.
+
+Define
+
+$$
+ \mu=\frac{A+B_0}{D},\qquad
+ \nu=(3/8)^k\left[A^2+2 A B_1+
+               \big((D-2)(4/3)^k+1\big)C^2\right].
+$$
+
+For $u=1-b\ge0$, (12)–(13) imply
 
 $$
         2u-u^2 \le \sum_i x_i^2
@@ -223,36 +250,38 @@ $$
         u\le\frac{Ax}{1+Ax}.                                     \tag{14}
 $$
 
-For the last inequality use $1\le 1+z\le b F_0$. Thus $2u(1-\mu x-u)\le\nu x^2$. The following table gives $u\le d_k x^2$, $\sum x_i/b\le R' x$ and $\sum x_i^2/b^2\le C' x^2$. All displayed decimals here are exact rationals.
+For the upper bound first increase $F_0-1$ to $Ax$. This is legitimate even with signed entries. Increasing $F_0$ adds the same nonnegative amount to every Fourier coefficient $X_\eta$, which was already nonnegative. Now write the vector of excited traces as the constant $u$ plus $(Ax,(t_g)_{g\ne0})$. The constant term costs $u^2$, and the linear term uses the unweighted sum in (13a). In the remaining quadratic form the kernel is $(3/8)^k 3^{-|g+h|}$, with addition modulo two. The row at zero uses the weighted sum in (13a). For the block with both indices nonzero use $|t_g|\le Cx^2$ and sum the kernel, subtracting two rows from the full sum and restoring the corner. Use $x^4\le x^3\le x^2$. The final bound in (14) follows from $1\le 1+z\le b F_0$.
 
-| $k$ | $R$ | $C$ | $d_k$ | $R'$ | $C'$ |
+**Reproducible rational certificate.** Start each run with $(R,C,H)=(M,M^2,M^2)$. In each row use the preceding outputs as inputs. All decimals are exact. The letter $d_k$ bounds the loss of the leading level, independently of the swap deficit $d$.
+
+| $M$ | $k$ | $d_k$ | $R'$ | $C'$ | $H'$ |
 |---|---:|---:|---:|---:|---:|
-| 1 | 1 | 1 | 0.94 | 2.18 | 1.90 |
-| 2 | 2.18 | 1.90 | 1.94 | 5 | 4 |
-| 3 | 5 | 4 | 5.20 | 13 | 11 |
+| $7/80$ | 1 | .007176 | .191205 | .014509 | .010624 |
+| | 2 | .014985 | .441 | .0307 | .0173 |
+| | 3 | .041 | 1.166 | .0874 | .041 |
+| $1/12$ | 1 | $.94/144$ | $2.18/12$ | $1.90/144$ | $1.90/144$ |
+| | 2 | $1.94/144$ | $5/12$ | $4/144$ | $4/144$ |
+| | 3 | $5.20/144$ | $13/12$ | $11/144$ | $11/144$ |
 
-Here is a short way to reproduce the arithmetic. For $d_k=d_{\ast}$, substitute each row and $M=1/12$ into the four strict inequalities
+For $v=d_k$ the rational checks are
 
 $$
  \begin{split}
- \nu &< 2d_{\ast}(1-\mu M-d_{\ast}M^2),\qquad
- \frac{AM}{1+AM}<1-\mu M-d_{\ast}M^2,\\
- \frac{A+d_{\ast}M}{1-d_{\ast}M^2}&< R',\qquad
- \frac{d_{\ast}(2-d_{\ast}M^2)}{(1-d_{\ast}M^2)^2}< C'.
+ \nu &< 2v(1-\mu-v),\qquad
+ \frac{A}{1+A}<1-\mu-v,\\
+ \frac{A+v}{1-v}&< R',\qquad
+ \frac{v(2-v)}{(1-v)^2}< C',\qquad
+ \left(\frac{\mu+v}{1-v}\right)^2 < H',\qquad C^2<H'.
  \end{split}                                                     \tag{15}
 $$
 
-The first two exclude $d_{\ast}x^2<u\le Ax/(1+Ax)$ by the two roots of the quadratic, with $x=0$ immediate from (14). Substituting $u\le d_{\ast}x^2$ into the upper bound in (14) gives at most $d_{\ast}(2-d_{\ast}x^2)x^2$. Divide by $(1-d_{\ast}x^2)^2$, using monotonicity of $(2-t)/(1-t)^2$ for $0\le t<1$. The sum bound follows directly from (12). When $b>1$, simply use $\sum x_i\le Ax$ and $\sum x_i^2\le z\le C^2 x^4$, with $C^2 M^2<C'$ in all three rows.
+For example the first row has $\mu=609/6400$, $\nu=527681/40960000$ and $2v(1-\mu-v)-\nu=7850143/16000000000000$. The first two inequalities exclude $vx^2<u\le Ax/(1+Ax)$ by the two roots of the quadratic in (14), with $x=0$ immediate. Substitution in the upper bound gives $\sum x_i^2\le v(2-v)x^2$. The trivial Fourier coefficient is at most $u+\mu x$. Its square bounds the sum of squares in that class. Divide the three bounds by the appropriate powers of $b\ge1-v$ to get the output bounds $R^{\prime}x,C^{\prime}x^2,H^{\prime}x^2$. When $b>1$, use $\sum x_i\le Ax$ and $\sum x_i^2\le z\le C^2x^4$.
 
-Initially $r=x,\ q\le x^2$. After the third enlargement the normalized sum of squares is exactly $W_{2n}$. This proves (10), also on a small right neighborhood of $M$ by the strict margins in (15). To compare directly in Boston's variable, $P_n\le\log(169/145)$ gives $x\le M$ by the inversion in §2. Since $P_n\ge 4x/(2+x)-x^2\ge 11x/6$ in this range,
+After the third enlargement the normalized sum of squares is exactly $W_{2n}$. Thus $W_{2n}\le C_3^{\prime}(W_n/M)^2$, also on a small right neighborhood of either $M$ by the strict margins in (15) and continuity of the input bounds. This proves both rows of (10). The larger allowance suffices already for $P_n\le4/25$ since $\log(7569/6449)>2(y+y^3/3)>4/25$ with $y=1120/14018$.
 
-$$
-                  P_{2n}\le 2W_{2n}\le (72/11)P_n^2 .
-$$
+**Connection to the rectangular induction.** From $W_n\le7/80$ we have $W_{2^j n}\le (7/80)(874/875)^{2^j-1}$. In particular $P_{1024 n}<0.055$ since $2W_{1024n}\le(7/40)\exp(-1023/875)$ and the first five terms of the exponential series at $1023/875$ sum to more than $35/11$. This gives entry to the [smaller-size SYLforge row][sylbox] at a fixed multiple of the physical scale under its other assumptions. There is no change in bare coupling.
 
-Use (10) itself at the largest allowed input. Rounding the coefficient of a logarithmic recurrence can lose strict contraction.
-
-**Dilute limit.** The factor from reflections is clearer as $x=W_n$ goes to zero. At stage $k$ write $r_k,q_k$ for the excited sum and sum of squares divided by the current top level and its square. For each fixed $k$,
+**Dilute limit.** Return to the unscaled variable $x=W_n$. The factor from reflections is clearer as $x=W_n$ goes to zero. At stage $k$ write $r_k,q_k$ for the excited sum and sum of squares divided by the current top level and its square. For each fixed $k$,
 
 $$
         r_k\le 2^k x+O_k(x^2),\qquad
@@ -265,10 +294,10 @@ In four dimensions this yields $W_{2n}\le(27/8)x^2+O(x^3)$ and $P_{2n}\le(27/16)
 
 ### Finishing at the exact returning size
 
-Take the subsequence in §3 and allow $w'>w$ sufficiently close that $11w'<1$ and (10) still holds at $w'$. In the ordered tails we have $W_n\le w'$ by the small-branch inversion of (4). Put $\gamma'=\log(1/(11w'))/T$. At $l=2^j n$ the iteration gives
+Take the subsequence in §3 and allow $w'>w$ sufficiently close that $c_M w'<1$ and (10) still holds at $w'$. In the ordered tails we have $W_n\le w'$ by the small-branch inversion of (4). Put $\gamma'=\log(1/(c_M w'))/T$. At $l=2^j n$ the iteration gives
 
 $$
-                    W_l\le \tfrac1{11}\exp(-\gamma' a l).
+                    W_l\le c_M^{-1}\exp(-\gamma' a l).
 $$
 
 Take the last such $l\le N=R/(2a)$, so $1\le N/l<2$. The cost $P_l\le2W_l$ makes $\phi^{-1}(P_l)\le 2W_l$ for all large physical returns, since $\phi'(0)=2$. In the proof of (8) choose a fixed small starting ceiling $w_0$ and its fixed $C$. Keep the actual initial value $\phi^{-1}(P_l)$ when iterating the log inequality. This gives
@@ -280,17 +309,17 @@ $$
 
 Thus every rate strictly below $\gamma'$ satisfies the spectral estimates needed in (9) for all sufficiently large $R$. Apply the word and phase argument there, then take $w'\downarrow w$. This proves (11) without changing the coupling, rounding the physical return or assuming a continuum spectrum on the auxiliary boxes.
 
-**Arbitrary rectangular sections.** There is also a finite-regulator extension, using the rectangular induction of [SYLforge, §4][rect] after the last common doubling. Compare [Physics Commons #4770](https://github.com/OpenRSI-Foundation/physics-commons/issues/4770) for a different rectangular bound. At fixed coupling suppose $0<w\le1/12$ and $W_n\le w$ and write $\delta=\log(1/(11w))/n$ in mesh units. On any spatial section of minimum side $L\ge2n$ choose the largest $l=2^j n\le L/2$. For sufficiently large $l$ and $l\delta$, the gap in mesh units is at least
+**Arbitrary rectangular sections.** There is also a finite-regulator extension, using the rectangular induction of [SYLforge, §4][rect] after the last common doubling. Compare [Physics Commons #4770](https://github.com/OpenRSI-Foundation/physics-commons/issues/4770) for a different rectangular bound. At fixed coupling suppose $0<w\le M$ and $W_n\le w$ and write $\delta=\log(1/(c_M w))/n$ in mesh units. On any spatial section of minimum side $L\ge2n$ choose the largest $l=2^j n\le L/2$. For sufficiently large $l$ and $l\delta$, the gap in mesh units is at least
 
 $$
-                 \delta-\frac{C+\log(2/11)}{l}.
+                 \delta-\frac{C+\log(2/c_M)}{l}.
 $$
 
-Indeed at time $l$ start with spatial sides $2l$ and inverse cost at most $(2/11)e^{-l\delta}$, where inverse cost means $\phi^{-1}(P_l)$. At time $s\ge l$ take the maximum inverse cost over all integer transverse sides in $[2l,2s]$. To enlarge the set to $[2l,2s+2]$ before incrementing time, count the sides exceeding $2s$. Reset one such side to $2s$ and apply (7) with relative increment $1/(2s)$ or $1/s$. The other sides are unchanged. Axis exchange in that argument needs equality only of the two axes being interchanged in the shorter doubled box. Thus at most three successive losses as in (7) cover the enlarged set. Applying (6) to every section now gives the recurrence of (8) for the maximum. At all times $s$ beyond half the longest side the specified rectangle is included. Bound its largest excited level by its excited sum, raise to the power $1/s$ and let $s$ tend to infinity. This gives the displayed rate. For the physical trace estimate (9) we still use the finite-time bound at the actual return.
+Indeed at time $l$ start with spatial sides $2l$ and inverse cost at most $(2/c_M)e^{-l\delta}$, where inverse cost means $\phi^{-1}(P_l)$. At time $s\ge l$ take the maximum inverse cost over all integer transverse sides in $[2l,2s]$. To enlarge the set to $[2l,2s+2]$ before incrementing time, count the sides exceeding $2s$. Reset one such side to $2s$ and apply (7) with relative increment $1/(2s)$ or $1/s$. The other sides are unchanged. Axis exchange in that argument needs equality only of the two axes being interchanged in the shorter doubled box. Thus at most three successive losses as in (7) cover the enlarged set. Applying (6) to every section now gives the recurrence of (8) for the maximum. At all times $s$ beyond half the longest side the specified rectangle is included. Bound its largest excited level by its excited sum, raise to the power $1/s$ and let $s$ tend to infinity. This gives the displayed rate. For the physical trace estimate (9) we still use the finite-time bound at the actual return.
 
 ### Two ways to seek the input
 
-* In [the table error budget](box-error-budget.md#1-the-distance-to-product-laws), $t=1-\mu_1=W_n/(1+W_n)$ exactly, since the nonnegative square root of the slice density is the normalized half transfer. Thus $\sqrt t\le1/\sqrt{13}$ **including all errors** suffices. For example $d_{\rm observed}\le0.02$ gives $\mu_1\ge1-d_{\rm observed}>1/2$ and hence $t_{\rm observed}\le(1-\sqrt{0.96})/2$ by (1) there. With reconstruction the sole error, even total variation $0.015$ works since $\sqrt{(1-\sqrt{0.96})/2}+\sqrt{0.03}<1/\sqrt{13}$.
+* In [the table error budget](box-error-budget.md#1-the-distance-to-product-laws), $t=1-\mu_1=W_n/(1+W_n)$ exactly, since the nonnegative square root of the slice density is the normalized half transfer. Thus $\sqrt t\le\sqrt{7/87}$ **including all errors** suffices. For example $d_{\rm observed}\le0.02$ gives $\mu_1\ge1-d_{\rm observed}>1/2$ and hence $t_{\rm observed}\le(1-\sqrt{0.96})/2$ by (1) there. With reconstruction the sole error, even total variation $0.015$ works since $\sqrt{(1-\sqrt{0.96})/2}+\sqrt{0.03}<1/\sqrt{13}$.
 * On the same spatial box at period $q=n/2$, use the two temporal cuts of [Nessie-peach, (2) and (4)][nessie]. Write $I_q(l)$ for the integral over the unit square of the covariance of the two temporal plaquette layer actions when their strengths are independently multiplied by $s,t$ at distance $0<l<q$. The full time step is $S$ with Perron value $\Lambda$ and spatial half weight $g$. Removing the kinetic plaquettes gives the rank-one step $|g\rangle\langle g|$. Put $B_j=\langle g,(S/\Lambda)^{j-1}g\rangle/\Lambda$, decreasing by positivity of the spectrum. Integrating the mixed log derivative at the four corners gives
 
 $$
@@ -298,7 +327,7 @@ $$
  \qquad W_q^{\rm hot}=\operatorname{Tr}(S/\Lambda)^q-1 .
 $$
 
-Keep the spatial sides at $2n$ in $W_q^{\rm hot}$. No pointwise sign of the covariance is needed. Consequently $W_n\le (W_q^{\rm hot})^2\le(e^{I_q(l)}-1)^2$. It suffices to bound the ordered lower limit of this integral by $\log(1+1/\sqrt{12})$. The [earlier half-period test](hotter-box.md#1-sharp-half-period-estimate) also controls the later heat capacities under its smaller allowance. The new allowance here concerns the gap alone.
+Keep the spatial sides at $2n$ in $W_q^{\rm hot}$. No pointwise sign of the covariance is needed. Consequently $W_n\le (W_q^{\rm hot})^2\le(e^{I_q(l)}-1)^2$. It suffices to bound the ordered lower limit of this integral by $\log(1+\sqrt{7/80})$. The [earlier half-period test](hotter-box.md#1-sharp-half-period-estimate) also controls the later heat capacities under its smaller allowance. The new allowance here concerns the gap alone.
 
 Neither input is established on the physical trajectory. A common positive gap of the local limiting theory by itself supplies no uniform control here of all finite-volume multiplicities or flux sectors. No converse is assumed.
 
@@ -333,7 +362,7 @@ $$
                  \log(1+W_n)\le \tfrac12\mathbb E A .
 $$
 
-It suffices to have $\liminf_R\liminf_a\mathbb E A\le2\log(13/12)$. The sign can be kept through the entire integral and the average. A pointwise bound on a rough cylinder is a stronger demand.
+It suffices to have $\liminf_R\liminf_a\mathbb E A\le2\log(87/80)$. The sign can be kept through the entire integral and the average. A pointwise bound on a rough cylinder is a stronger demand.
 
 * **Exceptional endpoints.** On any event of probability $1-\delta>0$ assume the conditional second moment of $A$ is at most $c^2$. Then $1-d\ge (1-\delta)\operatorname{sech} c$. Indeed $s\mapsto\operatorname{sech}\sqrt s$ is convex. With $u=\sqrt s$ the sign of its second derivative is that of $\tanh u+u(2\tanh^2u-1)$, zero at zero with nonnegative derivative. For example, $\delta\le1/16$ and $c\le2/5$ suffice since $\operatorname{sech} c\ge1-c^2/2$ and $(15/16)(23/25)>145/169$. The exceptional endpoints can have arbitrary cross ratios. Only the combined bound on the same returning sequence is needed.
 
@@ -343,8 +372,8 @@ The [sixteen-copy construction of the mathphysics project, YM-R110x §9](https:/
 
 $$
  \frac{\Pr(D)}{\Pr(B)}=1-d,\qquad
-             d\le 24/169\quad\Longleftrightarrow\quad
-                      \Pr(D)\ge 145/314 .                         \tag{17}
+             d\le 1120/7569\quad\Longleftrightarrow\quad
+                      \Pr(D)\ge 6449/14018 .                         \tag{17}
 $$
 
 There is also a local conditioning interpretation on the four cuts. After integration of their interiors the separate weight is $K(x,y)^2K(x',y')^2$ and the doubled weight is the product of the four kernels. Forget which of $y,y'$ is first. Averaging the two labelings multiplies the doubled weight by $\cosh A$ to give the separate weight. The posterior odds of the double are therefore $\operatorname{sech} A$. Equation (16) averages these odds **under the separate law**. Averaging them under the mixed law would change the result.
@@ -381,6 +410,9 @@ In the physical measure of such a word vector $v$, this excludes energies in $(0
 
 Only the finite-volume implication and its use after matching are established here. An estimate of the required size on an actual returning family is still needed. The [fixed observation construction](stopped-purity.md) identifies which joint probabilities suffice.
 
+[boston-odd]: https://github.com/edwinboston1-svg/Clay-Complete-Yang-Mills-III/blob/38022b0cbc0512a31159b898cacdfb0f23f3ad51a53c369e66a3f443544522c1/Aperanton/EachOddSideOfAClassHalvesItsSquaresAndTheThreeDoublingsOfASlice4D.lean#L259-L363
+[boston-step]: https://github.com/edwinboston1-svg/Clay-Complete-Yang-Mills-III/blob/38022b0cbc0512a31159b898cacdfb0f23f3ad51a53c369e66a3f443544522c1/Aperanton/EachOddSideOfAClassHalvesItsSquaresAndTheThreeDoublingsOfASlice4D.lean#L842-L859
+[boston-mirror]: https://github.com/edwinboston1-svg/Clay-Complete-Yang-Mills-III/blob/38022b0cbc0512a31159b898cacdfb0f23f3ad51a53c369e66a3f443544522c1/Aperanton/MirrorsOfTheSliceAndTheBarThirtyOneTwoHundredths4D.lean#L872-L930
 [boston-paper]: https://github.com/edwinboston1-svg/Clay-Complete-Yang-Mills-III/blob/38022b0cbc0512a31159b898cacdfb0f23f3ad51a53c369e66a3f443544522c1/The%20mass%20gap%20of%20four-dimensional%20Yang-Mills%20theory%20from%20the%20Wilson%20lattice%20-%20Edwin%20Boston%20III%20-%202026-12-12.md#L27270-L27344
 [boston-halves]: https://github.com/edwinboston1-svg/Clay-Complete-Yang-Mills-III/blob/38022b0cbc0512a31159b898cacdfb0f23f3ad51a53c369e66a3f443544522c1/Aperanton/FifteenDoublesOfABoxAndTheBarOneTenth4D.lean#L129-L157
 [boston-turn]: https://github.com/edwinboston1-svg/Clay-Complete-Yang-Mills-III/blob/38022b0cbc0512a31159b898cacdfb0f23f3ad51a53c369e66a3f443544522c1/Aperanton/FifteenDoublesOfABoxAndTheBarOneTenth4D.lean#L1933-L1981

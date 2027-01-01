@@ -26,7 +26,7 @@ $$
 
 Taking the ordered lower limit of this **whole** comparison gives (1) by monotonicity and continuity of $1-e^{-x}$ and [box purity (5)](box-purity.md#2-a-rate-as-a-function-of-one-measured-number). The phase conclusion uses the original regulator sequence and its converging Gram entries. The additional [moving-plane identity](charge-through-seam.md#5-the-exact-moving-loss) is needed to interpret the loss of that particular prediction.
 
-**Larger allowance for the full isotropic action.** Applying [box purity (11)](box-purity.md#2a-half-period-translations-and-the-multiplicity-of-reflected-momenta) to (2) gives $\Delta_\alpha\ge\log(12/11)/U$ already for $\mathcal L Q(U)\le\log(169/145)$. This uses the momentum reflections of the original transfer. There is no need to realize them in a truncated or stopped action.
+**Larger allowance for the full isotropic action.** Applying [box purity (11)](box-purity.md#2a-half-period-translations-and-the-multiplicity-of-reflected-momenta) to (2) gives $\Delta_\alpha\ge\log(875/874)/U$ already for $\mathcal L Q(U)\le\log(7569/6449)$. This uses the momentum reflections of the original transfer. There is no need to realize them in a truncated or stopped action.
 
 The cube test is more demanding at equal size. A large $Q(U)$ can come from the first three steps. A failed trial leaves the rectangular test available. The [thermal estimate](box-thermal.md) concerns $P_4$ alone. The tests are sufficient for a gap and may be sensitive to extra low thermal states, including nearly degenerate vacua.
 
