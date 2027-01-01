@@ -1,6 +1,6 @@
 # Which Wilson estimates supply a physical scale?
 
-Source comparison, 29 December 2026. This is a reading of the cited statements and selected proofs and definitions. No external Lean build or independent certification is claimed. Dates and tool credits refer to the indicated versions. [Hexagon describes its screening policy](https://hexagonmath.org/) separately from peer review.
+Source comparison, 29 December 2026, updated 1 January 2027. This is a reading of the cited statements and selected proofs and definitions. No external Lean build or independent certification is claimed. Dates and tool credits refer to the indicated versions. [Hexagon describes its screening policy](https://hexagonmath.org/) separately from peer review.
 
 ## The question that separates the arguments
 
@@ -8,9 +8,11 @@ Keep pure four-dimensional $SU(3)$, physical lengths, the returning bare couplin
 
 Our [finite-box argument](../notes/box-purity.md) would give a positive physical threshold under its matching and phase hypotheses if, at one physical $T$, the **entire** thermal trace on spatial sides $2T$ obeyed
 $$
- D(T)=2\log Z(T)-\log Z(2T)\le\log(20/19)
+ D(T)=2\log Z(T)-\log Z(2T)\le\log(169/145)
 $$
 in the required lower limits. Both traces use the same spatial box and the transfer is normalized by its top eigenvalue. This includes colour singlets at zero momentum. Any argument using a smaller family of observations needs a bound on what those observations miss.
+
+The [new allowance](../notes/box-purity.md#2a-half-period-translations-and-the-multiplicity-of-reflected-momenta) uses all spatial momentum sectors with independent reflections. The earlier $\log(20/19)$ test also works for some comparisons with weaker symmetries.
 
 ## Why this project follows the energy density
 
@@ -46,9 +48,11 @@ in the fine upper limit under the explicit reference pressure hypothesis (2), ev
 
 The purity bootstrap has a wider history. See [OpenAI's periodic spin-one Haldane argument, §4](https://github.com/openai/math/blob/main/preprints/The-periodic-spin-one-Haldane-gap-September-24-2026/paper.pdf), [Tarun Grover, §III and Appendix A](https://arxiv.org/html/2611.07400v1#S3), and [the Sussman and Alpöge three-dimensional Wilson project, §18, Theorem BH](https://github.com/ethanwsussman/Yang--Mills-LLM-experiment/blob/5b90577cd6cd706bb8d980b95c36a0fd399ffb5f/YM3/YM3_II.tex). The direct sources for [our exchange identity and enlargement estimates](../notes/box-purity.md) are Ernest Yeung's mathphysics project, particularly [YM-R13](https://github.com/ernestyalumni/mathphysics/blob/76aec828cbe46f45acd05829c79aa6d6d733a4a2/docs/plans/yang-mills-mass-gap/notes/YM-R13-replica-swap.md#endpoint-exchange) and [YM-R134](https://github.com/ernestyalumni/mathphysics/blob/76aec828cbe46f45acd05829c79aa6d6d733a4a2/docs/plans/yang-mills-mass-gap/notes/YM-R134-one-unit-growth.md).
 
-[One Cube Estimate, v7](https://hexagonmath.org/2610.00341v7) by Deep Bhattacharjee, Ushashi Bhattacharya, James Montgomery Lockwood and Tristan Romanov reduces the question to an averaged bound in a physical cube. The [December 2026 two-torus paper](https://doi.org/10.83249/7ycr-3s71) by the same four authors with Ikailo John Sessford and Sanjeevan Singha Roy gives a particularly close comparison in [Theorem G, §1.2, p. 3](https://www.alphaxiv.org/abs/2612.proof-yang-mills-mass-gap-r4-two-finite-tori.pdf#page=3). It assumes a subsequential $SU(2)$ continuum limit and a bound of $1/4097$ on the same log ratio of two tori at matched coupling, for some integer time between $3$ and $N t_0$ for all sufficiently large $p,N$ along its tuning. Under its hypotheses it gives a gap of at least $\log(63/32)/t_0$. See the [author contributions](https://github.com/anaxia-research/4Y-M/blob/c761be8c6b0c6e65c3138b983741104d0e1fa1a3/README.md#L31-L60), [pressure hypothesis](https://github.com/anaxia-research/4Y-M/blob/c761be8c6b0c6e65c3138b983741104d0e1fa1a3/README.md#L152-L165) and [formal coverage](https://github.com/anaxia-research/4Y-M/blob/c761be8c6b0c6e65c3138b983741104d0e1fa1a3/README.md#L535-L545). Vacuum terms cancel in the ratio. The different thresholds and group choices matter, but both programmes still need absolute smallness on their physical trajectory.
+[One Cube Estimate, v7](https://hexagonmath.org/2610.00341v7) by Deep Bhattacharjee, Ushashi Bhattacharya, James Montgomery Lockwood and Tristan Romanov reduces the question to an averaged bound in a physical cube. The [December 2026 two-torus paper](https://doi.org/10.83249/7ycr-3s71) by the same four authors with Ikailo John Sessford and Sanjeevan Singha Roy gives a particularly close comparison in [Theorem G, §1.2, p. 3](https://www.alphaxiv.org/abs/2612.proof-yang-mills-mass-gap-r4-two-finite-tori.pdf#page=3). That edition assumes a subsequential $SU(2)$ continuum limit and a bound of $1/4097$ on the same log ratio of two tori at matched coupling, for some integer time between $3$ and $N t_0$ for all sufficiently large $p,N$ along its tuning. Under its hypotheses it gives a gap of at least $\log(63/32)/t_0$. See the [author contributions](https://github.com/anaxia-research/4Y-M/blob/c761be8c6b0c6e65c3138b983741104d0e1fa1a3/README.md#L31-L60), [pressure hypothesis](https://github.com/anaxia-research/4Y-M/blob/c761be8c6b0c6e65c3138b983741104d0e1fa1a3/README.md#L152-L165) and [formal coverage](https://github.com/anaxia-research/4Y-M/blob/c761be8c6b0c6e65c3138b983741104d0e1fa1a3/README.md#L535-L545). Vacuum terms cancel in the ratio. The different thresholds and group choices matter, but both programmes still need absolute smallness on their physical trajectory.
 
 [Reperta Laboratory and Jehu Lara's long-slice example](https://hexagonmath.org/2612.08719v2) shows why the shape matters. Their finite-state nearest-neighbour model has a uniform gap on cubes and arbitrarily small gaps on long slices. It rules out that inference in general. It makes no claim that the Wilson action realizes this example.
+
+The $1/4097$ above refers to an earlier version. See [the 31 December comparison](week-2026-12-31.md#four-dimensional-finite-box-claims) for the later $1/24$ condition and its hypotheses.
 
 ## What the number $2\log(52/27)$ measures
 

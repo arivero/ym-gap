@@ -269,6 +269,14 @@ $$
 
 Thus every rate strictly below $\gamma'$ satisfies the spectral estimates needed in (9) for all sufficiently large $R$. Apply the word and phase argument there, then take $w'\downarrow w$. This proves (11) without changing the coupling, rounding the physical return or assuming a continuum spectrum on the auxiliary boxes.
 
+**Arbitrary rectangular sections.** There is also a finite-regulator extension, using the rectangular induction of [SYLforge, §4][rect] after the last common doubling. Compare [Physics Commons #4770](https://github.com/OpenRSI-Foundation/physics-commons/issues/4770) for a different rectangular bound. At fixed coupling suppose $W_n\le w\le1/12$ and write $\delta=\log(1/(11w))/n$ in mesh units. On any spatial section of minimum side $L$ choose the largest $l=2^j n\le L/2$. For sufficiently large $l$ and $l\delta$, the gap in mesh units is at least
+
+$$
+                 \delta-\frac{C+\log(2/11)}{l}.
+$$
+
+Indeed at time $l$ start with spatial sides $2l$ and inverse cost at most $(2/11)e^{-l\delta}$, where inverse cost means $\phi^{-1}(P_l)$. At time $s\ge l$ take the maximum inverse cost over all integer transverse sides in $[2l,2s]$. To enlarge the set to $[2l,2s+2]$ before incrementing time, count the sides exceeding $2s$. Reset one such side to $2s$ and apply (7) with relative increment $1/(2s)$ or $1/s$. The other sides are unchanged. Axis exchange in that argument needs equality only of the two axes being interchanged in the shorter doubled box. Thus at most three successive losses as in (7) cover the enlarged set. Applying (6) to every section now gives the recurrence of (8) for the maximum. At all times $s$ beyond half the longest side the specified rectangle is included. Bound its largest excited level by its excited sum, take the $s$th root and let $s$ tend to infinity. This gives the displayed rate. For the physical trace estimate (9) we still use the finite-time bound at the actual return.
+
 ### Two ways to seek the input
 
 * In [the table error budget](box-error-budget.md#1-the-distance-to-product-laws), $t=1-\mu_1=W_n/(1+W_n)$ exactly, since the nonnegative square root of the slice density is the normalized half transfer. Thus $\sqrt t\le1/\sqrt{13}$ **including all errors** suffices. For example $d_{\rm observed}\le0.02$ gives $\mu_1\ge1-d_{\rm observed}>1/2$ and hence $t_{\rm observed}\le(1-\sqrt{0.96})/2$ by (1) there. With reconstruction the sole error, even total variation $0.015$ works since $\sqrt{(1-\sqrt{0.96})/2}+\sqrt{0.03}<1/\sqrt{13}$.
@@ -284,6 +292,55 @@ Keep the spatial sides at $2n$ in $W_q^{\rm hot}$. No pointwise sign of the cova
 Neither input is established on the physical trajectory. A common positive gap of the local limiting theory by itself supplies no uniform control here of all finite-volume multiplicities or flux sectors. No converse is assumed.
 
 **Scope of the numbers.** In §2 the sign of $-\log w-3B(w)$ controls the infinitesimal enlargement. [SYLforge][sylbox] gives sufficient rows at $0.058$ and $0.055$ for a related recurrence. [JoseClaudioSJr][josebox] reports a limiting fixed point near $P=0.0594$ for that recurrence. This is a limit of that comparison. [BlaiseBaptist's determinant example][blaisebox] obstructs a universal threshold of $0.19$ using the abstract symmetry and spectral assumptions there. The value near $0.1661$ is numerical. The present proof uses additional identities of skew tori and independent momentum reflections. All comparisons are at one bare coupling. [Francescato, Props. 9.3–9.4][altair] gives a three-dimensional reparametrization warning about extrapolating to other couplings. Here the physical matching still enters through the unchanged returning law in §3.
+
+## 2B. Fixed-end cylinders averaged in the actual slice law
+
+[The fixed-end cylinder calculation for Yaolong Shen](https://github.com/Brandon3555-ops/pc141-ym-e8/blob/e7a5e85079fdb3d5bb6296e104e5b6c0bf20ece0/cylinder.md#the-mixed-derivative) expresses the mixed endpoint derivative of a log transfer kernel as a covariance and bounds a cross ratio uniformly in the ends under extra hypotheses. Here we use the identity in the ordinary $SU(3)$ half-period cylinder, and average **before** bounding it. The resulting comparison uses neither an unknown vacuum vector nor a supremum over fixed ends.
+
+Draw two independent pairs $(x,y),(x',y')$ from the actual opposite-slice law $p=K^2/\operatorname{Tr} K^2$ of §1. With $n/2\ge2$ put
+
+$$
+       A=\log\frac{K(x,y)K(x',y')}{K(x,y')K(x',y)} .
+$$
+
+Follow piecewise smooth paths $x_s$ from $x'$ to $x$ and $y_t$ from $y'$ to $y$, with arbitrary representatives on their gauge orbits at the ends. For each draw the paths can be chosen jointly, then held fixed in the following identity. Let $U$ denote the **log** Wilson weight inside the cylinder, including the endpoint half weights. At fixed ends integrate all free links including the temporal links. Then
+
+$$
+ \boxed{\quad A=\int_0^1\!\!\int_0^1
+         \operatorname{Cov}_{x_s,y_t}(\partial_s U,\partial_t U)
+                                     \,ds\,dt,\qquad
+           d=\mathbb E[1-\operatorname{sech} A].\quad}              \tag{16}
+$$
+
+The first equality follows by differentiating the smooth integral on a compact domain. No single plaquette meets both ends. The separate boundary constants drop from the covariance. Independent endpoint gauge invariance holds by changing integration variables. For the second equality let $P$ denote the product density of the two pairs and $Q$ its exchange. Then $P/Q=e^{2A}$ and $\sqrt{PQ}=(P+Q)\operatorname{sech}(A)/2$. Exchange changes the sign of $A$ and preserves the reference measure. Integrating gives (16). All these identities are exact before either physical limit.
+
+Two useful sufficient estimates follow.
+
+* **An average with its sign.** Write $\pi$ for the actual one-slice marginal, $r=\pi\otimes\pi$. Cancellation of the marginal terms gives $\mathbb E A=D_{\rm KL}(p\Vert r)+D_{\rm KL}(r\Vert p)$, since the two crossed pairs each have law $r$. The squared overlap of $\sqrt p$ with the unit product $\sqrt r$ is at most the leading squared singular value $1/(1+W_n)$ of $\sqrt p$. Jensen under either law bounds that squared overlap below by the exponential of minus the corresponding relative entropy. Consequently
+
+$$
+                 \log(1+W_n)\le \tfrac12\mathbb E A .
+$$
+
+It suffices to have $\liminf_R\liminf_a\mathbb E A\le2\log(13/12)$. The sign can be kept through the entire integral and the average. A pointwise bound on a rough cylinder is a stronger demand.
+
+* **Exceptional endpoints.** On any event of probability $1-\delta>0$ assume the conditional second moment of $A$ is at most $c^2$. Then $1-d\ge (1-\delta)\operatorname{sech} c$. Indeed $s\mapsto\operatorname{sech}\sqrt s$ is convex. With $u=\sqrt s$ the sign of its second derivative is that of $\tanh u+u(2\tanh^2u-1)$, zero at zero with nonnegative derivative. For example, $\delta\le1/16$ and $c\le2/5$ suffice since $\operatorname{sech} c\ge1-c^2/2$ and $(15/16)(23/25)>145/169$. The exceptional endpoints can have arbitrary cross ratios. Only the combined bound on the same returning sequence is needed.
+
+### Both wirings on a single cube
+
+The [sixteen-copy construction of the mathphysics project, YM-R110x §9](https://github.com/ernestyalumni/mathphysics/blob/91fb454bcce90b06c5e2bba01c9656401ded103a/docs/plans/yang-mills-mass-gap/notes/YM-R110x-one-cube.md#L172-L198) suggests another way to use (16). Here we need only ordinary links on covers. Put sixteen sheets indexed by four bits on the cube of side $n$. On crossing a spatial face flip the corresponding bit. At the time face choose either to keep the bit (two separate tori, label $B$) or to flip it (one double, label $D$). Give these two choices equal a priori weights and integrate the Wilson action on the resulting graph. Each pair of coordinate steps commutes and every fine plaquette is counted once. Unfolding gives precisely the two partition functions in (4), at the original coupling on every sheet. Thus
+
+$$
+ \frac{\Pr(D)}{\Pr(B)}=1-d,\qquad
+             d\le 24/169\quad\Longleftrightarrow\quad
+                      \Pr(D)\ge 145/314 .                         \tag{17}
+$$
+
+There is also a local conditioning interpretation on the four cuts. After integration of their interiors the separate weight is $K(x,y)^2K(x',y')^2$ and the doubled weight is the product of the four kernels. Forget which of $y,y'$ is first. Averaging the two labelings multiplies the doubled weight by $\cosh A$ to give the separate weight. The posterior odds of the double are therefore $\operatorname{sech} A$. Equation (16) averages these odds **under the separate law**. Averaging them under the mixed law would change the result.
+
+This construction does not use a separately tuned theory with a disconnected gauge group. It leaves the finite inequality exactly equivalent to the full exchange test. It eliminates the need to compare two blocked vacuum constants only if one can control the odds directly in this one system.
+
+An upper bound on the exact expectation of (16) at the displayed allowance is precisely the exchange test. The two moment conditions are sufficient alternatives. Their necessity would require additional control on the tail of $A$. The missing physical estimate is a bound on the distribution of this integrated cylinder covariance for endpoints drawn from the actual interacting law. An estimate at fixed strong coupling or on a selected smooth endpoint family gives no such control by itself.
 
 ## 3. Returning to the original experiment
 
@@ -318,6 +375,7 @@ Only the finite-volume implication and its use after matching are established he
 [boston-turn]: https://github.com/edwinboston1-svg/Clay-Complete-Yang-Mills-III/blob/38022b0cbc0512a31159b898cacdfb0f23f3ad51a53c369e66a3f443544522c1/Aperanton/FifteenDoublesOfABoxAndTheBarOneTenth4D.lean#L1933-L1981
 [boston-law]: https://github.com/edwinboston1-svg/Clay-Complete-Yang-Mills-III/blob/38022b0cbc0512a31159b898cacdfb0f23f3ad51a53c369e66a3f443544522c1/Aperanton/FifteenDoublesOfABoxAndTheBarOneTenth4D.lean#L2133-L2156
 [nessie]: https://github.com/Nessie-peach/PC-141-YM-E8-E9/blob/7f40e31cd3d8189ff00f60e2a850d13e601cfea9/YM-E8-seams/proof.md#L37-L83
+[rect]: https://github.com/SYLforge/yang-mills-spectral-tests/blob/6235f22c667409ccbd7d6c3c248d966cd707714b/papers/one-box.tex#L146-L175
 [sylbox]: https://github.com/SYLforge/yang-mills-spectral-tests/blob/6235f22c667409ccbd7d6c3c248d966cd707714b/papers/one-box.tex#L43-L75
 [josebox]: https://github.com/JoseClaudioSJr/yang-mills-mass-gap-lean/blob/544e991e921880952c8d2d54adfd466ca7349a5b/docs/SEED_CHALLENGE.md#L25-L36
 [blaisebox]: https://github.com/BlaiseBaptist/millennium-problem/blob/f57a787dafaba2b0557e875a44e37348334a5dc2/yang-mills/MassGap/Threshold.md#L5-L35
