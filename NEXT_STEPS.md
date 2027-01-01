@@ -112,6 +112,8 @@ Control the integrals of the nonnegative coefficients independently of the cutof
 
 ### What the interacting sphere leaves to prove
 
+**Static sources on the returning torus.** Check [the common-offset replacement (4)](notes/scale-lines.md#3-replacing-two-central-strings-in-one-step), including the use of shared site choices, and the [time-opening estimate](notes/scale-opening.md). The bound on a lattice slope improves at fixed physical separation. It still loses the two inverse powers of the mesh needed for the physical force.
+
 **Matched intervals.** Use [the expansion at fixed ratio](notes/frozen-ratio.md) with the affine shift, checking the loop and flag reserves, including the path width at each stage. The conditional extension allows the upper ratio to grow arbitrarily slowly on a strengthened schedule. At small hopping, [the weighted bound (1)](notes/weighted-bounded.md) now applies directly to the positive boundary measurement. An intermediate region remains even under both estimates.
 
 **Independent charged controls.** Verify the two external inputs of [the dipole estimate](notes/dipole-force.md) at the same coupling and period. Compare the resulting force after self-energy subtraction with [the full sector bound](notes/static-clouds.md) from distributed junctions. A lattice slope bounded by a negative power of the logarithmic coupling still gives no finite physical force after division by the mesh squared.

@@ -28,6 +28,8 @@ This project takes up [PionGap's open Wilson estimate](https://github.com/ariver
 
 ## How many groups could inherit one gap?
 
+**[A force bound through many Wilson levels](notes/scale-lines.md)** · [PDF](notes/scale-lines.pdf) · Sharing the smoothing offset between two charged lines permits a separation larger than any fixed power of the logarithmic coupling under the stated Wilson assumptions. [Keeping a longer time interval](notes/scale-opening.md) ([PDF](notes/scale-opening.pdf)) improves the prefactor. The force is still in lattice units.
+
 **[A rectangle with the common line cost canceled](notes/dipole-force.md)** · [PDF](notes/dipole-force.pdf) · Joint rotations of a dipole and a corrected spatial current improve the Coulomb remainder under SYLforge's Wilson inputs. [Extended internal junctions](notes/static-clouds.md) ([PDF](notes/static-clouds.pdf)) bound the finite-return force in the full static sector at longer distances. Neither static observation measures the neutral vacuum edge.
 
 **[A weak scalar model for changing the Wilson scale](notes/scale-scalar.md)** · [PDF](notes/scale-scalar.pdf) · Positive quartic running restricts the available one-loop thresholds. A family of massive spectator fermions removes this particular obstruction in the unitary chain. [Other chains and the exceptional case](notes/scale-exceptional.md) ([PDF](notes/scale-exceptional.pdf)) distinguish an elementary Higgs obstruction in $E_8$ from a classical holonomy construction on a Hopf quotient. These models require separate continuum and gap estimates.
