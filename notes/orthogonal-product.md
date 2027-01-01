@@ -20,7 +20,7 @@ The additional form vanishes identically precisely when $\mathfrak h$ is an idea
 
 ## 2. Two honest endpoints and one calibrated reading
 
-For $H_i$ in faithful unitary representations use the [realifications into $SO(m)$](orthogonal-transfer.md#1-preserve-the-two-wilson-actions) on disjoint summands, denoted $\iota_i$. Write $B_i$ for the target coefficients per unnormalized real trace. They are comparable to a common $B\asymp\log L$ on a common returning torus of native side $L$. Use three copies of $SO(m)$ with fixed coefficients
+For $H_i$ in faithful unitary representations use the [realifications](orthogonal-transfer.md#1-preserve-the-two-wilson-actions) into $SO(m)$ on disjoint summands, denoted $\iota_i$. Write $B_i$ for the target coefficients per unnormalized real trace. They are comparable to a common $B\asymp\log L$ on a common returning torus of native side $L$. Use three copies of $SO(m)$ with fixed coefficients
 
 $$
         b_0=\tfrac14\min(B_1,B_2),\qquad b_i=B_i/2-b_0,\quad i=1,2.

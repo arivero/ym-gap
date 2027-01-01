@@ -102,6 +102,7 @@ iron-nickel:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) -B controls/iron_nickel.py
 
 charge-pdfs:
+	$(PYTHON) controls/render_charge_note.py stress-cap
 	$(PYTHON) controls/render_charge_note.py scale-shoot orthogonal-product
 	$(PYTHON) controls/render_charge_note.py frame-pressure angular-time angular-coulomb
 	$(PYTHON) controls/render_charge_note.py angular-exchange old-action

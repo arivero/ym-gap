@@ -27,6 +27,8 @@ The [projective transport estimate (17)](notes/projective-transport.md#6-an-alte
 
 ### Upward induction on the Wilson trajectory
 
+**Control on the marked laws.** Use [the capped moment and the mixture estimate (7)](notes/stress-cap.md) after the two-plane reduction. It removes intervals of relative width of order the inverse lattice volume in each dyadic hopping interval after taking the ordered limits and then the replica limit. The question is whether a broader change of the marked law can still contribute the required growth.
+
 **Calibration decision.** [The conditional obstruction](notes/scale-shoot.md) concerns the straight middle path with the original fixed pullback. Check the two extra assumptions on varying noise histories and weak comparisons. Keep the old effective coefficient matched throughout the frozen region, or control the signed difference with its subsequent recovery before charging losses. The [Killing form test](notes/orthogonal-product.md#1-the-calibration-obstruction) applies independently to direct restriction of the bare action. The overcooling argument does not automatically transfer to endpoint predictions on planes.
 
 **A fixed measurement on the whole path.** [The projected clover (2)](notes/clover-transfer.md) works directly between infinite and zero hopping, with the two pure stress normalizations. Use the three-layer force bound (9) and test the covariance (10). A separate clover combination sees the same stress edge with no relative calibration in a two-delay ratio. Its first possible explicit angular correction is degree eight. Keep the induced gauge-law response as well.

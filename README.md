@@ -28,6 +28,8 @@ This project takes up [PionGap's open Wilson estimate](https://github.com/ariver
 
 ## How many groups could inherit one gap?
 
+**[Limiting the weight of rare boundary data](notes/stress-cap.md)** · [PDF](notes/stress-cap.pdf) · Positive readings on the two reflection planes admit a cap depending only on the physical experiment per replica. The force variance estimate survives an arbitrary fixed positive weighting of those planes. This rules out a loss confined to intervals of relative width of order the inverse lattice volume in the stated all-phase comparison.
+
 **[A calibration obstruction on the straight path](notes/scale-shoot.md)** · [PDF](notes/scale-shoot.pdf) · Under two additional uniformity assumptions the fixed old measurement can lose its rate while the fourth vector is still frozen. The [product construction](notes/orthogonal-product.md) ([PDF](notes/orthogonal-product.pdf)) explains why the restriction of a calibrated simple ambient action overshoots a proper subgroup at leading order. It also gives a way to match both bare actions exactly on a product group.
 
 **[A sharp distinction at unit hopping](notes/angular-time.md)** · [PDF](notes/angular-time.pdf) · In the coupled Wilson law the angular decay length grows like the Wilson coefficient at three colors and stays bounded at four and above. A [random gauge frame](notes/frame-pressure.md) controls angular order, and the [one-charge Coulomb coefficient](notes/angular-coulomb.md) fixes the leading decay rate at three colors. This is a static line with dynamical ends. Its native rate is different from the physical vacuum gap.
