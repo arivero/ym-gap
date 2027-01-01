@@ -4,6 +4,8 @@
 
 Keep the positive Euclidean time separation $h$ fixed. Move one insertion out along a single spatial ray. A difference of two readings cancels the vacuum without a phase-dependent subtraction. At every spatial distance $r\ge4h$ this difference is nonnegative, and if the gap fails its weighted sum must grow at least logarithmically. The two time planes never have to move apart. This uses the stress shell representation and [DrEli7's one-scale criterion](https://github.com/DrEli7/yang-mills-lattice-notes/blob/3c7bd68de4dd276876aeb6a595fb544237a3de60/notes/stressrate.tex#L194-L279) with the hypotheses of [the continuum proof](stress-ladder.md).
 
+**Earlier two-plane test.** [Nazeeh Abdul-Hadi, 19 December](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/1d838cdec650b59ee19ecae79d3801788505bf37/paper/radial-stress.tex#L896-L976) already gives the same energy-density shell kernel and positivity, with a spatial average weighted by the eighth power of distance starting at four times the fixed time separation. The [compact averages in that paper](https://github.com/nazeeh111/yang-mills-existence-mass-gap/blob/1d838cdec650b59ee19ecae79d3801788505bf37/paper/radial-stress.tex#L1002-L1036) also cancel a constant by a change of scale. Here we use point readings at $r$ and $2r$, extract the gap dependence of their dyadic sum and realize products by positive readings at the Wilson boundaries.
+
 ## 1. The test
 
 Let $Y=T_{44}^E$ denote the Euclidean energy density in the matched stress normalization. In a character phase with full physical gap $\Delta$ use

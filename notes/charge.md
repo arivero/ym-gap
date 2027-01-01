@@ -15,6 +15,8 @@ interval is optimal under the support hypotheses. This is a deduction
 from the stated continuum inputs and a review of their use. No new
 formal verification is claimed.
 
+**Related proofs.** The factor-two conclusion also appears in [Nazeeh Abdul-Hadi's Ward-gap theorem](https://github.com/nazeeh111/open-physics/blob/6dcffbb310ad82a72aef36ae135c68f73c27f183/problems/yang-mills-existence-mass-gap/paper/ward-gap.tex#L98-L148) with Euclidean slab and local Ward inputs and in [SYLforge's real-time argument](https://github.com/SYLforge/yang-mills-spectral-tests/blob/c8d253c50ec435d39ae248b7811e2e97c5b37b20/papers/energy-density.tex#L11-L31) for a compactly smeared density. These commits and the PionGap derivation are dated 12 December. For unequal masses of adjacent spectral cuts, compare [Ragin's support proposition](https://github.com/antonragin-icl/pc141-spin-two/blob/1d1285dbe30526b6bee93f6912ed563a596f30e1/PC141_Spin_Two_v2.tex#L453-L551) with our [curved-boundary argument](crossed-threshold.md#1-the-curved-boundary-survives-compact-smearing). The relevant threshold tests the sum of the two invariant masses, distinct from the invariant mass of the momentum transfer.
+
 ## 1. The support calculation
 
 Use $d\ge1$ spatial coordinates and Fourier kernel

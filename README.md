@@ -200,7 +200,7 @@ Under the [buffered information bound](notes/area-information.md), the calibrate
 
 ## Can finitely many tensor poles exhaust the low stress spectrum?
 
-[The first accumulation of spin-two masses and the Yang–Mills gap](notes/spin-accumulation.md) ([PDF](notes/spin-accumulation.pdf)) shows that under the local translation-charge hypotheses, infinitely many distinct masses occur in the spin-two stress spectrum below every $M>2\Delta$. Their first accumulation point lies in $[\Delta,2\Delta]$. A matrix of local energy-density and trace readings probes this point at late times. The result allows discrete accumulation and leaves the positivity of $\Delta$ open.
+[The first accumulation of spin-two masses and the Yang–Mills gap](notes/spin-accumulation.md) ([PDF](notes/spin-accumulation.pdf)) places the first accumulation point in $[\Delta,2\Delta]$ under the local translation-charge hypotheses. [SRestia's stronger theorem](notes/spin-accumulation.md#1a-from-finite-lists-to-zero-capacity) gives positive capacity of the full spin-two mass-squared support below each mass $b>2\Delta$ under the stated Wightman assumptions. Section 3 explains why higher powers of the Vandermonde distinguish support size from spectral weight. This does not imply a continuous density or a positive gap.
 
 ## How much spin-two absorption must occur below twice a proposed gap?
 
