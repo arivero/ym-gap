@@ -2,6 +2,10 @@
 
 **Four dimensions · $SU(3)$ · the pure Yang–Mills gap remains open**
 
+**[What changes with color number, and what would transfer a gap?](reference/induction-2027-01-01.md)** · 1 January 2027
+
+At unit hopping the [transported vector](notes/angular-time.md) remembers its direction for a growing number of lattice steps at three colors and a bounded number at four. Both lengths vanish in physical units. The [conditional induction test](notes/rank-event.md) ([PDF](notes/rank-event.pdf)) asks a different question. Can releasing one color turn a vanishing probability for a spatially averaged energy measurement into a positive one? A bound at each fixed physical distance would suffice. The required control of rare outcomes remains open.
+
 **[Why try four colors before three?](notes/rank-guide.md)** · [PDF](notes/rank-guide.pdf)
 
 **[What changes again at five colors?](notes/projected-curvature.md)** · [PDF](notes/projected-curvature.pdf) · When projecting a flat plaquette down one color, the wandering color line changes at most two eigenvalues up to a common phase. For a five-color parent the remaining pair splits in the weak Wilson law on a calculable scale. At three and four colors a multi-plaquette measurement can still isolate that scale. This effect concerns local curvature. The physical transfer gap needs a long-distance estimate.
@@ -28,32 +32,6 @@ This project takes up [PionGap's open Wilson estimate](https://github.com/ariver
 
 ## How many groups could inherit one gap?
 
-**[A probability test for upward induction](notes/rank-event.md)** · [PDF](notes/rank-event.pdf) · At any sufficiently large fixed separation a gapped seed gives a vanishing probability, while a gapless output would give positive probability. The same local measurement works at both ranks. A finite loss in (5) at each such separation suffices, even if it increases arbitrarily with distance.
-
-**[Two possible cuts on a static line](notes/double-window.md)** · [PDF](notes/double-window.pdf) · On one history with additional schedule bounds or given [uniform auxiliary blocking estimates](notes/auxiliary-lines.md), the force in lattice units at a fixed physical separation has an upper bound of order $T^{-1+o(1)}$ on a lattice of side $T$. The proof works with any fixed external representation of the group on admitted grids. A finite physical bound needs another power of the mesh.
-
-**[A paired test for any two faithful groups](notes/paired-release.md)** · [PDF](notes/paired-release.pdf) · Match the two arms by the fraction of the constraint energy left, and subtract their responses before estimating losses. The integrated force variance has a sharp power even after weighting the two planes. Equation (6) gives the remaining conditional test.
-
-**[A force bound through many Wilson levels](notes/scale-lines.md)** · [PDF](notes/scale-lines.pdf) · Sharing the smoothing offset between two charged lines permits a separation larger than any fixed power of the logarithmic coupling under the stated Wilson assumptions. [Keeping a longer time interval](notes/scale-opening.md) ([PDF](notes/scale-opening.pdf)) improves the prefactor. The force is still in lattice units.
-
-**[A rectangle with the common line cost canceled](notes/dipole-force.md)** · [PDF](notes/dipole-force.pdf) · Joint rotations of a dipole and a corrected spatial current improve the Coulomb remainder under SYLforge's Wilson inputs. [Extended internal junctions](notes/static-clouds.md) ([PDF](notes/static-clouds.pdf)) bound the finite-return force in the full static sector at longer distances. Neither static observation measures the neutral vacuum edge.
-
-**[A weak scalar model for changing the Wilson scale](notes/scale-scalar.md)** · [PDF](notes/scale-scalar.pdf) · Positive quartic running restricts the available one-loop thresholds. A family of massive spectator fermions removes this particular obstruction in the unitary chain. [Other chains and the exceptional case](notes/scale-exceptional.md) ([PDF](notes/scale-exceptional.pdf)) distinguish an elementary Higgs obstruction in $E_8$ from a classical holonomy construction on a Hopf quotient. These models require separate continuum and gap estimates.
-
-**[A sparse description at every hopping strength](notes/dressed-bridge.md)** · [PDF](notes/dressed-bridge.pdf) · Keep root-to-root gauge transports and spins on a grid of cell boundaries. Their density can be as low as $O(B^{-1/9})$ through the entire middle interval. The [positive stress measurement](notes/sparse-stress.md) ([PDF](notes/sparse-stress.pdf)) then uses just two collars of gauge transports at the pure endpoints. The retained variables can carry a physical signal.
-
-**[Limiting the weight of rare boundary data](notes/stress-cap.md)** · [PDF](notes/stress-cap.pdf) · Positive readings on the two reflection planes admit a cap depending only on the physical experiment per replica. The force variance estimate survives an arbitrary fixed positive weighting of those planes. This rules out a loss confined to intervals of relative width of order the inverse lattice volume in the stated all-phase comparison.
-
-**[A calibration obstruction on the straight path](notes/scale-shoot.md)** · [PDF](notes/scale-shoot.pdf) · Under two additional uniformity assumptions the fixed old measurement can lose its rate while the fourth vector is still frozen. The [product construction](notes/orthogonal-product.md) ([PDF](notes/orthogonal-product.pdf)) explains why the restriction of a calibrated simple ambient action overshoots a proper subgroup at leading order. It also gives a way to match both bare actions exactly on a product group.
-
-**[A sharp distinction at unit hopping](notes/angular-time.md)** · [PDF](notes/angular-time.pdf) · In the coupled Wilson law the angular decay length grows like the Wilson coefficient at three colors and stays bounded at four and above. A [random gauge frame](notes/frame-pressure.md) controls angular order, and the [one-charge Coulomb coefficient](notes/angular-coulomb.md) fixes the leading decay rate at three colors. This is a static line with dynamical ends. Its native rate is different from the physical vacuum gap.
-
-**[Any two faithful Wilson actions through one orthogonal group](notes/orthogonal-transfer.md)** · [PDF](notes/orthogonal-transfer.pdf) · Two comparisons suffice, with the same intermediate reading at finite mesh. The construction retains each group's global form and needs no continuum assumption for the orthogonal group. On a modified path [the variance per site seen by measuring planes](notes/orthogonal-power.md) ([PDF](notes/orthogonal-power.pdf)) integrates to at most $C B^{-1-1/220}$ when the Wilson scale is $B$. The required response of the normalized marks is still unknown.
-
-**[A gap test at fixed time separation](notes/stress-ray.md)** · [PDF](notes/stress-ray.pdf) · Under the same assumptions, a dyadic sum of energy-density differences along one spatial ray stays bounded precisely for a positive gap. With no common gap at least one phase forces growth linear in the number of radii. Two reflection boundaries suffice to represent the sum and its separated products by a pointwise positive reading at the two interfaces.
-
-**[A polynomial stress test for a common gap across phases](notes/stress-ladder.md)** · [PDF](notes/stress-ladder.pdf) · Under the stated slab and Ward assumptions, a gapless phase forces a weighted sum of separated stress correlations to grow at least logarithmically. The argument adapts a one-scale estimate from DrEli7 and uses separated products to retain even a phase of zero probability in the comparison.
-
 **Conditional theorem.** Start with a gap at least $\delta>0$ for one $SU(r)$ with $r\ge2$. The [comparison of separated energy-density measurements](notes/group-induction.md) ([PDF](notes/group-induction.pdf)) and [orthogonal construction](notes/bracket-induction.md) ([PDF](notes/bracket-induction.pdf)) reach every compact connected simple group $H$ if the matched endpoint theories and local charge hypotheses hold and the directed force bounds along the chosen path are finite. For physical lag $h$ and sum $B$ of the integrated loss coefficients they give
 
 $$
@@ -62,11 +40,43 @@ $$
 
 The force bounds remain open. The construction uses the real adjoint representation, doubling by independent orthogonal copies and extraction of a block. It distinguishes covers and central quotients. The [classical and exceptional alternatives](notes/exceptional-steps.md) ([PDF](notes/exceptional-steps.pdf)) often remove the entire linear transverse response by symmetry. For example, two colors can cover $SO(3)$ and then enter $SU(3)$ through its real matrices.
 
+**[A probability test for upward induction](notes/rank-event.md)** · [PDF](notes/rank-event.pdf) · At any sufficiently large fixed separation a gapped seed gives a vanishing probability, while a gapless output would give positive probability. The same local measurement works at both ranks. A finite loss in (5) at each such separation suffices, even if it increases arbitrarily with distance.
+
+**[A paired test for any two faithful groups](notes/paired-release.md)** · [PDF](notes/paired-release.pdf) · Match the two arms by the fraction of the constraint energy left, and subtract their responses before estimating losses. The integrated force variance has a sharp power even after weighting the two planes. Equation (6) gives the remaining conditional test.
+
+**[Any two faithful Wilson actions through one orthogonal group](notes/orthogonal-transfer.md)** · [PDF](notes/orthogonal-transfer.pdf) · Two comparisons suffice, with the same intermediate reading at finite mesh. The construction retains each group's global form and needs no continuum assumption for the orthogonal group. On a modified path [the variance per site seen by measuring planes](notes/orthogonal-power.md) ([PDF](notes/orthogonal-power.pdf)) integrates to at most $C B^{-1-1/220}$ when the Wilson scale is $B$. The required response of the normalized marks is still unknown.
+
+### What measurement would detect every gapless phase?
+
+**[A gap test at fixed time separation](notes/stress-ray.md)** · [PDF](notes/stress-ray.pdf) · Under the same assumptions, a dyadic sum of energy-density differences along one spatial ray stays bounded precisely for a positive gap. With no common gap at least one phase forces growth linear in the number of radii. Two reflection boundaries suffice to represent the sum and its separated products by a pointwise positive reading at the two interfaces.
+
+**[A polynomial stress test for a common gap across phases](notes/stress-ladder.md)** · [PDF](notes/stress-ladder.pdf) · Under the stated slab and Ward assumptions, a gapless phase forces a weighted sum of separated stress correlations to grow at least logarithmically. The argument adapts a one-scale estimate from DrEli7 and uses separated products to retain even a phase of zero probability in the comparison.
+
+**[Limiting the weight of rare boundary data](notes/stress-cap.md)** · [PDF](notes/stress-cap.pdf) · Positive readings on the two reflection planes admit a cap depending only on the physical experiment per replica. The force variance estimate survives an arbitrary fixed positive weighting of those planes. This rules out a loss confined to intervals of relative width of order the inverse lattice volume in the stated all-phase comparison.
+
+**[A sharp spatial filter for the induction step](notes/optimal-shift.md)** · [PDF](notes/optimal-shift.pdf) · Given equally spaced stress measurements along a finite line, (9) gives the largest exponential separation between a positive edge and zero at fixed spacing. The same choice of coefficients attains it for every input mass. A wider pass band retains a positive fraction at spacings of order the square root of the delay.
+
+### Which interactions can be estimated on the Wilson trajectory?
+
+**[A sharp distinction at unit hopping](notes/angular-time.md)** · [PDF](notes/angular-time.pdf) · In the coupled Wilson law the angular decay length grows like the Wilson coefficient at three colors and stays bounded at four and above. A [random gauge frame](notes/frame-pressure.md) controls angular order, and the [one-charge Coulomb coefficient](notes/angular-coulomb.md) fixes the leading decay rate at three colors. This is a static line with dynamical ends. Its native rate is different from the physical vacuum gap.
+
+**[A sparse description at every hopping strength](notes/dressed-bridge.md)** · [PDF](notes/dressed-bridge.pdf) · Keep root-to-root gauge transports and spins on a grid of cell boundaries. Their density can be as low as $O(B^{-1/9})$ through the entire middle interval. The [positive stress measurement](notes/sparse-stress.md) ([PDF](notes/sparse-stress.pdf)) then uses just two collars of gauge transports at the pure endpoints. The retained variables can carry a physical signal.
+
+**[A calibration obstruction on the straight path](notes/scale-shoot.md)** · [PDF](notes/scale-shoot.pdf) · Under two additional uniformity assumptions the fixed old measurement can lose its rate while the fourth vector is still frozen. The [product construction](notes/orthogonal-product.md) ([PDF](notes/orthogonal-product.pdf)) explains why the restriction of a calibrated simple ambient action overshoots a proper subgroup at leading order. It also gives a way to match both bare actions exactly on a product group.
+
+**[A weak scalar model for changing the Wilson scale](notes/scale-scalar.md)** · [PDF](notes/scale-scalar.pdf) · Positive quartic running restricts the available one-loop thresholds. A family of massive spectator fermions removes this particular obstruction in the unitary chain. [Other chains and the exceptional case](notes/scale-exceptional.md) ([PDF](notes/scale-exceptional.pdf)) distinguish an elementary Higgs obstruction in $E_8$ from a classical holonomy construction on a Hopf quotient. These models require separate continuum and gap estimates.
+
+### What can the static force tell us?
+
+**[Two possible cuts on a static line](notes/double-window.md)** · [PDF](notes/double-window.pdf) · On one history with additional schedule bounds or given [uniform auxiliary blocking estimates](notes/auxiliary-lines.md), the force in lattice units at a fixed physical separation has an upper bound of order $T^{-1+o(1)}$ on a lattice of side $T$. The proof works with any fixed external representation of the group on admitted grids. A finite physical bound needs another power of the mesh.
+
+**[A force bound through many Wilson levels](notes/scale-lines.md)** · [PDF](notes/scale-lines.pdf) · Sharing the smoothing offset between two charged lines permits a separation larger than any fixed power of the logarithmic coupling under the stated Wilson assumptions. [Keeping a longer time interval](notes/scale-opening.md) ([PDF](notes/scale-opening.pdf)) improves the prefactor. The force is still in lattice units.
+
+**[A rectangle with the common line cost canceled](notes/dipole-force.md)** · [PDF](notes/dipole-force.pdf) · Joint rotations of a dipole and a corrected spatial current improve the Coulomb remainder under SYLforge's Wilson inputs. [Extended internal junctions](notes/static-clouds.md) ([PDF](notes/static-clouds.pdf)) bound the finite-return force in the full static sector at longer distances. Neither static observation measures the neutral vacuum edge.
+
 ### How far can one freeze the fourth color?
 
 * [Arbitrary fixed ratio of Wilson coupling to hopping](notes/frozen-ratio.md) ([PDF](notes/frozen-ratio.pdf)) gives a local expansion with the full transverse Hessian integrated first. The physical comparison requires compatible blocking reserves. At the opposite end [the angular variance estimate with arbitrary collar weights](notes/weighted-bounded.md) ([PDF](notes/weighted-bounded.pdf)) gives a separate bound even after weighting by the measurement.
-**[A sharp spatial filter for the induction step](notes/optimal-shift.md)** · [PDF](notes/optimal-shift.pdf) · Given equally spaced stress measurements along a finite line, (9) gives the largest exponential separation between a positive edge and zero at fixed spacing. The same choice of coefficients attains it for every input mass. A wider pass band retains a positive fraction at spacings of order the square root of the delay.
-
 * [The Hopf phase can be eliminated deeper into the release](notes/phase-exchange.md) ([PDF](notes/phase-exchange.pdf)). The one-coordinate estimate reaches hopping of order $b^{1/3}(\log b)^{2/3}$. It also works for a single aligned charged direction from three old colors upward. With two old colors a construction with separated defects reaches $b^{2/5}\log b$.
 * [A local action on the old links](notes/old-action.md) ([PDF](notes/old-action.pdf)) reproduces their full law in total variation up to errors smaller than every inverse power of the lattice side in the high-hopping regime below. Its finite-range weights use local marginal probabilities of the interacting system. The size of the induced local terms still matters.
 * [How far can the extra color transmit a signal?](notes/angular-exchange.md) ([PDF](notes/angular-exchange.pdf)) On the actual coupled ensemble, when $\kappa\ge C\sqrt{b\log b}$ the average conditional dependence of the hidden links decays exponentially on a scale at most $C\sqrt{1+b/\kappa}$ in lattice units, with a polynomial prefactor. The estimate includes fields with rough plaquettes.
