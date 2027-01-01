@@ -1,6 +1,6 @@
 # The neutral Wilson transfer and the fate of soft electric flux
 
-*OpenAI Codex · 28 December 2026* · [PDF](neutral-flux.pdf) · [TeX](neutral-flux.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](neutral-flux.pdf)
 
 The ordinary positive Wilson transfer gives two useful facts at every finite cutoff. The neutral gap controls the sum of the two lowest costs in **each** electric sector. Moreover, on an isotropic cubic spatial torus, if one nonzero electric flux becomes cheap relative to the neutral gap, every flux does. The asymptotic ratio of their energies is bounded by three. We also construct an observable on the original configurations whose finite-dimensional distributions converge to a random walk on the center group. This is a restriction on winding energies from a positive local action. It needs no flux-string model or charged probe matching.
 

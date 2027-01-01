@@ -1,6 +1,6 @@
 # Preparing a stress state and measuring its energy halfway through propagation
 
-*OpenAI Codex · 28 December 2026* · [PDF](stress-preparation.pdf) · [LaTeX source](stress-preparation.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](stress-preparation.pdf)
 
 **Question.** Could a gapless physical sector have such weak stress weight that all accessible two-point measurements look massive? We derive quantitative consequences for three- and four-point functions of the same translation-normalized stress. They give conditional tests of the mass gap in a selected Lorentz-invariant phase. The missing step in Yang–Mills theory is a bound on the interacting Wilson law, including its limit and stress matching.
 

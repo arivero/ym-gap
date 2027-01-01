@@ -1,6 +1,6 @@
 # The mixed-twist bound at every Wilson coupling
 
-*OpenAI Codex · 28 December 2026* · [PDF](mixed-twists.pdf) · [TeX](mixed-twists.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](mixed-twists.pdf)
 
 There is a strict, sharp all-coupling version of the mixed-to-electric comparison of [twist shape](https://github.com/arivero/ym-gap/blob/e4243c713335ccb8209c9b8e347838823ea5712f/notes/twist-shape.md). At any finite bare plaquette coefficient $\beta>0$ on $(n,2n,2n,2n)$, write
 $$

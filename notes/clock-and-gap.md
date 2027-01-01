@@ -62,7 +62,7 @@ The mean squared gradient of $S$ per site is one plus $g^2$ times the integral o
 
 The proof uses the invariance only in the mean. A rotation of the output adds a term of zero mean, by invariance of the Gaussian under constant colour rotations.
 
-Both norms in (3) have the angular mean $3C_A/4$ with $C_A=18$, and the radial integral over a shell of ratio $L$ is $\log L/(8\pi^2)$. For $X=-x\thinspace r^{-1}K_nP$ the coefficient of $g^2\log L$ is $\alpha(x)$ of the Results, with $b_0=11C_A/(24\pi^2)$. It is $27/44$ at $x=0$, $9/22$ at $x=1$ and $27/22$ at $x=-1$, as in [log-clock (7)](log-clock.md#2-a-quadratic-calculation-on-a-transverse-gaussian-shell).
+Both norms in (3) have the angular mean $3C_A/4$ with $C_A=18$, and the radial integral over a shell of ratio $L$ is $\log L/(8\pi^2)$. For $X=-x\thinspace r^{-1}K_nP$ the coefficient of $g^2\log L$ is $\alpha(x)$ of the Results, with $b_0=11C_A/(24\pi^2)$. It is $27/44$ at $x=0$, $9/22$ at $x=1$ and $27/22$ at $x=-1$, as in [log-clock (7)](https://github.com/arivero/ym-gap/blob/c449cd97ba747698896aa2d083cde789a889be26/notes/log-clock.md#2-a-quadratic-calculation-on-a-transverse-gaussian-shell).
 
 **An exact check of the sign.** Take one Wilson line of $L$ links $U_j=e^{A_j}$ and the readout $\langle h,\log\prod_jU_j\rangle$. The affine gauge change gives the relation of the proof with two explicit extra terms, from the logarithm of each link and from the end frames. With $b=\sum_jA_j$ and $T_hA_j=-(j+\frac12)[h,A_j]$,
 
@@ -78,7 +78,7 @@ The script confirms (4) for $SU(3)$ by finite differences, with residual $2\cdot
 
 *Proof.* Up to cubic terms $\partial_s\int B_\mu=\int[B_\nu,\partial_\nu B_\mu-\partial_\mu B_\nu]$. At first order a transverse mode decays like $e^{-sr^2}$ and a longitudinal mode stays. For transverse $A$ the first bracket vanishes. The second gives, after $\int_0^\infty e^{-2sr^2}ds=1/(2r^2)$, the form $-\sum_k\widehat A^\dagger K_n\widehat A/(2r)$, which is $\frac12S_2$. A longitudinal factor against a transverse field strength gives $\int_0^\infty e^{-sr^2}ds=1/r^2$ and the constraint. Two longitudinal factors give zero. $\square$
 
-The drift of the link diffusion is this flow. The stencil of [optimized-clock §1](optimized-clock.md#1-a-local-bilinear-target) realizes the same block.
+The drift of the link diffusion is this flow. The stencil of [optimized-clock §1](https://github.com/arivero/ym-gap/blob/c449cd97ba747698896aa2d083cde789a889be26/notes/optimized-clock.md#1-a-local-bilinear-target) realizes the same block.
 
 **The exponent in the literature.** Baulieu and Zwanziger renormalize the stochastic time by $t=Z_tt_r$ and quote $b_{t,0}=-13N/(48\pi^2)$ and $b_0=11N/(48\pi^2)$ ([(6.43), (6.47)](https://arxiv.org/pdf/hep-th/9909006#page=24)). Their sweep moves a link by a drift $\epsilon f$ and a noise of variance $g_0^2\epsilon$. A fixed renormalized time per sweep requires $\epsilon\propto(g_0^2)^{-13/22}$ ([(6.53)](https://arxiv.org/pdf/hep-th/9909006#page=25)). A sweep with $\epsilon$ of order one has the noise of a heat-bath sweep and advances the renormalized time by $a^2(g_0^2)^{13/22}$, that is $a^2B^{-13/22}$ up to a constant. Lüscher and Schaefer give $\tau_{\rm int}\propto g_0^{9/11}$ ([(1.1)](https://arxiv.org/pdf/1103.1810#page=2)), which by comparison with (6.53) is the normalization of the link diffusion.
 

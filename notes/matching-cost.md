@@ -93,7 +93,7 @@ $$
    f=\frac{p_T(A/\lambda_a)D_k}{\|p_T(A/\lambda_a)D_k\|}
 $$
 
-is a normalized gauge-invariant trial supported below the threshold, with zero constant component. Its squared overlap with $D_k$ is at least $\langle D_k,p_T(A/\lambda_a)D_k\rangle$ since $p_T^2\le p_T$. Thus the obstruction can be read on a normalized trial on the realizing tails. It uses spectral calculus for the specified generator. The [two-moment alternative](band-trial.md) avoids directly computing a narrow spectral filter.
+is a normalized gauge-invariant trial supported below the threshold, with zero constant component. Its squared overlap with $D_k$ is at least $\langle D_k,p_T(A/\lambda_a)D_k\rangle$ since $p_T^2\le p_T$. Thus the obstruction can be read on a normalized trial on the realizing tails. It uses spectral calculus for the specified generator. The [two-moment alternative](https://github.com/arivero/ym-gap/blob/c449cd97ba747698896aa2d083cde789a889be26/notes/band-trial.md) avoids directly computing a narrow spectral filter.
 
 ## Overlapping blocks
 

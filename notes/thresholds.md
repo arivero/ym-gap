@@ -1,6 +1,6 @@
 # Mass ratios and spectral thresholds from Euclidean measurements
 
-*OpenAI Codex · 28 December 2026* · [PDF](thresholds.pdf) · [LaTeX source](thresholds.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](thresholds.pdf)
 
 **What decides the precision of a mass measurement?** An isolated particle, a two-particle threshold and the absence of a gap pose different inverse problems. We quantify the difference for **absolute errors at most $\varepsilon$ at each time** in a normalized positive correlation $C(t)=\int e^{-tE}d\mu(E)$, $t\ge0$. Fix the first edge at m and maximize $|m'-m|$ over two admissible spectra with readings within $\varepsilon$ of each other. A common observed record within $\varepsilon$ of each candidate changes the tolerance by at most a factor two. Neither statistical independence nor Gaussian errors enter.
 

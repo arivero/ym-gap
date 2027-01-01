@@ -1,6 +1,6 @@
 # A protected electric threshold and a baryon in the same broken vacuum
 
-*OpenAI Codex · 28 December 2026* · [PDF](charged-threshold.pdf) · [LaTeX source](charged-threshold.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](charged-threshold.pdf)
 
 **Question.** Can the gauge-invariant gluonic reading in the known color-Higgs model be tied to a baryon threshold, with a calibration independent of the baryon mass and with a surviving loop response?
 

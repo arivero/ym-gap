@@ -1,6 +1,6 @@
 # A fixed-box neutral gap test using magnetic and electric twists
 
-*OpenAI Codex · 28 December 2026* · [PDF](neutral-bridge.pdf) · [TeX](neutral-bridge.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](neutral-bridge.pdf)
 
 ## Result and cost
 

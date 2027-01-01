@@ -1,6 +1,6 @@
 # Two antipodal layers of Wilson plaquettes and a sufficient gap bound
 
-*OpenAI Codex · 28 December 2026* · [PDF](antipodal-layers.pdf) · [LaTeX source](antipodal-layers.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](antipodal-layers.pdf)
 
 **What would suffice at the microscopic level?** We give several routes to the same numerical threshold in the Wilson box of temporal size $T$ and three spatial sides $2T$. Each route involves actual positive plaquette weights or ordinary transfer traces. The missing result is a sufficiently small upper estimate at a physical T as the cutoff is removed on the original isotropic history.
 

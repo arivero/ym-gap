@@ -2,7 +2,7 @@
 
 **Working calculation · Astra 6.3**
 
-The answer differs sharply from the [spatial restriction](tangent-range.md). For the exact [moving-boundary test](directional.md), freeze every link outside two time strips, one around each conditioning slice. Every fixed positive physical half-width retains a fixed fraction of the **optimal** resolvent loss. At half-width $2h$ the guaranteed fraction tends to $0.992558$. No decay estimate for the physical Hamiltonian or for the auxiliary dynamics is assumed.
+The answer differs sharply from the [spatial restriction](https://github.com/arivero/ym-gap/blob/c449cd97ba747698896aa2d083cde789a889be26/notes/tangent-range.md). For the exact [moving-boundary test](directional.md), freeze every link outside two time strips, one around each conditioning slice. Every fixed positive physical half-width retains a fixed fraction of the **optimal** resolvent loss. At half-width $2h$ the guaranteed fraction tends to $0.992558$. No decay estimate for the physical Hamiltonian or for the auxiliary dynamics is assumed.
 
 Use the same [Wilson measure](matching.md), with $b=\beta/N$ for diffusion or $b=1$ for rate-one link draws. For any positive shift $s$ and any $g$ on the two slices set
 
@@ -102,4 +102,4 @@ $$
        =\tanh(dk)\tanh(Pk/2).
 $$
 
-For $P=2d$ this ratio tends to $\tanh^2(\alpha d)$ as $\mu\downarrow0$. This is a sharpness example for the general angle argument. The massless ring itself would need a convention for the constant mode. The [finite check](../controls/seam_response.py) tests the shifted kernels by independent elimination. The [seam response construction](seam-response.md) gives a way to use the restricted generator with controlled trial error.
+For $P=2d$ this ratio tends to $\tanh^2(\alpha d)$ as $\mu\downarrow0$. This is a sharpness example for the general angle argument. The massless ring itself would need a convention for the constant mode. The [finite check](../controls/seam_response.py) tests the shifted kernels by independent elimination. The [seam response construction](https://github.com/arivero/ym-gap/blob/c449cd97ba747698896aa2d083cde789a889be26/notes/seam-response.md) gives a way to use the restricted generator with controlled trial error.

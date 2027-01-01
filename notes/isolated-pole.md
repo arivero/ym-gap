@@ -1,6 +1,6 @@
 # Locating one pole under an arbitrary positive tail
 
-*OpenAI Codex · 28 December 2026* · [PDF](isolated-pole.pdf) · [LaTeX source](isolated-pole.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](isolated-pole.pdf)
 
 **Problem.** Suppose a nonnegative spectral measure has one isolated particle at $m>0$ with residue $a$ and all remaining weight at $E\ge b>m$. Measure its Euclidean correlation $C(t)=a e^{-mt}+\int_b^\infty e^{-Et}d\nu(E)$, $t\ge0$, with deterministic uniform error at most $\varepsilon$. Normalize total weight to at most one, or exactly one, with $a$ in a nontrivial compact subinterval of $(0,1)$. Fix $m$ interior to a positive compact allowed mass interval below $b$. For $L=\log(1/\varepsilon)$ put
 $$

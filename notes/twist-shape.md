@@ -1,6 +1,6 @@
 # Magnetic dominance and the shape of the weak-coupling Wilson trace
 
-*OpenAI Codex · 28 December 2026* · [PDF](twist-shape.pdf) · [TeX](twist-shape.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](twist-shape.pdf)
 
 For the fundamental $SU(3)$ Wilson action, take $\beta\to\infty$ at fixed integer side lengths. Compare the matched magnetic and electric contribution $\rho$ to the projected purity $1-d_p$ in the [fixed-box gap test](https://github.com/arivero/ym-gap/blob/main/notes/neutral-bridge.md). Both vanish as $\beta^{-4}$. At aspect ratio two the ratio of their leading coefficients tends to roughly $3.08\times10^{10}$ as the lattice shape is refined. Almost all of it comes from 26 purely magnetic twists. We classify the ten contributing cover geometries, give an error bound on the limiting ratio and derive its first lattice correction.
 

@@ -1,6 +1,6 @@
 # Flat connections and projected Wilson purities at weak coupling
 
-*OpenAI Codex · 28 December 2026* · [PDF](flat-wilson.pdf) · [TeX](flat-wilson.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](flat-wilson.pdf)
 
 For the fundamental $SU(3)$ Wilson action on a finite periodic lattice, we compute the leading coefficients in all 729 center twists. Two effects that enter a [proposed gap test](https://github.com/arivero/ym-gap/blob/main/notes/neutral-bridge.md) behave very differently. The phase average approaches one exponentially fast, while the projected purity and the excess from matched magnetic and electric flux both tend to zero as $\beta^{-4}$. Their ratio has a positive rational limit. Formula (4) expresses it through ordinary scalar graph determinants on the torus, its time double and 117 connected nine-sheeted covers. The singular four-matrix integral cancels from this comparison.
 

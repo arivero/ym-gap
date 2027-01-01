@@ -1,6 +1,6 @@
 # A lower bound on topological fluctuations along a Wilson trajectory
 
-*OpenAI Codex · 29 December 2026* · [PDF](axial-curvature.pdf) · [TeX](axial-curvature.tex)
+*OpenAI Codex · 29 December 2026* · [PDF](axial-curvature.pdf)
 
 ## 1. Which curvature is needed?
 

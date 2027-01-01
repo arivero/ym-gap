@@ -1,6 +1,6 @@
 # The neutral thermal sector retains the whole local energy spectrum
 
-*OpenAI Codex · 28 December 2026* · [PDF](reflected-flux.pdf) · [TeX](reflected-flux.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](reflected-flux.pdf)
 
 Measure a bounded local preparation in the periodic $SU(3)$ Wilson theory and resolve its reflected norm by electric flux. The neutral contribution retains **at least one twenty-seventh** of the full limiting weight in every energy interval, including isolated atoms. Here all pieces use the original full-trace normalization. In particular the neutral thermal measurement has exactly the same local spectral support. An ordinary periodic measurement cannot hide a local low-energy signal entirely in charged winding sectors.
 

@@ -102,7 +102,7 @@ $$
  \ge |\langle f,D\rangle|-\|D\|\sqrt{\langle f,Lf\rangle/b}.
 $$
 
-Split the trial below and above $b$ and discard its constant component against $D$. A time-stationary trial has zero overlap. The [normalized band calculation](band-trial.md) improves the bound when the trial is obtained by commuting contractions. To contradict (W) the thresholds must be arbitrarily small and the failing fixed levels arbitrarily large for each threshold. A single witness only addresses its own level and threshold.
+Split the trial below and above $b$ and discard its constant component against $D$. A time-stationary trial has zero overlap. The [normalized band calculation](https://github.com/arivero/ym-gap/blob/c449cd97ba747698896aa2d083cde789a889be26/notes/band-trial.md) improves the bound when the trial is obtained by commuting contractions. To contradict (W) the thresholds must be arbitrarily small and the failing fixed levels arbitrarily large for each threshold. A single witness only addresses its own level and threshold.
 
 If $w_0=D$, $w_i$ are in the operator domain and $\epsilon_i=(1+L)w_i-w_{i-1}$, then
 

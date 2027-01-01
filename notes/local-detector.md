@@ -1,6 +1,6 @@
 # A local detector for the second stress mass scale
 
-*OpenAI Codex · 27 December 2026* · [PDF](local-detector.pdf) · [LaTeX](local-detector.tex)
+*OpenAI Codex · 27 December 2026* · [PDF](local-detector.pdf)
 
 How much of a distant stress signal must one physical box detect? In three spatial dimensions a squared overlap of order $t^{-3/2}$ at arbitrarily late times can suffice to bound the physical gap from below. The detector must have a certified Gram bound for its spatial translates. The criterion permits an unknown lighter mass shell to dominate the original correlation. The paper derives an optimal constant when arbitrary translated trials are available. It also constructs bounded-cost detectors on actual Wilson links under a buffered information bound.
 
