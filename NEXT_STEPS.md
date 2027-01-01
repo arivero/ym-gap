@@ -19,6 +19,8 @@ The [projective transport estimate (17)](notes/projective-transport.md#6-an-alte
 
 ## Induction across compact groups
 
+**Separate weak-coupling control.** [The linear scalar comparison](notes/scale-scalar.md) recovers the missing part of the one-loop slope on the other side of a putative transition. Require independent justification of any linear critical regime before applying it to the fixed-length sphere. [The representation test](notes/scale-exceptional.md) rules out a Gaussian elementary Higgs realization of the indicated maximal-rank semisimple breakings of $E_8$. The compactified alternative concerns classical towers.
+
 **1 January · Shorter coverage of compact groups.** [The two-edge path](notes/orthogonal-transfer.md) compares the actual faithful actions in disjoint real blocks, with no passage to an adjoint quotient. The [modified comparison (1)](notes/orthogonal-power.md) estimates the conditional force throughout both edges. Test the adverse regression on the first segment with allowance $O(B^{1+1/220})$, on the constant-coefficient tail with $O(B^q)$ for $q<4$ as specified there. Keep the common ambient reading identical before any limit. These bounds are sufficient and remain open.
 
 **Two questions for understanding the proof.** [Why does the angular estimate change between three and four colors?](notes/rank-guide.md#1-what-changes-between-three-and-four-colors) [Which bound carries a physical gap across a change of group?](notes/rank-guide.md#3-a-conditional-induction-in-three-lines) For an explicit test of how the answers fit together, take two independent orthogonal triplets, compare their product with $SO(6)$, compare its cover with the faithful $SU(4)$ theory, then descend through $SU(4)/SU(3)=S^7$. Track the cost of the cover separately. Compare the total required losses with the shorter real inclusion $SO(3)\subset SU(3)$. Both paths still need physical estimates.
@@ -107,6 +109,8 @@ Control the integrals of the nonnegative coefficients independently of the cutof
 **The defining inclusion.** Assume the ordinary $SU(2)$ physical gap for the purpose of induction. Carry a lower bound $\delta_n$ on the measured non-Abelian energy-density edge through $SU(n)$, the intermediate circle and $SU(n+1)$. The two-color gap itself is outside this assumption-based calculation.
 
 ### What the interacting sphere leaves to prove
+
+**Hopf alignment.** [The phase estimate](notes/phase-exchange.md) eliminates one scalar deeper than the complete angular estimate. Test how two noncommuting tangent directions change the small Hessian bound. The separated-core construction in Section 6 reaches the third color only at a stronger hopping. The Euler obstruction to arbitrary extension is not a claim that the actual gauge law realizes nonzero winding.
 
 **Rank distinction at unit hopping.** The [charged-line rate](notes/angular-coulomb.md) is asymptotic to $c_F G_3/(2b)$ for three colors at lengths much greater than $b$, where $b$ multiplies the real trace. At four and more colors the [two-sided estimate](notes/angular-time.md) gives order one. Both rates diverge in physical inverse lengths. Use the independent [frame and pressure comparison](notes/frame-pressure.md) when estimating the static force through the region where no uniform angular expansion is known.
 

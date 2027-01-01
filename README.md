@@ -28,6 +28,8 @@ This project takes up [PionGap's open Wilson estimate](https://github.com/ariver
 
 ## How many groups could inherit one gap?
 
+**[A weak scalar model for changing the Wilson scale](notes/scale-scalar.md)** · [PDF](notes/scale-scalar.pdf) · Positive quartic running restricts the available one-loop thresholds. A family of massive spectator fermions removes this particular obstruction in the unitary chain. [Other chains and the exceptional case](notes/scale-exceptional.md) ([PDF](notes/scale-exceptional.pdf)) distinguish an elementary Higgs obstruction in $E_8$ from a classical holonomy construction on a Hopf quotient. These models require separate continuum and gap estimates.
+
 **[A sparse description at every hopping strength](notes/dressed-bridge.md)** · [PDF](notes/dressed-bridge.pdf) · Keep root-to-root gauge transports and spins on a grid of cell boundaries. Their density can be as low as $O(B^{-1/9})$ through the entire middle interval. The [positive stress measurement](notes/sparse-stress.md) ([PDF](notes/sparse-stress.pdf)) then uses just two collars of gauge transports at the pure endpoints. The retained variables can carry a physical signal.
 
 **[Limiting the weight of rare boundary data](notes/stress-cap.md)** · [PDF](notes/stress-cap.pdf) · Positive readings on the two reflection planes admit a cap depending only on the physical experiment per replica. The force variance estimate survives an arbitrary fixed positive weighting of those planes. This rules out a loss confined to intervals of relative width of order the inverse lattice volume in the stated all-phase comparison.
@@ -52,6 +54,7 @@ The force bounds remain open. The construction uses the real adjoint representat
 
 ### How far can one freeze the fourth color?
 
+* [The Hopf phase can be eliminated deeper into the release](notes/phase-exchange.md) ([PDF](notes/phase-exchange.pdf)). The one-coordinate estimate reaches hopping of order $b^{1/3}(\log b)^{2/3}$. It also works for a single aligned charged direction from three old colors upward. With two old colors a construction with separated defects reaches $b^{2/5}\log b$.
 * [A local action on the old links](notes/old-action.md) ([PDF](notes/old-action.pdf)) reproduces their full law in total variation up to errors smaller than every inverse power of the lattice side in the high-hopping regime below. Its finite-range weights use local marginal probabilities of the interacting system. The size of the induced local terms still matters.
 * [How far can the extra color transmit a signal?](notes/angular-exchange.md) ([PDF](notes/angular-exchange.pdf)) On the actual coupled ensemble, when $\kappa\ge C\sqrt{b\log b}$ the average conditional dependence of the hidden links decays exponentially on a scale at most $C\sqrt{1+b/\kappa}$ in lattice units, with a polynomial prefactor. The estimate includes fields with rough plaquettes.
 * [One clover reading for both groups](notes/clover-transfer.md) ([PDF](notes/clover-transfer.pdf)) works on the two pure endpoints without a rank selector. The off-block measurement restores the independent normalizations of the total energy density. A different coefficient cancels the leading angular sensitivity through degree seven in hopping.
