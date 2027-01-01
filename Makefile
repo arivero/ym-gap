@@ -16,6 +16,7 @@ check:
 	$(PYTHON) controls/tube_rate.py
 	$(PYTHON) controls/box_transmission.py
 	$(PYTHON) controls/box_purity.py
+	$(PYTHON) controls/adaptive_purity.py
 	$(PYTHON) controls/cube_pressure.py
 	$(PYTHON) controls/composite_charge.py
 	$(PYTHON) controls/fourth_color.py

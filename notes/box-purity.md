@@ -2,7 +2,7 @@
 
 **Working derivation · Astra 6.3 · 13 December 2026** · OpenAI Codex extension, 1 January 2027 · [PDF](box-purity.pdf)
 
-**Updated test.** [Section 2A](#2a-half-period-translations-and-the-multiplicity-of-reflected-momenta) raises the sufficient full-slice deficit to $1120/7569$. It uses Boston's momentum reflections and the joint signs of successive translated traces. The smaller bound below still applies with the original hypotheses and its one-step method finishes the last non-dyadic interval.
+**Updated test.** [Section 2A](#2a-half-period-translations-and-the-multiplicity-of-reflected-momenta) raises the sufficient full-slice deficit to $1120/7569$. It uses Boston's momentum reflections and the joint signs of successive translated traces. [Adaptive doubling](#adaptive-doubling-and-the-fourth-moment) gives $P_{32L}<0.008$ from $P_L\le0.160$ and a [conditional physical rate](#two-physical-consequences-with-different-hypotheses) above $0.13969/T$ at that input. The smaller bound below still applies with the original hypotheses and its one-step method finishes the last non-dyadic interval.
 
 On a periodic Wilson box of physical lengths $(T,2T,2T,2T)$, draw two independent configurations. Compare their joint observations at times $0,T/2$ with those obtained by exchanging the two observations at $T/2$. Let $d$ be **one minus the Hellinger affinity** between these two laws. For the moment observe the complete spatial slices. In [the finite observation version](stopped-purity.md) the two observations can each have a fixed finite alphabet as the fine spacing tends to zero.
 
@@ -277,9 +277,103 @@ $$
 
 For example the first row has $\mu=609/6400$, $\nu=527681/40960000$ and $2v(1-\mu-v)-\nu=7850143/16000000000000$. The first two inequalities exclude $vx^2<u\le Ax/(1+Ax)$ by the two roots of the quadratic in (14), with $x=0$ immediate. Substitution in the upper bound gives $\sum x_i^2\le v(2-v)x^2$. The trivial Fourier coefficient is at most $u+\mu x$. Its square bounds the sum of squares in that class. Divide the three bounds by the appropriate powers of $b\ge1-v$ to get the output bounds $R^{\prime}x,C^{\prime}x^2,H^{\prime}x^2$. When $b>1$, use $\sum x_i\le Ax$ and $\sum x_i^2\le z\le C^2x^4$.
 
-After the third enlargement the normalized sum of squares is exactly $W_{2n}$. Thus $W_{2n}\le C_3^{\prime}(W_n/M)^2$, also on a small right neighborhood of either $M$ by the strict margins in (15) and continuity of the input bounds. This proves both rows of (10). The larger allowance suffices already for $P_n\le4/25$ since $\log(7569/6449)>2(y+y^3/3)>4/25$ with $y=1120/14018$.
+After the third enlargement the normalized sum of squares is exactly $W_{2n}$. Thus $W_{2n}\le C_3^{\prime}(W_n/M)^2$, also on a small right neighborhood of each $M$ by the strict margins in (15) and continuity of the input bounds. This proves the two displayed rows of (10). The larger allowance suffices already for $P_n\le4/25$ since $\log(7569/6449)>2(y+y^3/3)>4/25$ with $y=1120/14018$.
 
-**Connection to the rectangular induction.** From $W_n\le7/80$ we have $W_{2^j n}\le (7/80)(874/875)^{2^j-1}$. In particular $P_{1024 n}<0.055$ since $2W_{1024n}\le(7/40)\exp(-1023/875)$ and the first five terms of the exponential series at $1023/875$ sum to more than $35/11$. This gives entry to the [smaller-size SYLforge row][sylbox] at a fixed multiple of the physical scale under its other assumptions. There is no change in bare coupling.
+### Adaptive doubling and the fourth moment
+
+[José Cláudio's 1 January comment][jc-adaptive] gives the following improvement over the [fixed certificate at 2153a5e][fixed-box]. We reconstruct it independently using (12), (13) and the shared signs behind (13a). Here $L=n$ in lattice units, $P$ is the **log** defect (4), and $W$ is the normalized excited sum on the corresponding section. At unchanged coupling,
+
+$$
+ P_L\le 4/25\quad\Longrightarrow\quad
+ P_{32L}\le 2W_{32L}\le
+ \frac{166613911519}{25000000000000}<\frac1{125}.                 \tag{15a}
+$$
+
+The distinction between initial bounds matters. The small-branch inversion in §2 gives $W_L\le0.087419$ since $\phi(0.087418)<0.160<\phi(0.087419)$. Starting at $7/80$ instead gives $2W_{32L}\le0.00931252911022$ by the same calculation. That estimate misses $0.008$. Both paths use the full spectrum.
+
+**Which signs can vary together?** At each doubling reset $(R,C,H)=(w,w^2,w^2)$ for the current upper bound $w$ on $W$. Use $x=1$ throughout its three spatial enlargements. At step $k$ put $m_{p,s}$ equal to the old squared excited mass with $p$ odd long labels and sign $s=\pm1$ on the selected old short axis. Use the outer polytope
+
+$$
+ m_{p,s}\ge0,\qquad q=\sum_{p=0}^{k-1}\sum_s m_{p,s}\le C,
+ \qquad \sum_s m_{0,s}\le H .
+$$
+
+For $j=|g|>0$, set $t_g=\sum_{p,s}s m_{p,s} E_{pj}$ where $E_{pj}$ is the mean in (13a). These are the rows $(1)$, then $(1,1),(1,-1)$, then the three rows displayed above. Indeed a permutation places a shifted long axis last. Reading along it makes the new time direction the same old short axis in every trace. The other $j-1$ shifts sample the same $k-1$ long axes. Permutations preserve the integrals and the old spectrum, so averaging over their placements is exact. Allowing a fresh short sign for each $j$ would lose this identity. Boston's [abstract step][boston-step] quantifies its sign witness separately for each nonzero shift. The joint representation here uses the Wilson geometry.
+
+The reflection factor in (13) uses only long sides $4L$. A short side $2L$ can have a self-opposite odd label $L$ when $L$ is odd. We impose no reflection factor on that sign. The trace argument works at integer $L\ge2$. The actual opposite-slice measurement in (4) requires even $L$.
+
+The vertices are the origin, either single $p=0$ coordinate at $H$, any single $p>0$ coordinate at $C$, and the pairs with one of each at $H,C-H$ respectively. Indeed two positive coordinates in the same group admit a mass transfer in either direction. With one in each group both caps must bind. Thus there are $3,9,15$ vertices at the three stages ($H=C$ at the first). No realizability of the individual vertices as spectra is needed.
+
+**Keeping convexity.** Hölder applied to $y_i^{2/3}(y_i^4)^{1/3}$ gives $q^3\le r^2 z$. Since $r\le R$, the tangent at $C$ gives
+
+$$
+ z\ge q^3/R^2\ge Z(q)=(3C^2q-2C^3)/R^2.
+$$
+
+This remains true at $r=0$. Replacing $q$ by its upper bound in the cubic lower bound would reverse the needed inference. Subtracting the cubic itself would require a separate convexity proof.
+
+Set $t_0=A$, $D=2^k$, $a_\eta=D^{-1}\sum_g(-1)^{\eta\cdot g}t_g$, $\mu=a_0$ and $\nu=\sum_\eta 2^{-|\eta|}a_\eta^2$. As in (14) increasing $F_0$ is legitimate on the actual spectrum. For $0\le u\le U=A/(1+A)$ the square identity in (12) now requires
+
+$$
+ 0\le f(u,m)=2u^2-2(1-\mu)u+\nu-Z(q).
+$$
+
+For fixed $u$ this is convex in the masses, being a sum of squares plus affine terms. For fixed masses it is convex in $u$. Choose $0<v<U$ and verify $f(v,m)\le0$, $f(U,m)<0$ at every vertex. Convexity first in the masses and then on the interval excludes all $v<u\le U$. The outputs, rounded upwards, are
+
+$$
+ R'=\frac{A+v}{1-v},\qquad
+ C'=\frac{\max_m(v^2+2\mu v+\nu)}{(1-v)^2},\qquad
+ H'=\left(\frac{v+\max_m\mu}{1-v}\right)^2 .                    \tag{15b}
+$$
+
+The maxima can again be taken at vertices. There $\mu\ge0$ is checked, so the upper quadratic increases on $[0,v]$. The code also checks $C^2\le H'\le C'$ for the $b>1$ case of (15). Use these three outputs at the next stage. After stage three take $w=C'$ for the next doubling, since time now doubles too.
+
+**Reproduction.** Run `python3 controls/adaptive_purity.py --trace` from the repository root. The [control](../controls/adaptive_purity.py) uses fractions and the logarithm enclosure of [§2](../controls/box_purity.py). With $S=10^{14}$, at each vertex take $d_*=(1-\mu)^2-2(\nu-Z)$ and round its square root down to $\lfloor\sqrt{\lfloor S^2 d_*\rfloor}\rfloor/S$. Use the largest resulting smaller root $(1-\mu-\sqrt{d_*})/2$, rounded up to the same grid, as $v$. Check both endpoints directly. Round each output of (15b) up on that grid. The first five doublings use 15 stages and $5(3+9+15)=135$ vertex evaluations. The control checks (13) in both Fourier and kernel form.
+
+| Estimator from $P_L\le0.160$ | $2W_{16L}$ | $2W_{32L}$ | $2W_{64L}$ |
+|---|---:|---:|---:|
+| Adaptive (14) | .08929198037036 | .02231687823856 | .00094216927400 |
+| Add Hölder only | .07974180808820 | .01673502980984 | .00051456029108 |
+| Joint vertices only | .05994169870166 | .00837485775474 | .00012344835444 |
+| Both | .05434993968660 | .00666455646076 | .00007750122302 |
+
+Entries are upper bounds. Without Hölder set $Z=0$. Without the vertex refinement use the $\mu,\nu$ of (14) with $C$ replaced by $q$ while retaining the cap $H$. This is convex in $q$, so check $0,C$. In all rows $P\le2W$. The last row also gives the [SYLforge][sylbox] $0.055$ input at $16L$ if $16L\ge64$. An upper bound above a target says nothing about necessity.
+
+As a check on the reported approximate thresholds, the same four estimators start at $w=0.087710,0.087768,0.087923,0.087982$ respectively and reach $w\le0.087419$ within $7,5,6,5$ doublings. The corresponding sufficient log inputs are $0.160485,0.160582,0.160840,0.160938$. In particular the last gives $P_{1024L}<0.008$ by (15a). These finite certificates make no optimality claim.
+
+**Boston comparison.** At $P_L\le0.150$ the [mirror theorem][boston-mirror] gives $P_{sL}\le(5/32)(24/25)^s$ for dyadic $s$. At $s=32,64,128$ these bounds are below $0.042316,0.011460,0.000841$ respectively, with the $64$ bound still above $0.008$. Its strict hypothesis $P_L<31/200$ excludes the $0.160$ endpoint. The earlier [halves theorem][boston-law] has the smaller domain $P_L<21/200$. We checked the scalar deductions and read the Lean statements. This reconstruction has no Lean verification.
+
+### Two physical consequences with different hypotheses
+
+**The external bridge.** Under the [seed quantifiers][jc-seed] on one realized construction, suppose the $0.160$ input holds for an infinite set of period indices and, for each such index, every sufficiently fine cutoff at some $L\ge2$ with $aL\le\ell$. Isotropy identifies the [four defects][jc-axes]. Then $32L$ witnesses the original $0.008$ seed with length $32\ell$ and unchanged bare action. The [bridge target][jc-gap] is
+
+$$
+ \frac{-\log(78\cdot0.008)}{32\ell}
+ =\frac{\log(125/78)}{32\ell}
+ \simeq\frac{0.01473765}{\ell}.
+$$
+
+This doubles the guaranteed rate compared with entering that same bridge at $64L$. The target keeps $0.008$ in its definition. A smaller output in (15a) does not by itself change the numerator.
+
+**The matched return of §3.** Here $T=aL$ is fixed. Under the ordered lower limits of this note, $P_L\le0.160$ as a limit bound gives (15a) on a common subsequence by the strict margin in $\phi(0.087419)$. Write $B=166613911519/25000000000000$. Starting (11) at $32T$ with $w=B/2$ and $c_M=11$ already gives $\Delta_\alpha T\ge\log(2/(11B))/32>0.103318$.
+
+One more doubling improves the direct rate. A third row of (10) holds with $M=10^{-4}$ and $c_M=169/50$. In (15) take $H'=C'$ and use the following exact numbers.
+
+| $k$ | $10^8 v$ | $R'$ | $10^8 C'$ |
+|---|---:|---:|---:|
+| 1 | .7502 | .00020002 | 1.5005 |
+| 2 | 1.126 | .0004001 | 2.2521 |
+| 3 | 1.6899 | .0008005 | 3.38 |
+
+All six strict inequalities in each row are checked by the same control. At $64T$ use $w=0.00007750122302/2<M$. The exact return argument below yields, for every selected phase,
+
+$$
+ \Delta_\alpha T\ge\frac{\log(1/(3.38w))}{64}>0.13969.            \tag{15c}
+$$
+
+Even from the wider input $\liminf_R\liminf_a W_L\le7/80$ the sixth doubling gives $2W_{64L}\le0.00015336849014$ in the ordered lower limit and hence $\Delta_\alpha T>0.12903$. At that endpoint allow a small excess in the initial cap. Hold all rounding margins open by increasing the finitely many intermediate caps slightly in order, or take limits of the scalar inequalities on the subsequence. The discriminants are positive and the upper endpoint exclusions strict. This improves the fixed rate $\log(875/874)$ at the same input. Use (2) with the resulting rate.
+
+The arithmetic is conditional on the transfer identities, spatial symmetries and common signed spectrum above. The open physical input is still smallness of the full interacting box on the specified trajectory. A local gap alone gives no converse here. The ordered lower limits and matching, density and phase hypotheses of §3 do not imply the external bridge's eventual quantifiers. Neither argument establishes the seed or a continuum construction.
 
 **Dilute limit.** Return to the unscaled variable $x=W_n$. The factor from reflections is clearer as $x=W_n$ goes to zero. At stage $k$ write $r_k,q_k$ for the excited sum and sum of squares divided by the current top level and its square. For each fixed $k$,
 
@@ -525,3 +619,9 @@ Only the finite-volume implication and its use after matching are established he
 [r134]: https://github.com/ernestyalumni/mathphysics/blob/76aec828cbe46f45acd05829c79aa6d6d733a4a2/docs/plans/yang-mills-mass-gap/notes/YM-R134-one-unit-growth.md
 [r134l]: https://github.com/ernestyalumni/mathphysics/blob/76aec828cbe46f45acd05829c79aa6d6d733a4a2/docs/plans/yang-mills-mass-gap/notes/YM-R134L-one-step.md#result
 [r127]: https://github.com/ernestyalumni/mathphysics/blob/76aec828cbe46f45acd05829c79aa6d6d733a4a2/docs/plans/yang-mills-mass-gap/notes/YM-R127-native-periods.md
+
+[jc-adaptive]: https://github.com/SYLforge/yang-mills-spectral-tests/issues/1#issuecomment-8281776540
+[fixed-box]: https://github.com/arivero/ym-gap/blob/2153a5ec8111634770f573088db6741325ebc151/notes/box-purity.md#three-rational-estimates
+[jc-seed]: https://github.com/JoseClaudioSJr/yang-mills-mass-gap-lean/blob/1ba804edfbfc1ea62ae20397b3e0cc652396bec6/bridge/Corridor/YangMillsMassGap/SeedPublic.lean#L122-L147
+[jc-axes]: https://github.com/JoseClaudioSJr/yang-mills-mass-gap-lean/blob/1ba804edfbfc1ea62ae20397b3e0cc652396bec6/bridge/Purity/SylWilson.lean#L41-L64
+[jc-gap]: https://github.com/JoseClaudioSJr/yang-mills-mass-gap-lean/blob/1ba804edfbfc1ea62ae20397b3e0cc652396bec6/bridge/MassGapBridge/Contract.lean#L199-L200
