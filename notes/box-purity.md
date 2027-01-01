@@ -411,6 +411,37 @@ For a single left derivative in $x$ put $h=\partial_x p_{s,t}$, $f=p_{s,t}$. Bot
 
 The identity avoids taking any supremum over endpoint fields. It still involves all the fine sites and observation times. [The fixed-resolution comparison](stopped-purity.md#5-how-much-of-the-cylinder-information-is-visible-at-one-fixed-resolution) bounds the loss in replacing this test by one at a fixed physical resolution. [A two-link formula](stopped-purity.md#6-the-response-of-two-links-after-random-observations) then uses bounded local functions with all other pins drawn from their true distribution.
 
+## 2D. Removing the open ends from the two-cut estimate
+
+Keep the spatial sides $2n$, the mesh and the coupling fixed, with $n$ even. Use [Nessie-peach (4)][nessie] as in §2A. Here $I_q(l)$ is the double integral of the layer covariance, distinct from the mutual information in (18). Let $g_q=\log\operatorname{Tr}(S/\Lambda)^q$ and $b_j=\log B_j$ with the open weights of §2A. The identity there reads
+
+$$
+                I_q(l)=g_q+b_l+b_{q-l}-2b_q .
+$$
+
+Let $k=n/2$ in lattice steps. Take two differences at the same respective periods,
+
+$$
+ \begin{split}
+ D_1 &= I_{4k}(k)-I_{4k}(2k)= b_k+b_{3k}-2b_{2k},\\
+ D_2 &= I_{5k}(k)-I_{5k}(2k)= b_k+b_{4k}-b_{2k}-b_{3k}.
+ \end{split}
+$$
+
+The sequence $b_j$ is convex. Indeed $B_j$ is a positive moment of the normalized transfer with the same boundary vector on both sides, so Cauchy gives $B_{j+k}^2\le B_j B_{j+2k}$. Thus $D_2\ge D_1\ge0$. Since $D_1+D_2=2b_k+b_{4k}-3b_{2k}$, cancellation gives
+
+$$
+ \begin{split}
+ P_n&=2I_n(n/2)-I_{2n}(n)-2D_1-2D_2\\
+    &\le 2I_n(n/2)+3I_{2n}(n)-4I_{2n}(n/2)\\
+    &=P_n+2\log\frac{B_n B_{2n}}{B_{3n/2}^2}.
+ \end{split}                                                     \tag{19}
+$$
+
+This gives an exact five-integral formula with largest period $5n/2$, and a three-integral upper bound using just the original two periods. Its excess is the curvature of an open amplitude at **later** times. It costs nothing if that amplitude is a single exponential at the tested lengths. The upper bound is at most $2I_n(n/2)$ and can be much smaller when the boundary overlap changes with time.
+
+The first line is equivalent to measuring the exchange cost. The upper bound is sufficient at $\log(7569/6449)$ under (11). It still needs an estimate on the signed combination before taking any limit. In particular dropping the terms with minus signs or taking upper limits of all the terms separately can lose the gain, and an estimate on the unaveraged covariance at only the zero-strength corner does not control any of the integrals.
+
 ## 3. Returning to the original experiment
 
 Take a subsequence realizing the ordered lower limit in (5), keeping the chosen continuum hierarchy. At equality first enlarge $w_0$ slightly. We can choose the approximating regulators for any fixed finite list of converging Gram entries on that same subsequence. Use (8) at $N=R/(2a)$ on this regulator. The spatial torus now has exactly its original side $R$. For the Perron-normalized **one-mesh** eigenvalues $\lambda_0=1,\lambda_i$ we have

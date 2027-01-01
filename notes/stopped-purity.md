@@ -332,10 +332,10 @@ The reference pressure comparison bounds $L_T=O_m(t^3)$ on the ordered upper lim
 
 One can bypass the pressure assumption here. Use [the rank-one distance estimate](box-error-budget.md#1-the-distance-to-product-laws) with the decoded probability $P'$ of (7). Its leading squared singular value is at least $\exp(-I_m)$ by data processing and Jensen. Thus
 
-$
+$$
  \sqrt{\frac{W(T)}{1+W(T)}}\le\sqrt{1-\exp(-I_m)}+\sqrt{2\epsilon}.
                                                                     \tag{17a}
-$
+$$
 
 This proves the second alternative from just (7) and (15). It also gives a direct test at fixed $T$ with allowance $\sqrt{7/87}$ on the right. All errors must be included on the same extraction.
 
