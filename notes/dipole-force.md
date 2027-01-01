@@ -135,7 +135,13 @@ $$
   =\sum_x f_x\Delta f_x |n_x|^2+\sum_{e=xy}f_xf_y|\nabla_U n_e|^2
 $$
 
-where the covariant difference uses $B_e$. Both endpoint frames are isometries, so the first term is $2d_-|A|^2$ up to the cutoff error. The common profile gives the corresponding plus term. The mixed square has first term $\sum_x(f_x\Delta k_x+k_x\Delta f_x)\langle N_xA,N_xB\rangle$. Its two endpoint contributions cancel exactly, with cutoff error $O(s/R^2)|A||B|$ absorbed by the two diagonal allowances. The remaining terms are the sum of $(f_xk_y+f_yk_x)\langle\nabla_U n_e,\nabla_U(NB)_e\rangle$ and a determinant times a difference of two cross inner products. The latter difference is bounded by $2z_e |A||B|$ by expanding at $x$. This follows directly by expanding the mixed square, as in the cited mixed identity. The symmetric products are absorbed by the two diagonal errors. In the commutator first replace transported frames at $y$ by the frame at $x$, paying a bounded multiple of the endpoint profile products times $z_e\mathbb E_{\ast}u_e$. The remaining commutator contains only the determinant, giving the last allowance in (5).
+where the covariant difference uses $B_e$. Both endpoint frames are isometries, so the first term is $2d_-|A|^2$ up to the cutoff error. The common profile gives the corresponding plus term. The mixed square has first term $\sum_x(f_x\Delta k_x+k_x\Delta f_x)\langle N_xA,N_xB\rangle$. Its two endpoint contributions cancel exactly, with cutoff error $O(s/R^2)|A||B|$ absorbed by the two diagonal allowances. The remaining terms are the sum of
+
+$$
+            (f_xk_y+f_yk_x)\langle\nabla_U n_e,\nabla_U(NB)_e\rangle
+$$
+
+and a determinant times a difference of two cross inner products. The latter difference is bounded by $2z_e |A||B|$ by expanding at $x$. This follows directly by expanding the mixed square, as in the cited mixed identity. The symmetric products are absorbed by the two diagonal errors. In the commutator first replace transported frames at $y$ by the frame at $x$, paying a bounded multiple of the endpoint profile products times $z_e\mathbb E_{\ast}u_e$. The remaining commutator contains only the determinant, giving the last allowance in (5).
 
 From (3) and (4), for any subset $I$ of layers,
 
@@ -352,7 +358,7 @@ $$
 
 Indeed each ordered tuple of derivatives can be assigned to occurrences in at most the product of their counts ways, allowing repeated assignments. The polynomial extension has fixed degree and bounded derivatives on group inputs. After squaring, sum the tuples for two independent paths. Up to $C^k$ this yields the expectation of power $k$ of their occurrence inner product, at most $B_{\ast}^{k-1}$ times its mean. This is the [perimeter argument (25)](https://github.com/SYLforge/yang-mills-spectral-tests/blob/d6c710ac80a43cc15820d66b11ce3c38b34ee17b/papers/perimeter.tex#L450-L472).
 
-For $P_0$ use $B_{\ast}=O(s)$ and $\sum p_e^2=O(1)$. For a loop of scale $r$ including access use $B_{\ast}=O(r)$ by the sum of the square roots of stage lengths. Its weighted absolute count norm is at most $Ca_r$ by the same dyadic bound from Section 4. Formula (15) is homogeneous of degree two in the path mass, so the order-$k$ derivative norm of the scale contribution to $H_L$ or $H_R$ is at most $C^k a_r r^{(k-1)/2}$. At $k=1$ the sum is $O(1+\log s)$. For $k\ge2$ the sum is bounded by $C^k\sqrt s R^{(k-2)/2}$ using $\sum_r a_r\sqrt r\le C\sqrt s$.
+For $P_0$ use $B_{\ast}=O(s)$ and $\sum p_e^2=O(1)$. For a loop of scale $r$ including access use $B_{\ast}=O(r)$ by the sum of the square roots of stage lengths. Its weighted absolute count norm is at most $Ca_r$ by the same dyadic bound from Section 4. Formula (15) is homogeneous of degree two in the path mass, so the derivative norm of order $k$ of the scale contribution to $H_L$ or $H_R$ is at most $C^k a_r r^{(k-1)/2}$. At $k=1$ the sum is $O(1+\log s)$. For $k\ge2$ the sum is bounded by $C^k\sqrt s R^{(k-2)/2}$ using $\sum_r a_r\sqrt r\le C\sqrt s$.
 
 Apply the product rule to $P$. When at least two derivatives hit a skew sum use the last bound. For one use $1+\log s\le C\sqrt s$ and the pointwise derivative bound for $P_0$. With no derivative on the skew sum use its $L^2$ bound in (12)'s proof. The binomial coefficients are absorbed in $C^k$. This gives
 
