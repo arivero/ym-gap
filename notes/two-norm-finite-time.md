@@ -927,64 +927,7 @@ precision.
 
 ### 9.2 Reproducible controls
 
-Run from the repository root, with NumPy and SciPy installed:
-
-~~~sh
-make two-norm
-python3 controls/two_norm.py --json controls/data/two_norm.json
-~~~
-
-The program checks the tensor contraction with exact rational
-arithmetic from the existing planar control; exact massless moments;
-three independently reduced positive massless integrals; the
-first- and second-order massive corrections; Gaussian source-width
-effects; 108 elementary shell bounds, 99 normalized ratio bounds,
-72 finite Taylor brackets and 144 Taylor remainder inequalities;
-(31) and the elementary width inequalities; the time-power
-and curvature statistics; and the hidden-tail example.
-It uses scaled $K_0$ and logarithms of norms to avoid overflow and
-exponential underflow. There is no random seed because no sampling
-is involved.
-
-For $M=1$, $A=0.5$, and $G=e^{-r^2/4}$, the main table is:
-
-| $t$ | Atom $\widehat M$ | Scalar continuum $\widehat M$ | Gapless scalar $\widehat M$ |
-|---:|---:|---:|---:|
-| 32 | 1.13718536 | 1.24869083 | 0.42512354 |
-| 128 | 1.03402323 | 1.06165873 | 0.11085562 |
-| 512 | 1.00847502 | 1.01533191 | 0.02801976 |
-| 1024 | 1.00423468 | 1.00765800 | 0.01403607 |
-
-Subtracting the appropriate analytic $B_1/t$ gives:
-
-| $t$ | Atom after first correction | Scalar continuum after first correction |
-|---:|---:|---:|
-| 32 | 1.00176870 | 1.00389917 |
-| 128 | 1.00016907 | 1.00046082 |
-| 512 | 1.00001148 | 1.00003243 |
-| 1024 | 1.00000291 | 1.00000826 |
-
-Here $B_2$ is respectively $3.08796296296$ and $8.82407407407$;
-the residual is consistent with $B_2/t^2$. At the broader source
-$\sigma=2$, the atomic control at $t=512$ instead gives
-$\widehat M=0.99371394534<M=1$, while still satisfying (31).
-
-For the three-time statistic (27) at $a=0$:
-
-| Model | $P(128)$ | $P(256)$ | $P(512)$ | $P(1024)$ | Limit |
-|---|---:|---:|---:|---:|---:|
-| Atom | 3.57937 | 3.53993 | 3.52003 | 3.51003 | $7/2$ |
-| Massive scalar continuum | 7.19275 | 7.09799 | 7.04939 | 7.02479 | $7$ |
-| Gapless scalar | 11.99720 | 11.99930 | 11.99982 | 11.99996 | $12$ |
-
-At the default 96 nodes, the maximum relative difference between
-the 48- and 96-node ratios is $5.84\times10^{-12}$, and the independent
-massless integral reductions agree within $4.00\times10^{-15}$.
-A separate 192-node run changes the compared ratios from the
-96-node values by at most $7.22\times10^{-15}$.
-These are numerical convergence checks, not interval-arithmetic
-certificates. The rigorous statements are the proved expansions,
-the analytic remainder hypotheses, and the inequalities above.
+Run `make two-norm`. The tables and checks are in [the stored output](../controls/data/two_norm.json). After the analytic $B_1/t$ the residual is consistent with $B_2/t^2$. At source width $\sigma=2$ the atomic control at $t=512$ gives $\widehat M=0.99371<M=1$ while satisfying (31). These are convergence checks, not interval certificates.
 
 ## 10. Result and remaining scope
 

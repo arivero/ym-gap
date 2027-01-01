@@ -709,27 +709,7 @@ $$
 
 The normalized one-arm conditional refill with these actual class labels fixed has half mean-square change at least $(1-\delta)\Delta$ by (3), (6). The conditional draw here means the regular conditional probability of the original physical field given the retained raw data. Singular observations are handled by ordinary disintegration. With matrices instead of classes, the hidden spatial array can be reconstructed and the corresponding variance is zero. This demonstrates the importance of relative orientations **in this particular observation protocol**. The strong bound uses additional temporal loop segments specifically selected to hide the original short products. It does not assert a similar estimate for bare elementary plaquette classes alone.
 
-## 16. One calibrated elementary temporal plaquette per factor
-
-There is a shorter version when the labels may use smooth functions of the local staples as well as holonomies. Use exactly the parity and time allocation of §15 with **one** temporal link per desired $H_i$. Take the elementary temporal plaquette of that link with the same neighboring column. Express its loop G at the initial point of the selected oriented temporal link. Given all unselected links, its density p on SU(3) relative to probability Haar is positive and smooth. Concretely it is the normalized exponential of the sum of its Wilson staples, after a known left or right multiplication and inversion if needed. No other selected link occurs in those staples. Under changes of the local frame p transforms by the corresponding conjugation of G.
-
-Here is an explicit conditional probability transform. Use the bi-invariant metric, write $\Delta_G=\operatorname{div}\nabla$, and solve
-
-$$
-           \Delta_G u=p-1,\qquad \int u\,dG=0 .
-$$
-
-This solution exists and is unique by inversion of the nonconstant scalar Laplace eigenvalues on the compact group. The smooth positive inputs and compactness give smooth solutions and measurable dependence on the conditioning staples, also directly by the group Fourier expansion. For $0\le t\le1$ set
-
-$$
-        p_t=(1-t)p+t,\qquad V_t=\nabla u/p_t .
-$$
-
-The time-one flow of $V_t$ sends $p\,dG$ to Haar. Indeed $\partial_t p_t+\operatorname{div}(p_tV_t)=0$, and the smooth flow on the compact group transports its initial density by this equation. Its covariance under conjugation follows from uniqueness of the mean-zero solution and the invariant metric. This t is an interpolation parameter for a deterministic function of one measured link, with no change made to physical time.
-
-Take the calibrated loop value at the selected point and transport it back to the base vertex of the corresponding $P_e$ as in §15. Given every unselected link, the resulting $H_i$'s are exactly independent Haar. They use the actual measured plaquette, its neighboring staples, the indicated transport to the common base and the known coupling. There is no independent auxiliary random number in the definition of these labels. With (39), the first factor in (41) can now be replaced by one. The second factor and the physical loss (42) are unchanged, with read thickness $O_Q(a(1+\log(1/a)))$ for fixed $\delta$. For any finite cutoff all formulas are identities on the original field. There is no limit of the calibrating diffeomorphism being taken.
-
-These are calibrated cage readings. The output factors in (39) are now products of **transformed** plaquette matrices. The version of §15 is available if only literal path products are allowed. The extra entropy in the orientations comes from physical temporal fluctuations independent of the chosen spatial row before observing the labels. This verifies a genuine loss at fixed raw exterior with an explicit design of what is observed. In particular it does not prove that the curvature term of a one-step dynamical Hessian is positive in the Ward direction.
+If the labels may use smooth functions of the staples, one temporal plaquette per factor suffices: the flow of $V_t=\nabla u/p_t$, $\Delta_Gu=p-1$, $p_t=(1-t)p+t$, sends its conditional density $p$ to Haar. Then the first factor of (41) is one and (42) holds with read thickness $O_Q(a(1+\log(1/a)))$; details in the [earlier version](https://github.com/arivero/ym-gap/blob/c449cd97ba747698896aa2d083cde789a889be26/notes/wilson/orientation-refill.md?plain=1#L712-L732).
 
 ## 17. On the same weighted walls
 
@@ -766,36 +746,7 @@ In particular on at least $1-\xi$ of the actual weighted walls both measured row
 
 For a fixed $\xi$, the one-arm squared loss in the coupled weak-angle experiment therefore has a lower bound of order $\sqrt{P/P_F}$, by the first inequality and (35) with sufficiently small $\delta$. This gives an inverse polynomial in N times $e^{-4\lambda_N N}$ at the natural input sizes (2). The bound on a single common two-plane on most weighted walls costs the square of this scale. Neither estimate uses finite rank of an unrestricted exterior prediction.
 
-## 18. Fewer class factors in the raw implementation
-
-A second-moment argument suggested by the subgroup comparison shortens the serial construction. For this class channel, character orthogonality in all l variables gives
-
-$$
-  \int |k_c(P)-1|^2\,d\nu^{\otimes l}(c)
-      =\sum_{\rho\ne1}\dim(\rho)^{2-2l}|\chi_\rho(P)|^2
-      \le \tau_l:=\sum_{\rho\ne1}\dim(\rho)^{4-2l}
-      \le C\,9^{-(l-4)},\qquad l\ge4 .                         \tag{45}
-$$
-
-Even at these shorter lengths the series defines the class likelihood for every P. Its sum converges uniformly in P in the second norm over the classes. To verify the identification first use Fourier inversion in the weak sense against finite character polynomials of the product, with Haar P. Then use continuity against bounded continuous class tests, as in §15. This argument does not require the stronger absolute convergence of (40).
-
-For two possible products $P,P'$, the square-root affinity of their class laws is at least $1-2\tau_l$, by the triangle inequality through the constant function one and $|\sqrt z-1|\le |z-1|$ for $z\ge0$. For m products the reference affinity is at least $(1-2\tau_l)^m$, taking $2\tau_l<1$. With the raw temporal loops let $\omega_H=[1-(1-e^{-1/2})^k]^{m(l-1)}$. The actual class channel dominates the reference channel times $\omega_H$ even after all unselected fields have been supplied. Hence its affinity is at least $\omega_H(1-2\tau_l)^m$. For the calibrated version $\omega_H=1$.
-
-At the fixed exterior and forest let q be the conditional law of the unselected raw data, x its variable and $p_x(c)$ the likelihood of the whole class list. Write $\bar p(c)=\int p_x(c)dq(x)$. The density of two independent posterior draws given the common classes, averaged over those classes, relative to $q\otimes q$, is
-
-$$
-  \int \frac{p_x(c)p_{x'}(c)}{\bar p(c)}d\nu^{\otimes ml}(c)
-        \ge\left(\int\sqrt{p_x(c)p_{x'}(c)}
-                         \,d\nu^{\otimes ml}(c)\right)^2 .
-$$
-
-This follows by Cauchy with $\sqrt{\bar p}$, omitting zero sets of the mixture. The rows use only those unselected data. The conditional variance identity for a pair of draws therefore permits
-
-$$
-                      \omega=\omega_H^2(1-2\tau_l)^{2m}          \tag{46}
-$$
-
-in place of (41). In particular $l=4+\lceil\log_9(C'm/\delta)\rceil$ suffices for the class step at fixed accuracy with a sufficiently large numerical $C'$. The sharper affinity cost affects only the count of hidden orientations, leaving the support and physical limitations of §§15–16 unchanged.
+For the class channel $\int|k_c(P)-1|^2d\nu^{\otimes l}\le\tau_l=\sum_{\rho\ne1}\dim(\rho)^{4-2l}\le C\,9^{-(l-4)}$. The affinity argument of [subgroup refills (28)–(29)](subgroup-refills.md) then allows $\omega=\omega_H^2(1-2\tau_l)^{2m}$ in (41), with $\omega_H$ its first factor, so $l=4+\lceil\log_9(C'm/\delta)\rceil$ class factors suffice.
 
 ## 19. One bounded test of the determinant, without whitening in the readout
 

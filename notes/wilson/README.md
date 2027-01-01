@@ -23,7 +23,6 @@ The first three notes study the finite-size test from the long direction, the sh
 * [A positive spatial comparison for the Wilson purity deficit](neutral-orientation.md)
 * [A rank-one comparison at a positive Wilson joining strength](weak-joining-layer.md)
 * [Physical bank correlations in a Wilson strip with a free end](open-bank-correlations.md)
-* [Enlarging the positive neutral spatial comparison](neutral-spatial-step.md)
 * [Spatial plaquettes at the free ends of a Wilson strip](open-boundaries.md)
 * [The Wilson scale response and conditional plaquette predictions](scale-response.md)
 * [A finite number of thermal levels in the Wilson box](thermal-rank.md)
@@ -85,7 +84,6 @@ Start with [bridge locality](../bridge-locality.md) and [thin-slab prediction](.
 * [Spatial cuts of a one-step Wilson prediction error](spatial-reveal.md)
 * [A quarter-plane energy bound for the spatially revealed Wilson prediction error](quarter-energy.md)
 * [Localizing a whole-slice Wilson prediction in arbitrarily thin bounded regions](compact-time-germ.md)
-* [Local approximation of the logarithm on laws with matching small cubes](local-increments.md)
 * [Upper prediction from the full exterior of a positive-time rectangle](outer-shells.md)
 * [A dense shrinking enlargement of an observed slab](slab-collar.md)
 * [Two antipodal temporal pins and spatial separation](antipodal-pins.md)
@@ -101,7 +99,6 @@ Start with [bridge locality](../bridge-locality.md) and [thin-slab prediction](.
 These supporting calculations include earlier versions of arguments. Use the linked main results for the current hypotheses and constants.
 
 * [Coupled axial and diagonal cusp contraction](tilts-and-heat.md)
-* [One raw spatial slice suffices for the propagated stress](one-raw-slice.md)
 * [The transverse payment for a near-lightlike Wilson shear](angular-payment.md)
 * [Reconstructing the density response with magnetic shears](spatial-density.md)
 * [The coefficient of the literal clover shear](clover-normalization.md)

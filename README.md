@@ -138,7 +138,7 @@ Follow two independent copies of $SO(m)$ into $SO(2m)$. Use the same energy read
 
 ## Can a finite Wilson box certify a gap?
 
-The [diagonal transfer proof](notes/diagonal-pressure.md) uses the [tilted trace inequality](notes/tilted-trace.md) to compare two reflection directions on the same Wilson lattice. Under the fixed reference cube bound (2), the full log thermal trace on spatial sides $2T$ at Euclidean time $T$ grows at most as $C(T/r_0)^{3-10^{-5}}$ in the ordered limits. This proves decay per unit spatial volume. The absolute smallness required in [one physical box](notes/box-purity.md) remains open.
+The [diagonal transfer proof](notes/diagonal-pressure.md) uses the [tilted trace inequality](notes/diagonal-pressure.md#a-bridge-lemma-for-a-displaced-trace) to compare two reflection directions on the same Wilson lattice. Under the fixed reference cube bound (2), the full log thermal trace on spatial sides $2T$ at Euclidean time $T$ grows at most as $C(T/r_0)^{3-10^{-5}}$ in the ordered limits. This proves decay per unit spatial volume. The absolute smallness required in [one physical box](notes/box-purity.md) remains open.
 
 The [source comparison](reference/wilson-provenance.md) credits the earlier Gaussian, reflection and purity arguments and checks the physical scale in recent GitHub and Hexagon claims.
 

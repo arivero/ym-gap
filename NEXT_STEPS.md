@@ -19,6 +19,8 @@ The [projective transport estimate (17)](notes/projective-transport.md#6-an-alte
 | 3 · [Translation charge at fixed radius](#the-translation-charge-at-fixed-radius) | Can a fixed spatial measurement recover a uniform fraction of the energy on the specified spin-two packets? | A lower bound in (3a) of the two-window test, allowing error below the squared inner norm in the units given there. Alternatively a positive lower bound on the averaged null-plane trace in [(6) of the virial note](notes/null-virial.md#3-three-consequences). |
 | Independent review | Which conclusions survive the ordered limits and passage to every phase? | The [charge at the moving plane](notes/charge-through-seam.md) was reviewed in [#5](https://github.com/arivero/ym-gap/issues/5) and follows from its inputs. Check the [two-cube comparison](notes/finite-period.md#3-comparing-one-step-on-two-cubes) those inputs rest on, and the [transfer and phase argument](notes/box-purity.md#3-returning-to-the-original-experiment) for the box test. |
 
+Issues #4, #6, #8, #9, #10, #15, #22 and #23 were closed as not planned on 27 December 2026. The notes linked in this table carry the current statement of each question.
+
 ## Induction across compact groups
 
 **Paired comparison.** [Equation (5)](notes/paired-release.md#3-comparing-the-responses-on-the-same-unit-interval) matches the two constraint energies in fractional units. Compare the signed difference under the same positive reading before bounding any change. An arbitrary choice of a high power in the constraint cannot by itself decrease the normalized cost.
@@ -358,6 +360,16 @@ The last two use the phase average, so they refute only the common bound. A sing
 The longer-term question is whether an iron–nickel crystal ever minimizes the energy per baryon of neutral matter. [Issue 16](https://github.com/arivero/ym-gap/issues/16) separates the ordinary low-pressure problem from dense matter in weak equilibrium, specifies the competing phases and gives the source tables. Both applications require matter-sector inputs beyond a pure-glue mass gap.
 
 [Helium-4 and iron–nickel matter](notes/iron-nickel.md) answers both comparisons with measured masses and published few-body calculations. At zero pressure pure iron-56 wins. At finite pressure the 56Fe+62Ni crystal is the ground state in one narrow interval, and the two compounds with 58Fe are undecided at the present mass accuracy. The derivation of the few-nucleon inputs from the gauge theory remains the open part.
+
+### Criteria in the December notes that this plan did not list
+
+Each one is conditional and has no independent review.
+
+* **A bounded number of invariant neutral modes.** By [conditional invariant rank (1)](notes/wilson/conditional-invariant-rank.md), a bound uniform in the period on the number of neutral, exactly translation-invariant modes below a fixed energy gives a gap for the periodic channel.
+* **A finite list of boxes.** [Thermal rank (68)–(70)](notes/wilson/thermal-rank.md) asks for a lower bound on the neutral invariant cost in a finite list of boxes, and a bound on one trace.
+* **Growth of one stress contrast.** In [stress preparation](notes/stress-preparation.md) it is enough that $B_{a,p}(t)\le C(1+\log t)$ on dyadic times.
+* **Six conditional readings of the Ward pair.** An exponential upper bound on $P_0$ in [ward pairs (45)](notes/wilson/ward-pairs.md) excludes light spin-two weight.
+* **Two thin measured regions.** [Measured collars (2)–(3)](notes/wilson/measured-collars.md) claims the late prediction error relative to its own loss, at an exponential spatial radius.
 
 ## Earlier approaches and finite evidence
 

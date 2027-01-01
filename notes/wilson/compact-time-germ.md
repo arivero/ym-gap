@@ -21,7 +21,7 @@ $$
 
 In the version with no imposed buffer, the inner limit vanishes for **each** $h>0$, by monotonicity. There is a corresponding version just above zero. The statement extends by linearity and norm completion to each fixed stress vector admitted by the bounded separated matching hypotheses. The required spatial cube and the magnitude of the approximating bounded reading can depend on the vector and desired accuracy.
 
-Use the reference pressure hypothesis of [diagonal pressure (2)](../diagonal-pressure.md), the actual observation-chain support, noise and symmetry in [matching](../matching.md), the one-step posterior and schedule assumptions of [nonlinear screening §§1–3](../nonlinear-screening.md), and the real vacuum, repair, path and activation hypotheses of [local increments's local logarithm estimate](local-increments.md). We will need the **uniform dependence on the stop** in that estimate. These are assumptions on the same strengthened history. The calculation does not assume that a stopped measure is a Wilson theory with a different coupling.
+Use the reference pressure hypothesis of [diagonal pressure (2)](../diagonal-pressure.md), the actual observation-chain support, noise and symmetry in [matching](../matching.md), the one-step posterior and schedule assumptions of [nonlinear screening §§1–3](../nonlinear-screening.md), and the real vacuum, repair, path and activation hypotheses of [the local logarithm estimate](../local-action.md). We will need the **uniform dependence on the stop** in that estimate. These are assumptions on the same strengthened history. The calculation does not assume that a stopped measure is a Wilson theory with a different coupling.
 
 For orientation, at finite volume the two full antipodal layers screen the two halves exactly. Their joint prediction for $F$ is $D_0F$ with
 
@@ -45,7 +45,7 @@ Translate this convention by the same amount at every join if necessary. Truncat
 
 Call the resulting law $Q_m$. Its Shannon entropy relative to the product Haar measure is at least that of $\mu$. Product across blocks replaces a joint entropy by the sum of its marginals. In each block the chain rule compares conditional entropy of the next part given the whole preceding list with conditional entropy given only its overlap. Both calculations use the true window marginals. The densities are positive in finite volume and the entropy comparisons are finite. No independence of the original blocks or Markov property of the stopped law is claimed.
 
-Every small four-cube of side $\epsilon/2$ strictly inside a spatial block and away from the single time wrap has its original marginal. This includes cubes straddling a join since neighboring windows overlap. By [the local logarithm estimate (1)–(2)](local-increments.md), adding the exceptional strip about the wrap and the leftover spatial sites to its deterministic error, one obtains
+Every small four-cube of side $\epsilon/2$ strictly inside a spatial block and away from the single time wrap has its original marginal. This includes cubes straddling a join since neighboring windows overlap. By [the local logarithm estimate (1)–(2)](../local-action.md), adding the exceptional strip about the wrap and the leftover spatial sites to its deterministic error, one obtains
 
 $$
  \frac{D_{\rm KL}(Q_m\Vert\mu)}{R^4}

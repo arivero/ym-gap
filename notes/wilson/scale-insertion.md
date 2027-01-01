@@ -93,23 +93,7 @@ Use the horizon-four addressed germ columns, choosing these stencils and their s
 
 Quotient the full addressed space V₄ by the field-independent test channels. They are invariant under the exact one-mark maps by §62 (a constant in link variables remains constant after the normalized Markov integral). At the bare top they contribute only deterministic numbers. Every remaining entry already has weight four and two curvature slots, so no nonzero test derivative is possible. The quotient is Sym²(Λ²ℝ⁴) with the unique invariant color contraction. Its sign-flip invariant part is the permutation module on six unordered planes. This decomposes as 1+3+2, with a unique trivial line and a unique three-dimensional standard representation spanned by the diagonal differences. For a character changing sign under flips of exactly axes 1 and 2, the two monomials are F_13·F_23 and F_14·F_24. Only their sum is invariant under exchange of 3,4. Permutations carry this line to the other off-diagonals. Thus H-equivariance makes each one-step transmission a scalar on each of the three types separately. The three scalars need not agree. Use fixed preimage averaging over the centered cells, which respects H.
 
-### A summable comparison on the exact trajectory
-
-For one of the three types let t_i^N be the exact nonunit scalar of T^g_{i−1←i} in coupling coordinates on the original shot trajectory, suppressing the period. Put s_i=log(1/a_i), x_i=1+s_i, β_i^N=(g_i^N)^{−2}. Write a star for limits at fixed levels along the common extraction. All estimates below hold on the admitted fine tail. For arbitrarily small ε>0,
-
-    β_{i−1}^N−β_i^N = w_i^N + O(x_i^{−1/2+ε}),
-    t_i^N = 1 + c_i^N/β_i^N + O(x_i^{−3/2+ε}),
-    |w_i^N|+|c_i^N| ≤ C_ε x_i^ε,
-    |w_i^N−w_i^*|+|c_i^N−c_i^*| ≤ C_ε x_i^ε exp[−ξ(s_N−s_i)].
-
-The starred leading coefficients are the formal infinite-history limits. For the first equation use (59.7), the reset comparison immediately before (64.1), at least through degree two of the ratio g_{i−1}/g_i, and β_i comparable to x_i by Lemma 16.2. For the second use the exact one-step comparison between (64.3) and (64.4) through the same order. Conjugate from threshold to coupling coordinates on degree-two columns, costing only bounded neighboring threshold ratios (§21 p.222, §64.1 p.532), or admit additional orders. The degree-zero scalar is exactly one by the constant-curvature argument on pp.416–417. At first order the potential parity is odd, so it cannot produce a two-curvature coefficient. Equivalently use (A,g)↦(−A,−g) in the formal calculation of §66. The last two estimates are (59.4) for the reset and (59.9) for the matrices. Take the reporting index k=i separately for each step in (59.1), using the subpower post-block gates. No assertion that the exact graphs agree exponentially is required.
-
-Compare β_i^N with β_i^* by summing the first equation upwards from a fixed sufficiently fine reference level, whose values lie in one bounded interval. The error sum is O(x_i^{1/2+ε}) since the s_j are spaced by at least log 3. The leading difference sums to at most C x_i^ε by the geometric factor. Thus uniformly for i≤N,
-
-    |β_i^N−β_i^*| ≤ C x_i^{1/2+ε},
-    |log t_i^N−log t_i^*| ≤ C[x_i^{−3/2+2ε} + x_i^{−1+ε} exp(−ξ(s_N−s_i))].
-
-The logarithms are real on the late tail by the second equation. For all N≥m large, the product over m<i≤N differs multiplicatively from its starred counterpart by 1+O(x_m^{−1/2+2ε}). The same holds if one includes the endpoint multiplier (g_N/g_m)² by the β estimate. This argument retains the actual g_i in the block kernel throughout.
+For each of the three types let $t_i^N$ be the exact nonunit scalar of $T^g_{i-1\leftarrow i}$ on the shot trajectory, and let a star denote limits at fixed level on the common extraction. By [clover normalization](clover-normalization.md) (2)–(3), separately for each column, $\prod_{m<i\le N}t_i^N$ is its starred counterpart times $1+O(x_m^{-1/2+2\epsilon})$, also with the endpoint factor $(g_N/g_m)^2$, by the β bound there.
 
 ### Identify the normalization
 

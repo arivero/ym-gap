@@ -41,53 +41,7 @@ $$
 
 The dagger denotes the Moore–Penrose inverse. The averages in $G_Z$ integrate the retained data at fixed $Z$, and the coefficients integrate the first arm alone. The tests may include a nonlocal conditioning subtraction. For the selected temporal pair, if the retained observations include the earlier pair at separation $h'<h$, a refill in one leg has loss at most $P_h-P_{h'}$ by [ward pairs (41)](ward-pairs.md). The two conditional projections onto earlier pairs commute and the product has at least the loss of either one. Thus (2) can be compared with the small physical temporal loss on the same weighted pair.
 
-## 2. What the color factor measures
-
-For a compact Lie algebra with an invariant positive metric set
-
-$$
-          J=\operatorname{ad}_Y,\qquad
-          C(Y)=\operatorname{tr}_{\mathfrak g}(J^*J)
-                          =-\operatorname{tr}_{\mathfrak g}J^2 .
-$$
-
-For $Y\in\mathfrak{su}(n_c)$ with eigenvalues $i y_r$ in the defining representation, diagonalize and use the off-diagonal matrix units in the complexification. They give
-
-$$
- C(Y)=\sum_{r,s}(y_r-y_s)^2
-     =2n_c\sum_r y_r^2-2\Big(\sum_r y_r\Big)^2
-     =2n_c\|Y\|_{-\operatorname{Tr}}^2 .
-$$
-
-The real algebra and its complexification have the same trace for this operator. On $\mathfrak{su}(3)\oplus\mathfrak u(1)$ the central generator has zero bracket with every component, so $C(Y)=6\|Y_3\|^2$, independent of the metric weight of the last summand. On $\mathfrak{su}(4)$ it is $8\|Y\|^2$. The traceless block $\operatorname{diag}(it,it,it,-3it)$ commutes with the upper three-by-three algebra and acts with differences $4t$ on the off-block directions. Its squared norm is $12t^2$, and its adjoint trace is $96t^2$. In this embedding commutation with the smaller block does not make the generator central in the larger theory.
-
-For the Gaussian color-scalar transverse banks, each real canonical correlation $\sigma$ contributes $C(Y)\sigma^2/(1-\sigma^2)$ to the information of a rigid relative rotation, by [bridge patches (31)](bridge-patches.md). In the free Wilson curl model at width $d$ steps the two polarizations together give per tangential site
-
-$$
-          2 C(Y)\int\frac{d^3p}{(2\pi)^3}
-                  \frac1{e^{2d\omega(p)}-1}
-            \ \sim\ \frac{C(Y)\zeta(3)}{4\pi^2 d^3}.              \tag{3}
-$$
-
-The integral uses the Brillouin zone and the dispersion of [bridge patches (32)](bridge-patches.md). At one step it is $2C(Y)(g_4-1/8)$ including the prefactor. The comparison holds for a rotation of fixed norm in the displayed Lie metric. The scalar covariance and the interaction constants of different gauge theories need not be identical.
-
-### Conditional longitudinal terms
-
-In the seminorm of the color-independent Gaussian Schur precision $M$, let $Gx$ be the relative angular gradient in the right bank. Write $U=Gu=\mathcal P(L+R)$ for the projection of the two-bank sum onto $\operatorname{ran}G$, and $L_\perp=(1-\mathcal P)L,\ R_\perp=(1-\mathcal P)R$. In [bridge patches (49)](bridge-patches.md) the frozen common color is now called $Y$, its bracket is $J$, and $D$ is the test gradient. With the bank precision divided by the coupling $b$, the frozen second jet is
-
-$$
- \left\| D+\tfrac12 J\mathcal P(R-L)\right\|_M^2
-      -\langle J L_\perp,J R_\perp\rangle_M
-      -\tfrac1{12}\langle JG(x+u),JG(x+3u)\rangle_M .             \tag{4}
-$$
-
-To see the last shift, the rotated right field to first order in $R,Gx$ is $\operatorname{Ad}_{e^x}R+\int_0^1\operatorname{Ad}_{e^{s x}}Gx\,ds$. Its two variation slots at frozen common angle zero are $D+J(R+Gx/2)$ and $JD+J^2(R+Gx/3)$. In the energy Hessian the cross terms between $D$ and $JGx$ cancel. Completing the square subtracts $\|J\mathcal P(R-L)\|_M^2/4$, which combines with the longitudinal mixed-bank term to give $-\|JU\|_M^2/4$. This yields (4).
-
-In the Gaussian conditional law of $x$ at fixed bank potentials, the last inner product in (4), multiplied by $b$, has expectation $C(Y)$ times the spatial rank of the angular gradient per color. Indeed $G(x+u)$ is centered and the covariance of $\sqrt b\, G(x+u)$ in the $M$-metric is the projection onto that range. The second derivative of the negative log Haar Jacobian in exponential coordinates at zero gives $+C(Y)/12$ per independent angular site. Thus the leading longitudinal bracket term cancels against Haar, with the corresponding constant mode convention. The boundary and score qualifications for passing to a tube are in [bridge patches §§19–20](bridge-patches.md). None of these signed pieces can be discarded selectively.
-
-### A decoupled model
-
-For an additive action $S_3+S_1$ and direct product Haar the complete walls are $Z=(Z_3,Z_1)$. Their true distribution is the product of the two wall laws, each with its own squared arm integral. At these walls the private law factors by gauge factor as well as by arm. Product observation kernels preserve this factorization when their data are conditioned on. A joint observable or the density $p(Z)$ of the pair need not factor. The bracket costs vanish for a purely central variation. The ordinary gradient square $\|D\|_M^2$, the solve for the shifted center of the longitudinal Gaussian, the conditional variance of the field and the possible coupling through joint observations all remain. In the free Abelian nearest-neighbor strip a relative angle difference costs $b_1\|\nabla x\|^2/(2d)$ in the scalar angular energy, by minimizing $d$ successive squares at fixed integrated gradient. The constant angle gives no such cost. Even vanishing angular information for that constant gives no statement about a neutral observable's temporal loss. For a nonadditive action on a group product, one must use the actual joint arm integral and Hessian. Nothing here transfers the admitted pure $SU(3)$ history to another group.
+For $J=\operatorname{ad}_Y$ write $C(Y)=\operatorname{tr}(J^*J)$; on $\mathfrak{su}(n_c)$ it equals $2n_c\|Y\|^2$ ([projective transport (2)](../projective-transport.md)) and it vanishes on central generators. With $C(Y)$ in place of $6|X|^2$, the Gaussian strip coefficient and the longitudinal cancellation against Haar are [bridge patches (31)–(32), (48)–(50)](bridge-patches.md).
 
 ## 3. Uniform color transport at arbitrary fixed staples
 
@@ -576,42 +530,7 @@ $$
 
 This bound concerns the one-arm squared change divided by two for **every** conditionally unit row, with the full physical exterior held. Given a fixed $\xi>0$, take $D$ sufficiently large for $\epsilon_D\le\xi/4$ and $t=\xi P_h/(2P_*)$. On at least $1-\xi$ of the determinant-weighted walls the same box then gives loss at least $t$ on each direction. The scale of this lower bound can be as small as ${\rm poly}(N_W)^{-1}\exp(-8\lambda N_W)$ in the witness estimate. The box and $\xi$ are fixed before the original limits.
 
-## 11. An angular redraw moving only Cartan variables
-
-There is a conditional angular implementation of the box lower bound. Use [subgroup refills's two-sample construction, §§2–3](subgroup-refills.md) with the **entire unordered eigenframe** instead of one eigenline. This permits motion along a maximal torus of each active link. The tori are chosen by the conditional samples. They are not fixed color directions in advance.
-
-At each fixed configuration of the retained box exterior, let $\mu(dU)=q(U)dU$ denote the exact normalized Wilson law of the whole first-arm interior link list. Here $dU$ is product probability Haar. Take two independent draws $U,U'$ from this one conditional law, using primes only for this construction. For each free link let $T_e$ be the centralizer of $U'_e U_e^{-1}$ and put $C_e=T_e U_e$. The two given values lie in the same coset. The ratios are regular almost surely by positive absolute continuity, so each $T_e$ is a maximal torus. Neither the centralizer nor the coset changes when the draws are interchanged. Changes of frame conjugate the chosen torus at the initial vertex. Retain the joint label $\mathscr B=((T_e,C_e))_e$ without the relative elements themselves.
-
-The angular update is a two-stage conditional sampler. From the current configuration draw the label by the auxiliary second draw. Then sample the interior from its conditional law given the label and the exterior. In particular both conditional draws after fixing the label have the **same marginal** by symmetry. It follows that for every joint interior reading $f$, at the given exterior,
-
-$$
- \begin{split}
- \operatorname{Var}_{\mu} f
-   &=\tfrac12 E|f(U)-f(U')|^2\\
-   &\le 2E\,\operatorname{Var}(f(U)\mid\mathscr B).
- \end{split}                                                     \tag{33}
-$$
-
-Indeed subtract the common label-dependent mean in the first line and use the square triangle inequality. The new draw at the second stage is independent of the current interior conditional on the label. Its half squared change equals the expectation in the second line **without** the factor two. The kernel leaves the true conditional measure invariant, since it is the product of the label conditional expectation and its adjoint. No error proportional to the number of links or the volume occurs.
-
-For clarity the posterior is different from a restriction of the Wilson density to a prespecified torus. Choose representatives $U_e^0\in C_e$ and write $U_e=t_e U_e^0,\ U'_e=t'_e U_e^0$. In product Haar on the two tori the joint conditional density is proportional to
-
-$$
- q(tU^0)\,q(t'U^0)
-       \prod_e \left|\Delta_e(t'_e t_e^{-1})\right|^2,            \tag{34}
-$$
-
-where $\Delta_e(t)=\prod_{i<j}(z_i-z_j)$ in terms of its defining eigenvalues. In fact before including $q$, change variables from the two link draws to the first and their left ratio. The latter is Haar independent of the first. Diagonalizing the ratio gives the squared Weyl determinant on its torus. For each unordered pair of eigenvalues the two real off-diagonal directions of the infinitesimal conjugation have absolute Jacobian $|z_i-z_j|^2$, yielding the displayed product. Permutations and fixed normalization factors cancel in the conditional density. Haar disintegration of the first link on its coset and translation to $t'$ give (34). The update uses the **first marginal** of (34), integrating $t'$ with its factor $q(t'U^0)$. Simply discarding the Weyl factor may change the sampler.
-
-Applying (33) first at the actual exterior, then at fixed $Z$, then with the determinant weight gives
-
-$$
- \frac{E|D_h^{\rm Cartan}-D_h|^2}{2P_h}
-       \ge \tfrac12 L_{\rm box}
-       \ge \tfrac12\sqrt{P_h/P_*}\,(1-\epsilon_D)_+^{3/2}.       \tag{35}
-$$
-
-On the walls in (32) the same move retains at least half the lower bound for each unit direction of the selected plane. The move changes only torus variables once the label is fixed. It still requires a genuine conditional auxiliary draw to choose that label and does not provide a cheap simulation of a Wilson box. In a direct product an independently sampled second draw would usually move both factors. To move only the simple factor freeze the Abelian one **before** drawing the two samples and apply (33) to that conditional variance. A lower bound for the joint box variance is then insufficient unless the reading belongs to the simple factor or there is another comparison. Even an Abelian group admits the full box redraw, with its maximal torus equal to the group. Thus (35) is a loss under a particular angular update. The positive non-Abelian transport and projected-force estimates are (10), (13) and (20).
+Draw twice from the conditional box law and let $\mathscr B$ list, per link, the centralizer torus of $U'_eU_e^{-1}$ and its coset. Resampling given $\mathscr B$ moves only torus variables and keeps at least half of (28), since $\operatorname{Var}f\le2E\operatorname{Var}(f\mid\mathscr B)$. [Subgroup refills (25)](subgroup-refills.md), a different subgroup move, has coefficient $\gamma\to1$.
 
 ## 12. On typical staples the relative orbit controls a full central part of the one-link draw
 

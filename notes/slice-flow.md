@@ -321,14 +321,7 @@ The fitted lowest-order level falls by a fifth as the box doubles and the measur
 
 ## Reproduction
 
-```
-make gpu PYTHON=.venv-gpu/bin/python        # self-test of the flow program on the GPU
-python controls/slice_flow_table.py         # all tables, certificates and assertions; part of make wilson
-python controls/slice_flow.py --side 16 --beta 6.0519 --replicas 16 --therm 600 --measurements 300 \
-       --gap 20 --nor 3 --seed 5016 --flow-times 1,2,4 --eps-max 0.125 --blocks 10 --out flow_N16_b6.0519.json
-```
-
-The other production runs use the parameters of §2 with seeds 5008, 5012 and 5024, and every stored file records its own parameters. On an RTX 3060 the four runs took 82, 57, 82 and 113 minutes. The second $24^4$ run has seed 5124 and 1200 thermalisation sweeps, took 121 minutes and is stored as `flow_N24_b6.323_s2.json`. The table program joins the replicas of files that differ by a trailing `_s2`. The two larger boxes of §4.6 use `--beta 5.7 --therm 500 --measurements 400 --gap 20 --flow-times 0.25,0.5,1 --eps-max 0.0625` with sides 12 and 16, 32 and 16 replicas and seeds 6012 and 6016. They took 55 and 86 minutes and are stored in the subdirectory `volume`. The run with the longer flow uses `--side 16 --beta 5.7 --replicas 16 --therm 500 --measurements 400 --gap 10 --flow-times 1,2,4 --eps-max 0.125` with seed 6216. It took 80 minutes and is stored in the subdirectory `flowtime`. The table program needs NumPy, and SciPy for the linear programmes and the fits. It checks the weak-coupling calibration, every dual certificate, the fit and bound identities on synthetic data, and six properties of the production family that are printed at the end of its output: the band weight of the flowed and of the unflowed source, the extrapolation (6), the growth of the unflowed variance, the level intervals and the plaquettes. Four more lines check the box scan: equal variance and equal correlation at one step in the three boxes, the fitted level against the published one, and the fall of the lowest-order level. Three check the radius scan: agreement of the two runs at the shared flow time, the bound on the weight below $1/a$ against lowest order at the longest flow, and the rise of the first-moment bound where the lowest-order one falls.
+Commands and stored files are described in [controls](../controls/README.md#spatial-flow-of-one-time-slice). Every stored file records its own parameters.
 
 [i18]: https://github.com/arivero/navstokgap/issues/18
 [f1]: https://github.com/arivero/navstokgap/blob/23bb2c7/notes/finiteness-half-flowed-susceptibility.md#spatial-flow-and-the-continuum-hypothesis

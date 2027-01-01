@@ -43,7 +43,7 @@ Run `make gluon-threshold` with NumPy, SciPy and SymPy. For only the five 16 Dec
 * [null_virial.py](null_virial.py) checks [the null virial note](../notes/null-virial.md). Rational arithmetic and a random search confirm that the vacuum ordering has no energy–momentum support for $b^2R\le P/6$. SymPy verifies the double commutator on free two- and three-body wavefunctions, the Casimir and lowest weight of the internal $sl(2,\mathbb R)$ and the Gaussian packet. Random matrices test the window bound. A NumPy quadrature gives the response, trace and radius of the two-window packets in the free massive scalar. `--fast` uses a coarser grid. *Fable 5.2.*
 * [gap_response.py](gap_response.py) tests a moving low eigenspace, a degenerate thermal spectrum, positive variation with two turns, the midpoint filters and the matching projection. It uses rational enclosures for the free eight-vector crossing. [Spectral transport and the box](../notes/gap-response.md)
 
-The programs run without external ensembles. They give no numerical estimate of the gluonic lower edge in physical QCD. Use `make charge-pdfs` with Pandoc and pdfLaTeX to regenerate the reading copies.
+The programs run without external ensembles. They give no numerical estimate of the gluonic lower edge in physical QCD. Use `make charge-pdfs` with Pandoc and pdfLaTeX for the research notes handled by `render_charge_note.py`. Use `make reading-pdfs` with Pandoc and XeLaTeX for the 17 Markdown sources listed under `READING` in the [Makefile](../Makefile).
 
 ## Two cubes
 
@@ -65,8 +65,6 @@ make check
 * For $\nu_R=\delta_1+R^{-2}\delta_{R^{-2}}$, take $R\to\infty$ at fixed depth first. The subsequent root limit is $1/2$. Reversing the limits gives $1$. A condition on the smallest eigenvalue of each torus can discard a valid limiting estimate.
 
 [pion_frame.py](pion_frame.py) checks the [lower frame and relative Schur bounds](../notes/pion-frame.md) on an exact two-rate model. The least tested slow eigenvalue is $10^{-8}$ and the largest sampled power is $2^{40}$. A separate invisible direction tests why a small residual alone is insufficient.
-
-[shifted_solve.py](shifted_solve.py) checks the [shifted-solve bound on slow weight](../notes/shifted-solve.md) of issue 18. A synthetic spectrum reproduces $(4/9)^{12}=5.94\times10^{-5}$ and shows that a slow weight of $10^{-12}$ is certified only as $1.7\times10^{-8}$. For compact $U(1)$ on a periodic ladder of two plaquettes it diagonalizes link diffusion on the plaquette angles. The lowest rate seen by the exchange difference of the two plaquette energies is 3.17460 at $\beta=8$ and 3.33073 at $\beta=16$, tending to $2\sqrt3$, with weights $1.33\times10^{-3}$ and $1.64\times10^{-9}$. With 144 Wilson words and threshold 2 the least certified slow weight is $1.4\times10^{-7}$ at $\beta=1$ and $7.3\times10^{-4}$ at $\beta=8$, where the true value is zero. This calibrates the certificate at the lattice scale. It gives no residual estimate for the matched four-dimensional source.
 
 ### A whole band can survive the time difference
 

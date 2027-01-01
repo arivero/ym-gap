@@ -90,86 +90,7 @@ $$
 
 This holds even before averaging over the earlier sections and the actual walls. The coefficient is independent of the preparation. It quantifies how much of the loss occurs on separated transactions. The rays need not themselves account for the response if all other information is discarded. We next obtain an integral using color data alone.
 
-## 4. Wilson action cost for an incorrect center lift
-
-Here are details of the short-cycle and chessboard steps in the lead Codex analysis’s center reconstruction argument. They apply under the original Wilson measure, including when observations are later restricted to a pinned region. Let $A$ be any prescribed list of $m$ distinct plaquettes. Then
-
-$$
-       E\exp\left(b\sum_{p\in A} S_p\right)
-                    \le \exp\{C m(1+\log b)\}, \quad b\ge1.      \tag{7}
-$$
-
-For each elementary closed four-cell $C_0$ put
-
-$$
-             F_{C_0}=\exp\left(\frac b4
-                        \sum_{p\in A,\ p\subset\bar C_0}S_p\right).
-$$
-
-Each elementary plaquette lies in exactly four such cells, so the product has the stated exponent. Use the site-plane chessboard inequality for closed cells, as justified in [crossing screening §1](../crossing-screening.md). Reflection fixes boundary links and conditional independence holds on both sides given the two bounding planes. In the repeated array of any **one** cell function, each face occurs with coefficient at most $4(b/4)=b$. Thus the repeated expectation is at most $Z_\Lambda^{-1}$, since the remaining action is nonnegative. Put all links in balls of radius $b^{-1/2}$ about identity to get $Z_\Lambda\ge\exp[-C|\Lambda|(1+\log b)]$, where $|\Lambda|$ counts cells. The chessboard roots are $1/|\Lambda|$, with at most $4m$ nontrivial functions. This proves (7). No reflection of a conditioned slab law is used.
-
-Lift each observed projective edge matrix arbitrarily and measurably to $SU(3)$. The true oriented plaquette matrices differ from these base matrices by central face multipliers. These satisfy Abelian closure on every elementary cube because they are the coboundary of link phases. On the faces within cube adjacency distance six of a root in four dimensions, choose a multiplier list minimizing the sum of the lifted face costs, imposing closure on the complete cubes there. For a spatial section only, use distance four and spatial cubes. Break ties deterministically. Compare with the true multipliers. If the root is wrong let $A$ be the component of nontrivial differences containing it, with faces adjacent when sharing a cube. Flipping back the whole component is feasible. A complete cube touching this component has all its nonzero differences inside that same component. Thus the true cost on $A$ is at least the fitted cost there. At each disagreement,
-
-$$
- S(U)+S(zU)=6-\Re\operatorname{tr}((1+z)U)\ge9/2,\qquad
-                   z\in Z_3\setminus\{1\}.
-$$
-
-Indeed $1+z=-z^2$, and $\Re\operatorname{tr}V\ge-3/2$ for $V\in SU(3)$, by minimizing $2\cos((a+b)/2)\cos((a-b)/2)+\cos(a+b)$ in the eigenangles. The true cost on $A$ is at least $9|A|/4$.
-
-**Short cycles in four dimensions.** If $|A|\le6$, every face of the component is within five steps of the root. All cubes touching it are complete in the stencil. The dual chain consists of squares with a closed boundary modulo three. Pick a square $P$ and on each side $e_i$ another supported square $Q_i$, possible by closure. They are distinct since two unit squares sharing two edges coincide.
-The far edge $e'_i$ of $Q_i$ parallel to $e_i$ is disjoint from $P$. No other $Q_j$ contains $e'_i$. For adjacent $j$, a square at $e_j$ having any edge parallel to $e_i$ lies in the plane of $P$, and both of its parallel edges touch $P$. For opposite $j$, the coordinate perpendicular to $e_i$ in the plane of $P$ stays at the opposite end or extends farther outward. Thus the four distinct $e'_i$ require the four sides of a single remaining square. Its axes agree with those of $P$. Its width one in each axis excludes any coplanar extension of the $Q_i$, and all four displacements have to be the same unit normal. These are precisely the six faces of one elementary cube. Closure fixes the coefficients up to a common oriented sign. Dually the discrepancy consists of the six plaquettes about one link, all changed by the same $z$ when oriented along the link.
-
-**Short cycles in a spatial section.** If $|A|\le4$, the dual graph of the component has no univalent vertex. It contains a cycle, whose length must be at least four on the cubic lattice. Equality forces one elementary square with a common oriented coefficient. This gives the four plaquettes about one spatial link.
-
-The conclusions use fixed neighborhoods on lattices sufficiently large that the stencils do not wrap. If the private region ends at a pin, use the known exterior projective links to complete the stencil. In the application to a private spatial layer both wall tori and the opposite spatial half are retained.
-
-## 5. The star energy and the single-section bound
-
-We give the lead Codex analysis’s local action argument to specify exactly which data the estimate needs. Let $d=6$ in the full problem and $d=4$ in one spatial section. Orient the $d$ plaquettes at the common edge, taking $z=e^{2\pi i/3}$ by conjugating matrices if necessary. Write $U_i$ for the actual matrices, $t_i+i s_i=\operatorname{tr}(e^{i\pi/3}U_i)$.
-The eigenvalues after the scalar multiplication are $e^{ia}, e^{ib'},-e^{-i(a+b')}$. For $x=\cos((a+b')/2)$, $y=\cos((a-b')/2)$ one has $t=1+2x(y-x)$, $s=2\sin((a+b')/2)(y+x)$. When $t>1$ set $u=x/y\in(0,1)$. Then
-
-$$
-        (t-1)/s^2\le u/[2(1+u)^3]\le2/27.
-$$
-
-Thus $t\le1+2s^2/27$ always. By the component comparison the actual star costs at least the maximum of the two totals,
-
-$$
- \sum_i S(U_i)\ \ge\ \frac{5d}{2}
-        -\frac1{27}\sum_i s_i^2 +\frac{\sqrt3}{2}\left|\sum_i s_i\right| .
-$$
-
-Each nonopposite pair of the transverse unit directions gives a cube containing both plaquettes, with four other faces. All these outer faces are distinct. Two caps have the common edge coordinate fixed at either end and the other two directions specified with their signs. The remaining two faces contain the common edge direction translated one step in one of the specified transverse directions, with the other direction and its sign prescribed. These descriptions recover the cube and face. There are 48 outer faces in four dimensions and 16 in three. The two plaquette matrices are based and oriented along the same edge. Cancelling it and filling the remaining loop with the four faces gives by the triangle inequality and Cauchy
-
-$$
- \sum_{\rm outer} S_p \ge
- \frac18\sum_{i\sim j}\|U_i-U_j\|_{\rm HS}^2
- \ge \frac1{24}\sum_{i\sim j}(s_i-s_j)^2
- \ge \frac{d-2}{24}\sum_i(s_i-\bar s)^2.
-$$
-
-Here $i\sim j$ counts unordered pairs on the complete graph minus opposite pairs. Subtracting the matching costs at most twice the centered sum of squares. Since $(d-2)/24>1/27$ and $|\bar s|\le3$, the actual star and outer costs total at least $5d/2$.
-
-In the spatial case use the true temporal surroundings without reading them. The four star plaquettes each have a cube above and below. For each sign one temporal face $c$ containing the common edge is shared by all four cubes. All the remaining four faces $O_i$ per cube besides the original $p_i$ and $c$ are distinct across the cubes. None was used in the in-section cost. Filling $p_i$ by the other five faces gives
-
-$$
- S_{p_i}\le\left(\sqrt{S_c}+\sum_{p\in O_i}\sqrt{S_p}\right)^2
-            \le 8\left(\tfrac14 S_c+\sum_{p\in O_i}S_p\right).
-$$
-
-The two temporal signs therefore cost together at least $\tfrac14\sum_i S_{p_i}\ge9/4$. The root error implies a true cost of at least $49/4$ for this star and its surroundings. A component of five or more already costs at least $45/4$. Similarly a full four-dimensional star costs at least 15 and any larger component costs at least $63/4$.
-
-There are boundedly many possible lists in a fixed stencil. Apply (7), Markov's inequality and a union bound. Under the original measure, the probabilities of *any* wrong plaquette satisfy
-
-$$
- \begin{split}
- \epsilon_4&\le C_R a^{-4}e^{-15 b+O(\log b)},\\
- \epsilon_3&\le C_R a^{-3}e^{-45 b/4+O(\log b)}
- \end{split}                                                     \tag{8}
-$$
-
-on the whole four-torus and on the two prescribed spatial sections, respectively. Both go to zero at fixed $R$, since $165/(4\pi^2)>4$ and $495/(16\pi^2)>3$. The second assertion is uniform over the choice of a deterministic pair of times, including choices depending on the regulator. It requires no simultaneous union over all possible time pairs.
+The action tail, the six- and four-face classification and the one-section error are [center reconstruction](../center-reconstruction.md) (12), §§2–4 and (15); write $\epsilon_4,\epsilon_3$ for the errors in its (1) and (15), for two sections fixed in advance. At a pin, known exterior projective links complete the stencil. For SU(2) the pair cost is four. Equation (7), cited in what remains, is in the [earlier version](https://github.com/arivero/ym-gap/blob/c449cd97ba747698896aa2d083cde789a889be26/notes/wilson/projective-collars.md?plain=1#L93-L172).
 
 ## 6. Spatially separated orientation data and the two boundary phases
 
@@ -184,68 +105,7 @@ determine the linear conjugation by $U_\gamma$ on this space. Equality of all pr
 
 On each of the two new planes, for every free spatial edge $e=(x,y)$, take a straight run of length $s+a$ beginning with that edge and its length $s$ subrun beginning at $y$. Reverse the edge first when needed to provide room in the normal interval, with $2(s+a)<H$. Use the same endpoint frames for all runs. The two projective matrices from (9), multiplied with the second inverted, give the projective matrix of the edge in its endpoint frames. Every individual run joins sites at positive physical distance. These observations contain the rays of §3 by multiplication, with fixed wall frames. They resolve a joint array with a growing number of entries. A single isolated long transporter would have a nearly Haar marginal.
 
-Take two histories with common retained data and readings (9). Align their projective frames by a site gauge transformation chosen to be identity on the fixed wall vertices. On the complement of the two error events in (8), the linkwise center ratio $z_e$ is closed on each spatial section. Indeed one can carry out the face decoding in the measured frames and the resulting lifted plaquette matrices coincide. Their traces and costs are unchanged by this choice of frames. The retained opposite half supplies any missing stencil faces.
-
-On the private cylinder $[0,H]\times\mathbb T^2$, $z$ equals one on the wall edges. Its two absolute periods vanish by deforming the two generating loops to the first wall. Thus it is a site coboundary, with potential chosen one at the first wall. Its potential is constant on the second wall but need not be one there. Equivalently there is just one possible center factor $z_+$ or $z_-$ on every crossing from the first to the second wall in the corresponding section. Separate neutrality under these two changes suffices for (9) alone.
-
-The predictions in [ward pairs (41)](ward-pairs.md) of gauge-invariant sources at fixed $Z$ have **simultaneous** neutrality. Apply the same constant center site gauge at the second wall for all times in that arm, leaving the other vertices unchanged. Every wall link is fixed and one private Gibbs integral changes variables without changing its action or source. Its two input sections receive the same crossing phase, which therefore leaves the predicted row unchanged. The centered rows and $D_h$ inherit the property. This argument alone gives no independent invariance under the two phases. The older data used subsequently in (1) need not be changed to infer this property of the function $D_h$.
-
-To cover simultaneous neutrality with only spatial measurements and the known walls, add one **interference** reading. Identify the endpoints of straight through-lines $U_+$ and $U_-$ at the same transverse position on the two sections by the known temporal transports on the walls. Thus they act between the same two endpoint frames. For a fixed terminal unit vector $v$, measure the output ray
-
-$$
-                        [(U_++U_-)v].                           \tag{10}
-$$
-
-Its nine transition probabilities use the normalized sum. Both terms acquire the same scalar under a common phase. For each of the three possible relative lifts use a representative $u+\omega^j w$, where $u=U_+v,w=U_-v$, $\omega=e^{2\pi i/3}$. These rays are distinct when $u,w$ are linearly independent, which holds almost surely by Haar absolute continuity. Thus (10) detects exactly the missing relative phase. It is an interference of two fundamental amplitudes. It cannot be computed from the adjoint matrices on the separate planes.
-
-One can choose a well-separated test with high probability. Use the first of a grid of $J$ transverse positions at spacing at least $3a$ with $|\langle u,w\rangle|\le1/2$, a choice measurable already from (9). At each such position distinct candidate rays have squared sine of the angle
-
-$$
-      \frac{3(1-|\langle u,w\rangle|^2)}
-             {\|u+\omega^j w\|^2\|u+\omega^k w\|^2}
-                                      \ \ge\ 1/4 .
-$$
-
-Freeze all but the straight normal columns on the plus plane. The conditional products are independent with the Haar lower part of §3 with $H$ replacing $s$. The chance of no qualifying position is at most $e^{-cJ}$ for small $a$, even conditionally on the other links. Use the first column as fallback, with exact discrimination almost surely. This selection makes no additional demand on a phase measurement at other positions.
-
-## 7. A color integral for the actual normalized loss
-
-Let $B_0$ consist of (9) on the runs, with (10) for the jointly neutral problem. Write $\nu_c$ for its actual conditional law, and $G_c(b_0)=E[F\mid c,B_0=b_0]$. Set
-
-$$
- {\cal I}_{\rm sep}(F)=\frac12\int dP(c)
-   \iint_{\rm sep}|G_c(b_0)-G_c(b'_0)|^2\,d\nu_c(b_0)d\nu_c(b'_0).
-                                                               \tag{11}
-$$
-
-Here separation is the positive-area condition of §3, read from the projective matrices. For any gauge-invariant $F$ neutral in the indicated sense,
-
-$$
- (1-2q_a)\left[L(F)-2\|F\|_4^2\sqrt{2\epsilon_3}\right]_+
-                \le {\cal I}_{\rm sep}(F)\le L(F).               \tag{12}
-$$
-
-Indeed the unrestricted integral is $L(F)-E\operatorname{Var}(F\mid\mathcal C,B_0)$ by orthogonal projection. For the subtracted term draw two independent histories given $\mathcal C,B_0$. Their unconditional marginals are the actual Wilson law. If neither has a wrong decoded face then §6 gives equality of the two readings. The half squared difference on the exceptional union is at most $|F|^2+|F'|^2$, and Cauchy gives the error in (12). Apply (6) to the conditional means to restrict the integral to separated arrays. Thus the loss with full readings retained in the integrand has a preparation-independent **relative** estimate (6). Upon reducing the integrand to color data there is also the indicated small additive error.
-
-For the specified $D_h$, [ward pairs (49)](ward-pairs.md) gives $\|D_h\|_4^2/P_h\le{\rm poly}(N)e^{8\lambda N}$ on the indicated tails. It follows at each fixed preparation, uniformly for the allowed deterministic choices of $h$ with the fixed physical lag, that
-
-$$
- \frac12\left(1-\frac{P_r}{P_h}\right)-o(1)
-      \ \le\ \frac{{\cal I}_{\rm sep}(D_h)}{P_h}
-      \ \le\ 1-\frac{P_r}{P_h}.                                  \tag{13}
-$$
-
-Take the fine limit first at fixed period and fixed quadratures. Only then take the large-period limit and subsequently vary the preparation. Equation (8) was used on ordinary Wilson events *before* weighting by the determinant, with (49) controlling precisely this change of law. The bound is stable at fixed $N$ when the temporal loss is small. A quotient by a lag loss which itself tends to zero cannot be justified by this additive estimate.
-
-## 8. Pinned slabs and the remaining physical question
-
-The full result (8) gives a different option for arbitrary pinned slabs. Supply the projective links in the private region and raw links in the retained exterior, all in consistent frames. Denote the region with its boundary by $Y$ and its pinned subcomplex by $A$. On success, two histories with these same data have a center ratio closed on $Y$ and one on $A$. The freedom modulo gauges fixed at the pins consists of relative flat classes $H^1(Y,A;\mathbb Z_3)$. In particular all readings invariant under such changes, including center-neutral closed Wilson products, satisfy the conditional variance bound in §7 with $\epsilon_4$ in place of $\epsilon_3$. This need only hold after averaging over the original pins. There is no uniform statement about the rare-event probability for arbitrary prescribed exteriors.
-
-If $A$ is connected and its loops generate all periods of $Y$, then the center ratio is the gradient of a site phase equal to one on $A$. Integrate from a fixed pinned vertex to prove path independence and use paths in $A$ to check the pinned value. This applies to the actual private time arc $[r,R-r]\times[0,H]\times\mathbb T^2$ with both earlier cuts and the two full walls, as the transverse periods lie on one fixed wall. It removes any need for (10) at the price of reading more projective data.
-
-For this option one may again use spatially separated paths, now between the two earlier sections. Go up a temporal column from $+r$, take a run of length $s+a$ at time $t$, and continue up the terminal column to $R-r$. Also measure the corresponding run of length $s$ with the same terminal column. In their ratio the continuation cancels, leaving the edge in the frame transported from $+r$. A run at $+r$ itself gives each through-column matrix modulo the center, since that spatial run is already known. Fixing temporal gauges from $+r$ up to the last step therefore reconstructs the projective data modulo site gauges fixed at the pins. On wall columns the transformations between any two such histories are identity throughout because the temporal links coincide.
-
-The lower bound sought in the mass-gap argument would require a positive amount of (11) in units of $P_h$, uniformly as the soft preparation changes. Equations (6) and (13) say where the existing loss occurs and what measurements suffice to see it. They allow both the response and the unrestricted lag loss to become small together. A proof still has to force scalar change under a refill **preserving the earlier sections**. The box estimate in [conditional pair angular (28)](conditional-pair-angular.md) may intersect those sections and does not provide that lower bound.
+An earlier protocol read only the two new sections, fixed their relative center phase by an interference reading of two through-lines, and recovered the loss up to an additive error of order $\sqrt{\epsilon_3}$. The anchored collar of §18 uses projective data alone, on bands of $La$, and (40) replaces that integral; details are in the [earlier version](https://github.com/arivero/ym-gap/blob/c449cd97ba747698896aa2d083cde789a889be26/notes/wilson/projective-collars.md?plain=1#L187-L248). Equation (11), cited in what remains, is there too.
 
 ## 9. A pure SU(2) distinction on a physical sheet
 
@@ -373,106 +233,11 @@ To see this use $\Delta D^+$ first. Both advanced readings are fixed off the out
 
 When choosing $h$ in [ward pairs (44)](ward-pairs.md) one may include the forward native log increment in the minimization, omitting the final mesh point. The same monotonicity sum gives $\rho/P_h\le C\lambda a$. For all angular sectors (19) then has error $O(\lambda a+\eta_a)$ in units of $P_h$, with no division by a possible small $L$. Thus the orientation distribution of any limiting positive change is spread over all the Haar sectors. Equation (18) shows why such a distribution cannot alone imply a large scalar coupling to these individual channels. In (11) it is the **joint** set of overlapping projective readings which determines the scalar, including the relative phase when required.
 
-## 12. An absolute bound at finite spacing
+**Closed route: a lower bound on the Ward-pair loss from the integrated kinetic kernel.** One outward step dominates only $c_0=\exp(-6bn^3)$, $n=R/a$, so the resulting loss of order $Mc_0$ vanishes in the mesh limit at fixed period ([calculation](https://github.com/arivero/ym-gap/blob/c449cd97ba747698896aa2d083cde789a889be26/notes/wilson/projective-collars.md?plain=1#L376-L400)).
 
-For comparison there is a preparation-independent scalar lower bound at finite regulator. Its coefficient goes to zero much too fast to give a physical bound. Write $n=R/a,\ m=n/2,\ M=T/a$ and consider the conditional chain of moving spatial pairs from $r$ to $h$ at fixed walls. Assume $m\ge3$, the two fronts do not meet at the antipode, and use integer lags. At one outward step integrate the private temporal links on the two crossing slabs holding both spatial pairs fixed. Their only action terms are the joining kinetic plaquettes. A temporal link on either wall is fixed.
+Keeping in addition the center corrections $\delta_p$ read from the interference $[(I+U_p)U_\gamma v]$ made that integral equal to $L_{\rm sep}(F)$ exactly, at entropy $H_{\widehat P}(\delta)=o(1)$; proof in the [earlier version](https://github.com/arivero/ym-gap/blob/c449cd97ba747698896aa2d083cde789a889be26/notes/wilson/projective-collars.md?plain=1#L402-L430).
 
-Let $A$ count the active kinetic faces, excluding wall-only faces. In each slab use the normal chains of faces joining consecutive private temporal vertices at $x_1=1,\ldots,m-1$, in native coordinates. Let $f$ be the number of chain faces. Over the two fronts,
-
-$$
- A=2(3m-2)n^2,\qquad f=2(m-2)n^2,\qquad A-f=2n^3 .
-$$
-
-Integrating the chain factors alone gives $z_b^f$, $z_b=\int e^{-bS(g)}\,dg$. Indeed deleting any leaf gives one factor regardless of the adjacent link and of the two fixed spatial links. Under that chain measure the variables in distinct chains are independent and every one-site marginal is Haar, by pruning to the specified vertex. Each omitted active face connects two different chains or one chain to a prescribed wall. Hence its expected cost under the chain measure is exactly three. By Jensen for the lower bound and nonnegativity for the upper, the full integrated joining factor $K(x,y)$ between the two spatial pairs obeys
-
-$$
-             z_b^f\exp(-6b n^3)\le K(x,y)\le z_b^f.             \tag{20}
-$$
-
-At each step the actual conditional density of the next pair $y$ given the previous pair $x$ is proportional to $K(x,y)B(y)$, where the nonnegative $B$ includes all outer arc and newer spatial factors. Thus it dominates $c_0=e^{-6b n^3}$ times the probability proportional to $B(y)$, independently of $x$. The squared prediction norm on centered functions contracts by at least the loss $c_0$. For clarity, write the conditional law as $c_0\nu+(1-c_0)\nu_x$. For a function $g$ with zero unconditional mean at the given walls, the variance of its conditional mean in $x$ is at most $(1-c_0)^2 E_x\int|g|^2d\nu_x\le(1-c_0)E|g|^2$. The estimate is valid at each step with its own outside factor and marginal. Iterating and then tensoring for the two private arms yields
-
-$$
- \frac{L_{\rm sep}(D_h)}{P_h}\ge
- (1-2q_a)_+\,[1-(1-c_0)^M],\qquad
-             \frac{P_r}{P_h}\le(1-c_0)^{2M}.                    \tag{21}
-$$
-
-The first bound uses centering in one arm with the entire opposite history fixed, followed by (6). The second uses double centering and (41) of the Ward-pair analysis. The same one-arm contraction applies to any centered preparation at that geometry. In particular (21) is a direct bound on the actual squared changes, without subtracting the recovery error from (12). The factor $M c_0$ vanishes in the first physical limit. A surviving lower bound must avoid this extensive worst-case comparison.
-
-## 13. Exact angular readings with vanishing additional entropy
-
-One may remove the recovery error from (12) if one keeps a small additional amount of information from fundamental interference. We count the information in the retained label. This protocol still interrogates many physical paths and assumes exact probabilities.
-
-For each spatial face $p$ on the two new sections take a straight run $\gamma$ starting at its basepoint with physical length $s$ as in §6. Use the already observed frame data. Compare the output directions of the coherent sum of the run and the run with one plaquette prefixed,
-
-$$
-                       [(I+U_p)U_\gamma v].                      \tag{22}
-$$
-
-If $\widehat U_p$ is the lift returned by §4 in these frames, write $U_p=\delta_p\widehat U_p$. Evaluate the three candidate rays using $I+\omega^j\widehat U_p$, choosing a terminal input from (9) whose transported ray is not an eigenline of $\widehat U_p$. Such a choice can be made from the projective readings alone except when $U_p$ is scalar, an event of zero Wilson probability. Indeed a unitary having all the transported basis rays and their pairwise sums as eigenlines is scalar. For the chosen input the two vectors in the sum are linearly independent. Its three possible output directions are distinct, regardless of the choice of lift of $U_\gamma$. Thus (22) gives the correction $\delta_p\in Z_3$. Only the array $\delta$ is retained in addition to $B_0$. One may omit faces already determined by the exterior.
-
-As in §6, all the face lifts, the projective edges and the joint relative phase determine the two new sections up to the allowed gauges and simultaneous center change. For these gauge-invariant, simultaneously neutral preparations, (11) with $B_0$ augmented by $\delta$ therefore equals $L_{\rm sep}(F)$ exactly. In particular (6) and (21) apply with no additive error, including for varying preparations. The coherent summation in (22) uses fundamental amplitudes. Each constituent connects two spatially separated sites and neither uses temporal masks.
-
-Let $m_0\le C_R a^{-3}$ be the number of face labels and $J_0=\#\{p:\delta_p\ne1\}$. The error bound at one root is $p_0=\exp[-45 b/4+O(\log b)]$. Two roots with disjoint enlarged stencils have joint error at most $p_0^2$, enlarging the constant in $O(\log b)$ if needed. Indeed apply (7) to the union of the two disjoint lists of true faces witnessing their errors. This is a joint action estimate and uses no independence assumption. There are only boundedly many overlapping stencils per root. Thus
-
-$$
-             E J_0^2\le C(m_0p_0+(m_0p_0)^2).
-$$
-
-For $d\widehat P=|D_h|^2\,dP/P_h$ the mean $\bar j=E_{\widehat P}J_0$ satisfies $\bar j\le(\|D_h\|_4^2/P_h)\sqrt{EJ_0^2}$. At a fixed experiment [ward pairs (49)](ward-pairs.md) bounds this prefactor. Subadditivity of Shannon entropy and concavity of binary entropy $H_2$ now give
-
-$$
- H_{\widehat P}(\delta)
-   \le m_0 H_2(\bar j/m_0)+\bar j\log 2
-   \le \bar j\log(2e m_0/\bar j)=o(1).                            \tag{23}
-$$
-
-The right side is zero at $\bar j=0$. The decay is a positive power up to logarithms by (8). The same estimate holds in the original law, and conditioning on the existing data can only reduce the entropy. The rarity statement uses the prescribed order of limits. It does not impose any moment bound on a preparation selected across all mesh sizes and physical masses at once.
-
-## 14. Projective box weights on a fixed twist sector
-
-This section checks the lead Codex analysis’s bounded ambiguity construction. Sections 15–17 give consequences for the physical box test. Write $V$ for the number of sites of a periodic four-box, with all side lengths even and sufficiently large. Use $G=SU(N)$, $S(g)=N-\Re\operatorname{tr}g,\ b=\beta/N,\ \omega=e^{2\pi i/N}$. Write $A_e\in G/Z_N$ for each projective link and choose any Borel lifts. The resulting matrices $U_p(A)$ of the faces are based in consistent orientations. A twist is a closed two-cochain with periods $\tau\in H^2(\mathbb T^4;\mathbb Z_N)$. Varying the center choices of the links adds exact face cochains. For normalized Haar measures the unnormalized partition integral is
-
-$$
- Z(\tau)=N^{-3V+3}\int dA
-       \sum_{\substack{dv=0\\ {[v]}=\tau}}
-        \exp\left[-b\sum_p S(\omega^{v_p}U_p(A))\right].          \tag{24}
-$$
-
-Indeed each admissible face choice has $N^{V-1+4}$ preimages among the $N^{4V}$ link choices, counting site gradients and four periods. This also applies at composite $N$.
-
-Let $c=N\sin^2(\pi/N)$. Two distinct center lifts of a face have summed cost at least $2c$. For the nearest phase use $\det(e^{i\pi/N}U)=-1$, for which the real trace is at most $N\cos(\pi/N)$. At a maximum subject to the determinant constraint the eigenangles have the same sine. If their cosines have both signs the sum is at most $N-2\le N\cos(\pi/N)$, and a common eigenangle gives the asserted bound directly. For any phase at distance $2\pi j/N$, $2\le j\le N/2$, the bound $N\cos(2\pi/N)$ on the averaged real trace suffices.
-
-Take $K=11c$. On each radius-60 ball of faces in the cube adjacency graph, consider all assignments closed on the complete cubes with total cost below $K$. For each root mark its possible center labels. Reject empty sets. A root with more than one possibility is called ambiguous. Suppose first that the true assignment in (24) has cost below $K$ on every ball. Each witness on its ball differs from the true assignment on at most ten faces, by the pair bound. For an ambiguous $p$ choose a witness differing at $p$. Its difference component $C_p$ through $p$ has all incident cubes present, and has size between six and ten by §4.
-
-If $d(p,q)\le20$ and $C_p,C_q$ are disjoint, the $p$-witness must equal truth on $C_q$. Any discrepancy there is at most 29 steps from $p$, so its entire component is interior and gives a second set of at least six errors. The same holds in reverse. The two witnesses now disagree on at least 12 faces within both balls. This would cost at least $24c>2K$, a contradiction. Consequently any such pair of ambiguous roots has $d(p,q)\le18$. In particular no connected component of ambiguous faces reaches ambient distance 19 from any of its members. One may reject a component reaching this shell by a bounded neighborhood test.
-
-At all remaining $A$, impose the unique labels on the inactive faces. Check closure also on cubes with no ambiguous face. On each component sum the Boltzmann weights on its faces over all assignments satisfying closure on the incident cubes, rejecting an empty sum. The cost cap is no longer imposed in this sum. No cube meets two distinct components. Any two solutions differ by closed cochains supported on bounded components. Each such difference is exact, since its dual two-cycle fits in a contractible cubical box and can be filled there with coefficients in $\mathbb Z_N$. Thus the components may be summed independently and all solutions have the same periods.
-
-Write $W(A)$ for the product of the inactive factors and these sums, putting zero on rejected arrays. To write it as local translates assign a component's sum to the power $1/|C|$ at each of its members. One can choose the component minimizer to give a local representative $v^*(A)$. A tie of distinct solutions gives a nonconstant real-analytic equation in raw lifts on each of finitely many center branches. Distinct face terms are orthogonal under product Haar, by integrating an unshared edge, and each term of a nonzero difference has positive squared norm. Hence ties have measure zero. A deterministic convention suffices there. Changing the original lift section changes the face labels by an exact cochain and preserves the weights and periods.
-
-This is a nonnegative finite-range weight on projective links. **To restrict the flux** in (24) also require $[v^*]=\tau$. Local feasibility alone does not impose that condition. Projectively commuting clock and shift holonomies, scaled to determinant one, give a flat projective example with a nontrivial period. Summing all twists needs no period restriction. Put
-
-$$
-           W_\tau=\int W(A)1_{\{[v^*]=\tau\}}\,dA.
-$$
-
-Every true good assignment survived the reduction, and every assignment in the reduced sum is genuine.
-
-## 15. Absolute errors for twists
-
-For $b\ge1$ and fixed rank the following bound is uniform over the twists,
-
-$$
-   0\le Z(\tau)-N^{-3V+3}W_\tau
-       \le C V(1+b)^C e^{-Kb} Z(0).                              \tag{25}
-$$
-
-To see this it suffices to bound the unnormalized weight of a violation at one ball. Multiply by $\exp(b\sum_{p\in B}S_p)$, using the twisted costs in the ball, then pay $e^{-Kb}$. The remaining integral is the original twisted partition with a bounded list of plaquette interactions deleted.
-
-Cut on a coordinate plane and its opposite. Choose the twist sheet representative so that the components not involving this coordinate are static in it. The components involving this axis can be placed in the last step of one half, as a center-cut transformation on the ending boundary links. Indeed shifting the boundary links by the corresponding flat cochain changes just these joining factors and leaves all tangential plaquette terms invariant. It preserves Haar and also works for a subset of deleted factors. Reflection Cauchy applied to the two half amplitudes therefore bounds this integral by the geometric mean of two doubled integrals with those twist components removed. Each doubles at most the number of deleted factors. A tangential interaction on a cutting plane is split equally between halves, with a deleted one omitted on both. Repeating in the coordinate axes gives only untwisted integrals with at most $16|B|$ deletions. The quarter-cell proof (7) bounds each by $(1+b)^{C|B|} Z(0)$. This proves (25) on summing over roots. The proof does not assume reflection positivity of the original fixed twisted probability.
-
-If $b=(\kappa_N+o(1))\log(1/a)$, $\kappa_N=11N/(12\pi^2)$, then $K\kappa_N>4$ for every $N\ge2$, using $N\sin(\pi/N)\ge2$. The error coefficient tends to zero on any fixed physical box. At $N\ge4$ one may instead take $4/\kappa_N<K<6c$ since $6c\kappa_N\ge44/\pi^2>4$. Then even a single ambiguous face is excluded on the good event. At $N=3$ the same exclusion holds for $4/\kappa_3<K<15$ by §5 applied to both lifts on the common star and its outer faces. On a bounded contractible patch any closed assignment is realized by link phases, so the common-edge filling is legitimate for either witness.
+Take $G=SU(N)$, $\omega=e^{2\pi i/N}$, $V$ sites and $b=(\kappa_N+o(1))\log(1/a)$, $\kappa_N=11N/(12\pi^2)$. Use the twisted integral $Z(\tau)$, the finite-range weight $W$, a local representative $v^*$ of its period class and the errors of [center reconstruction](../center-reconstruction.md) (26), §11.2, (29)–(30), $K=12c_N$; write $W_\tau=\int W1_{[v^*]=\tau}dA$ and $\epsilon$ for that error. Equations (24), (25), cited in what remains, are in the [earlier version](https://github.com/arivero/ym-gap/blob/c449cd97ba747698896aa2d083cde789a889be26/notes/wilson/projective-collars.md?plain=1#L432-L475).
 
 ## 16. Comparing the positive sector and a matched phase
 

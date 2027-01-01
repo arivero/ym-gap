@@ -16,63 +16,33 @@ $$
       =\left(\frac{Z}{4\pi^2 M^4 L}\right)^{1/4}.\quad}                 \tag{1}
 $$
 
-Here $\mathcal F^2$ is the vacuum energy density in the rigid algebra normalization. Equality for the coefficient needs control of other channels. Positivity gives a one-sided test without saturation. This differs from [the earlier edge equality](charged-threshold.md) and from the [four-Goldstino test of a neutral insertion](https://github.com/arivero/dualsm/blob/d17fee3fb0b9daa50982ab98830f0578edeb7a9c/papers/GOLDSTINO-CALIBRATION.md). Equation (1) uses one massive pole in a **fermionic** correlator and no bosonic pole ansatz. Sections 1 and 2 give an independent check and an improvement of the explicit-breaking test. Sections 3 and 4 derive (1) and a restriction on causation.
+Here $\mathcal F^2$ is the vacuum energy density in the rigid algebra normalization. Equality for the coefficient needs control of other channels. Positivity gives a one-sided test without saturation. This differs from [the earlier edge equality](charged-threshold.md) and from the [four-Goldstino test of a neutral insertion](https://github.com/arivero/dualsm/blob/d17fee3fb0b9daa50982ab98830f0578edeb7a9c/papers/GOLDSTINO-CALIBRATION.md). Equation (1) uses one massive pole in a **fermionic** correlator and no bosonic pole ansatz. Section 1 recalls the local theorem and links to the independent check. Section 2 improves the explicit-breaking test. Sections 3 and 4 derive (1) and a restriction on causation.
 
 ## 1. Check of the local theorem
 
 Retain the Hilbert space, forward cone, unique zero direction, common domain of graded local tempered fields, adjoints, and density of compact word vectors in [gluon-threshold §§1–2](gluon-threshold.md). Center the compact word $G$, assume $P_{[0,M)}G\Omega=0$, and write $P_a=P_{[0,a]}$. The argument below concerns one vacuum of the matter theory. The [November assessment, pp. 1–3](https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/docs/assessment-1.pdf) separates reconstruction and a gap. Its pure-gauge existence statement provides no supersymmetric matter current. The [massive target, fields](https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Target/Labels.lean#L186-L191) supplies an epsilon-contracted baryon label. A normalized current is extra data.
 
-### Recovering the forbidden slab
-
-Use the causal construction of [PionGap §2](https://github.com/arivero/piongap/blob/187f483bf446d00005f8df71a064ec71d02ecfd0/papers/energy-density-gap/paper.md) and [charge §1](charge.md). A useful way to check the geometry is to slice the auxiliary wave by the additional spatial coordinate $s$. For tempered $u$ supported in $|\mathbf x|\le |t|+R$ suppose its transform with time kernel $e^{-iwt}$ vanishes at $D-|\mathbf k|<w<M$, $0\le D<M$. Convolve in frequency inside an $\epsilon$ ball in the sum norm. One may use the infinite convolution of uniform laws of widths proportional to $j^{-3/2}$ in each variable. For large time the first $\lfloor c\,|t|^{2/3}\rfloor$ factors of the Fourier product each cost at most $1/2$ after adjusting the constant. Splitting into residue classes before differentiating retains this decay for each derivative.
-
-Multiply the smoothed inverse transform by $\cos(s\sqrt{t^2-|\mathbf x|^2})$ on the support. The growth on a slightly thicker cone is at worst a polynomial times $\exp(C_s\sqrt{1+|t|})$ for bounded $s$. Fourier transformation gives a smooth wave in time $w$ with spatial variables $(\mathbf k,s)$, with zero normal data and zero values on the initial open strip at $s=0$ reduced by the smoothing margin. Local zero extension and [Holmgren–John, Theorem 1.6](https://arxiv.org/pdf/2307.02155#page=6) apply there. The normal is spacelike and noncharacteristic.
-
-For $D+\epsilon<d<h<M-\epsilon$ and a target momentum $\mathbf k_0$ with $|\mathbf k_0|<h-d$, join $(d-P,\pm P\mathbf e,0)$ to $(h,\mathbf k_0,0)$ with $P$ large. These timelike segments have $w+|\mathbf k|\ge\min(d,h-|\mathbf k_0|)$ throughout. Each open diamond is zero. Indeed, in the segment rest frame start in a zero cylinder at radius $r_0>0$ and use the spherical harmonics of degree $l$. The radial equation is a wave equation in $(r,w)$ with lower order coefficients bounded on $r\ge r_0$ for fixed $l$. The energy of the function and its first derivatives on the time segment shortened by $r-r_0$ at each end has nonpositive boundary flux and derivative bounded above by a constant times that energy. Zero initial data give the assertion for every harmonic.
-
-At $W>d$ close to $d$, the diamonds together cover any closed spatial ball centered at $(\mathbf k_0,0)$ of radius $\rho<h-W$ for sufficiently large $P$. For each point choose the earlier endpoint with nonnegative signed projection on its momentum. The squared distance to that endpoint in auxiliary space is at most $P^2+(|\mathbf k_0|+\rho)^2$, below $(P+W-d)^2$. The later endpoint covers the ball by construction. Ordinary wave propagation in both directions from $W$ proves vanishing at $|w-W|<\rho$ at its center. Removing strict margins gives the slab $2D-M<w<M$. Outside $|\mathbf k_0|<M-D$ the original strip suffices. No uniqueness across a null surface enters.
-
-### Both orderings
-
-Localize a bra in an energy-momentum patch $(e,\mathbf p)$ of radius $\eta$ in each variable. For the commutator of $G(x)$ and a word $J(y)$ against this bra and the vacuum let the frequencies be $k,l$. Both orders have $k+l$ in the patch. In $G(x)J(y)$, $l$ lies in the forward cone, hence $k^0+|\mathbf k-\mathbf p|\le e+2\eta$. In $J(y)G(x)$, $k^0\ge M$. After spatial modulation the slab therefore applies with $D=e+2\eta$, uniformly in the compact test on $y$. The second ordering vanishes separately on that slab. In the first ordering $0\le l^0<M-e-5\eta$ puts $k^0$ strictly inside it. In the second $l^0\le e+\eta-M$. Cover the compact output cone and shrink the patches. This proves
+For compact cuts, [gluon-threshold §2, (2)–(3)](gluon-threshold.md#2-two-energies-can-be-excluded-by-one-vacuum-measurement) gives
 
 $$
- P_a G P_b=0\quad(a+b<M),\qquad
- \widehat{P_a[J(y),G]_{\rm gr}\Omega}=0\quad(|l^0|<M-a).       \tag{2}
+ P_aGP_b=0\quad(a+b<M),                                      \tag{2}
 $$
 
-The first conclusion initially holds on energy-filtered words. To pass to arbitrary inputs use a smooth energy filter equal to one on $[0,b]$ supported below $b'<M-a$ and boundedness of the compressed form at $b'$. The second conclusion needs only the word argument. The Wick product of two independent free fields of masses $a,b$ converts one into the other and has edge $a+b$. The strict inequality cannot include the boundary as a claim about form factors.
-
-For the translated unit-integral time smear of the spatial current commutator use $A(u)$, $V=A(0)$ and the corresponding divergence commutator $D(u)$ of [equations (9)–(10)](gluon-threshold.md#4-a-quantitative-test-of-local-charge-breaking). Then $A'=D$. A spatial cutoff equal to one on the causal ball removes the boundary term. For a Schwartz time filter let the spatial cutoff tend to one after restricting to the thick cone, where spatial powers cost only polynomial time weights. This preserves the frequency hole in (2). Thus for a conserved current $P_E A$ is both constant and without zero frequency when $E<M$. It vanishes. This proves (11) also when the global charge on the vacuum does not exist. Apply it again to each first variation. A locally closing sum giving $c\partial_0G$, $c\ne0$, cannot raise the positive edge since $H$ multiplies the vacuum spectral vector. This gives (12) with **all** adjoint and direct first variations.
+and $P_a[J(y),G]_{\rm gr}\Omega$ has no time frequencies $|l^0|<M-a$. A second derivation of the support slab, both orderings and the constants (4A)–(4E) is in the [earlier version](https://github.com/arivero/ym-gap/blob/c449cd97ba747698896aa2d083cde789a889be26/notes/ward-edge.md?plain=1#L25-L71).
 
 ### Constants and local norms
 
-For clarity, these are my checks of [equations (13)–(17) and (4A)–(4E)](gluon-threshold.md#4a-a-bound-by-fixed-region-matrix-elements). They retain the original normalizations.
-
-**Time kernel.** The odd kernel $k(t)=\tfrac12\sin t\int_0^\infty e^{-u|t|}\tanh(\pi u/2)\,du$ has norm $\pi/2$. Integrating the absolute sine period by period cancels the hyperbolic tangent and leaves $\int_0^\infty du/(1+u^2)$. Expanding the tangent by the antiperiodic Green function gives, at $\nu>1$, the telescoping transform $-i\sum_{j\ge0}[(2j+\nu)^{-1}-(2j+\nu+2)^{-1}]=1/(i\nu)$. The expansion follows by summing the images of $e^{-u|t|}/(2u)$ with alternating signs at spacing $\pi$ and comparing odd Fourier modes. Smooth averaging of $k(bt)$ for $0<b_1<b<b_2<M-E$ gives rapid tails by integration by parts in $b$, preserves the inverse derivative above $b_2$, and costs at most $\pi/(2b_1)$. Send $b_1$ to $M-E$. This proves
+Use the smeared current commutator $A(u)$, its initial value $V=A(0)$ and the divergence commutator $D(u)=A'(u)$ of [gluon-threshold (9)–(10)](gluon-threshold.md#4-a-quantitative-test-of-local-charge-breaking). For $E<M$, [gluon-threshold (14)](gluon-threshold.md#a-divergence-bound-with-a-fixed-coefficient) gives
 
 $$
  B_G=\sup_u\Vert D(u)\Vert\ \ge\ \frac{2}{\pi}(M-E)\Vert P_E V\Vert.           \tag{3}
 $$
 
-**Euclidean and rotating tests.** With $C(s)=\langle V,e^{-sH}V\rangle$, the integrand of $C(s+t)-e^{-Et}C(s)$ is nonpositive above $E$ and at most $1-e^{-Et}$ below. A norm mismatch $r$ costs at most $r$ on the projected norm. This gives (A) and (15). A commutator line requires $|\omega|\ge M-E$. Diagonalizing a constant Hermitian rotation $K_0$ and multiplying by $e^{-iuK_0}$ loses at most $\Vert K_0\Vert$ from the frequency margin and changes the derivative to the rotation of $D-iK_0 A$. This checks (16) and (17).
-
-**Slit estimate.** For compactly smoothed $J$ and $P=P_E$ put $b_J=\max(\Vert JP\Vert,\Vert J^\dagger P\Vert)$, $b_G=\max(\Vert G\Omega\Vert,\Vert G^\dagger P\Vert)$. Let $\delta=M-E$, $R=R_G+R_J$ in the sum norm and $r=(|\mathbf x|-R)_+$. The first ordering $P J(z,\mathbf x)G\Omega$ continued below and the graded reversed ordering above each cost at most $b_Jb_G e^{-\delta|\Im z|}$, using (2) in the latter. For a distributional compression one needs the filtered-word identity on the relevant vectors, or the energy bounds of (2). They agree on $(-r,r)$. Multiplication by $\exp(\delta\sqrt{r^2-z^2})$ on the slit plane changes the modulus by one on the cuts and cancels the exponential at infinity up to $e^{O(\delta r^2/|z|)}$. Apply the scalar maximum principle to each unit bra. This gives the factor $e^{-\delta\sqrt{r^2+s^2}}$ at $z=\mp is$.
-
-**Integral and sign.** Integrating the two imaginary-time derivatives gives **plus** the graded reverse term in (4B). Indeed the derivatives along $-is,+is$ are respectively $-i,+i$ times the time derivatives. The spatial gradient of the cutoff vanishes in the limit by the preceding estimate for the spatial current. The two orderings and solid angle give $8\pi$. The inner integral is $R^3/(3\delta)$ and the outer quadrant gives $\pi R^2/(2\delta^2)+4R/\delta^3+3\pi/(2\delta^4)$ by expanding $(R+r)^2$. This checks (4C).
-
-**Odd insertion.** For odd $J$, squaring a spatial integral over $S$ and enlarging to its anticommutator costs $2b_J^2 |S|v_J$, $v_J=4\pi(2R_J)^3/3$. The starting ball has radius $R+1/\delta$, subsequent shells have width $1/\delta$ and separation at least $n/\delta$. Bounding $\sqrt{r^2+s^2}\ge(r+s)/\sqrt2$ and integrating $s$ gives the coefficient
-
-$$
- \frac{4\sqrt{4\pi v_J/3}}{\delta}(R+\delta^{-1})^{3/2}
- \sum_{n\ge0}(n+1)^{3/2}e^{-n/\sqrt2}.
-$$
-
-This reproduces (4D). For $d=m_{\rm soft}\mathcal D$ put $J=\mathcal D_f$ and divide the low norm by $b_Gb_J$ times the smaller geometric coefficient to obtain (4E). The local time derivatives needed for the cutoff calculation require the corresponding domain bounds. The global supremum in (3) can be infinite even for a well-defined finite-region test.
+The global supremum in (3) can be infinite even for a well-defined [finite-region test (4A)–(4E)](gluon-threshold.md#4a-a-bound-by-fixed-region-matrix-elements). The local time derivatives in that test require the corresponding domain bounds.
 
 ## 2. Using all the energy cutoffs
 
-There is a stronger two-time consequence of (3). Fix $s\ge0$, $t>0$, $0<C(s)<\infty$ and define
+There is a stronger two-time consequence of (3). Write $C(s)=\langle V,e^{-sH}V\rangle$. Fix $s\ge0$, $t>0$, $0<C(s)<\infty$ and define
 
 $$
  x=Ms,\quad y=Mt,\quad b=\frac{\pi B_G}{2M\sqrt{C(s)}},\qquad

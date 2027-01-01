@@ -58,59 +58,7 @@ To prove it, orient one axis as time and put its temporal center twists in the b
 
 In particular (3) gives an averaged bound for the positive mixture with equal prior weight on all twists, since its denominator contains $Z(0)$. There is only a factor $N^6$ for the number of twist classes. A rare fixed twist taken by itself would require its own normalizing denominator.
 
-## 2. Optimal signs on a bounded four-dimensional stencil
-
-Minimize $\sum_p S(z^{w_p}u_p)$ on a native radius-10 rectangular box about a target face, over all closed two-cochains $w$. Use its value on the target, breaking ties measurably. The box is contractible. The discrepancy $\eta=w-v$ splits into components of faces sharing three-cubes. Each is closed in the box and can be reverted separately. Thus on each component $C$,
-
-$$
-        \sum_{p\in C}S(W_p)\ge\sum_{p\in C}S(z^{\eta_p}W_p).
- \tag{4}
-$$
-
-Any component of size at most six touching the target is interior. Extend by zero to the whole lattice. Its dual is a finite two-cycle. Any occupied dual face has a parallel partner over the same coordinate two-cell, since projection to that plane gives a finite two-cycle there, necessarily zero. Its four edges require four distinct other incident faces. Thus there are at least six. At equality the four others also cover the partner's four edges, forcing a unit cube between the parallel faces. Its boundary coefficients agree up to orientation. In the original lattice this is one link star, for any $\mathbb Z_N$.
-
-For any nontrivial center phase,
-
-$$
- \frac12\big(S(U)+S(z^jU)\big)\ge c_N,\qquad c_N=N\sin^2(\pi/N).
- \tag{5}
-$$
-
-Take $|j|\le N/2$. For even $j\ne0$, using $\Re\operatorname{tr}\le N$ on $e^{\pi i j/N}U$ gives at least $2c_N$. For odd $j$, the latter matrix has determinant $-1$ and real trace at most $N\cos(\pi/N)$. Indeed at the constrained trace maximum all eigenangle sines coincide. If both cosine branches occur the trace is at most $N-2\le N\cos(\pi/N)$. If only one occurs use the determinant. This includes $N=2$ where the pair sum is four. Thus (4) costs at least $c_N |C|$ in the actual field.
-
-### Rank three and the six-face exception
-
-For $N=3$ a component of size seven already costs $63/4>15$. Orient the six faces of a minimal star along their common link, based at its initial vertex. The common shift can be taken as $z$ by conjugation. Put $D_i=e^{i\pi/3}W_i$, $y_i=\Im\operatorname{tr}D_i$. Then
-
-$$
-          \Re\operatorname{tr}D_i\le1+\frac{2}{27}y_i^2 .
-$$
-
-For a direct proof maximize $\Re\operatorname{tr}D-(2/27)(\Im\operatorname{tr}D)^2$ over determinant $-1$ matrices. At a stationary point the eigenangles have the same value of a fixed nontrivial linear combination of sine and cosine, hence at most two distinct angles. Two coincide. The boundary expression is $2e^{it}-e^{-2it}$, with real part $1+2x(1-x)$ and squared imaginary part $4(1-x)(1+x)^3$, $x=\cos t$. For $x>0$ the ratio $x/[2(1+x)^3]$ is at most $2/27$, and the other cases are immediate. Applying (4) gives
-
-$$
-    \sum_{i=1}^{6} S(W_i)\ge
-       15-\tfrac1{27}\sum_i y_i^2+\tfrac{\sqrt3}{2}\left|\sum_i y_i\right| .
-$$
-
-The last term absorbs the mean-square part $6\bar y^2/27$ since $|y_i|\le3$.
-
-Each pair of nonopposite faces determines an elementary three-cube. The transported product of the other four faces connects the two loops based at the common edge. Thus $|y_i-y_j|\le\sqrt3\|W_i-W_j\|_{\rm HS}$ and $\|W_i-W_j\|_{\rm HS}^2\le8\sum_{\rm other\ four} S(W_p)$. The corrected plaquettes obey the same comparison because the center cochain is closed. Those four additional faces for each of the twelve pairs are distinct over the pairs. The graph of nonopposite pairs is the octahedron with first positive Laplacian eigenvalue four, directly by splitting into constants, opposite differences and pair-constant zero-sum functions. The added action is at least $\sum_i(y_i-\bar y)^2/6$, more than the required $1/27$ times the same sum. This proves the total bound 15 on the star and the twelve neighboring cubes.
-
-On a fixed stencil only a fixed number of candidate components occur, so (2)–(5) and the last bound give
-
-$$
-    \Pr(\text{wrong corrected face})
-           \le C_N\exp[-b d_N+O_N(1+\log b)],\qquad
- d_N=\begin{cases}
-           12 & N=2,\\
-           15 & N=3,\\
-           6N\sin^2(\pi/N)&N\ge4 .
-          \end{cases}
- \tag{6}
-$$
-
-Use (3) for the positive mixture of twists. The rank-three argument here is an independent check of the star estimate of the lead Codex analysis and the ym-gap Codex analysis. For the other ranks the bare pair cost already suffices.
+On a native radius-10 box about the target face minimize $\sum_pS(z^{w_p}u_p)$ over closed $w$ and read $w$ there. By [center reconstruction §§2–4, 10.1](../center-reconstruction.md), whose (5), (22) are the exchange (4) and pair cost (5), $c_N=N\sin^2(\pi/N)$, $\Pr(\text{wrong face})\le C_Ne^{-bd_N+O_N(1+\log b)}$ (6): $d_2=12$, $d_3=15$, $d_N=6c_N$ ($N\ge4$). Use (3) for twist mixtures.
 
 On a **single spatial layer** the same argument gives the sufficient cost $5c_N$ for $N\ge4$. For an error of the spatial decoder, a component with at least five faces already pays this price. A smaller component through the target is spatially closed on the native stencil. In the dual three-dimensional grid it is a four-edge square, hence the four faces of one spatial link. Their original costs sum to at least $4c_N$. As in [the lead Codex analysis’s one-layer estimate](../center-reconstruction.md#7-a-single-spatial-slice-suffices-for-its-own-plaquettes), in the temporal cube above each of those faces the temporal plaquette at the link is shared, with cost $S_*$. The four other faces have costs $S_j$ on lists disjoint over the four cubes. By chord triangle and weighted Cauchy, $S_{\rm target}\le8(S_*/4+\sum S_j)$ on each such cube. Thus the surrounding cost above the star is at least one eighth of its own cost. The same holds below with disjoint additional faces. The total is at least $5c_N$. The temporal faces are used to bound the probability, not read by this spatial decoder. At $N=4$ the exponent $5c_N\kappa_N=110/(3\pi^2)$ exceeds three, and it increases with $N$. The rank-three one-layer bound $49/4$ in that reference includes the extra star geometry needed at that rank.
 
@@ -427,57 +375,4 @@ Decode the six residues on the projective stencils for $S_p,F$. At length $T$ re
 
 For the fixed physical boxes just considered, (7)–(8) locate the rank-two threshold for recovering **all** signs of a prescribed set using full projective stencils. The ym-gap Codex analysis’s separate single-slice calculation distinguishes which stencils can be made thinner. Equation (10) obtains an arbitrarily accurate exterior prediction of a fixed polynomially normalized neutral reading at positive padding by a local center sum. Equations (19) and (21) are probability-law statements for measurements of full bands. Their extra trace hypothesis controls the effect of thickening; it is not a mass hypothesis. All these estimates retain the actual isotropic Wilson action at each cutoff. The existence and matching of the chosen physical trajectories, the smallness of the neutral deficit on some box, and the large-volume gap are independent questions. In particular the scalar survival in [the embedded-circle calculation](embedded-circle.md#13-the-first-neutral-response-that-survives-the-angular-average) remains compatible with these measurements.
 
-## Appendix. Weighted influence as an alternative to the linear-range proof
-
-Use the good event, radius, reference field and notation of [growing neighborhoods §§1–2](../projective-range.md). The equation numbers (33)–(42) refer to [center reconstruction §12](../center-reconstruction.md#12-arbitrary-powers-and-local-insertions). This calculation keeps the strong and weak decomposition. The main growing-range note gives a sharper radius by exchanging occupied components.
-
-### Strong clusters
-
-Keep the polymer definitions in (35)–(37). On the good event every strong cluster has diameter less than $5r$ in face adjacency. Otherwise start at some face $p$ of the cluster and take a shortest chain of incompatible strong polymers from one containing $p$ to one containing a face at distance at least $5r$. Stop at this first crossing. The union $D$ of the supports lies within distance $6r+1$ and is connected. Nonconsecutive members of the chain have disjoint support by shortestness. Summing (36) gives $S_D(A,v^*)\ge c |D|/4$.
-
-Enlarge $D$ to $D'$ by adding all true discrepancy components of $v^*-v$ touching it in a face. They have size below $r$. The enlargement remains connected in the radius-$100r$ ball. By the last comparison of §2 of the growing-range note,
-
-$$
-  S_{D'}(A,v)\ge c |D|/4,\qquad
-  S_{D'}(A,v)\ge c |D'\setminus D| .
-$$
-
-The maximum is at least $c|D'|/5$. This contradicts the good event.
-
-On arbitrary input require both the radius-$40r$ consistency of §2 of the growing-range note and the above diameter bound for every strong cluster. These tests are local, since a connected union of supports reaching a forbidden shell contains a path to the first forbidden shell. On accepted inputs take all short compatible polymers as in (35). The preceding proof includes every true term on the good event. It imposes no smallness condition on the complete action of a four-dimensional ball.
-
-### Weighted conditional influence
-
-In (38) do not replace the per-vertex occupation bound by its maximum. Write $w_x$ for the activity of a weak polymer $x$. If conditional laws in a common domain are coupled as there, then
-
-$$
-      \delta_x\le w_x\min\left(1,\sum_{y\sim x}\delta_y\right).
-$$
-
-A neighbor in the enlarged graph has a face within $10r$ of any chosen face of $x$. The number of face locations in this range is $O(r^4)$, and the number of possible support-label pairs of size $m$ through a face is at most $C_N^m$. As every weak activity is at most $e^{-bc m}$ and $m\ge6$,
-
-$$
-      \sum_{y\sim x} w_y\le C_N r^4 e^{-6bc}=:\lambda,\qquad
-      \sum_x w_x\le C_N V e^{-6bc}.
-$$
-
-At distance at least $j+1$ from the changed exterior one obtains $\delta_x\le w_x\lambda^j$ by induction. This applies to every prefix of the ordered vacancy identity. Thus truncating to graph radius $j$ has cost at most $C_N V e^{-6bc}\lambda^j$ in the logarithm, summing over all the conditional vacancies. A root probability exceeds $1-e^{-6bc}$ or equals it, so there is no further volume factor from passing to logarithms. The enlarged graph balls and their weights are determined within face radius $C r(1+j)$. The same summed disagreement bound covers any set of weak occupations whose entire $j$-neighborhood is used.
-
-### Range in physical units
-
-Take fixed physical periods and $L$ the shortest side in native units. Suppose $b=(11N/(12\pi^2)+o(1))\log L$. Then
-
-$$
-          6bc/\log L \ \longrightarrow\
-          11N^2\sin^2(\pi/N)/(2\pi^2)\ \ge\ 22/\pi^2>2 .
-$$
-
-For $12\le r\le\sqrt L$, $\lambda\le L^{-\sigma}$ for any fixed $0<\sigma<22/\pi^2-2$ on the fine tail. Use $j=r$. Combining the omission bound (1) with the weighted influence bound gives an error bounded by
-
-$$
-             C_N V \exp[-c'_N r\log L]
-$$
-
-for the unnormalized projective measures relative to the untwisted partition function, and for bounded local marks as in (42), provided the right side is small. If $r=\lfloor\sqrt L/\log L\rfloor$, the error is $O(\exp(-c''_N\sqrt L))$ while the physical range is $O(1/\log^2 L)$. If $r=\lfloor\log L\rfloor$, the native range is only $O(\log^2 L)$ and the error is $O(\exp(-c''_N\log^2 L))$. The range increases with refinement. The finite-radius result at fixed requested power is still the separate statement in (33).
-
-The six periods still select the sector. This estimate improves the precision of the action and center-conditioned measurements. The interaction among the continuous projective links is unchanged as a physical obstacle.
+A weighted-influence variant with native range $O(r^2)$ is superseded by the linear-range proof, [growing neighborhoods (5)–(6)](../projective-range.md).

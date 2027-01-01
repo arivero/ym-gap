@@ -704,29 +704,7 @@ One can estimate the effect of small off-diagonal blocks. Replace $C_j$ by the u
 
 For comparison a **single** variable in the fixed $SU(2)$ draw (10) has a particularly simple exact conditional law. Each incident plaquette contains that factor once. After cyclic reordering and inverting a negative occurrence inside a real trace, its dependence is $\Re\operatorname{tr}_2(h C)$ plus a constant. Sum the $2\times2$ blocks into $C$. Writing $h=u_0 I+i\sum_{a=1}^3 u_a\sigma_a$ with the Pauli matrices, the exponent is linear in $u\in S^3$, with coefficients $b\Re\operatorname{tr}C,\ b\Re\operatorname{tr}(i\sigma_a C)$. Haar is uniform on the sphere. Thus the individual conditional integrations are genuine quaternionic rotations. Multiplying their separate conditional draws without the needed joint equilibration has no established bound (12).
 
-## 14. Single-level alternatives and the role of the pins
-
-There is a useful exact qualitative statement for a **single** fixed subgroup on each raw link. Suppose that every active link has a free endpoint, as in a full slab of at least two native steps. Orient it out of a free endpoint, using inversion if needed. If $F$ is invariant under every free vertex gauge, its one-level subgroup loss under product Haar is at least $1-\rho$ times its Haar variance, where $\rho$ is the worst fixed fraction in (30) or the line-stabilizer value there.
-
-Indeed decompose into the orthogonal tensor blocks of irreducible matrix coefficients on the links. Each block is itself gauge invariant since the block projections commute with vertex gauges. On a nonconstant block choose any nontrivial edge. The projection onto all left cosets has norm on that vector bounded above by projection on this one edge. Conjugate its left averaging group by the free vertex gauge. Since the vector is invariant, the squared projected norm does not change. Averaging the conjugates gives exactly $r_\lambda$ times the squared norm by Schur orthogonality at that edge. Sum the blocks. No nonconstant gauge-invariant function can be exactly fixed, since the finite Wilson measure and Haar have the same null sets. In particular for the original density, writing $n_p$ for the number of incident plaquettes, the squared change at fixed $E$ divided by two is at least
-
-$$
-       (1-\rho)e^{-2 b N n_p}\operatorname{Var}_{q_E} F.         \tag{40}
-$$
-
-Use the infimum of squared errors over coset functions and compare the maximum and minimum densities, and similarly for the full variance. This price is useless on large blocks. The free-endpoint assumption fails on the one-step slit of §11. Even on that slit, random conjugation of the subgroup independently at each link gives the Haar comparison after averaging but still allows the deterioration of (40) for a non-Haar physical action.
-
-### A different experiment with only a one-link density price
-
-For comparison order the active links and write $q_i$ for the actual conditional density of the next link given the exterior and its predecessors. At each step choose an independent uniform conjugate of $H$, then sample first the left coset and second the subgroup coordinate with its conditional law. The two draws can use independent uniforms $C_i,R_i$ through measurable transports, using the same chosen conjugate for the two stages. The coset distribution depends on the raw predecessors. Each $q_i$ has ratio of maximum to minimum at most $e^{12 b N}$, since a change of that link affects at most six plaquettes and the pointwise ratio survives integrating all later links. In the compact measured channels of [orientation refill §7](orientation-refill.md) replace this number by the actual bound $e^{2b_*}$ for the one-letter last noise.
-
-Retain the coset **uniforms** and the chosen conjugates, and redraw all the subgroup uniforms independently. The conditional two-draw change of any target pays at least
-
-$$
-               (1-\rho)e^{-12bN}\operatorname{Var}_{q_E} F       \tag{41}
-$$
-
-in the normalization of half the squared difference. To verify it, let $g_i$ be the conditional mean of $F$ through the first $i$ raw links and $g_0$ the mean given the exterior. In the uniform-coordinate experiment these are also the means through the first $i$ pairs of uniforms. Each difference $g_i-g_{i-1}$ splits into its coset and within-coset parts. By the one-link Haar comparison averaged over the fresh conjugate and the density ratio, the latter part has squared norm at least the displayed fraction times $\|g_i-g_{i-1}\|^2$. These within-coset parts are mutually orthogonal and orthogonal to the retained data, since each averages to zero over its own subgroup uniform even after supplying all later **uniforms**. Sum by martingale orthogonality. When the measured list is used as input instead of the raw links, independently draw the raw posterior given the list in each copy. Its residual variance is then included with factor one. Downstream raw cosets generally change under this construction. The simultaneous fixed-coset result (29) uses the different serial integration of §6 and has no one-link Boltzmann price.
+With one fixed subgroup level per raw link, each active link having a free endpoint, a function invariant under the free vertex gauges loses at least $(1-\rho)$ of its variance under product Haar. Under the Wilson density the fraction is only $(1-\rho)e^{-2bNn_p}$, $n_p$ incident plaquettes, or $(1-\rho)e^{-12bN}$ for sequential coset and fibre draws. Sections 10, 12, 15 avoid this price.
 
 ## 15. In physical slabs the remaining labels lose their information
 

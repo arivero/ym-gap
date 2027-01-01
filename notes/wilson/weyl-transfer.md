@@ -26,31 +26,14 @@ is $O(x_N^{-7/11})$. The corresponding squared error is $O(x_N^{-14/11})$. This 
 
 The other traceless component of the planar observable works as well. In the Wilson metric take $M_D=\beta_N(|Q_{23}|^2-|Q_{13}|^2)$ and $E_D=\beta_N(|Q_{24}|^2-|Q_{14}|^2)$. The difference $M_D-E_D$ is even under all sign flips and odd under both interchanges $1\leftrightarrow2$ and $3\leftrightarrow4$. These conditions leave just its one orientation line in the six plane squares. Each Ricci trace vanishes. The continuum Weyl generator is the same by orthogonal covariance and reflection interchanging the chiral pieces. The transfer argument below applies with a separate lattice scalar on this type and gives the analog of (W1) for $2Z_D M_D-(T^{E,N}_{22}-T^{E,N}_{11})$. No equality of the two bare renormalization factors is required.
 
-## The representation and the sign
-
-Through weight four the signed coordinate group H acts on the nonunit invariant polynomials as $\operatorname{Sym}^2(\Lambda^2\mathbb R^4)$ with the unique invariant colour pairing. No lower nonunit invariant is possible. Flips odd in 1 and 2, even in 3 and 4, leave precisely $F_{13}\cdot F_{23}$ and $F_{14}\cdot F_{24}$. The 3–4 interchange selects their sum on the even line and their difference on the odd line. This is one eigenline for the specified orientation within a six-component lattice type. Contracting over the shared index cancels on the difference. Its complete alternation vanishes because there is a repeated index. In the curvature tensor decomposition it is in the Weyl part. The Ricci sector and pseudoscalar cannot mix with it. The physical quotient has the free graded count by W §30, and H has the same action after rotation alignment by §§41,65. In the addressed graph first quotient by deterministic test derivatives of the unit, which are transmitted to deterministic functions exactly. This quotient is essential at weight four.
-
-Use canonical fields, $F=dA+g[A,A]$, with no additional factor $g^{-2}$ multiplying the renormalized curvature products. Let $v$ be the free symbol of $W_c$. In continuum minimal subtraction write $k$ for the coefficient of that trace-free Weyl term in the Euclidean action, normalized relative to the canonical kinetic term. The one-loop input is
+The symmetry argument that isolates this line, the trace-free source of Colladay and McDonald with its sign check, and the change of frame (W (87.6)) are [magnetic shear](../magnetic-shear.md#why-the-sign-matters). Below $v$ is the free symbol of $W_c$, $C_A=3$, and
 
 $$
- \mu\,dk/d\mu=\gamma_0 g^2 k+\cdots,\qquad
- \gamma_0=\frac{14 C_A}{3(4\pi)^2},\qquad b_0=\frac{11 C_A}{3(4\pi)^2}.
+ \gamma_0=\frac{14 C_A}{3(4\pi)^2},\qquad b_0=\frac{11 C_A}{3(4\pi)^2},\qquad
+ \frac{\gamma_0}{2b_0}=\frac7{11}.
 $$
 
-This is the trace-free source of [Colladay and McDonald, §V, (43)–(47)](https://arxiv.org/pdf/hep-ph/0609084#page=11), checked separately by the literature specialist. Rescaling the Lie algebra metric changes $g$ and $C_A$ inversely in $C_Ag^2$. Both coefficients above are in the same convention. A constant normalization of $k$ or a sign reversal of $v$ makes no change to the logarithmic coefficient. Holding the bare perturbation fixed gives the opposite generator on the renormalized operator, $\mu\, dO_R/d\mu=-\gamma_0 g^2O_R+\cdots$. One must include the isotropic kinetic change in deriving $\beta_k$. The coefficient of the anisotropic term before restoring canonical normalization does not suffice.
-
-The constant-source computation fixes the separated physical line if its counterterm is evaluated modulo field equations and total derivatives. The unique tree vertex survives both quotients. In the free complexified transverse symbol take momenta $p=(0,0,1,i)$ and $-p$, common colour and polarizations $e_1,e_2$. The Weyl polynomial has nonzero factor $p_3^2-p_4^2=2$. The Ricci sum vanishes. At zero insertion momentum total derivatives vanish, and the two linearized field equations vanish as well. This is a polynomial test and involves no assumption of real massless gluons. An evanescent continuation differing by an $O(4-d)$ multiple at a one-loop simple pole alters finite terms only. The source must correspond to this invariant monomial, as distinct from a metric deformation.
-
-## Which side of the frame change?
-
-W (87.6), p.719, gives $\check G(t)=G^{\rm m}(f(t))\circ Z(t)$, with $f(t)=t+O(t^2)$ and $Z(t)=I+O(t)$ preserving engineering grade. Thus an input $v$ in position coordinates becomes $Z(t)v$ in minimal subtraction. The inverse appears on the **output** of an OPE. See §87.2, p.720, on conjugation of the scale actions, and Theorem 87.1 (87.9–10). This applies to every invariant physical field on the fixed finite horizon, including tensor components. At fixed increment h in log inverse length the grade-preserving position-frame factor on inputs is
-
-$$
- \check B_h(t)= Z(t)^{-1} B^{\rm m}_h(f(t)) Z(t'),\qquad
-                      t'=\psi_{\exp h}(t).
-$$
-
-It suffices to read this at order two. On the given line $Z$ is scalar, $t'-t=O(t^3)$ and $Z(t')/Z(t)=1+O(t^3)$. Therefore $\check B_h(t)=1-\gamma_0 h t^2+O(t^3)$. This use of (87.6) is coefficientwise. The actual error estimate enters separately from W §§65,71. The sign cross-check is that (65.8) is for the inverse-frame coordinate $e^{-4\ell}\check H_{e^\ell}^{-1}O$. For $b^{(2)}=-\gamma_0$ it grows like $g^{-\gamma_0/b_0}$, so the direct frame decreases.
+The direct position column of $v$ decreases by $1-\gamma_0hg^2+O(g^3)$ per increment $h$ of log inverse length. The longer derivation is in the [earlier version](https://github.com/arivero/ym-gap/blob/c449cd97ba747698896aa2d083cde789a889be26/notes/wilson/weyl-transfer.md?plain=1#L29-L54).
 
 ## A weighted telescope on the actual Wilson history
 
@@ -91,29 +74,7 @@ The higher-jet profiles or different choices of reporting meshes enter only at t
 
 ## Finite-top correction with the denominators retained
 
-Let $t_i^{N,R}$ be the real oriented scalar on this line of the preimage-averaged transfer $T^g_{i-1\leftarrow i}$ defined with the actual one-mark germ graph of W §62. The coupling convention matters at both ends. Let $p_{m,N}=\prod_{i=m+1}^N t_i^{N,R}$, suppressing the period. For the stated strengthened Wilson schedule the steps entering (2)–(3) of the normalization calculation also apply here. In detail let $w_i^N$ be the degree-zero correction in the inverse-coupling reset and $c_i^N$ the coefficient of $g_i^2$ in the formal Weyl transfer. Then
-
-$$
-\begin{aligned}
- \beta_{i-1}^{N,R}-\beta_i^{N,R}
-    &= w_i^N+O_\epsilon(x_i^{-1/2+\epsilon}),\\
- t_i^{N,R}
-    &=1+c_i^N/\beta_i^{N,R}+O_\epsilon(x_i^{-3/2+\epsilon}),\\
- |w_i^N|+|c_i^N|&\le C_\epsilon x_i^\epsilon,\\
- |w_i^N-w_i^\infty|+|c_i^N-c_i^\infty|
-    &\le C_\epsilon x_i^\epsilon\exp[-\xi(\ell_N-\ell_i)] .
-\end{aligned}                                                          \tag{W3}
-$$
-
-The last line is W (59.4) and (59.9), including the **one-step** graph matrices. Choose reporting index equal to the step index in (59.1), with the fixed-stage delays of (52.2). The first line uses (59.7) and the actual ratio comparison at the start of §64.1 with the stipulated extra vacuum orders; an $O(g_i^{3-\delta})$ ratio error costs $O(g_i^{1-\delta})$ in the inverse-coupling increment. For the second use the comparison of the exact one-mark matrix between (64.3) and (64.4), pp.532–533, using the whole aligned re-expression and actual vacuum. Its threshold-to-coupling conjugation on this two-curvature channel uses only the bounded neighboring ratios (p.222 and §64.1). Increase internal orders before discarding the higher formal terms. The uncontracted leading value is one by constant-curvature reproduction. The linear term vanishes by simultaneous reversal of the potential and of the formal coupling, which preserves the two-curvature symbol. The parity used in §66 applies equally to this column. The finite-period calibrations retain the spatially flat error of §63. W §71(a), pp.595–597, checks the required formal history ingredients on this schedule.
-
-By Lemma 16.2, $\beta_i^{N,R}\asymp x_i$. Subtract the first recursion from its limiting version and sum upwards from one fixed fine reference, whose values lie in one bounded band. The spacing of $\ell_i$ is at least $\log 3$. The two error sums are $O(x_i^{1/2+\epsilon})$, and the exponentially weighted difference of the leading terms sums to $O(x_i^\epsilon)$. Hence $|\beta_i^{N,R}-\beta_i^*|\le C x_i^{1/2+\epsilon}$. For $\epsilon<1/4$ this gives
-
-$$
- |\log t_i^{N,R}-\log t_i^*|
- \le C_\epsilon \big[x_i^{-3/2+2\epsilon}
-        +x_i^{-1+\epsilon}e^{-\xi(\ell_N-\ell_i)}\big].
-$$
+Let $t_i^{N,R}$ be the real oriented scalar on this line of the addressed transfer $T^g_{i-1\leftarrow i}$, $p_{m,N}=\prod_{i=m+1}^N t_i^{N,R}$, and $c_i^N$ the coefficient of $g_i^2$ in the formal Weyl transfer. The one-step expansions (W3) and the bound $|\log p_{m,N}-\log\prod_{i=m+1}^Nt_i^*|\le C_\epsilon x_m^{-1/2+2\epsilon}$, $\epsilon<1/4$, are [clover normalization (2)–(3)](clover-normalization.md#summing-the-finite-history-errors) read on the Weyl column.
 
 Combining the summed bound with (W2) yields, uniformly over all admitted $N\ge m$ and R on this tail,
 
@@ -154,19 +115,4 @@ is at most that order times a detector-dependent constant in the ordered limsup 
 For literal insertions choose $Y_N$ to be the original unaddressed reference primary on this same Weyl line. By Lemma 22.2 and H-equivariance at the origin, $a_N^{-4}W_c=k_{N,R}Y_N$ exactly for every translate. The clover section at horizon four has no higher retained correction. The off-diagonal character rules out a constant shift. Theorem 30.1 supplies a nonzero limiting physical field Y on this line. Take one mixed smooth separated detector for which the limiting pairing with Y is nonzero. The ratio of its two readings shows that $x_N^{7/11}k_{N,R}$ tends to the nonzero scalar relating $O_\infty$ to Y. This determines **one number per cutoff**. By Theorem 29.2 and Corollary 29.4 the separated point and difference bounds for $Y_N$ are uniform on the original physical tails. In particular on the common extraction the positive-time reflected norm of the error in (W1) is $O(x_N^{-7/11})$ at any fixed positive clearance. This includes fixed compact quadratures of bounded absolute mass, by the triangle inequality. If a simultaneous bound off the chosen extraction is needed, the additional requirement on this last ratio is a uniformly nondegenerate literal-primary detector, as in the finite complement argument in W §29.2. The master *upper* bound then suffices by (W5) and (W4).
 ## An independent sharp-time argument
 
-For a fixed smooth spatial test f define the single-time insertion $Y(t)=a_N^{-1}\sum_{\bf z} W_c({\bf z},t) f(a_N{\bf z})$, so that the temporal Riemann sum with a bump recovers the raw four-dimensional sum in (W5). Take a smooth compact nonnegative even function η with integral one on a small interval around zero. Use times t on a common fine grid with the translated bump and the full two-step insertion inside the two reflection cuts by a positive physical margin. Put
-
-$$
-   p_j=\frac{a_N \eta(a_N j)}{\sum_l a_N\eta(a_N l)} .
-$$
-
-These are symmetric probabilities. Their denominator tends to one. For a fixed t belonging to the nested grids this is precisely a fixed smooth product test up to that scalar normalization. For moving t tending to a prescribed point one can instead use the literal-primary argument, or control the converging bounded family of translated smooth profiles by the same uniform seminorm estimates.
-
-In the reflection norm use the ordinary Wilson transfer K on the gauge-projected spatial space. Put all links in the two steps touched by the stencil into its insertion kernel B, including the same half-weights on the two ends. With n and l unmarked steps to the cuts the relevant kernel is $K^n B K^l$, and its squared Hilbert–Schmidt norm divided by the common partition function is the reflected pairing. Each shift j multiplies its $(i,k)$ element by $(\lambda_i/\lambda_k)^j$ for positive transfer eigenvalues. The symmetric average is at least one on that element, since the average of a positive ratio and its reciprocal is at least one. Modes with zero eigenvalue have vanishing entries for every placement because all powers have strictly positive clearance. Consequently
-
-$$
-       \|Y(t)\|_{\rm refl}\le
-          \left\|\sum_j p_j Y(t+a_N j)\right\|_{\rm refl}.
-$$
-
-The right side is bounded by $C_m x_N^{-7/11}$ by (W4)–(W5) and the uniform fixed-m marked Gram upper bound on the two separated smooth supports (W §64.3 pp.541–542). This suffices without point detectors for such spatial tests. The full sum $S$ and $W_c$ each have zero one-point function by symmetry. The magnetic stencil in (W1) uses only spatial links at the stated time. For a prediction measured beyond an initial fixed positive collar, condition first on the antipodal separating cuts. The squared norm of the conditional error on those cuts is its reflected two-point pairing by the Markov property with the support clear of the cuts. A further nested exterior projection cannot increase the error. This gives the same replacement for those bounded preparations with this geometry. The proof does not identify a coincident mixed product, the unpadded slice norm, or a long-time spectral rate. It does not justify cancellation in a ratio whose denominator tends to zero before the physical limits.
+For smooth spatial tests at one time the bound follows from (W4)–(W5) by the reflected temporal average of [magnetic shear](../magnetic-shear.md#passing-to-one-sharp-time), with no point detector.

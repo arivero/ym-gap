@@ -30,40 +30,7 @@ $$
 
 Assign the event to a unit four-cell containing the plaquette and reflect that assignment to all cells with alternating orientations. The even periods make these orientations consistent. Reflection Cauchy holds by the conditional product over the two vertex walls. If p is the probability that all cells pass, normalize the probability of passing on a subset I by $p^{|I|/n^4}$. Reflecting each of the two halves in turn bounds the square of this ratio by the product of the two reflected ratios. A maximizing pattern therefore remains maximizing under the reflection of either half. From any occupied unit cell grow a filled rectangle by reflecting a half containing it across a face, doubling each width up to half the period and then using a filled half to reach the whole period. This proves that the ratio is at most one. Every actual plaquette occurs at most four times in the full assignment. The occupied action is at least $c n^4(\log b)^4/b$, and restricting all links to balls of radius $c/\sqrt b$ gives the denominator bound $\exp(-C n^4\log b)$. This proves (2). The empty and full patterns already have ratio one.
 
-For $\lambda\in[1/2,2]$ use disjoint *vertex* boxes of widths D to $2D$ in the two finite-volume partition functions at b and $\lambda b$, as in §5 there. The same tree Gaussian determinant occurs at both couplings. To recall the error control, $O(D)$ slides per cotree edge bound the inverse linear curl on the tree slice by $C D^3$ in Euclidean norm. Discarding any free-box plaquette above $b^{-2/5}$ costs at most $\exp[-c b^{1/5}+C D^4\log b]$ relative to a small-ball lower bound. On the remaining set the cubic error per site is $O(D^3 b^{-1/5})$. For a lower bound take all cotree logs of size at most $c b^{-2/5}$, with boundary cotree logs of size $O(b^{-1/2})$. The latter restriction costs $\exp[-O(D^3\log D)]$ in the rescaled Gaussian by the covariance bound $C D^6$. The union tail of the former is at most $C D^4 e^{-c b^{1/5}/D^6}$, smaller than this lower bound. Boundary site gauges and joining links within $O(b^{-1/2})$ cost $\exp[-O(D^3\log b)]$ per box and control every joining plaquette. Thus
-
-$$
- n^{-4}\log[Z(\lambda b)/Z(b)]=-12\log\lambda+O(b^{-1/100}\log b).
-$$
-
-Indeed there are $8(\#\mathrm{edges}-\#\mathrm{vertices}+1)$ real free coordinates per box, $24+O(D^{-1})$ per site. The common Haar chart constants cancel. Secants of the convex logarithm at $1\pm b^{-1/250}$ and translation invariance give, at each site x,
-
-$$
-              \sum_{p\ {\rm based\ at}\ x} 2 b\,\mathbb E S_p
-                        =24+O(b^{-1/250}).                     \tag{3}
-$$
-
-There are six positively oriented terms. The two comparison couplings are used only inside this finite-volume inequality.
-
-Now take boxes with **common** boundary hyperfaces and all widths comparable to D, allowing constant multiples of D. Fix tangential boundary links. On the boundary choose a rooted tree of depth $O(D)$, and attach every interior vertex by a forest rooted on that boundary with depth $O(D)$. The boundary frame is fixed at given boundary. In the interior, the vertex frame variables are independent probability Haar, and the transformed cotree links retain the product Haar reference. With $U_e=\exp(A_e/\sqrt b)$ in this frame, the event in (2) absent on the box implies all logs are bounded by $C D^2(\log b)^2$ in scaled units, since the closed tree walks have a filling by $O(D^2)$ unit plaquettes. Accept a boundary if its transformed boundary logs satisfy this bound, a test of the boundary alone.
-
-On an acceptable boundary compare the actual conditional law to the Gaussian on all free interior cotree variables with energy $\frac12\sum_p|d_1 A|^2$, where $d_1$ denotes the linear curl. A variation in this forest gauge vanishing on the boundary has norm at most $C D^3$ times that of its curl. Indeed for each free edge join the two forest roots by a boundary path of length $O(D)$. The loop of length $O(D)$ can be filled by $O(D^2)$ plaquettes with bounded multiplicities for the particular coordinate forests below. Straighten its finitely many coordinate segments by rectangular slides. Cauchy costs $O(D)$ per edge and there are $O(D^4)$ edges. The Gaussian covariance is thus bounded above by $C D^6 I$. Its mean has Euclidean norm at most $C D^{13/2}(\log b)^2$ by extending the $O(D^3)$ boundary values by zero and applying the same inverse bound.
-
-Take $J=b^{.08}$. Gaussian tails outside $\max_e|A_e|\le J$ are smaller than every inverse power uniformly on the acceptable boundaries. The same holds for true chart failures on averaging by (2). On this product chart the log comparison, including the Haar Jacobian, costs $O(D^4 b^{-1/2}J^3)=O(b^{-.22})$ for the entire box. Comparing the normalized restrictions and then averaging their omitted masses gives the same order in mean total variation. The true boundary distribution is retained.
-
-For a plaquette p at distance at least $r/2$ from the outer boundary, $r=\lceil b^{9/1000}\rceil$, let $m_p$ denote the Gaussian conditional mean of its linear curl given that boundary. In each colour the Gaussian curl covariance is the orthogonal projection onto the curls of variations supported inside the box. Tree gauge fixing preserves that space by subtraction of a gradient vanishing on the boundary. The diagonal is at least $1/2-C r^{-2}$. In fact the infinite-volume projector $d_1\Delta^{-1}d_1^\dagger$ has diagonal $1/2$ by rank three and coordinate symmetry. Replacing the inverse by
-
-$$
-             \frac1{16}\sum_{h<\lfloor r/4\rfloor,\ h\ge0}
-                                     (1-\Delta/16)^h
-$$
-
-on one plaquette gives a vector in the box curl range with squared approximation error at most the normalized Fourier integral of $(1-\widehat\Delta/16)^{2\lfloor r/4\rfloor}$, of order $O(r^{-2})$ in four dimensions. On the chart $2bS_p=|d_1 A|^2+O(b^{-1/2}J^3)$. In comparing expectations the conditional chart error costs $O(b^{-.22}J^2)$, and the exceptional true contribution can be dropped for a lower bound. At each site at distance $r/2+2$ or more the six plaquettes and eight colours already supply at least $24-O(r^{-2})$ from covariance. Subtract this from (3) to obtain separately
-
-$$
-               \mathbb E[1_{\rm acceptable}|m_p|^2]
-                     \le C b^{-1/250}.                         \tag{4}
-$$
+[Overlapping paths (4), (7), (8)](overlapping-paths.md) apply to full boxes of widths comparable to $D$, interior vertices attached to the boundary tree by forests of depth $O(D)$: per site $\sum_p2b\,\mathbb ES_p=24+O(b^{-1/250})$ (3); with $J=b^{.08}$ the Gaussian comparison costs $O(b^{-.22})$; $\mathbb E[1_{\rm acceptable}|m_p|^2]\le Cb^{-1/250}$ (4) at distance $r/2$, $r=\lceil b^{9/1000}\rceil$.
 
 This estimate is for a **full** box, including at the internal reflection plane.
 

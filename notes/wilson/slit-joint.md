@@ -95,25 +95,7 @@ The first term tends to zero before $\delta$ decreases. Hence $\|G\|_2\to0$. Thi
 
 The order is physical limits at each fixed exterior geometry and fixed packet before increasing the exterior boxes. One may then pass to the closed joint span of this exhaustion by continuity. The argument does **not** give a vanishing bound for data on regions whose physical transverse area diverges before the physical limits. Similarly an asymptotically small product leakage for a sequence of changing packets cannot simply replace an exact product zero for each fixed packet: the partition cost depends on the packet and its approximation. If an observation includes the time antipode, its presence has to be incorporated into the wall geometry and information cover independently. The whole exterior-slice assertion has not been proved.
 
-## 4. A compact even time filter can fail to prepare the desired slit state
-
-A separate obstruction arises even granting a local real-time commutator identity for every exterior product. Use the stress of a free Maxwell field, with positive timelike $d\beta_2=c\,ds$, $c>0$. This is a control for the continuum implications only. The scale-independent intensity follows from the dimension-four stress and its nonzero traceless two-photon amplitude, with the factor of $s^2$ in the spin-two projector already extracted (compare [stress preparation, IV.2](../stress-preparation.md)). The time-odd curl of §1 has squared vacuum coefficient proportional to $m^2\mu^4$ in the tilted channel. Fix the longitudinal and transverse momenta q and k. The test in the time variable may depend on both of them. Assume it is even and supported on $|t|\le D$ and denote its time Fourier transform by H. With $s=E^2-q^2-k^2$ the radial shell measure $ds/(2E)$ becomes $dE$. Thus the norm in this channel uses
-
-$$
-  (E^2-q^2-k^2)(E^2-q^2)^2 |H(E)|^2\,dE,\qquad E\ge\sqrt{q^2+k^2}.
-$$
-
-Assume $D|q|\le1/4$ and $0<\epsilon\le1/8$. The target $\mu D\le\epsilon$ is empty unless $|k|D\le\epsilon$. Cauchy and Parseval give
-
-$$
- \|H\|_\infty^2\le (D/\pi)\int_{\mathbb R}|H|^2\,dE .
-$$
-
-Hence at most $1/\pi$ of the unweighted norm lies in $|E|\le 1/(2D)$. By evenness a fixed fraction lies in the positive tail. There the polynomial weight is at least $c'D^{-6}$. In the target it is at most $(\epsilon/D)^6$ over an interval of length at most $\epsilon/D$. The fraction of the weighted positive-energy norm squared in the target is bounded by $C\epsilon^7$. The same proof applies to the original perpendicular polarization with weight $s^2(s+k^2)$, and to any additional time-even finite differential filter supported in the same interval. Integration over the indicated q sectors preserves the estimate. A normalized slit packet with $\mu D\to0$ constructed as in §1 has most of its norm on these $|q|D\ll1$ scales.
-
-The exponent is sharp as a uniform fiber estimate. Set $D=1$ by rescaling, take $q=0$, $k=\epsilon/2$ and any one fixed smooth even bump with $H(0)\ne0$. Already on $3\epsilon/4\le E\le\epsilon$ the numerator is bounded below by a positive constant times $\epsilon^7$, and the full denominator has a finite nonzero limit by rapid decay. One can take $|q|\le\epsilon/8$, $k$ close to $\epsilon/2$ to avoid using a single null-set fiber. No claim is made that this exponent is sharp for a packet also compactly localized in the longitudinal coordinate.
-
-In particular, exact orthogonality for a compact even real-time test of the unfiltered curl does not by itself imply an orthogonality statement for arbitrary positive-mass windows. The example uses explicit continuum spectral data and no statement about the Yang–Mills spectral density. The analytic passage for general products of bounded raw exterior apertures remains a separate issue. The one-arm argument gives holomorphy for positive real *part* of the Euclidean time, but matching smooth boundary jets there would not alone imply continuation across zero.
+**Closed route: a compact even time test on the slit curl.** In free Maxwell a time-even filter on $|t|\le D$ puts at most $C\epsilon^7$ of the tilted-curl norm at $\mu D\le\epsilon$, for $D|q|\le1/4$. Orthogonality at compact times alone says nothing about a soft mass window ([calculation](https://github.com/arivero/ym-gap/blob/c449cd97ba747698896aa2d083cde789a889be26/notes/wilson/slit-joint.md?plain=1#L98-L116)).
 
 ## Source and contribution record
 

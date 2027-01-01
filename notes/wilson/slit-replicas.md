@@ -80,57 +80,7 @@ This estimate has no total-volume multiplier. It saturates once $d$ exceeds the 
 
 In the mixed pairing of a predictor on $12$ with a predictor on $13$, independently drawing the two ordinary histories conditional on their observed sections multiplies their two unconditioned densities, identified on the common section, by $m_{123}/(m_{12}m_{13})$. Here $m_I$ denotes the section marginal density on the indicated copies, with the shared links counted once. This follows by disintegration. The ratio can depend on the common private section even in its interior. Also the true three-copy history has the spatial wall factor $h(Z)^{-1}$, which couples the two temporal sides. The movement of a local translation charge in [one-slice](../one-slice.md) uses a dominated reflected Gram and regularity across a single seam. Those hypotheses for this new pairing do not follow from the ordinary marginal. The next calculation separates this issue from locality of the original physical stress.
 
-## 3. A Gaussian control of the corner contribution
-
-This is a control for a proposed kinematic cancellation. It gives no Wilson comparison inequality. Use a massless real scalar in four Euclidean dimensions with covariance $1/(4\pi^2 |z-z'|^2)$. A bounded physical smearing on a time layer means a smooth compact spatial test. At $x_1=0$ condition on the complete perpendicular wall. Subtracting the common harmonic extension gives independent Dirichlet fields on the two open halves. Indeed the covariance of the zero-boundary fluctuation is the original Green function minus its reflected image, by odd extension of the Green equation. The covariance of the common part is the image term, while the cross-half covariance is exactly that same term. At time zero on $x_1>0$ write these three quadratic forms as $D$ for the Dirichlet field, $C$ for the common part, and $D+C$ for the unrestricted field. Thus for $\bar y=(-y_1,y_2,y_3)$,
-
-$$
- D(x,y)=\frac{1}{4\pi^2}\big(|x-y|^{-2}-|x-\bar y|^{-2}\big),
- \qquad C(x,y)=\frac{1}{4\pi^2}|x-\bar y|^{-2}.
-$$
-
-Take a nonnegative smooth unit-integral test $f$ supported in a ball of radius $r_*$, centered at the origin and rotation invariant. Put $f_d(x)=f(x-de_1)$, $d>r_*$, and take first the square of the field smeared by $f_d$ at time $t>0$, differenced against its reflected copy. Subtraction of the coincident expectation cancels in the difference. With $\omega=\sqrt{-\Delta}$, the two predicted linear fields from the ordinary slice are smeared by $e^{-t\omega}f_d$ and its reflection. This follows from temporal Fourier inversion of $(p_4^2+|\mathbf p|^2)^{-1}$. The conditional Gaussian variances cancel. Denote the direct and reflected restrictions of $e^{-t\omega}f_d$ to $x_1>0$ by $u,v$. Write $A_i,B_i'$ for the readings of the $i$th independent Dirichlet field against $u,v$. The common harmonic reading has the same value in the two linear predictors. The centered interaction and its squared norm are exactly
-
-$$
- K_{12}=2(A_1B_2'-B_1'A_2),\qquad
- \kappa=8\big[D(u,u)D(v,v)-D(u,v)^2\big].                        \tag{5}
-$$
-
-The formula uses conditional Wick expansion only. For $t>0$ the restrictions are linearly independent. Proportionality would extend by real analyticity across the plane, force proportionality after applying the injective multiplier to the reflected test, and contradict disjoint supports. The Dirichlet covariance is positive definite by odd extension.
-
-There is an exact size estimate for the actual extra prediction. With $X_i$ the raw section on each half, the predicted $i$th linear field using $m$ sections is
-
-$$
- (u-v) X_i+L_m\sum_{j=1}^m X_j,\qquad
- L_m=v(D+2C)(D+m C)^{-1}.                                       \tag{6}
-$$
-
-Here smearings are written as rows. By exchangeability the linear covariances of the target with $X_j$ have just two possibilities according as $j=i$ or $j\ne i$. The ordinary two-section predictor fixes their difference as $(u-v)D$, and the off-diagonal covariance as $(u-v)C+v(D+2C)$. This proves the normal equations of (6). The inverse can be read in the $D+m C$ covariance completion by Riesz representation. In that metric $D$ and $C$ become bounded commuting forms adding, with weights $1,m$, to the identity.
-
-The correction $\xi_m=L_m\sum X_j-v(X_1+X_2)$ is common to the first two predictions and is orthogonal to the original pair of sections. Gaussianity makes it independent. The conditional variances still cancel in the odd difference, and
-
-$$
- \begin{split}
- \|P_mF-P_{12}F\|^2&=8\,D(u-v,u-v)\,{\rm Var}(\xi_m),\\
- {\rm Var}(\xi_m)&=(m-2)v(D+2C)(D+m C)^{-1}D v^*,\\
- \frac{2(m-2)}m D(v,v)&\le {\rm Var}(\xi_m)\le(m-2)D(v,v).
- \end{split}                                                     \tag{7}
-$$
-
-Subtract the variance of the old common term from the new one and use $2(D+m C)/m\le D+2C\le D+m C$ in the normalized metric. The shared time-zero boundary may be interpreted via covariance completions. All tests can first be taken strictly inside the open halves.
-
-For fixed $t>0$, the Poisson kernel of $e^{-t\omega}$ is $t/[\pi^2(t^2+|\mathbf x|^2)^2]$, by Fourier inversion. At $x=dX$, $d^4 v(dX)/t$ tends to $\pi^{-2}|X+e_1|^{-4}$ on $X_1>0$, dominated by $C(1+|X|)^{-4}$. Rescaling the covariance gives
-
-$$
- D(v,v)\sim c_*t^2 d^{-4},\quad c_*>0,\qquad
- |D(u,v)|=O(t d^{-3}),\qquad D(u,u)\longrightarrow v_t>0 .        \tag{8}
-$$
-
-For domination use local integrability of $|X-Y|^{-2}$ in three dimensions and integrability of the envelope. The bound on the mixed term follows by integrating the rescaled tail against $|X-Y|^{-2}$ uniformly in $Y$ and using $\|u\|_1\le 1$. Translation of the direct smearing gives the unrestricted variance in the last limit. The image term tends to zero by the same integrable kernel bound and translation. Both $\kappa$ and the extra gain at fixed $m\ge3$ therefore have order $t^2 d^{-4}$.
-
-For a stress example replace the test by $\partial_2 f_d$ and subtract the corresponding square with $\partial_3 f_d$. This is a compactly smeared product representative of the spatial traceless stress, with the two factors smeared separately. The two transverse parities are independent in all three covariance forms. Equations (5) and (7) add for the two components. Now $d^5v(dX)/t$ tends to the corresponding derivative of the previous profile, dominated by $C(1+|X|)^{-5}$, and $|D(u,v)|=O(t d^{-4})$. Thus the powers for the two gains become $t^2d^{-6}$. A sharp unsmeared square at a time layer is not used.
-
-For the continuation of the **projected vector** take $t\to is$ with $0<|s|<d-r_*$ and take the real part before forming a squared norm. The cosine part of the smear has no reflected restriction by finite propagation of the wave equation. The sine part does. On the remote half its kernel is obtained from the Poisson expression at $t=is$, with no singularity because $|x-y|>|s|$ there. Consequently the real part of (5)'s tensor is the negative of that tensor formed with the two restrictions of $\sin(s\omega)f_d$. In particular for the derivative tests and fixed nonzero $s$ it has strictly positive squared norm of order $s^2d^{-6}$ as $d\to\infty$. The same rescaling as in (8) applies. The direct sine smearing has a nonzero unrestricted variance and finite $L^1$ norm, by smoothness on compact sets and the explicit tail. This disproves a cancellation based on locality of the underlying free propagation alone. There is no analytic continuation of an ordinary Euclidean variance asserted here.
+In the massless free scalar $\kappa=8[D(u,u)D(v,v)-D(u,v)^2]>0$ and the gain from $m\ge3$ slices, $8D(u-v,u-v)\operatorname{Var}\xi_m$ with $\tfrac{2(m-2)}mD(v,v)\le\operatorname{Var}\xi_m\le(m-2)D(v,v)$, are both of order $t^2d^{-4}$: locality of free propagation alone cancels neither.
 
 ## 4. Removing a compact patch of the shared wall
 

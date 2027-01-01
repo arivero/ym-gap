@@ -367,7 +367,7 @@ $$
 
 This compares bounded scalar quantities, with independent banks in each fixed block for the subtraction. One has $U\le\sum_m z_m\le H$. All weights and both ratios in (15) are invariant under a common rescaling of the original transfer. There is no need to know the Perron factor in order to define them.
 
-At three colors $E=9(e^{D/2}-1)$. A strict upper bound $1/577$ on the first ratio in (15) would therefore give $E<1/64$ in the strict sense of [the forward comparison](neutral-spatial-step.md). The bound on this actual one-bank contrast is open. An unrestricted binary test does not have small covariance merely because its values are bounded.
+At three colors $E=9(e^{D/2}-1)$. A strict upper bound $1/577$ on the first ratio in (15) would therefore give $E<1/64$ in the strict sense of [the forward comparison](https://github.com/arivero/ym-gap/blob/c449cd97ba747698896aa2d083cde789a889be26/notes/wilson/neutral-spatial-step.md), or of [neutral orientation (39)](neutral-orientation.md) with seed $E_0=1/64$. The bound on this actual one-bank contrast is open. An unrestricted binary test does not have small covariance merely because its values are bounded.
 
 ## 8. The two averages in (15) use only one hotter geometry
 

@@ -74,7 +74,7 @@ For integer $1\le j\le n/2$, relative entropy of $q_j$ against the probability d
 $$
    0\le \Phi(j)-\Phi(n-j)\le g(2j)-g(n).
 $$
-The lower bound follows from (4). This is the entropy comparison in [tilted-trace (1)](tilted-trace.md) at zero shift. Translational invariance splits the expected sum in (4) equally among all sites. Write $e\in\Omega$ for the three oriented links out of each of a deterministic set of $M$ sites. Thus
+The lower bound follows from (4). This is the entropy comparison in [the bridge lemma (T1)](diagonal-pressure.md#a-bridge-lemma-for-a-displaced-trace) at zero shift. Translational invariance splits the expected sum in (4) equally among all sites. Write $e\in\Omega$ for the three oriented links out of each of a deterministic set of $M$ sites. Thus
 $$
  \frac{1}{2b}\int_j^{n-j}
     \mathbb E\sum_{e\in\Omega}\|\nabla_{z_e}\log p_t\|^2\,dt

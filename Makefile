@@ -55,7 +55,6 @@ wilson:
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/response_aliases.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/projected_loss.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/strip_affinity.py
-	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/shifted_solve.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/zero_mode_stiffness.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/line_lifetime_table.py
 	OPENBLAS_NUM_THREADS=1 $(PYTHON) controls/slice_flow_table.py
@@ -131,7 +130,7 @@ charge-pdfs:
 	$(PYTHON) controls/render_charge_note.py sphere-force sphere-windows sphere-levels sphere-pairs
 	$(PYTHON) controls/render_charge_note.py sphere-overlap sphere-rank sphere-conditioning
 	$(PYTHON) controls/render_charge_note.py hopf-gluons rank-holonomy rank-spectrum
-	$(PYTHON) controls/render_charge_note.py ward-edge exchange-gap induced-odd-mass electric-ward wilson-partner hadronic-test
+	$(PYTHON) controls/render_charge_note.py slab-width ward-edge exchange-gap induced-odd-mass electric-ward wilson-partner hadronic-test
 	$(PYTHON) controls/render_charge_note.py composite-charge fourth-color baryon-charge
 	$(PYTHON) controls/render_charge_note.py gluon-threshold gluon-trigger framed-gluons gap-response lepton-frame light-spinor gluon-cause gauge-probe low-energy-extension
 	$(PYTHON) controls/render_charge_note.py oriented-transport flux-splitting crossed-threshold odd-edge boosted-stress stress-pair ward-windows current-support null-virial
@@ -139,3 +138,10 @@ charge-pdfs:
 PIONGAP ?= ../piongap
 piongap:
 	$(PYTHON) controls/piongap.py "$(PIONGAP)"
+
+# Notes whose PDF comes straight from the Markdown source
+READING = antipodal-layers axial-curvature center-reconstruction charged-threshold flat-wilson higgs-loop hotter-box isolated-pole local-detector mixed-twists neutral-bridge neutral-flux reflected-flux spin-accumulation stress-preparation thresholds twist-shape
+.PHONY: reading-pdfs
+reading-pdfs: $(READING:%=notes/%.pdf)
+$(READING:%=notes/%.pdf): notes/%.pdf: notes/%.md
+	cd notes && pandoc $*.md --from=markdown --shift-heading-level-by=-1 --pdf-engine=xelatex -V documentclass=article -V papersize=a4 -V fontsize=11pt -V geometry:margin=23mm -V colorlinks=true -V linkcolor=NavyBlue -V urlcolor=NavyBlue -o $*.pdf

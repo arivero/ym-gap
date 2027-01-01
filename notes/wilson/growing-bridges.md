@@ -70,16 +70,7 @@ $$
 
 The operators $\mathcal R_\nu$ copy the cell by site reflections across the joining planes in each of the coordinates with bit one, as in [the Wilson manuscript, (23.9)–(23.10)](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=261). The replicated numerator is nonnegative. One uses even cell counts in the comparison cube. A physical side $d$ can always be rounded to an integer number of fine steps. It can be fixed much larger than the tested pattern and $r_0$.
 
-For exact tilings on the returning cube the ordinary replication root there is at most (3). In one direction let $B$ insert the product of all transverse copies in a slab of width $d$, including half the endpoint weights. With $2k$ cells along that direction the numerator is $\operatorname{Tr}(B B^*)^k$. Its $1/(2k)$ power is a Schatten norm decreasing in $k$. Each direction can therefore be shortened in turn to two cells. The uniform scalar $q_R$ contributes the same factor per cell at every step. This argument makes no assertion of monotonicity of a **normalized** replicated probability under changing the circumference.
-
-For clarity, the following version allows a nondivisible returning period. Use the same scalar $q_R$ per four-volume on all intermediate rectangles. Place disjoint strips of width $d$ along each axis, allowing unused gaps, with at most one cylinder in each Cartesian product of occupied strips. For any assignment insert the transverse data in each strip and apply trace Hölder with exponent $D/d$ if the current side is $D$, and $D/l$ on an empty gap of length $l$. A blank factor contributes the ordinary trace on this rectangle to the power $l/D$. An occupied strip is bounded by the Schatten norm with the smaller even exponent $m=2\lfloor D/(2d)\rfloor$. Its $m$-th power is exactly the reflected replication of the strip on an axis of length $md$. The other axes keep their strip geometry. At each stage $D=R$ in the new direction, and all box sides lie in $[R-2d,R]$. The normalized log cost of a full blank trace is $o(R^3)$ by [diagonal pressure §8](../diagonal-pressure.md#8-what-is-controlled-on-the-returning-lattice). Summed over the branches it remains $o(R^3)$, since the total outgoing weight at each of the four stages is at most $1+(R/d)/m\le3$ for large $R$. At termination each original occupied cell gives one homogeneous replicated box with exponent the reciprocal of its cell count. Shrink these to (3). Consequently for every subset of occupied cells with their allowed orientations,
-
-$$
- |\omega(\prod_i A_i)|\le e^{o(R^3)}\prod_i \mathcal Z_d(A_i).
- \tag{4}
-$$
-
-The cost is uniform over the subset and the integrands. Zero norms require no logarithms. For $(A_i)^j$ one may bound the last factor by $e^{d^4(q_0-q_R)}\|A_i\|_\infty^j$ by direct positivity on the small cube. The estimate applies to a whole pair of cylinders inside each $A_i$.
+The proofs in §§2–4 are [short bridge §§3–4](../bridge-locality.md): $\mathcal Z_d$ is its $z_*$, and (4), (7), (10), (12) are its (5), (7a), (7), (7b); (6), (8), (9), (11) are its unnumbered displays. With a second cylinder $G$ at time distance $\eta\ge64h$, move only $F_v$, with gaps $4h$ on both sides.
 
 Pack $N\ge c_d R^3$ spatial translates of the one cell covering the desired pattern, with room for their time-reflected band. Set $H=\exp(\lambda\sum_x A_x)$ for $\lambda>0$. Jensen, (2) and (4) applied after expansion give, with $B\ge\|A\|_\infty$ and a common bound $z$ on the roots (3) in the two bands,
 
@@ -95,86 +86,11 @@ The expansion has $2N$ factors at parameter $2\lambda$, and the $1/4$ outside th
 
 ## 3. Analytic motion of a whole group on the comparison cube
 
-Let $S=2d$, $N_0=S/a$ even. Normalize each transfer in this section by $e^{-q_0 V_{\rm step}}$, where $V_{\rm step}$ is the four-volume per full step. This is a fixed scalar on all the powers used in a trace. Use the axial transfer with a step $a$ or a diagonal transfer with a step $(a,a)$ in $(t,x_j)$. For the latter put $u=t+x_j$, $v=t-x_j$. The spatial period is $2S$ in $v$, and the $u$-period $S$ shifts $v$ by $S$. One full diagonal step increases $u$ by $2a$ with $v$ unchanged. Thus the original cube is a trace over $T=N_0/2$ full steps with the unitary half-translation $J$ in $v$ inserted. Each full step has four-volume $2a S^3$. The axial step has volume $aS^3$.
-
-For the positive diagonal transfer retain the two spectator links and the Gaussian variable of [diagonal pressure §2](../diagonal-pressure.md#2-positive-diagonal-transfer) on each bisected plaquette. If $b=\beta_{a,R}/3$ and $U,V$ are its two oriented two-edge paths, the factors are
-
-$$
- k_U(\zeta)=e^{-3b+\sqrt b\,\operatorname{ReTr}(U\zeta^\dagger)},\qquad
- \int k_U k_V\,d\gamma=e^{-3b+b\operatorname{ReTr}(UV^\dagger)} .
-$$
-
-Here $\gamma$ is standard Gaussian in the real matrix coordinates. The two half-steps are adjoints after the $(a,a)$ translation. Their product is positive semidefinite and has a positive kernel. Open inserted slabs have exactly the same endpoint weights. For both orientations $K$ denotes the normalized unmarked full step. For a bounded cylinder $A$ strictly inside an $l$-step slab its inserted operator obeys the **pointwise** estimate
-
-$$
- |B_l(A)(x,y)|\le \|A\|_\infty K^l(x,y).
- \tag{6}
-$$
-
-This is just the positive integral with the cylinder removed. It applies also with the site gauge projections and to arbitrary products within one slab.
-
-For either orientation $\|K^l\|_{\rm HS}\le1$ when $2la\ge r_0$ and the transverse side is at least $r_0$. Indeed the square is a normalized unshifted trace of length $2l$. In the axial direction its raw pressure is at most $q_0$ by separate monotonicity of Schatten norms. In the diagonal direction shorten both diagonal counts to $r_0/a$ using the same monotonicity and axis interchange. The resulting diagonal square is an axial join of time $r_0$, displacement $r_0$, spatial period $2r_0$, and two spectators of length $S$. Drop the translation by trace positivity in the eigenbasis and shorten the axial sides to $r_0$. This proves the claimed upper bound. In particular $\|K\|\le1$ by a sufficiently large spectral power. No lower bound on a twisted trace is used. Alternatively the unnormalized untwisted trace $\mathfrak Z_D(T,N_0)$ is at most $\mathfrak Z_D(T,T)^2\le\mathfrak Z_A(T,N_0)^2$, with spectators unchanged. Dividing by the actual twisted trace gives at most $\exp(2g_A(T)-g_A(N_0))$ in step notation.
-
-Put all members of a group in one slab $B_1$ and its complement in another $B_2$, separated on each side by blank gaps. Suppose both slab lengths qualify for the Hilbert–Schmidt estimate. Under a common translation $w$ in the designated axial direction or $w(e_t+e_j)$ diagonally, the trace has the form
-
-$$
- e^{S^4(q_0-q_R)}
- \operatorname{Tr}\big[B_1 K^{l_1+w/a} B_2 K^{l_2-w/a} J\big].
- \tag{7}
-$$
-
-One may exchange the signs according to the placement. In the axial case $J=1$. The cut carrying $J$ can be placed in a blank gap, keeping fixed lifts of the two groups. For positive real parts of the two powers use zero on the kernel of $K$. The powers are holomorphic in operator norm there by the spectral calculus. By (6), Hilbert–Schmidt Cauchy and $\|J\|=1$, the magnitude is bounded by
-
-$$
- e^{S^4(q_0-q_R)}\prod_i\|A_i\|_\infty .
- \tag{8}
-$$
-
-For real mesh shifts (7) is the original raw integral times $e^{-S^4q_R}$. The comparison has acquired no marked-source assumption on the small box. There is no need to continue the conditional kernel ratio in (1).
+See [short bridge §4](../bridge-locality.md#4-quantitative-continuation-across-the-join).
 
 ## 4. Opening the time gaps
 
-Take two bounded cylinder patterns $F,G$ with fixed compact physical supports and common supremum at most one, allowing cutoff-dependent formulas. Suppose their time bands are separated by at least $\eta>0$. Keep every displacement and the entire continuation path in a fixed bounded region. One of the patterns may be a fixed finite product. Write $F_v$ for a common time translation of $F$ by $v$ and take $h>0$ small enough, for example $h\le\eta/64$. For any finite real mesh weights with
-
-$$
- \sum_i |c_i|\le1,\qquad |v_i|\le h,\qquad
- \sum_i c_i v_i^k=0\quad(0\le k\le m),
- \tag{9}
-$$
-
-place $A=(\sum_i c_i F_{v_i})G$ in a single cell centered on the pattern, anywhere on the large cube. The claim is that there are constants $C,c>0$ independent of $m$, the weights, and the regulators such that
-
-$$
- \limsup_R\limsup_{a\downarrow0}\mathcal Z_d(A)\le C e^{-cm}.
- \tag{10}
-$$
-
-The estimate includes a supremum over (9) at each mesh. It suffices to choose $d$ fixed and very large. Concretely put $\delta=d/1024$ and require $\delta\ge64\max(r_0,B,h)$, where $B$ bounds the half-width of the entire pattern in every coordinate, including all translations and margins. Permit harmless fixed slack for rounding. Both bands can cross the original conditioning plane. Their mutual time clearance is the constraint.
-
-For (3) label the sixteen centers $d(1/2+\nu)$, $\nu\in\{0,1\}^4$, up to mesh rounding. Mark $\nu=0$. For $j=1,2,3$ translate the entire group
-
-$$
- \mathcal G_j=\{\nu:\nu_t=\nu_j\}
- \quad\text{by}\quad w_j(e_t+e_j).
- \tag{11}
-$$
-
-These are translations of the **already reflected copies** in the comparison box. Neither the two members of a pair nor the alternatives in its signed sum are split in this operation.
-
-Fix the other shifts at real mesh values in $[0,2\delta]$. In $u_j=t+x_j$ modulo $2d$ the two groups at $w_j=0$ lie near $d$ and $0$ respectively. Each width from its nominal center is at most $2B+4\delta+O(a)$. Each fits in a slab of full $u_j$-width $d/8$ with macroscopic clearance. The adjacent gaps give (7) on $|w_j|<5\delta$ with uniform bound (8). Each slab contains a product of bounded signed cylinders. Real grid shifts return the required expression exactly. This argument is separate in each $w_j$ with the other shifts real.
-
-Now put all three $w_j$ in $[\delta,2\delta]$ on the mesh. The mark has time $d/2+w_1+w_2+w_3$. Every other $\nu$ with $\nu_t=0$ misses at least one of the positive shifts. Its time is earlier by at least $\delta$. Copies with $\nu_t=1$ are separated by at least $d-6\delta$ around the circle. Thus the marked pair has a free time interval on either side of width at least $\delta-2B-O(a)$. In the marked copy alone replace the signed sum by $F_v$. Its time band is separated from its own $G$. Give the $F_v$ slab extra length $\delta/4$ toward the empty interval on the side away from $G$. Leave gaps of at least $4h$ on **both** sides of this slab for $v=0$. The complementary slab containing every other insertion can be chosen long as well. This geometry is available whether $F$ precedes or follows $G$. The choice of $\delta$ guarantees both Hilbert–Schmidt bounds even when $\eta$ is small.
-
-The axial formula (7) is now holomorphic for $|v|<3h$, uniformly bounded by (8). Its Taylor polynomial of degree $m$ at zero has remainder bounded by $C2^{-m}$ on $[-h,h]$ by Cauchy on the circle of radius $2h$. All other copies retain their own signed sums. Restoring (9) in the marked factor proves the same exponential bound on the **whole replicated integral** on the three real mesh intervals. No independent complex translations of sixteen insertions are needed.
-
-To undo the three translations, use the following elementary one-variable step. If a function is holomorphic and bounded by $M$ on $|w|<5\delta$ and bounded by $b$ at real mesh points in $[\delta,2\delta]$, then on $[5\delta/4,7\delta/4]$ it is bounded by $b+C Ma/\delta$ by the Cauchy derivative bound. Apply the subharmonic maximum principle to the log modulus on $|w|<4\delta$ cut along this shorter interval. At zero its modulus is at most
-
-$$
- M^{1-\theta}(b+C Ma/\delta)^\theta ,
- \tag{12}
-$$
-
-where $\theta>0$ is the harmonic measure of the slit at zero, independent of $\delta$ by scaling. The estimate also follows by a positive regularization at zeros. Apply (12) in $w_3$ with the first two shifts still real on their mesh intervals, then in $w_2$ with $w_3=0$, then in $w_1$ with $w_2=w_3=0$. The intermediate mesh errors vanish at fixed $m$ before the ordered period limit. At zero shifts the integral is nonnegative. Taking its sixteenth root gives (10), for instance with $c=\theta^3\log(2)/16$. Reflections of the entire pair or translations of its center give the same estimates.
+See [short bridge §4](../bridge-locality.md#4-quantitative-continuation-across-the-join), with the change for a second cylinder given in §2.
 
 ## 5. From exponential approximation to the shorter prediction
 
@@ -317,39 +233,7 @@ $$
 
 The first term divides the vacuum hit estimate $2w_i$ by $\kappa_i$. For the extra forced terms convert the previous root sums into site hits by (21.18). Indeed a support of cover size $q$ passing through $x$ has its marker anchors within $C M_i q$ sites, where $M_i=\lceil(\log B_i)^2\rceil$. Use a fixed reserve on the previous exponent to absorb $q^4$. At most a polynomial in $1+M_i$ remains since the old anchors are distinct. This proves (20) for a fixed working support exponent of the next passage. The absolute values in (19) are allowed because an input forced coefficient may be Borel, even if a regular input must have a smooth extension.
 
-### Transfer when several marked sites acquire the same ancestor
-
-Use only the unextracted assertion (21.13) of [W Lemma 21.4, pp. 230–238](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=230), with no canonical projection or engineering rescaling. Its printed statement fixes the anchor multiplicities. The following explicit accounting of them is part of this argument. Write $M$ for the maximum number of old marker names at any one input or projected output site of the step, increasing it to at least one. With $p_\ell$ an allowed factor of the type (12.2), enlarged for fixed norm conversions, the sufficient form is
-
-$$
- M\Theta_\ell\le\widehat g_\ell^2,\qquad
-                  \Theta_{\ell-1}\le p_\ell M\Theta_\ell .
- \tag{21}
-$$
-
-Here $\widehat g_\ell=B_\ell^{-1/2}$, and the same working exponent is recovered at output by (12.1), (21.11). A fixed safety factor in the first inequality is harmless.
-
-For clarity, the anchor count enters the absolute argument in the following way.
-
-1. Keep all labels distinct after projection. The polynomial reindexing at fixed supports in §21.4 retains the original products, disjoint marker restrictions and deletions. The physical integration, guards, covariance, and seed events are unchanged. In the bound for a single occurrence the directions use a maximum over its anchors. All such anchors are in its support. Reanchoring to any participating output root has the cost of the same cover polynomial in (21.16)–(21.18), regardless of coincident names. Each derivative allocation has the fixed total order of that lemma. No sum of independent score estimates indexed by markers occurs.
-2. In (21.18) the sum at each **named** root is at most the ordinary factor times $\Theta_\ell$. For a hit at a specified site $y$ sum over all possible roots $s$. After reserving an exponent on the projected support, the extra sum is bounded by
-   $$
-       \sum_s e^{-c\,{\rm dist}(y,o'_s)/(1+M_{\ell-1})}
-          \le C M (1+M_{\ell-1})^4 .
-   $$
-   Here $o'_s$ denotes the output site, and $M_{\ell-1}$ the cover radius, distinct from the multiplicity $M$. The corresponding input hit uses the same bound at input radius. This is the site-hit conversion directly following (21.18). One can instead start with the sum of all named-root budgets at each site, bounded by $M\Theta_\ell$.
-3. In the rooted connected-component estimates (21.19)–(21.20), a prescribed marked root pays a root bound. Every other marked vertex is summed with the site-hit bound just given. The overlap and tree tests (12.11)–(12.12) therefore have the identical smallness margin with $M\Theta_\ell$ as input. More explicitly, on a tree with $j$ marked vertices there are at most $j$ such factors $M$, one per marked vertex sum, all included by replacing each input budget by $M\Theta_\ell$. The fixed-derivative reanchoring uses the support of the connected union. Physical trigger multiplicities count sites or events and are unchanged by this replacement. The final logarithm and the reassembly of forced terms use these same tests. A sum of output components at a site may be estimated directly from the site tests, or by this conversion again in the **next** step from the bound at a named root. No factor depending on the total lattice volume is involved. These estimates give (21) without using the separation improvement of (22.13).
-
-Equivalently, one can take a norm rooted at a site with all the markers there summed from the start. In the connected estimate with the output root prescribed, root at an input occurrence carrying that name. After summing the names over a projected site, this costs at most $M$ times the named bound. Dropping the remaining disjoint-marker restrictions increases the positive tree sum. The estimates on the labeled products depend on the names only through these rooted and site sums. This is why a delay depending on the **number** of projected names is unnecessary in (21).
-
-On the stretch from $i$ to $p$, the largest multiplicity at any site is at most $(a_p/a_i)^4\le s_*^{89}$ eventually. Even a further fixed power in (21) would have no effect. Since $\log p_\ell=O((\log s_*)^2)$ and there are $O(\log s_*)$ steps, the total possible log amplification is $O((\log s_*)^3)$. On the other hand
-
-$$
- \log(w_i^{-1/2})=\tfrac12\exp\!\left[\tfrac15(\log\log B_i)^2\right]
-                 \gg (\log s_*)^A
-$$
-
-for **every fixed** $A$ since $B_i\asymp\sqrt{s_*}$. Thus (20) implies the input inequalities of (21) inductively on the whole stretch. It also gives $\Theta_p\le s_*^{-A}$ for each fixed $A$ eventually.
+The multiplicity $M\le(a_p/a_i)^4\le s_*^{89}$ of names at one site is paid once, at level $p$: [bridge markers (B)–(D), §3](bridge-markers.md) prove $A_\ell\le\widehat g_\ell^2=B_\ell^{-1}\Rightarrow A_{\ell-1}\le p_\ell A_\ell$, replacing (21): $M\Theta_\ell\le\widehat g_\ell^2$, $\Theta_{\ell-1}\le p_\ell M\Theta_\ell$, $p_\ell$ of type $W$ (12.2). Hence $\Theta_p\le s_*^{-A}$ for every fixed $A$.
 
 ### Integral at the last level
 

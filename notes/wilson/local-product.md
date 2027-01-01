@@ -276,25 +276,7 @@ Boost in direction 1 with the sign giving the nonzero null component, and let Q=
 
 In the tilted polarization the boost only translates the total rapidity. In the variable z=q/Q the coefficient of v_Q is a uniformly smooth family supported on a common compact set away from z=0. Indeed on a compact support in the original rapidity the rescaled momentum is a signed sum of μ exp(±η)/2 and an O(Q^{−2}) smooth term. Its derivative in η stays away from zero since μ is bounded below in this window. All transverse and mass variables stay in their original compact. The inverse q transform is therefore Q times a uniformly Schwartz profile in Qx. Multiply by a fixed smooth cutoff equal to one near x=0 and supported in |x|<d/16. The resulting error in any fixed energy-weighted norm is O_N(Q^{−N}) for every N, by the Schwartz tail in Qx and Plancherel, with constants allowed to depend on the chosen v and window. In (15) the norm of v_Q itself grows at most polynomially in Q. Thus for some fixed large Q the truncated profile still has nonzero T₀₁ expectation at the origin.
 
-By continuity one can replace the point stress by a real smooth test f of integral one, even in time, sufficiently concentrated at the origin for (14) with D=d/2. All subsequent choices are at fixed Q. Approximate the truncated inverse profile by finite sums h_i(x) ξ_i(k,s) in the same energy-weighted norm, with h_i smooth and supported in |x|<d/8. This follows by ordinary approximation on the compact transverse and mass window with a finite number of x derivatives. Complex h_i can be split into real and imaginary parts. For odd h_i its primitive from −∞ is even and compactly supported. Approximate that derivative by a centered difference of short translates of the primitive. Any even function of zero integral can be written as a difference of two even functions with nonzero integral by adding a fixed bump. The approximation can be taken close enough that the final vector
-
-    V = ∑_i c_i U(a_i e₁) w_i,                |a_i|<d/4,
-
-has a nonzero smeared expectation M=⟨V,O V⟩. Here w_i are normalized tilted packets exactly of the stated even slit form. The energy-weighted approximation uses only a fixed finite number of derivatives, with arbitrarily small physical translations chosen before the cutoff limits.
-
-Each translate of the d exterior lies inside the d/2 exterior. Apply (14) with z=v=V and ε chosen so that ε ‖O^*V‖≤|M|/2. The result is
-
-    max_i D_d(w_i) ≥ |M| / [2(∑_i |c_i|)(B_ε ‖Y‖+‖O^*V‖)] > 0.    (16)
-
-This proof uses the norm of the **joint** conditional projection. All tests, masses, boosts, approximations and translations in (16) can be fixed in the limiting physical theory before the comparison with the raw observations. The same constant works on further Gram extractions of that theory, since the bounded matched approximation of V is chosen before taking the exterior conditional mean.
-
-### Fixed profiles on a hypothesized soft branch
-
-The finite list in (16) depends on the window. One can still get a **single** profile with strict loss along a countable family of shrinking occupied annuli on a common Hilbert extraction. Fix a symmetric compact support interval inside |x|<d/8 with nonempty interior about zero and use the real Fréchet space of even smooth functions supported there. The above construction fits any such interval by increasing Q and sharpening the cutoff. For each window pick one transverse and mass profile ξ from its finite list for which the unnormalized linear map
-
-    h ↦ (I−Π_d)J₀ [ξ(k,s) ĥ(q)]
-
-is nonzero. The map is continuous by the fixed positive lower mass in that window. Its kernel is closed and nowhere dense. A countable intersection of the complements and the nonzero-integral open dense set is dense. Thus one fixed h is available, with unit ξ on each window. Choose the windows with m comparable to μ₀ decreasing to zero and |k|/m→1. The resulting states have the original O(1/L) mean energy and squared common boost bounds. Every one has strictly positive joint squared loss, but the proof gives **no lower bound comparable to 1/L**, let alone one exceeding that scale. The statement concerns the chosen common extraction. The finite-family lower bound (16) is preferable when further extractions matter.
+By continuity replace the point stress by a real smooth test $f$ of integral one, even in time, concentrated at the origin, and apply (14) with $D=d/2$, $z=v=V$ and $\epsilon\|O^*V\|\le|M|/2$ (the choice called (16) below). Section 10 does this for one fixed profile and proves (18).
 
 This calculation uses a matrix element of the unfiltered local momentum density between mass-selected states. It never restricts the vanishing commutator itself to one invariant mass. Controlling the right side of (16) with scale, or finding a comparable interaction estimate on Wilson histories, remains necessary for a mass-gap argument.
 

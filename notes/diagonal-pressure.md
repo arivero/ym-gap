@@ -23,7 +23,7 @@ $$
 $$
 at one fixed $r_0>0$ on the admitted tails, with $R/a$ even and $r_0/a$ integral. A finite ordered limsup suffices by increasing $C_*$. This is the type of **unmarked** bound obtained with the common lifts, support margins and schedule hypotheses of [finite-period §§2–4](finite-period.md). We state it explicitly to separate that ultraviolet input from the argument below. Only these reference cubes need the blocking-grid alignment. The additional periods used within a comparison are ordinary integer periods on the original fine lattice. Their physical sizes stay bounded at fixed $R$. We use neither a pressure limit on tilted cylinders nor a rotation law for that pressure.
 
-The argument starts from two exact reflection orientations of the same lattice. A real translation lowers the allowed log trace density by an amount linear in the tilt relative to a common upper bound. Exchanging the two orientations makes this into a pointed upper bound at an unshifted trace of the other transfer. Analyticity in **time** at fixed real displacement forces a strict further loss there. The bridge estimate of [tilted-trace (3)](tilted-trace.md) lets us work on one spatial torus during this analytic step. For earlier uses of translated joins see the source discussion in [twisted purity](twisted-purity.md).
+The argument starts from two exact reflection orientations of the same lattice. A real translation lowers the allowed log trace density by an amount linear in the tilt relative to a common upper bound. Exchanging the two orientations makes this into a pointed upper bound at an unshifted trace of the other transfer. Analyticity in **time** at fixed real displacement forces a strict further loss there. The bridge estimate of [(T3)](#a-bridge-lemma-for-a-displaced-trace) lets us work on one spatial torus during this analytic step. For earlier uses of translated joins see the source discussion in [twisted purity](twisted-purity.md).
 
 **Earlier ingredients.** [Vairinhos and de Forcrand, Eqs. (7)–(13)](https://arxiv.org/pdf/1409.8442#page=2) give the Gaussian half-plaquette identity used in §2. For the diagonal geometry and a positive Gram expansion see [Periodic Wilson states and reflection positivity](https://github.com/ethanwsussman/Yang--Mills-LLM-experiment/blob/af49e754c75dd03053bd5725e9869feb68daa720/YM4/LP/YM4_LP.tex#L363-L409) and [Reperta Laboratory and Jehu Lara, Lemma 8](https://hexagonmath.org/pdf/2612.10764v1#page=5). [Giusti and Meyer](https://arxiv.org/pdf/1011.2727#page=2) use the displaced thermal join. The [source comparison](../reference/wilson-provenance.md) records these precedents and the related arguments of Boiko and Yates. The step developed below combines a bridge entropy bound with finite-volume control of both Perron multipliers and complex-time interpolation to obtain the power in (1).
 
@@ -51,6 +51,44 @@ $$
  \end{split}
 $$
 We omit $j=0$ in unshifted expressions, writing $g_i(t;L)$ and $G_i(t;L)$. At integer lengths the shifted traces are strictly positive. For complex powers use the log modulus wherever a real estimate is stated, omitting the null space of the positive operator. The real-part power with zero shift bounds the absolute trace by spectral positivity and unitarity. In particular for real $v$ with $\lfloor v\rfloor\ge1$ the unshifted trace at $v$ is at most that at $\lfloor v\rfloor$, since each normalized eigenvalue lies in $[0,1]$. No bound at imaginary spatial translations is required.
+
+### A bridge lemma for a displaced trace
+
+Fix the two spectator periods and the remaining spatial period. Let $U_j$ translate by j sites along that spatial period. Write $p_l(x,y)$ for the nonnegative symmetric kernel of $P^l$ relative to an invariant reference measure, and
+$$
+ F(t,j)=\operatorname{Tr}(P^t U_j),\qquad Z(t)=F(t,0).
+$$
+Use integer lengths in this section. The argument requires nonnegative kernels, a positive semidefinite transfer and a commuting translation preserving the reference measure. The ordinary Wilson transfer has these properties. For clarity write $F=F(t,j)$, $U=U_j$, choosing the sign of j so the closing endpoint is $Ux$. At $0<l<t$ put
+$$
+ A_l=p_l(x,y),\quad B_l=p_{t-l}(Ux,y),\quad
+ H_l(x,y)=\sqrt{A_l B_l},\quad q_l=H_l^2/F,\quad
+ D_l=\mathbb E_{q_l}\log(A_l/B_l).
+$$
+The square is pointwise and $q_l$ is a probability density in both arguments jointly. Relative entropy against $A_l^2/Z(2l)$ and $B_l^2/Z(2t-2l)$ gives
+$$
+ -\log[Z(2t-2l)/F]\ \le\ D_l\ \le\ \log[Z(2l)/F].                \tag{T1}
+$$
+The log ratio weighted by $A_l B_l$ is integrable by a constant times $A_l^2+B_l^2$.
+
+Let $d\ge1$ and $l+d<t$. For each l, symmetry of $p_d$ and the arithmetic-geometric mean give
+$$
+ J_l(d)=\int H_l(x,y)p_d(y,z)H_l(x,z)\,dx\,dy\,dz\le F(t+d,j).
+$$
+The mixed terms in the arithmetic mean integrate to the indicated longer trace by the semigroup law. Cauchy in the positive $P^d$ form gives the same upper bound when the last factor is $H_{l+d}(x,z)$. Now use the genuine bridge density
+$$
+ Q(x,y,z)=p_l(x,y)p_d(y,z)p_{t-l-d}(Ux,z)/F .
+$$
+Its $(x,y)$ and $(x,z)$ marginals are $q_l$ and $q_{l+d}$. Dividing the mixed integral by F and applying Jensen against Q yields
+$$
+ \log\frac{F(t+d,j)}{F(t,j)}\ \ge\ \tfrac12(D_{l+d}-D_l).        \tag{T2}
+$$
+The gain is that the right side telescopes. Take $l_0=\lceil t/4\rceil$ and $N=\lfloor(\lfloor3t/4\rfloor-l_0)/d\rfloor\ge1$. Sum (T2) at $l=l_0+id$ for $0\le i<N$. By (T1) and monotonicity of the ordinary trace,
+$$
+ \boxed{\quad \log F(t,j)\le
+ \frac{N}{N+1}\log F(t+d,j)+
+ \frac{1}{N+1}\log Z(\lfloor t/2\rfloor).\quad}                    \tag{T3}
+$$
+When the endpoints divide exactly the second weight is $2d/(t+2d)$. This transfers an upper bound at a later commensurate length to earlier integer lengths. The loss is proportional to the fractional mesh separation for small $d/t$. A direct appeal to log convexity of $J_l$ for the needed lower estimate would reverse the inequality. The two distinct bridge positions in (T2) avoid that error.
 
 ## 3. Comparing finite periods before taking any limit
 
@@ -114,7 +152,7 @@ All times in this section are in steps of the chosen orientation. A displacement
 $$
  g_i(s,Q;NQ)\le g_i(Q;Ns)+N^{-1}g_i(Ns;NQ).                     \tag{9}
 $$
-Replace the periods $(s,Q),(0,NQ)$ in this basis by $(s,Q),(Ns,0)$ and exchange the axes. Removing the resulting translation gives the first term. For the scalar correction compare the ordinary rectangle of sides $Ns,NQ$ by retaining the Perron level in one direction. This proves (9) in either orientation, as in [tilted-trace (4)](tilted-trace.md).
+Replace the periods $(s,Q),(0,NQ)$ in this basis by $(s,Q),(Ns,0)$ and exchange the axes. Removing the resulting translation gives the first term. For the scalar correction compare the ordinary rectangle of sides $Ns,NQ$ by retaining the Perron level in one direction. This proves (9) in either orientation.
 
 Take $\eta=1/100$ and $\lambda=2(1-\eta)/\pi$. Let $p>Q$, and take $Q$ divisible by 100. Assume the auxiliary boxes in (9) for $\eta Q\le s\le(\eta+\lambda)Q$ and the reference time $\eta Q$ at spatial size $NQ$ obey (6), with room for integer roundings. All lengths are in bounded physical ranges in this application. The estimate is
 $$
@@ -198,7 +236,7 @@ $$
 $$
 The constants here and below are independent of mesh spacing $\delta$ in $x$, $M$ and $r$.
 
-For integer times between two successive knots of one segment use the next **larger** source time. Use the [bridge calculation](tilted-trace.md) with $t$ the earlier time, $h$ the difference and $k=\lfloor(\lfloor3t/4\rfloor-\lceil t/4\rceil)/h\rfloor$. Take $\delta$ small so $k\ge1$ for $h>0$. Sum its (2) from $\ell_0=\lceil t/4\rceil$ in $k$ increments of $h$. Both $2\ell_0$ and $2(t-\ell_0-kh)$ are at least $\lfloor t/2\rfloor$. Thus its (1) gives
+For integer times between two successive knots of one segment use the next **larger** source time. Use the [bridge lemma](#a-bridge-lemma-for-a-displaced-trace) with $t$ the earlier time, $h$ the difference and $k=\lfloor(\lfloor3t/4\rfloor-\lceil t/4\rceil)/h\rfloor$. Take $\delta$ small so $k\ge1$ for $h>0$. Sum (T2) from $\ell_0=\lceil t/4\rceil$ in $k$ increments of $h$. Both $2\ell_0$ and $2(t-\ell_0-kh)$ are at least $\lfloor t/2\rfloor$. Thus (T1) gives
 $$
  g_o(t,j;Mj)\le \frac{k}{k+1}g_o(t+h,j;Mj)
                  +\frac{1}{k+1}g_o(\lfloor t/2\rfloor;Mj).
