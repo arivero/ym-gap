@@ -252,6 +252,17 @@ $$
 
 Use (10) itself at the largest allowed input. Rounding the coefficient of a logarithmic recurrence can lose strict contraction.
 
+**Dilute limit.** The factor from reflections is clearer as $x=W_n$ goes to zero. At stage $k$ write $r_k,q_k$ for the excited sum and sum of squares divided by the current top level and its square. For each fixed $k$,
+
+$$
+        r_k\le 2^k x+O_k(x^2),\qquad
+        q_k\le (3/2)^k x^2+O_k(x^3).
+$$
+
+Start with $r_0=x$, $q_0\le x^2$. If the previous bounds hold, the two excesses in (12) are bounded above by $2^k x+O_k(x^2)$ and $O_k(x^2)$ respectively. In (14) take these bounds for $Ax,Bx$. The last inequality first gives $u=O_k(x)$ and the quadratic then gives $u=O_k(x^2)$ when $u\ge0$. If $u<0$, $b^2\le1+z$ gives $|u|=O_k(x^4)$. Only the entry $g=h=0$ of (13) can now contribute at order $x^2$. Its coefficient is $(3/2)^k/D^2$, which proves the two bounds after normalization. The argument works with any fixed number of spatial directions and the corresponding reflection symmetries.
+
+In four dimensions this yields $W_{2n}\le(27/8)x^2+O(x^3)$ and $P_{2n}\le(27/16)P_n^2+O(P_n^3)$ since $P_n=2x+O(x^2)$. These are upper estimates. We used (15) to obtain the finite starting allowance because the asymptotic bounds alone do not control the remainder at $x=1/12$.
+
 ### Finishing at the exact returning size
 
 Take the subsequence in §3 and allow $w'>w$ sufficiently close that $11w'<1$ and (10) still holds at $w'$. In the ordered tails we have $W_n\le w'$ by the small-branch inversion of (4). Put $\gamma'=\log(1/(11w'))/T$. At $l=2^j n$ the iteration gives
@@ -269,13 +280,13 @@ $$
 
 Thus every rate strictly below $\gamma'$ satisfies the spectral estimates needed in (9) for all sufficiently large $R$. Apply the word and phase argument there, then take $w'\downarrow w$. This proves (11) without changing the coupling, rounding the physical return or assuming a continuum spectrum on the auxiliary boxes.
 
-**Arbitrary rectangular sections.** There is also a finite-regulator extension, using the rectangular induction of [SYLforge, §4][rect] after the last common doubling. Compare [Physics Commons #4770](https://github.com/OpenRSI-Foundation/physics-commons/issues/4770) for a different rectangular bound. At fixed coupling suppose $W_n\le w\le1/12$ and write $\delta=\log(1/(11w))/n$ in mesh units. On any spatial section of minimum side $L$ choose the largest $l=2^j n\le L/2$. For sufficiently large $l$ and $l\delta$, the gap in mesh units is at least
+**Arbitrary rectangular sections.** There is also a finite-regulator extension, using the rectangular induction of [SYLforge, §4][rect] after the last common doubling. Compare [Physics Commons #4770](https://github.com/OpenRSI-Foundation/physics-commons/issues/4770) for a different rectangular bound. At fixed coupling suppose $0<w\le1/12$ and $W_n\le w$ and write $\delta=\log(1/(11w))/n$ in mesh units. On any spatial section of minimum side $L\ge2n$ choose the largest $l=2^j n\le L/2$. For sufficiently large $l$ and $l\delta$, the gap in mesh units is at least
 
 $$
                  \delta-\frac{C+\log(2/11)}{l}.
 $$
 
-Indeed at time $l$ start with spatial sides $2l$ and inverse cost at most $(2/11)e^{-l\delta}$, where inverse cost means $\phi^{-1}(P_l)$. At time $s\ge l$ take the maximum inverse cost over all integer transverse sides in $[2l,2s]$. To enlarge the set to $[2l,2s+2]$ before incrementing time, count the sides exceeding $2s$. Reset one such side to $2s$ and apply (7) with relative increment $1/(2s)$ or $1/s$. The other sides are unchanged. Axis exchange in that argument needs equality only of the two axes being interchanged in the shorter doubled box. Thus at most three successive losses as in (7) cover the enlarged set. Applying (6) to every section now gives the recurrence of (8) for the maximum. At all times $s$ beyond half the longest side the specified rectangle is included. Bound its largest excited level by its excited sum, take the $s$th root and let $s$ tend to infinity. This gives the displayed rate. For the physical trace estimate (9) we still use the finite-time bound at the actual return.
+Indeed at time $l$ start with spatial sides $2l$ and inverse cost at most $(2/11)e^{-l\delta}$, where inverse cost means $\phi^{-1}(P_l)$. At time $s\ge l$ take the maximum inverse cost over all integer transverse sides in $[2l,2s]$. To enlarge the set to $[2l,2s+2]$ before incrementing time, count the sides exceeding $2s$. Reset one such side to $2s$ and apply (7) with relative increment $1/(2s)$ or $1/s$. The other sides are unchanged. Axis exchange in that argument needs equality only of the two axes being interchanged in the shorter doubled box. Thus at most three successive losses as in (7) cover the enlarged set. Applying (6) to every section now gives the recurrence of (8) for the maximum. At all times $s$ beyond half the longest side the specified rectangle is included. Bound its largest excited level by its excited sum, raise to the power $1/s$ and let $s$ tend to infinity. This gives the displayed rate. For the physical trace estimate (9) we still use the finite-time bound at the actual return.
 
 ### Two ways to seek the input
 
