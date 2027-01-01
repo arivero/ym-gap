@@ -28,6 +28,8 @@ This project takes up [PionGap's open Wilson estimate](https://github.com/ariver
 
 ## How many groups could inherit one gap?
 
+**[A calibration obstruction on the straight path](notes/scale-shoot.md)** · [PDF](notes/scale-shoot.pdf) · Under two additional uniformity assumptions the fixed old measurement can lose its rate while the fourth vector is still frozen. The [product construction](notes/orthogonal-product.md) ([PDF](notes/orthogonal-product.pdf)) explains why the restriction of a calibrated simple ambient action overshoots a proper subgroup at leading order. It also gives a way to match both bare actions exactly on a product group.
+
 **[A sharp distinction at unit hopping](notes/angular-time.md)** · [PDF](notes/angular-time.pdf) · In the coupled Wilson law the angular decay length grows like the Wilson coefficient at three colors and stays bounded at four and above. A [random gauge frame](notes/frame-pressure.md) controls angular order, and the [one-charge Coulomb coefficient](notes/angular-coulomb.md) fixes the leading decay rate at three colors. This is a static line with dynamical ends. Its native rate is different from the physical vacuum gap.
 
 **[Any two faithful Wilson actions through one orthogonal group](notes/orthogonal-transfer.md)** · [PDF](notes/orthogonal-transfer.pdf) · Two comparisons suffice, with the same intermediate reading at finite mesh. The construction retains each group's global form and needs no continuum assumption for the orthogonal group. On a modified path [the variance per site seen by measuring planes](notes/orthogonal-power.md) ([PDF](notes/orthogonal-power.pdf)) integrates to at most $C B^{-1-1/220}$ when the Wilson scale is $B$. The required response of the normalized marks is still unknown.

@@ -27,6 +27,8 @@ The [projective transport estimate (17)](notes/projective-transport.md#6-an-alte
 
 ### Upward induction on the Wilson trajectory
 
+**Calibration decision.** [The conditional obstruction](notes/scale-shoot.md) concerns the straight middle path with the original fixed pullback. Check the two extra assumptions on varying noise histories and weak comparisons. Keep the old effective coefficient matched throughout the frozen region, or control the signed difference with its subsequent recovery before charging losses. The [Killing form test](notes/orthogonal-product.md#1-the-calibration-obstruction) applies independently to direct restriction of the bare action. The overcooling argument does not automatically transfer to endpoint predictions on planes.
+
 **A fixed measurement on the whole path.** [The projected clover (2)](notes/clover-transfer.md) works directly between infinite and zero hopping, with the two pure stress normalizations. Use the three-layer force bound (9) and test the covariance (10). A separate clover combination sees the same stress edge with no relative calibration in a two-delay ratio. Its first possible explicit angular correction is degree eight. Keep the induced gauge-law response as well.
 
 **One spatial ray at fixed time separation.** [The two-plane test (1)–(5)](notes/stress-ray.md) measures the finiteness of the fourth-order static response of the full energy density. Bound the mean cost per dyadic radius, or use (9) with the two conditioning planes and a pointwise positive observable even for multiple replicas. The inverse moment of the trace alone leaves spin two open.
