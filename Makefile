@@ -140,8 +140,10 @@ piongap:
 	$(PYTHON) controls/piongap.py "$(PIONGAP)"
 
 # Notes whose PDF comes straight from the Markdown source
-READING = antipodal-layers axial-curvature center-reconstruction charged-threshold flat-wilson higgs-loop hotter-box isolated-pole local-detector mixed-twists neutral-bridge neutral-flux reflected-flux spin-accumulation stress-preparation thresholds twist-shape
+READING = antipodal-layers axial-curvature box-purity center-reconstruction charged-threshold flat-wilson higgs-loop hotter-box isolated-pole local-detector mixed-twists neutral-bridge neutral-flux reflected-flux spin-accumulation stopped-purity stress-preparation thresholds twist-shape
 .PHONY: reading-pdfs
 reading-pdfs: $(READING:%=notes/%.pdf)
+# Preserve GitHub anchors beginning with section numbers in the two box papers.
+notes/box-purity.pdf notes/stopped-purity.pdf: MARKDOWN_EXTENSIONS = +gfm_auto_identifiers
 $(READING:%=notes/%.pdf): notes/%.pdf: notes/%.md
-	cd notes && pandoc $*.md --from=markdown --shift-heading-level-by=-1 --pdf-engine=xelatex -V documentclass=article -V papersize=a4 -V fontsize=11pt -V geometry:margin=23mm -V colorlinks=true -V linkcolor=NavyBlue -V urlcolor=NavyBlue -o $*.pdf
+	cd notes && pandoc $*.md --from=markdown$(MARKDOWN_EXTENSIONS) --shift-heading-level-by=-1 --pdf-engine=xelatex -V documentclass=article -V papersize=a4 -V fontsize=11pt -V geometry:margin=23mm -V colorlinks=true -V linkcolor=NavyBlue -V urlcolor=NavyBlue -o $*.pdf

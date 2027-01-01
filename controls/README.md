@@ -43,7 +43,7 @@ Run `make gluon-threshold` with NumPy, SciPy and SymPy. For only the five 16 Dec
 * [null_virial.py](null_virial.py) checks [the null virial note](../notes/null-virial.md). Rational arithmetic and a random search confirm that the vacuum ordering has no energy–momentum support for $b^2R\le P/6$. SymPy verifies the double commutator on free two- and three-body wavefunctions, the Casimir and lowest weight of the internal $sl(2,\mathbb R)$ and the Gaussian packet. Random matrices test the window bound. A NumPy quadrature gives the response, trace and radius of the two-window packets in the free massive scalar. `--fast` uses a coarser grid. *Fable 5.2.*
 * [gap_response.py](gap_response.py) tests a moving low eigenspace, a degenerate thermal spectrum, positive variation with two turns, the midpoint filters and the matching projection. It uses rational enclosures for the free eight-vector crossing. [Spectral transport and the box](../notes/gap-response.md)
 
-The programs run without external ensembles. They give no numerical estimate of the gluonic lower edge in physical QCD. Use `make charge-pdfs` with Pandoc and pdfLaTeX for the research notes handled by `render_charge_note.py`. Use `make reading-pdfs` with Pandoc and XeLaTeX for the 17 Markdown sources listed under `READING` in the [Makefile](../Makefile).
+The programs run without external ensembles. They give no numerical estimate of the gluonic lower edge in physical QCD. Use `make charge-pdfs` with Pandoc and pdfLaTeX for the research notes handled by `render_charge_note.py`. Use `make reading-pdfs` with Pandoc and XeLaTeX for the Markdown sources listed under `READING` in the [Makefile](../Makefile).
 
 ## Two cubes
 

@@ -2,7 +2,7 @@
 
 **Four dimensions · $SU(3)$ · the pure Yang–Mills gap remains open**
 
-**[A cylinder test at one fixed resolution](notes/stopped-purity.md#7-a-dichotomy-at-one-fixed-resolution)** · 1 January 2027
+**[A cylinder test at one fixed resolution](notes/stopped-purity.md#7-a-dichotomy-at-one-fixed-resolution)** · [PDF](notes/stopped-purity.pdf) · 1 January 2027
 
 Measure two thin bands half a period apart. How much does seeing part of each band change the correlation between one remaining link on each side? [Two exact experiments](notes/stopped-purity.md#6-the-response-of-two-links-after-random-observations) express this question in terms of bounded local functions. One reveals a random subset of the links. The other adds independent noise to both observations. Each uses the actual Wilson law.
 
@@ -148,7 +148,7 @@ Follow two independent copies of $SO(m)$ into $SO(2m)$. Use the same energy read
 
 ## Can a finite Wilson box certify a gap?
 
-**[A larger one-box allowance](notes/box-purity.md#2a-half-period-translations-and-the-multiplicity-of-reflected-momenta).** Edwin Boston III's mirror argument pairs the levels with odd momentum labels. Keeping the signs shared between successive enlargements gives a sufficient log cost $\log(7569/6449)>0.16$. At a fixed physical size $T$, a full-slice deficit at most $1120/7569$ in the ordered lower limits would give a gap of at least $\log(875/874)/T$ under the matching hypotheses. The smaller allowance $24/169$ retains the stronger rate $\log(12/11)/T$. Finding such a box on the returning trajectory remains open.
+**[A larger one-box allowance](notes/box-purity.md#2a-half-period-translations-and-the-multiplicity-of-reflected-momenta).** [Reading copy](notes/box-purity.pdf). Edwin Boston III's mirror argument pairs the levels with odd momentum labels. Keeping the signs shared between successive enlargements gives a sufficient log cost $\log(7569/6449)>0.16$. At a fixed physical size $T$, a full-slice deficit at most $1120/7569$ in the ordered lower limits would give a gap of at least $\log(875/874)/T$ under the matching hypotheses. The smaller allowance $24/169$ retains the stronger rate $\log(12/11)/T$. Finding such a box on the returning trajectory remains open.
 
 [An average over ordinary opposite slices](notes/box-purity.md#2b-fixed-end-cylinders-averaged-in-the-actual-slice-law) gives a direct target. Integrate the covariance between the two ends of a cylinder as the boundary fields vary between two independent draws. An rms bound of $2/5$ on this integral outside an exceptional set of probability $1/16$ would suffice. The missing estimate concerns the actual endpoint distribution.
 

@@ -1,6 +1,6 @@
 # From one pair of opposite slices to the physical loss at every depth
 
-**Working derivation · Astra 6.3 · 13 December 2026**
+**Working derivation · Astra 6.3 · 13 December 2026** · OpenAI Codex extension, 1 January 2027 · [PDF](box-purity.pdf)
 
 **Updated test.** [Section 2A](#2a-half-period-translations-and-the-multiplicity-of-reflected-momenta) raises the sufficient full-slice deficit to $1120/7569$. It uses Boston's momentum reflections and the joint signs of successive translated traces. The smaller bound below still applies with the original hypotheses and its one-step method finishes the last non-dyadic interval.
 
