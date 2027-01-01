@@ -28,6 +28,8 @@ This project takes up [PionGap's open Wilson estimate](https://github.com/ariver
 
 ## How many groups could inherit one gap?
 
+**[A sparse description at every hopping strength](notes/dressed-bridge.md)** · [PDF](notes/dressed-bridge.pdf) · Keep root-to-root gauge transports and spins on a grid of cell boundaries. Their density can be as low as $O(B^{-1/9})$ through the entire middle interval. The [positive stress measurement](notes/sparse-stress.md) ([PDF](notes/sparse-stress.pdf)) then uses just two collars of gauge transports at the pure endpoints. The retained variables can carry a physical signal.
+
 **[Limiting the weight of rare boundary data](notes/stress-cap.md)** · [PDF](notes/stress-cap.pdf) · Positive readings on the two reflection planes admit a cap depending only on the physical experiment per replica. The force variance estimate survives an arbitrary fixed positive weighting of those planes. This rules out a loss confined to intervals of relative width of order the inverse lattice volume in the stated all-phase comparison.
 
 **[A calibration obstruction on the straight path](notes/scale-shoot.md)** · [PDF](notes/scale-shoot.pdf) · Under two additional uniformity assumptions the fixed old measurement can lose its rate while the fourth vector is still frozen. The [product construction](notes/orthogonal-product.md) ([PDF](notes/orthogonal-product.pdf)) explains why the restriction of a calibrated simple ambient action overshoots a proper subgroup at leading order. It also gives a way to match both bare actions exactly on a product group.

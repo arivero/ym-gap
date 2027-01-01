@@ -137,7 +137,7 @@ $$
 
 The second entry now lies in $[0,P\log(R/h)]$ **independently of the number of copies, field approximation and cutoff**. There is no inverse small correlation. This identity keeps the difference of the two forces with its sign.
 
-For example, it suffices to bound the covariance in (6) from above by $C_m(1+\kappa)\operatorname{Var}_{Q_{t,\theta}}X_{\mathcal W}$ with $C_m=o(\log m)$ uniform over the other limits, for $R/h=4\,2^m$. Indeed the first term of (5) gives a summable dyadic bound. The second costs $O(B\log(2B)/L)$, vanishing on the mesh-first Wilson path. The [phase comparison](stress-ray.md) then applies. The remaining estimate concerns this mixed covariance. The logarithmic cap on the second entry alone is insufficient to imply it.
+For example, it suffices to bound the covariance in (6) from above by $C_m(1+\kappa)$ times the variance of $X_{\mathcal W}$ in that law, with $C_m=o(\log m)$ uniform over the other limits, for $R/h=4\,2^m$. Indeed the first term of (5) gives a summable dyadic bound. The second costs $O(B\log(2B)/L)$, vanishing on the mesh-first Wilson path. The [phase comparison](stress-ray.md) then applies. The remaining estimate concerns this mixed covariance. The logarithmic cap on the second entry alone is insufficient to imply it.
 
 ## 5. A bound on concentration of the marked response
 
