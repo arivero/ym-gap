@@ -54,6 +54,8 @@ The force bounds remain open. The construction uses the real adjoint representat
 
 ### How far can one freeze the fourth color?
 
+**[A sharp spatial filter for the induction step](notes/optimal-shift.md)** · [PDF](notes/optimal-shift.pdf) · Given equally spaced stress measurements along a finite line, (9) gives the largest exponential separation between a positive edge and zero at fixed spacing. The same choice of coefficients attains it for every input mass. A wider pass band retains a positive fraction at spacings of order the square root of the delay.
+
 * [The Hopf phase can be eliminated deeper into the release](notes/phase-exchange.md) ([PDF](notes/phase-exchange.pdf)). The one-coordinate estimate reaches hopping of order $b^{1/3}(\log b)^{2/3}$. It also works for a single aligned charged direction from three old colors upward. With two old colors a construction with separated defects reaches $b^{2/5}\log b$.
 * [A local action on the old links](notes/old-action.md) ([PDF](notes/old-action.pdf)) reproduces their full law in total variation up to errors smaller than every inverse power of the lattice side in the high-hopping regime below. Its finite-range weights use local marginal probabilities of the interacting system. The size of the induced local terms still matters.
 * [How far can the extra color transmit a signal?](notes/angular-exchange.md) ([PDF](notes/angular-exchange.pdf)) On the actual coupled ensemble, when $\kappa\ge C\sqrt{b\log b}$ the average conditional dependence of the hidden links decays exponentially on a scale at most $C\sqrt{1+b/\kappa}$ in lattice units, with a polynomial prefactor. The estimate includes fields with rough plaquettes.

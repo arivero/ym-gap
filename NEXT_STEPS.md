@@ -29,6 +29,8 @@ The [projective transport estimate (17)](notes/projective-transport.md#6-an-alte
 
 ### Upward induction on the Wilson trajectory
 
+**Optimal finite line.** [The sharp inequality (9)](notes/optimal-shift.md#optimality-for-the-upward-comparison) fixes the maximum tolerable loss of any fixed-spacing linear array in that class. Estimate the covariance (14) of the filtered and unfiltered signals before separating their terms. Use the same physical lag grid and the common clover or matched interface marks.
+
 **All hopping strengths.** [The change of variables (2)](notes/dressed-bridge.md#2-a-change-of-variables-with-product-reference) gives a sparse description across the entire middle segment, including the region of angular order. Use the [positive observation on the two collars](notes/sparse-stress.md#3-a-single-positive-measurement-between-the-pure-endpoints) and the covariance in (7). Verify the common finite-period bounds at both pure endpoints. The retained links still have the full parent group. Their interaction is the main open estimate.
 
 **Control on the marked laws.** Use [the capped moment and the mixture estimate (7)](notes/stress-cap.md) after the two-plane reduction. It removes intervals of relative width of order the inverse lattice volume in each dyadic hopping interval after taking the ordered limits and then the replica limit. The question is whether a broader change of the marked law can still contribute the required growth.
