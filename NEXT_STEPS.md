@@ -102,6 +102,8 @@ Control the integrals of the nonnegative coefficients independently of the cutof
 
 ### What the interacting sphere leaves to prove
 
+**Rank distinction at unit hopping.** The [charged-line rate](notes/angular-coulomb.md) is asymptotic to $c_F G_3/(2b)$ for three colors at lengths much greater than $b$, where $b$ multiplies the real trace. At four and more colors the [two-sided estimate](notes/angular-time.md) gives order one. Both rates diverge in physical inverse lengths. Use the independent [frame and pressure comparison](notes/frame-pressure.md) when estimating the static force through the region where no uniform angular expansion is known.
+
 **1 January · Old-link action.** [The conditional construction (6)](notes/old-action.md#3-converting-the-conditional-estimate-to-a-normalized-law) gives a positive finite-range weight on the old group alone, with control of the partition integral and path derivatives. Use it above the scale of the exchange theorem. The next comparison needs the size and signs of these local terms in the actual measured gauge marginal. The kernels still use true local marginal densities.
 
 **1 January · Transmission through the extra color.** For $\kappa\ge C\sqrt{b\log b}$ with $b$ per real trace, [the exchange estimate (1)](notes/angular-exchange.md) gives exponential decay after conditioning on the old links, in mean over their true law. Use (12a) with a buffer and (14) for the residual response. The exponential controls all distant angular terms even after the spacetime sum at fixed physical separation. Estimate the short terms together with the local response of the old marginal.

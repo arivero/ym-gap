@@ -28,6 +28,8 @@ This project takes up [PionGap's open Wilson estimate](https://github.com/ariver
 
 ## How many groups could inherit one gap?
 
+**[A sharp distinction at unit hopping](notes/angular-time.md)** · [PDF](notes/angular-time.pdf) · In the coupled Wilson law the angular decay length grows like the Wilson coefficient at three colors and stays bounded at four and above. A [random gauge frame](notes/frame-pressure.md) controls angular order, and the [one-charge Coulomb coefficient](notes/angular-coulomb.md) fixes the leading decay rate at three colors. This is a static line with dynamical ends. Its native rate is different from the physical vacuum gap.
+
 **[Any two faithful Wilson actions through one orthogonal group](notes/orthogonal-transfer.md)** · [PDF](notes/orthogonal-transfer.pdf) · Two comparisons suffice, with the same intermediate reading at finite mesh. The construction retains each group's global form and needs no continuum assumption for the orthogonal group. On a modified path [the variance per site seen by measuring planes](notes/orthogonal-power.md) ([PDF](notes/orthogonal-power.pdf)) integrates to at most $C B^{-1-1/220}$ when the Wilson scale is $B$. The required response of the normalized marks is still unknown.
 
 **[A gap test at fixed time separation](notes/stress-ray.md)** · [PDF](notes/stress-ray.pdf) · Under the same assumptions, a dyadic sum of energy-density differences along one spatial ray stays bounded precisely for a positive gap. With no common gap at least one phase forces growth linear in the number of radii. Two reflection boundaries suffice to represent the sum and its separated products by a pointwise positive reading at the two interfaces.
