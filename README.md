@@ -138,6 +138,8 @@ Follow two independent copies of $SO(m)$ into $SO(2m)$. Use the same energy read
 
 ## Can a finite Wilson box certify a gap?
 
+**[A larger one-box allowance](notes/box-purity.md#2a-half-period-translations-and-the-multiplicity-of-reflected-momenta).** A spatial translation through half a long side separates the levels into even and odd momentum labels. Reflection pairs the odd labels. Using all three reflections in Boston's comparison gives $W_{2n}\le11 W_n^2$ for the excited thermal weight $W_n\le1/12$. At a fixed physical size $T$, an exchange deficit at most $24/169$ in the ordered lower limits would give a gap of at least $\log(12/11)/T$ under the matching hypotheses. Finding such a box on the returning trajectory remains open.
+
 The [diagonal transfer proof](notes/diagonal-pressure.md) uses the [tilted trace inequality](notes/diagonal-pressure.md#a-bridge-lemma-for-a-displaced-trace) to compare two reflection directions on the same Wilson lattice. Under the fixed reference cube bound (2), the full log thermal trace on spatial sides $2T$ at Euclidean time $T$ grows at most as $C(T/r_0)^{3-10^{-5}}$ in the ordered limits. This proves decay per unit spatial volume. The absolute smallness required in [one physical box](notes/box-purity.md) remains open.
 
 The [source comparison](reference/wilson-provenance.md) credits the earlier Gaussian, reflection and purity arguments and checks the physical scale in recent GitHub and Hexagon claims.
@@ -276,10 +278,10 @@ The [current plan](NEXT_STEPS.md#the-estimate-to-attack-now) starts with two ord
 $$
  \liminf_R\liminf_{a\downarrow0}
  \left[16\log\mathfrak Z(U^4)-\log\mathfrak Z((2U)^4)\right]
-        \le \log(20/19)
+        \le \log(169/145)
 $$
 
-would give $\Delta_\alpha\ge1/(5U)$ in every selected phase. [Four side doublings](notes/cube-pressure.md) relate this test to the original rectangular exchange. The [high-scale comparison](notes/cube-pressure.md#2-isolate-the-interacting-remainder) cancels the common volume term. The open task is to bound the difference of the remaining interacting log integrals. A [decay estimate](notes/cube-pressure.md#3-a-target-without-a-fitted-scale) would avoid fitting the scale or evaluating large constants.
+would give $\Delta_\alpha\ge\log(12/11)/U$ by [the reflected momentum estimate](notes/box-purity.md#finishing-at-the-exact-returning-size) in every selected phase. [Four side doublings](notes/cube-pressure.md) relate this test to the original rectangular exchange. The [high-scale comparison](notes/cube-pressure.md#2-isolate-the-interacting-remainder) cancels the common volume term. The open task is to bound the difference of the remaining interacting log integrals. A [decay estimate](notes/cube-pressure.md#3-a-target-without-a-fitted-scale) would avoid fitting the scale or evaluating large constants.
 
 [The two cubes through their complex zeros](notes/cube-zeros.md) ([PDF](notes/cube-zeros.pdf)) isolates the first neutral tube and gives a vanishing analytic remainder at the physical bare coupling. What remains is a signed sum of contributions from both zero lists. Under the one-box assumptions a finite physical excitation requires at least one unmatched zero in the specified region. The [soluble control](controls/cube_zeros.py) shows why absolute estimates of individual zeros can fail. An upper bound on the signed Wilson sum remains open.
 

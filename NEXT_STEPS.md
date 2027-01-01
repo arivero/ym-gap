@@ -220,17 +220,21 @@ Run `make gluon-threshold`. The [calculations](controls/README.md#creation-thres
 
 ## The estimate to attack now
 
+**One box, [#30](https://github.com/arivero/ym-gap/issues/30).** The [translated traces and spatial reflections](notes/box-purity.md#2a-half-period-translations-and-the-multiplicity-of-reflected-momenta) give a larger allowance at one size. Check (13) on the full Wilson transfer and supply **one** of the following inputs. The first is a bound $d\le24/169$ on the ordinary rectangular exchange deficit. The second is a bound $\log(1+1/\sqrt{12})$ on the [two-layer covariance integral](notes/box-purity.md#two-ways-to-seek-the-input) at half the time circumference. Both use the ordered lower limits. The cube test below can cost more.
+
+Keep two controls in view. [BlaiseBaptist's determinant](https://github.com/BlaiseBaptist/millennium-problem/blob/f57a787dafaba2b0557e875a44e37348334a5dc2/yang-mills/MassGap/Threshold.md#L5-L35) limits arguments using the abstract symmetry and trace assumptions there. Its obstruction at $0.19$ and numerical value near $0.1661$ concern the log cost. Also identify exactly where a proposed estimate uses the [relation between coupling and physical size](https://hexagonmath.org/pdf/2612.02333v3#page=22). Fixed-coupling enlargement alone cannot choose the starting box.
+
 Use the unnormalized Haar partition integral $\mathfrak Z$ at the **same fine spacing and bare coupling** $\beta_{a,R}$ on the returning cube and both comparison cubes. Write $\mathcal L=\liminf_{R\to\infty}\liminf_{a\downarrow0}$ along the selected periods. At one fixed admissible length $U$ seek
 
 $$
- \mathcal L Q(U)\le\log(20/19),\qquad
+ \mathcal L Q(U)\le\log(169/145),\qquad
  Q(U)=16\log\mathfrak Z(U^4)-\log\mathfrak Z((2U)^4).
 $$
 
-[Four side doublings](notes/cube-pressure.md#1-four-doublings) bound the rectangular exchange cost by $Q(U)$. Under the working one-box derivation this gives $\Delta_\alpha\ge1/(5U)$ in every selected phase. The derivation uses all separated words. Identifying the original moving prediction is a separate step.
+[Four side doublings](notes/cube-pressure.md#1-four-doublings) bound the rectangular exchange cost by $Q(U)$. Under the working one-box derivation this gives $\Delta_\alpha\ge\log(12/11)/U$ in every selected phase. The derivation uses all separated words. Identifying the original moving prediction is a separate step.
 
 1. **Cancel the volume term before estimating.** At the same sufficiently fine stop $m$, separate the scalar from each unnormalized density as in [equations (3)–(4)](notes/cube-pressure.md#2-isolate-the-interacting-remainder). The scalar error vanishes as $m$ increases at fixed $U$ under the two-cube assumptions. Keep the two remaining log integrals together, including the generated interactions, flags and signed terms.
-2. **Bound the remainder.** Pair all contributions known to lift identically on both cubes. Account for coefficient mismatches and for terms that wrap around the period, including the neutral sector. If using a connected expansion, control its remainder on the full stopped law. An upper bound of $1/20$ on the resulting log difference in ordered lower limit along unbounded $m$ gives strict slack in the displayed test.
+2. **Bound the remainder.** Pair all contributions known to lift identically on both cubes. Account for coefficient mismatches and for terms that wrap around the period, including the neutral sector. If using a connected expansion, control its remainder on the full stopped law. An upper bound of $3/20$ on the resulting log difference in ordered lower limit along unbounded $m$ gives strict slack in the displayed test.
 3. **Avoid estimating large constants.** A [power saving beyond inverse four-volume](notes/cube-pressure.md#3-a-target-without-a-fitted-scale) in the remaining log integral per site suffices with the stated slowly refining stop. The stop stays fixed for each physical size through both limits. At the fine cutoff [fixing the same tangential links periodically](notes/cube-pressure.md#5-exact-cancellation-on-the-fine-lattice) cancels the interiors exactly. Check any use of this identity after blocking for interactions crossing the walls.
 
 [Complex zeros of the fine integral](notes/cube-zeros.md) give an alternative after local cancellation. Test a contour enclosing a group on both cubes. Estimate the signed difference of logarithmic derivatives together. The analytic tail in (2) tends to zero, while a zero-free region large enough to remove the remaining sum would conflict with finite positive-energy support under the one-box hypotheses.

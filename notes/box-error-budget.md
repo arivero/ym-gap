@@ -4,6 +4,8 @@
 
 On a periodic Wilson box of physical lengths $(T,2T,2T,2T)$ let $p(x,y)$ be the joint law of the slices at times $0$ and $T/2$. The [one-box argument](box-purity.md) gives every selected phase a gap of at least $1/(5T)$ if the deficit $d(p)$ is at most $1/20$. We ask how large the errors of a finite table may be, and which estimate is missing.
 
+**Updated allowance, 1 January 2027.** For the full isotropic periodic box the [reflection argument (10)–(11)](box-purity.md#2a-half-period-translations-and-the-multiplicity-of-reflected-momenta) allows $\sqrt{t}\le1/\sqrt{13}$ after all errors with rate $\log(12/11)/T$. The table below retains the original target $d\le1/20$ and its rate. Neither estimate supplies the small input.
+
 ## Results
 
 * **A better variable.** Let $t$ be the squared Hellinger distance from $p$ to the closest product of a function of $x$ and a function of $y$. Then $\sqrt t$ changes by at most the Hellinger distance of the laws, and

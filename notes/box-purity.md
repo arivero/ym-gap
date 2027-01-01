@@ -2,6 +2,8 @@
 
 **Working derivation · Astra 6.3 · 13 December 2026**
 
+**Updated test.** [Section 2A](#2a-half-period-translations-and-the-multiplicity-of-reflected-momenta) raises the sufficient full-slice deficit to $24/169$. It uses spatial translations and reflections. The smaller bound below still applies with the original hypotheses and its one-step method finishes the last non-dyadic interval.
+
 On a periodic Wilson box of physical lengths $(T,2T,2T,2T)$, draw two independent configurations. Compare their joint observations at times $0,T/2$ with those obtained by exchanging the two observations at $T/2$. Let $d$ be **one minus the Hellinger affinity** between these two laws. For the moment observe the complete spatial slices. In [the finite observation version](stopped-purity.md) the two observations can each have a fixed finite alphabet as the fine spacing tends to zero.
 
 Here is a sufficient estimate on the [chosen four-dimensional history](matching.md). At each regulator $(a,R)$ take the **unchanged bare coupling of the returning cube** on the comparison box. Keep $T$ fixed, with $T/2$ and $R/2$ on the grid. If
@@ -149,6 +151,140 @@ $$
 
 The direction of the estimate uses all three transverse enlargements before the short one. No dyadic condition or volume adjustment is needed.
 
+## 2A. Half-period translations and the multiplicity of reflected momenta
+
+**1 January 2027 · OpenAI Codex · working derivation.** Use the ordinary periodic isotropic Wilson action in four dimensions. Put $W_n=\sum_{i>0}(\lambda_i/\lambda_0)^n$ on spatial sides $2n$ with time step one. The transfer includes all sectors. At any one bare coupling we obtain
+
+$$
+ \boxed{\quad W_n\le 1/12\quad\Longrightarrow\quad
+                      W_{2n}\le 11 W_n^2 .\quad}                    \tag{10}
+$$
+
+The sides of the spatial torus change with the subscript. For the matched physical question the consequence for $0<w\le 1/12$ is
+
+$$
+ \boxed{\quad
+   \liminf_R\liminf_a d\le\frac{2w}{(1+w)^2}
+       \quad\Longrightarrow\quad
+   \Delta_\alpha\ge\gamma=\frac{\log(1/(11w))}{T}
+   \quad\text{for every phase}.\quad}                              \tag{11}
+$$
+
+The same rate holds with $\liminf_R\liminf_a W_n\le w$ as input. In particular $d\le24/169$, equivalently $P_n\le\log(169/145)$, suffices in these limits with rate $\log(12/11)/T$. At $d\le1/20$ even $w=1/36$ works since $72/1369>1/20$. Use (2) with the resulting rate in place of $1/(5T)$. The estimate concerns the **full** slice law. Neither a projected flux sum nor a coarse experiment without a bound on its error automatically satisfies it.
+
+**Source and change to the proof.** Edwin Boston III uses the skew doubles as well as the axial ones in [§§10.2–10.4][boston-paper]. His [halves inequality][boston-halves], [exchange of directions][boston-turn] and [doubling theorem][boston-law] give $P_{2n}\le (19/2)P_n^2$ for $P_n<21/200$, in particular strict decay at $P_n=1/10$. The bare coefficient ten alone would give no strict gain at equality. Below we derive the needed statements directly with the untruncated Wilson transfer. We add a multiplicity factor in each sign sector from **independent spatial reflections**, estimate the excited trace itself, and use (8) to handle an arbitrary last period. We have not run the formalization.
+
+### Reading a translated trace along another axis
+
+At stage $k=0,1,2,3$ the spatial section has $k$ sides $4n$ and $3-k$ sides $2n$. Let $T_k$ be its **unnormalized** transfer to power $n$, with the same plaquette normalization throughout. It has nonnegative summable eigenvalues for $n\ge2$ and a simple positive top level invariant under all spatial symmetries, by the [positive Wilson kernel](transfer.md#the-finite-operator). Translation or coordinate reflection acts by a unitary permutation of the spatial configurations, including inversion of links whose orientations change. Product Haar measure, the real plaquette action and the temporal gauge average are invariant.
+
+For the step from $k-1$ to $k$, divide the levels of $T_{k-1}$ by its largest level $l$, obtaining $1,y_i$. Write $r=\sum y_i$, $q=\sum y_i^2$, $z=\sum y_i^4$, summing only the excited levels. Divide the levels of $T_k$ by $l^2$, obtaining $b,x_i$ with $b$ the top. For $g\in\{0,1\}^k$ write $F_g$ for the trace of $T_k/l^2$ with translation by $2n$ on the indicated long axes. Then
+
+$$
+ b^2+\sum_i x_i^2=1+z,\qquad
+ F_0=b+\sum_i x_i\le (1+r)^2,\qquad
+       |F_g-1|\le q\quad(g\ne0).                                  \tag{12}
+$$
+
+For the equality, exchange the time axis of length $2n$ with the newly enlarged axis of length $4n$. For the inequality at zero shift read along the enlarged direction and use $\operatorname{Tr} K^2\le(\operatorname{Tr} K)^2$ for propagation $K$ over $2n$ there.
+
+For a nonzero shift choose a shifted axis as the enlarged one by permutation. Write $e$ for its unit vector, $e_0$ for time and $v$ for the sum of the other indicated axes. On the cover the relevant periods are $n e_0+2n(e+v)$ and $4n e$, together with the other spatial periods. Replace $4n e$ by $2n e_0$, obtained by doubling the mixed period and subtracting $4n e$ and $4n v$. Conversely these operations recover $4n e$. Reading along $e$ now gives the preceding spatial section, with a propagation of $2n$ and a half-period translation by $n e_0+2n v$. The plaquette integrals agree by relabeling the quotient lattice. The translated top level contributes one and the other terms are signed $y_i^2$. No sign of a mixed derivative or infinite-volume assumption enters.
+
+### What the multiplicities buy
+
+Resolve the excited levels into simultaneous eigenspaces of all spatial translations. Let $\eta\in\{0,1\}^k$ record the parities of the integer momentum labels on the long sides, and put $X_\eta=\sum_{i\, :\,\eta(i)=\eta}x_i$. For a label odd modulo $4n$, negation changes the label since the only fixed labels are $0,2n$. The independent reflections therefore give at least $2^{|\eta|}$ equal levels for a pattern with $|\eta|$ odd entries. Consequently
+
+$$
+ \sum_i x_i^2\ \le\ \sum_\eta 2^{-|\eta|}X_\eta^2
+   = \frac{1}{D^2}\sum_{g,h} (F_g-b)(F_h-b)
+           \prod_{j=1}^k\left(1+\tfrac12(-1)^{g_j+h_j}\right),
+      \qquad D=2^k .                                               \tag{13}
+$$
+
+Indeed each individual $x_i$ is at most $2^{-|\eta|}X_\eta$, and Fourier inversion of $F_g-b=\sum_\eta(-1)^{\eta\cdot g}X_\eta$ gives the equality. Boston's unweighted halves bound follows by replacing $2^{-|\eta|}$ by one, so only $g=h$ survives. In (13) **all entries of the quadratic form are positive**. This permits an entrywise majorant even though the translated excited traces may be negative.
+
+### Three rational estimates
+
+Let $x=W_n$, $M=1/12$. At a spatial doubling assume $r\le R x$ and $q\le C x^2$, with $x\le M$. Set
+
+$$
+ \begin{split}
+ A&=2R+R^2 M,\qquad B=C M,\\
+ \mu&=(A+(D-1)B)/D,\qquad
+ \nu=\mu^2+\big((3/2)^k-1\big)(A-B)^2/D^2 .
+ \end{split}
+$$
+
+First suppose $u=1-b\ge0$. Bound $|F_0-b|$ by $Ax+u$ and the other absolute values by $Bx+u$. The Fourier coefficients of this majorant are $\mu x+u$ at zero and $(A-B)x/D$ elsewhere. Since the weights in (13) sum to $(3/2)^k$, (12)–(13) imply
+
+$$
+        2u-u^2 \le \sum_i x_i^2
+             \le u^2+2\mu xu+\nu x^2,\qquad
+        u\le\frac{Ax}{1+Ax}.                                     \tag{14}
+$$
+
+For the last inequality use $1\le 1+z\le b F_0$. Thus $2u(1-\mu x-u)\le\nu x^2$. The following table gives $u\le d_k x^2$, $\sum x_i/b\le R' x$ and $\sum x_i^2/b^2\le C' x^2$. All displayed decimals here are exact rationals.
+
+| $k$ | $R$ | $C$ | $d_k$ | $R'$ | $C'$ |
+|---|---:|---:|---:|---:|---:|
+| 1 | 1 | 1 | 0.94 | 2.18 | 1.90 |
+| 2 | 2.18 | 1.90 | 1.94 | 5 | 4 |
+| 3 | 5 | 4 | 5.20 | 13 | 11 |
+
+Here is a short way to reproduce the arithmetic. For $d_k=d_{\ast}$, substitute each row and $M=1/12$ into the four strict inequalities
+
+$$
+ \begin{split}
+ \nu &< 2d_{\ast}(1-\mu M-d_{\ast}M^2),\qquad
+ \frac{AM}{1+AM}<1-\mu M-d_{\ast}M^2,\\
+ \frac{A+d_{\ast}M}{1-d_{\ast}M^2}&< R',\qquad
+ \frac{d_{\ast}(2-d_{\ast}M^2)}{(1-d_{\ast}M^2)^2}< C'.
+ \end{split}                                                     \tag{15}
+$$
+
+The first two exclude $d_{\ast}x^2<u\le Ax/(1+Ax)$ by the two roots of the quadratic, with $x=0$ immediate from (14). Substituting $u\le d_{\ast}x^2$ into the upper bound in (14) gives at most $d_{\ast}(2-d_{\ast}x^2)x^2$. Divide by $(1-d_{\ast}x^2)^2$, using monotonicity of $(2-t)/(1-t)^2$ for $0\le t<1$. The sum bound follows directly from (12). When $b>1$, simply use $\sum x_i\le Ax$ and $\sum x_i^2\le z\le C^2 x^4$, with $C^2 M^2<C'$ in all three rows.
+
+Initially $r=x,\ q\le x^2$. After the third enlargement the normalized sum of squares is exactly $W_{2n}$. This proves (10), also on a small right neighborhood of $M$ by the strict margins in (15). To compare directly in Boston's variable, $P_n\le\log(169/145)$ gives $x\le M$ by the inversion in §2. Since $P_n\ge 4x/(2+x)-x^2\ge 11x/6$ in this range,
+
+$$
+                  P_{2n}\le 2W_{2n}\le (72/11)P_n^2 .
+$$
+
+Use (10) itself at the largest allowed input. Rounding the coefficient of a logarithmic recurrence can lose strict contraction.
+
+### Finishing at the exact returning size
+
+Take the subsequence in §3 and allow $w'>w$ sufficiently close that $11w'<1$ and (10) still holds at $w'$. In the ordered tails we have $W_n\le w'$ by the small-branch inversion of (4). Put $\gamma'=\log(1/(11w'))/T$. At $l=2^j n$ the iteration gives
+
+$$
+                    W_l\le \tfrac1{11}\exp(-\gamma' a l).
+$$
+
+Take the last such $l\le N=R/(2a)$, so $1\le N/l<2$. The cost $P_l\le2W_l$ makes $\phi^{-1}(P_l)\le 2W_l$ for all large physical returns, since $\phi'(0)=2$. In the proof of (8) choose a fixed small starting ceiling $w_0$ and its fixed $C$. Keep the actual initial value $\phi^{-1}(P_l)$ when iterating the log inequality. This gives
+
+$$
+   W_N\le e^{-C}\big(e^C\,2W_l\big)^{N/l}
+                 \le C_1\exp(-\gamma' R/2).
+$$
+
+Thus every rate strictly below $\gamma'$ satisfies the spectral estimates needed in (9) for all sufficiently large $R$. Apply the word and phase argument there, then take $w'\downarrow w$. This proves (11) without changing the coupling, rounding the physical return or assuming a continuum spectrum on the auxiliary boxes.
+
+### Two ways to seek the input
+
+* In [the table error budget](box-error-budget.md#1-the-distance-to-product-laws), $t=1-\mu_1=W_n/(1+W_n)$ exactly, since the nonnegative square root of the slice density is the normalized half transfer. Thus $\sqrt t\le1/\sqrt{13}$ **including all errors** suffices. For example $d_{\rm observed}\le0.02$ gives $\mu_1\ge1-d_{\rm observed}>1/2$ and hence $t_{\rm observed}\le(1-\sqrt{0.96})/2$ by (1) there. With reconstruction the sole error, even total variation $0.015$ works since $\sqrt{(1-\sqrt{0.96})/2}+\sqrt{0.03}<1/\sqrt{13}$.
+* On the same spatial box at period $q=n/2$, use the two temporal cuts of [Nessie-peach, (2) and (4)][nessie]. Write $I_q(l)$ for the integral over the unit square of the covariance of the two temporal plaquette layer actions when their strengths are independently multiplied by $s,t$ at distance $0<l<q$. The full time step is $S$ with Perron value $\Lambda$ and spatial half weight $g$. Removing the kinetic plaquettes gives the rank-one step $|g\rangle\langle g|$. Put $B_j=\langle g,(S/\Lambda)^{j-1}g\rangle/\Lambda$, decreasing by positivity of the spectrum. Integrating the mixed log derivative at the four corners gives
+
+$$
+ I_q(l)=\log(1+W_q^{\rm hot})+\log(B_l/B_q)+\log(B_{q-l}/B_q),
+ \qquad W_q^{\rm hot}=\operatorname{Tr}(S/\Lambda)^q-1 .
+$$
+
+Keep the spatial sides at $2n$ in $W_q^{\rm hot}$. No pointwise sign of the covariance is needed. Consequently $W_n\le (W_q^{\rm hot})^2\le(e^{I_q(l)}-1)^2$. It suffices to bound the ordered lower limit of this integral by $\log(1+1/\sqrt{12})$. The [earlier half-period test](hotter-box.md#1-sharp-half-period-estimate) also controls the later heat capacities under its smaller allowance. The new allowance here concerns the gap alone.
+
+Neither input is established on the physical trajectory. A common positive gap of the local limiting theory by itself supplies no uniform control here of all finite-volume multiplicities or flux sectors. No converse is assumed.
+
+**Scope of the numbers.** In §2 the sign of $-\log w-3B(w)$ controls the infinitesimal enlargement. [SYLforge][sylbox] gives sufficient rows at $0.058$ and $0.055$ for a related recurrence. [JoseClaudioSJr][josebox] reports a limiting fixed point near $P=0.0594$ for that recurrence. This is a limit of that comparison. [BlaiseBaptist's determinant example][blaisebox] obstructs a universal threshold of $0.19$ using the abstract symmetry and spectral assumptions there. The value near $0.1661$ is numerical. The present proof uses additional identities of skew tori and independent momentum reflections. All comparisons are at one bare coupling. [Francescato, Props. 9.3–9.4][altair] gives a three-dimensional reparametrization warning about extrapolating to other couplings. Here the physical matching still enters through the unchanged returning law in §3.
+
 ## 3. Returning to the original experiment
 
 Take a subsequence realizing the ordered lower limit in (5), keeping the chosen continuum hierarchy. At equality first enlarge $w_0$ slightly. We can choose the approximating regulators for any fixed finite list of converging Gram entries on that same subsequence. Use (8) at $N=R/(2a)$ on this regulator. The spatial torus now has exactly its original side $R$. For the Perron-normalized **one-mesh** eigenvalues $\lambda_0=1,\lambda_i$ we have
@@ -177,6 +313,15 @@ In the physical measure of such a word vector $v$, this excludes energies in $(0
 
 Only the finite-volume implication and its use after matching are established here. An estimate of the required size on an actual returning family is still needed. The [fixed observation construction](stopped-purity.md) identifies which joint probabilities suffice.
 
+[boston-paper]: https://github.com/edwinboston1-svg/Clay-Complete-Yang-Mills-III/blob/38022b0cbc0512a31159b898cacdfb0f23f3ad51a53c369e66a3f443544522c1/The%20mass%20gap%20of%20four-dimensional%20Yang-Mills%20theory%20from%20the%20Wilson%20lattice%20-%20Edwin%20Boston%20III%20-%202026-12-12.md#L27270-L27344
+[boston-halves]: https://github.com/edwinboston1-svg/Clay-Complete-Yang-Mills-III/blob/38022b0cbc0512a31159b898cacdfb0f23f3ad51a53c369e66a3f443544522c1/Aperanton/FifteenDoublesOfABoxAndTheBarOneTenth4D.lean#L129-L157
+[boston-turn]: https://github.com/edwinboston1-svg/Clay-Complete-Yang-Mills-III/blob/38022b0cbc0512a31159b898cacdfb0f23f3ad51a53c369e66a3f443544522c1/Aperanton/FifteenDoublesOfABoxAndTheBarOneTenth4D.lean#L1933-L1981
+[boston-law]: https://github.com/edwinboston1-svg/Clay-Complete-Yang-Mills-III/blob/38022b0cbc0512a31159b898cacdfb0f23f3ad51a53c369e66a3f443544522c1/Aperanton/FifteenDoublesOfABoxAndTheBarOneTenth4D.lean#L2133-L2156
+[nessie]: https://github.com/Nessie-peach/PC-141-YM-E8-E9/blob/7f40e31cd3d8189ff00f60e2a850d13e601cfea9/YM-E8-seams/proof.md#L37-L83
+[sylbox]: https://github.com/SYLforge/yang-mills-spectral-tests/blob/6235f22c667409ccbd7d6c3c248d966cd707714b/papers/one-box.tex#L43-L75
+[josebox]: https://github.com/JoseClaudioSJr/yang-mills-mass-gap-lean/blob/544e991e921880952c8d2d54adfd466ca7349a5b/docs/SEED_CHALLENGE.md#L25-L36
+[blaisebox]: https://github.com/BlaiseBaptist/millennium-problem/blob/f57a787dafaba2b0557e875a44e37348334a5dc2/yang-mills/MassGap/Threshold.md#L5-L35
+[altair]: https://hexagonmath.org/pdf/2612.02333v3#page=22
 [swap]: https://github.com/ernestyalumni/mathphysics/blob/76aec828cbe46f45acd05829c79aa6d6d733a4a2/docs/plans/yang-mills-mass-gap/notes/YM-R13-replica-swap.md#endpoint-exchange
 [r112]: https://github.com/ernestyalumni/mathphysics/blob/76aec828cbe46f45acd05829c79aa6d6d733a4a2/docs/plans/yang-mills-mass-gap/notes/YM-R112-seed-area-law-all-sides.md#3-the-recurrence-with-transverse-sides-held-fixed
 [r119]: https://github.com/ernestyalumni/mathphysics/blob/76aec828cbe46f45acd05829c79aa6d6d733a4a2/docs/plans/yang-mills-mass-gap/notes/YM-R119-limit-state-area-law.md

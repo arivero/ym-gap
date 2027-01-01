@@ -4,6 +4,8 @@
 
 The rank comparison leaves an interacting response unbounded. The fixed-order results in §§10–11 require the marked estimates stated there. No uniform series remainder has been established.
 
+For the ordinary untwisted trace with both initial strengths zero see [Nessie-peach, equations (2) and (4)](https://github.com/Nessie-peach/PC-141-YM-E8-E9/blob/7f40e31cd3d8189ff00f60e2a850d13e601cfea9/YM-E8-seams/proof.md#L37-L83). The [one-box application](../box-purity.md#two-ways-to-seek-the-input) keeps that geometry. Here the projection sums twists and the initial joining strength can be positive.
+
 Use the positive orientation experiment of [neutral orientation §§7–9](neutral-orientation.md). On the short box $(n,2n,2n,2n)$ put $A=(2n)^3$, the number of sites in one spatial section. Let $q\ge2$ be the number of colors, $b=\beta/q$, $S(U)=q-\operatorname{ReTr}U$ and $n=2d$ even. Keep the two opposite joins at strengths $\sigma,\tau$ on the temporal plaquettes alone. The bulk action, including the spatial endpoint plaquettes, keeps the same returning coefficient $b$. Use the positive long-axis projection
 
 $$
